@@ -702,6 +702,8 @@ const homeColours = {};
     const free = [...Array(HOME_PALETTE).keys()].filter((c) => !taken.has(c));
     const choices = free.length ? free : [...Array(HOME_PALETTE).keys()];
     homeColours[holder] = choices.reduce((best, c) => (score[c] < score[best] ? c : best), choices[0]);
+    // Neighbouring holders (Manchukuo and Mengjiang) take different colours.
+    for (const spot of at) placed.push({ ...spot, colour: homeColours[holder] });
   }
 }
 
