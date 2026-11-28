@@ -79,6 +79,7 @@
     "TWN-1177",
     "TWN-3414",
     "TWN-3415",
+    "canton",
     "chamdo",
     "dali",
     "east-inner-mongolia",
@@ -91,10 +92,11 @@
     "mengjiang",
     "port-arthur",
     "shaan-gan-ning",
-    "three-districts"
+    "three-districts",
+    "zhoushan"
    ],
-   "from": 1860,
-   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from 1860; Kiautschou and the Kwantung Leased Territory (port-arthur)"
+   "from": 1815,
+   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from 1815; Kiautschou and the Kwantung Leased Territory (port-arthur)"
   }
  ],
  "changes": [
@@ -383,7 +385,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1180"
+      "CHN-1180",
+      "canton"
      ],
      "owner": "China",
      "source": {
@@ -662,7 +665,8 @@
     },
     {
      "pieces": [
-      "CHN-1820"
+      "CHN-1820",
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
@@ -894,7 +898,8 @@
     },
     {
      "pieces": [
-      "CHN-1180"
+      "CHN-1180",
+      "canton"
      ],
      "owner": "China",
      "source": {
@@ -1262,7 +1267,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1820"
+      "CHN-1820",
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
@@ -1759,7 +1765,8 @@
     },
     {
      "pieces": [
-      "CHN-1180"
+      "CHN-1180",
+      "canton"
      ],
      "owner": "China",
      "source": {
@@ -2121,7 +2128,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1180"
+      "CHN-1180",
+      "canton"
      ],
      "owner": "China",
      "source": {
@@ -3054,7 +3062,8 @@
     },
     {
      "pieces": [
-      "CHN-1820"
+      "CHN-1820",
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
@@ -3150,7 +3159,8 @@
     {
      "pieces": [
       "CHN-1180",
-      "CHN-1775"
+      "CHN-1775",
+      "canton"
      ],
      "owner": "China",
      "source": {
@@ -3323,7 +3333,8 @@
     {
      "pieces": [
       "CHN-1180",
-      "CHN-1775"
+      "CHN-1775",
+      "canton"
      ],
      "owner": "China",
      "source": {
@@ -3386,7 +3397,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1820"
+      "CHN-1820",
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
@@ -4267,7 +4279,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1820"
+      "CHN-1820",
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
@@ -4297,12 +4310,44 @@
    "before": [
     {
      "pieces": [
-      "CHN-1820"
+      "CHN-1820",
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
       "title": "Qing dynasty (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-10-21",
+   "what": "British and French troops leave Canton, occupied since January 1858",
+   "source": {
+    "title": "Second Opium War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Opium_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "canton"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Opium War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Opium_War"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1858-01-05",
+      "note": "Occupied by British and French troops, who ran the city through a joint commission (January 1858 - October 1861)",
+      "source": {
+       "title": "Battle of Canton (1857) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Canton_(1857)"
+      },
+      "occupied": true
      }
     }
    ]
@@ -4333,6 +4378,27 @@
        "title": "Taiping Heavenly Kingdom (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-01-05",
+   "what": "British and French troops occupy Canton and capture its viceroy, Ye Mingchen",
+   "source": {
+    "title": "Battle of Canton (1857) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Canton_(1857)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "canton"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
      }
     }
    ]
@@ -4391,6 +4457,110 @@
     {
      "pieces": [
       "CHN-1818"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-07-25",
+   "what": "Britain hands Chusan back to China, having held it as a guarantee for the Treaty of Nanking",
+   "source": {
+    "title": "Zhoushan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zhoushan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zhoushan"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Zhoushan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zhoushan"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1841-10-01",
+      "note": "Occupied by Britain, retaken in October 1841 and kept until 1846 as a guarantee for the Treaty of Nanking",
+      "source": {
+       "title": "Zhoushan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Zhoushan"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-10-01",
+   "what": "A British fleet under Sir Henry Pottinger takes Chusan again",
+   "source": {
+    "title": "Zhoushan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zhoushan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "zhoushan"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Zhoushan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zhoushan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-02-25",
+   "what": "The British evacuate Chusan after Charles Elliot's agreement with Qishan",
+   "source": {
+    "title": "Zhoushan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zhoushan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zhoushan"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Zhoushan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zhoushan"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1840-07-06",
+      "note": "Occupied by Britain in the First Opium War (July 1840 - early 1841)",
+      "source": {
+       "title": "Zhoushan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Zhoushan"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-07-06",
+   "what": "British forces take Dinghai on Chusan in the First Opium War",
+   "source": {
+    "title": "First Opium War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Opium_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "zhoushan"
      ],
      "owner": "China",
      "source": {
