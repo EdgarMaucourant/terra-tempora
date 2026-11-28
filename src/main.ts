@@ -2502,6 +2502,12 @@ function colourRealms(shapes: Polity[]) {
 /** Highlights the coloured realms among these shapes. */
 function showHomeColours(shapes: Polity[]) {
   for (const p of shapes) {
+    // A holder with no land of its own (the Chinese Communists) has its own
+    // colour from the build, so its hatching stands apart from other holders'.
+    if (p.kind === "hatch" && p.by && !homeRealms.has(p.by)) {
+      const fixed = data?.index.homeColours?.[p.by];
+      if (fixed !== undefined && !homeColours.has(p.by)) homeRealms.set(p.by, TODAY_COLOURS[fixed % TODAY_COLOURS.length]);
+    }
     if (p.kind) continue;
     const colour = homeColours.get(realmOf(p));
     if (colour) homeRealms.set(realmOf(p), colour);

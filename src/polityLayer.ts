@@ -56,32 +56,48 @@ const HATCH_LIFT = 400;
 const GROUP_HEIGHT = FEATURED_HEIGHT + 3000;
 const GROUP_COLOR = "#f2d48a";
 const HATCH_ALPHA = 0.85;
-// The hatch lines' spacing, in km: the pattern repeats across the shape's extent.
-const HATCH_SPACING_KM = 12;
 // Land not reviewed yet: a faint flat grey, under the realms.
 const UNREVIEWED_COLOR = "#3a3f46";
 const UNREVIEWED_ALPHA = 0.72;
 // Land ruled jointly by two states (a condominium) is hatched in both
 // colours, one line in each: color2 is the second state's (else color).
+// The lines are laid on the globe itself, not on each shape: diagonals of the
+// Mercator grid (45° everywhere), so neighbouring hatchings of one holder join
+// into one pattern (provinces taken at different dates). Their spacing follows
+// the zoom, about HATCH_SPACING_PX on screen, doubling or halving smoothly
+// from a step that divides the whole circle, so the lines also meet across 180°.
+const HATCH_SPACING_PX = 6;
 const HATCH_SOURCE = `
 uniform vec4 color;
 uniform vec4 color2;
-uniform float repeat;
 czm_material czm_getMaterial(czm_materialInput materialInput) {
   czm_material material = czm_getDefaultMaterial(materialInput);
-  float x = (materialInput.st.s + materialInput.st.t) * repeat;
-  float v = fract(x);
-  vec4 c = fract(x * 0.5) < 0.5 ? color : color2;
+  vec3 n = normalize((czm_inverseView * vec4(-materialInput.positionToEyeEC, 1.0)).xyz);
+  float lat = clamp(asin(n.z), -1.48, 1.48);
+  float u = atan(n.y, n.x) + log(tan(0.78539816 + 0.5 * lat));
+#if __VERSION__ == 300 || defined(GL_OES_standard_derivatives)
+  float w = fwidth(u);
+#else
+  float w = length(materialInput.positionToEyeEC) / 6371000.0 / 900.0;
+#endif
+  float base = 6.28318531 / 65536.0;
+  float level = clamp(log2(${HATCH_SPACING_PX.toFixed(1)} * w / base), 0.0, 16.0);
+  float l0 = floor(level);
+  float t = level - l0;
+  float x0 = u / (base * exp2(l0));
+  float x1 = 0.5 * x0;
+  float a = mix(step(0.55, fract(x0)), step(0.55, fract(x1)), t);
+  vec4 c = fract((t < 0.5 ? x0 : x1) * 0.5) < 0.5 ? color : color2;
   material.diffuse = c.rgb;
-  material.alpha = c.a * step(0.55, v);
+  material.alpha = c.a * a;
   return material;
 }`;
 
-/** A diagonal hatch, lines about HATCH_SPACING_KM apart across a shape of `extentKm`. */
-function hatchMaterial(color: Color, extentKm: number, color2 = color): Material {
+/** A diagonal hatch laid on the globe, lines about HATCH_SPACING_PX apart on screen. */
+function hatchMaterial(color: Color, color2 = color): Material {
   return new Material({
     fabric: {
-      uniforms: { color, color2, repeat: Math.min(400, Math.max(3, extentKm / HATCH_SPACING_KM)) },
+      uniforms: { color, color2 },
       source: HATCH_SOURCE,
     },
     translucent: true,
@@ -111,21 +127,6 @@ interface LayerState {
   pending: boolean;
   /** Shapes visible at this year. */
   visible: number;
-}
-
-/** The larger side of the rings' box, in km. */
-function extentKm(rings: number[][]): number {
-  let [x0, y0, x1, y1] = [180, 90, -180, -90];
-  for (const ring of rings) {
-    for (let i = 0; i < ring.length; i += 2) {
-      x0 = Math.min(x0, ring[i]);
-      x1 = Math.max(x1, ring[i]);
-      y0 = Math.min(y0, ring[i + 1]);
-      y1 = Math.max(y1, ring[i + 1]);
-    }
-  }
-  const cos = Math.cos((((y0 + y1) / 2) * Math.PI) / 180);
-  return Math.max((x1 - x0) * cos, y1 - y0) * 111;
 }
 
 /** A ring's closed border line at a height, for picking as `id`. */
@@ -935,7 +936,6 @@ export class PolityLayer {
 
   private build(key: string, parts: Part[], color: string | undefined, coarse?: boolean, kind?: Polity["kind"], lifted = false): Piece {
     const highlighted = !kind && color !== undefined;
-    const rings = parts.map((part) => part.ring);
     const height =
       kind === "group"
         ? GROUP_HEIGHT
@@ -953,7 +953,7 @@ export class PolityLayer {
         ? Color.fromCssColorString(color!).brighten(0.35, new Color()).withAlpha(0.95)
         : Color.fromCssColorString("#e4e7ea").withAlpha(0.45);
     const fillMaterial =
-      kind === "hatch" ? hatchMaterial(fillColor.withAlpha(0), extentKm(rings), (fillColor2 ?? fillColor).withAlpha(0)) : Material.fromType("Color", { color: fillColor.withAlpha(0) });
+      kind === "hatch" ? hatchMaterial(fillColor.withAlpha(0), (fillColor2 ?? fillColor).withAlpha(0)) : Material.fromType("Color", { color: fillColor.withAlpha(0) });
     // Land no state held has a dashed outline of today's borders.
     const lineMaterial =
       kind === "blank"

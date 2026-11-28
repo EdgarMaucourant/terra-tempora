@@ -678,6 +678,31 @@ const homeColours = {};
     homeColours[realm] = colour;
     for (const spot of spots.get(realm)) placed.push({ ...spot, colour });
   }
+  // A holder with no land of its own (the Chinese Communists, Nationalist
+  // Spain) gets a colour too, so its hatching is told apart from other
+  // holders'; never the colour of the land it holds, nor of its nearest realms.
+  const holders = new Map(); // holder -> { spots, owners }
+  for (const s of shapes) {
+    if (s.kind !== "hatch" || !s.by || !s.label || homeColours[s.by] !== undefined) continue;
+    const h = holders.get(s.by) ?? holders.set(s.by, { spots: [], owners: new Set() }).get(s.by);
+    h.spots.push({ at: s.label, from: s.from, to: s.to });
+    h.owners.add(homeRealmOf(s));
+  }
+  for (const [holder, { spots: at, owners }] of [...holders].sort(([a], [b]) => a.localeCompare(b))) {
+    const score = new Array(HOME_PALETTE).fill(0);
+    for (const spot of at) {
+      placed
+        .filter((x) => x.from <= spot.to && x.to >= spot.from)
+        .map((x) => ({ colour: x.colour, d: distance(spot.at, x.at) }))
+        .sort((a, b) => a.d - b.d)
+        .slice(0, 8)
+        .forEach((n, i) => (score[n.colour] += 8 - i));
+    }
+    const taken = new Set([...owners].map((o) => homeColours[o]).filter((c) => c !== undefined));
+    const free = [...Array(HOME_PALETTE).keys()].filter((c) => !taken.has(c));
+    const choices = free.length ? free : [...Array(HOME_PALETTE).keys()];
+    homeColours[holder] = choices.reduce((best, c) => (score[c] < score[best] ? c : best), choices[0]);
+  }
 }
 
 // ---------------------------------------------------------------- windows
