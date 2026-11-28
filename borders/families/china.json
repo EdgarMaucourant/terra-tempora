@@ -80,7 +80,9 @@
     "TWN-3414",
     "TWN-3415",
     "chamdo",
+    "dali",
     "east-inner-mongolia",
+    "ili",
     "jehol-chifeng",
     "jehol-hebei",
     "jiangxi-soviet",
@@ -91,8 +93,8 @@
     "shaan-gan-ning",
     "three-districts"
    ],
-   "from": 1911,
-   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from the 1911 revolution; Kiautschou and the Kwantung Leased Territory (port-arthur)"
+   "from": 1860,
+   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from 1860; Kiautschou and the Kwantung Leased Territory (port-arthur)"
   }
  ],
  "changes": [
@@ -229,7 +231,8 @@
    "before": [
     {
      "pieces": [
-      "three-districts"
+      "three-districts",
+      "ili"
      ],
      "owner": "China",
      "source": {
@@ -259,7 +262,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1810"
+      "CHN-1810",
+      "dali"
      ],
      "owner": "China",
      "source": {
@@ -930,7 +934,8 @@
     },
     {
      "pieces": [
-      "CHN-1810"
+      "CHN-1810",
+      "dali"
      ],
      "owner": "China",
      "source": {
@@ -961,7 +966,8 @@
     },
     {
      "pieces": [
-      "three-districts"
+      "three-districts",
+      "ili"
      ],
      "owner": "China",
      "source": {
@@ -2029,7 +2035,8 @@
    "before": [
     {
      "pieces": [
-      "three-districts"
+      "three-districts",
+      "ili"
      ],
      "owner": "China",
      "source": {
@@ -2854,7 +2861,8 @@
      "source": {
       "title": "Kobdo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kobdo"
-     }
+     },
+     "territory": "Outer Mongolia"
     }
    ]
   },
@@ -2875,7 +2883,8 @@
      "source": {
       "title": "Qing dynasty (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
-     }
+     },
+     "territory": "Tibet"
     }
    ]
   },
@@ -2987,7 +2996,8 @@
     },
     {
      "pieces": [
-      "CHN-1810"
+      "CHN-1810",
+      "dali"
      ],
      "owner": "China",
      "source": {
@@ -3233,7 +3243,8 @@
      "source": {
       "title": "Qing dynasty (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
-     }
+     },
+     "territory": "Outer Mongolia"
     }
    ]
   },
@@ -3459,7 +3470,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1810"
+      "CHN-1810",
+      "dali"
      ],
      "owner": "China",
      "source": {
@@ -3567,6 +3579,818 @@
     {
      "pieces": [
       "CHN-1807"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-09-05",
+   "what": "The Treaty of Portsmouth transfers the Kwantung lease from Russia to Japan",
+   "source": {
+    "title": "Kwantung Leased Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "port-arthur"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Kwantung Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+     },
+     "territory": "Kwantung Leased Territory",
+     "hatch": {
+      "by": "Japan",
+      "since": "1905-01-02",
+      "note": "Taken by Japan when Port Arthur surrendered (2 January 1905)",
+      "source": {
+       "title": "Kwantung Leased Territory (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-09-05",
+   "what": "The Treaty of Portsmouth: Russia and Japan agree to withdraw from Manchuria, which stays Chinese",
+   "source": {
+    "title": "Russian invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Manchuria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1839",
+      "CHN-1828",
+      "CHN-1813",
+      "east-inner-mongolia"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Russian invasion of Manchuria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Manchuria"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1900-10-01",
+      "note": "Occupied by Russia, which invaded Manchuria during the Boxer Rebellion (summer and autumn 1900)",
+      "source": {
+       "title": "Russian invasion of Manchuria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Manchuria"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-01-02",
+   "what": "Port Arthur surrenders to the Japanese army after a five-month siege",
+   "source": {
+    "title": "Kwantung Leased Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "port-arthur"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Kwantung Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+     },
+     "territory": "Kwantung Leased Territory"
+    }
+   ]
+  },
+  {
+   "date": "1900-10-01",
+   "what": "Russian troops occupy Mukden, completing their occupation of Manchuria",
+   "source": {
+    "title": "Russian invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Manchuria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1839",
+      "CHN-1828",
+      "CHN-1813",
+      "east-inner-mongolia"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-03-27",
+   "what": "China leases the tip of the Liaodong Peninsula with Port Arthur and Dalian to Russia",
+   "source": {
+    "title": "Kwantung Leased Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "port-arthur"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Kwantung Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-03-06",
+   "what": "China leases Kiautschou Bay to Germany for 99 years",
+   "source": {
+    "title": "Kiautschou Bay Leased Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kiautschou"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-11-08",
+   "what": "After the Triple Intervention, Japan returns the Liaodong Peninsula to China for an indemnity",
+   "source": {
+    "title": "Kwantung Leased Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "port-arthur"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Kwantung Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1894-11-21",
+      "note": "Taken by Japan in the First Sino-Japanese War (Port Arthur, 21 November 1894)",
+      "source": {
+       "title": "Kwantung Leased Territory (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-10-21",
+   "what": "Japanese troops enter Tainan; the Republic of Formosa collapses",
+   "source": {
+    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-1156",
+      "TWN-1158",
+      "TWN-1160",
+      "TWN-1170",
+      "TWN-1171",
+      "TWN-1172",
+      "TWN-1177"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+     },
+     "territory": "Taiwan",
+     "hatch": {
+      "by": "Republic of Formosa",
+      "since": "1895-05-25",
+      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Tainan (21 October 1895)",
+      "source": {
+       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-08-28",
+   "what": "Japanese troops take Changhua, opening central Taiwan",
+   "source": {
+    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-1165",
+      "TWN-1169",
+      "TWN-1173",
+      "TWN-1174",
+      "TWN-1176"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+     },
+     "territory": "Taiwan",
+     "hatch": {
+      "by": "Republic of Formosa",
+      "since": "1895-05-25",
+      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Changhua (28 August 1895)",
+      "source": {
+       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-06-22",
+   "what": "Japanese troops take Hsinchu",
+   "source": {
+    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-1161",
+      "TWN-1162"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+     },
+     "territory": "Taiwan",
+     "hatch": {
+      "by": "Republic of Formosa",
+      "since": "1895-05-25",
+      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Hsinchu (22 June 1895)",
+      "source": {
+       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-06-07",
+   "what": "Japanese troops enter Taipei",
+   "source": {
+    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-1163",
+      "TWN-1164",
+      "TWN-1166",
+      "TWN-1167",
+      "TWN-1168"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+     },
+     "territory": "Taiwan",
+     "hatch": {
+      "by": "Republic of Formosa",
+      "since": "1895-05-25",
+      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Taipei (7 June 1895)",
+      "source": {
+       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-05-25",
+   "what": "The Republic of Formosa is proclaimed at Taipei to resist the cession of Taiwan",
+   "source": {
+    "title": "Republic of Formosa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Formosa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-1163",
+      "TWN-1164",
+      "TWN-1166",
+      "TWN-1167",
+      "TWN-1168",
+      "TWN-1161",
+      "TWN-1162",
+      "TWN-1165",
+      "TWN-1169",
+      "TWN-1173",
+      "TWN-1174",
+      "TWN-1176",
+      "TWN-1156",
+      "TWN-1158",
+      "TWN-1160",
+      "TWN-1170",
+      "TWN-1171",
+      "TWN-1172",
+      "TWN-1177"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
+     },
+     "territory": "Taiwan"
+    }
+   ]
+  },
+  {
+   "date": "1895-05-08",
+   "what": "The Treaty of Shimonoseki is ratified: China cedes Taiwan and the Penghu Islands to Japan",
+   "source": {
+    "title": "Treaty of Shimonoseki (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "TWN-1163",
+      "TWN-1164",
+      "TWN-1166",
+      "TWN-1167",
+      "TWN-1168",
+      "TWN-1161",
+      "TWN-1162",
+      "TWN-1165",
+      "TWN-1169",
+      "TWN-1173",
+      "TWN-1174",
+      "TWN-1176",
+      "TWN-1156",
+      "TWN-1158",
+      "TWN-1160",
+      "TWN-1170",
+      "TWN-1171",
+      "TWN-1172",
+      "TWN-1177"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Treaty of Shimonoseki (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+     }
+    },
+    {
+     "pieces": [
+      "TWN-3414"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Treaty of Shimonoseki (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1895-03-26",
+      "note": "Taken by Japan in the Pescadores campaign (March 1895)",
+      "source": {
+       "title": "Treaty of Shimonoseki (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-03-26",
+   "what": "Japanese forces take the Penghu Islands",
+   "source": {
+    "title": "Treaty of Shimonoseki (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-3414"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-11-21",
+   "what": "The Japanese army takes Port Arthur",
+   "source": {
+    "title": "Kwantung Leased Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "port-arthur"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-03-15",
+   "what": "Russia hands the Ili valley back to China under the Treaty of Saint Petersburg",
+   "source": {
+    "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ili"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1871-07-04",
+      "note": "Occupied by Russia during the Dungan Revolt (1871-1883)",
+      "source": {
+       "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1877-12-18",
+   "what": "The Qing army enters Kashgar; Yettishar comes to an end",
+   "source": {
+    "title": "Qing reconquest of Xinjiang (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qing_reconquest_of_Xinjiang"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kashgaria"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Yettishar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yettishar"
+     },
+     "hatch": {
+      "by": "Yettishar",
+      "since": "1864-11-12",
+      "note": "Held by Yettishar, the state of Yakub Beg, during the Dungan Revolt",
+      "source": {
+       "title": "Yettishar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yettishar"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1756"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Yettishar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yettishar"
+     },
+     "hatch": {
+      "by": "Yettishar",
+      "since": "1870-11-01",
+      "note": "Held by Yettishar, which took Urumqi and Turpan from the Dungan rebels in 1870",
+      "source": {
+       "title": "Yettishar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yettishar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1873-01-15",
+   "what": "Qing troops take Dali; the Pingnan Guo of Du Wenxiu collapses",
+   "source": {
+    "title": "Panthay Rebellion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Panthay_Rebellion"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dali"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Panthay Rebellion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Panthay_Rebellion"
+     },
+     "hatch": {
+      "by": "Pingnan Guo",
+      "since": "1856-09-01",
+      "note": "Held by the Pingnan Guo, the Hui state of Du Wenxiu, during the Panthay Rebellion",
+      "source": {
+       "title": "Panthay Rebellion (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Panthay_Rebellion"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-07-04",
+   "what": "Russian troops occupy Kuldja and the Ili valley",
+   "source": {
+    "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ili"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-11-01",
+   "what": "Yakub Beg takes Urumqi and Turpan",
+   "source": {
+    "title": "Yettishar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yettishar"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1756"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-11-12",
+   "what": "Yettishar is founded at Kashgar during the Dungan Revolt",
+   "source": {
+    "title": "Yettishar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yettishar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kashgaria"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-07-19",
+   "what": "Qing troops take Nanjing; the Taiping Heavenly Kingdom falls",
+   "source": {
+    "title": "Taiping Heavenly Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1818"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Taiping Heavenly Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+     },
+     "hatch": {
+      "by": "Taiping Heavenly Kingdom",
+      "since": "1853-03-19",
+      "note": "Held by the Taiping Heavenly Kingdom: Jiangsu, with its capital Tianjing (Nanjing) from March 1853; Suzhou held 1860-63",
+      "source": {
+       "title": "Taiping Heavenly Kingdom (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-03-31",
+   "what": "Qing troops retake Hangzhou from the Taiping",
+   "source": {
+    "title": "Taiping Heavenly Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1820"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Taiping Heavenly Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+     },
+     "hatch": {
+      "by": "Taiping Heavenly Kingdom",
+      "since": "1861-12-29",
+      "note": "Held by the Taiping Heavenly Kingdom: Zhejiang, taken with Hangzhou in December 1861",
+      "source": {
+       "title": "Taiping Heavenly Kingdom (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-12-29",
+   "what": "The Taiping take Hangzhou",
+   "source": {
+    "title": "Taiping Heavenly Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1820"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-09-05",
+   "what": "Zeng Guofan's Xiang Army takes Anqing from the Taiping",
+   "source": {
+    "title": "Taiping Heavenly Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1179"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Taiping Heavenly Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+     },
+     "hatch": {
+      "by": "Taiping Heavenly Kingdom",
+      "since": "1853-06-10",
+      "note": "Held by the Taiping Heavenly Kingdom: Anhui, around Anqing (June 1853 - September 1861)",
+      "source": {
+       "title": "Taiping Heavenly Kingdom (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-09-01",
+   "what": "Hui rebels under Du Wenxiu take Dali and found the Pingnan Guo",
+   "source": {
+    "title": "Panthay Rebellion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Panthay_Rebellion"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dali"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-06-10",
+   "what": "The Taiping take Anqing",
+   "source": {
+    "title": "Taiping Heavenly Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1179"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-03-19",
+   "what": "The Taiping take Nanjing and make it their capital, Tianjing",
+   "source": {
+    "title": "Taiping Heavenly Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taiping_Heavenly_Kingdom"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1818"
      ],
      "owner": "China",
      "source": {
