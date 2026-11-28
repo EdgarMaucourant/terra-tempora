@@ -85,13 +85,14 @@
     "jehol-hebei",
     "jiangxi-soviet",
     "kashgaria",
+    "kiautschou",
     "mengjiang",
     "port-arthur",
     "shaan-gan-ning",
     "three-districts"
    ],
-   "from": 1931,
-   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from the Mukden Incident; the Kwantung Leased Territory (port-arthur)"
+   "from": 1911,
+   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from the 1911 revolution; Kiautschou and the Kwantung Leased Territory (port-arthur)"
   }
  ],
  "changes": [
@@ -523,7 +524,8 @@
     },
     {
      "pieces": [
-      "CHN-1814"
+      "CHN-1814",
+      "kiautschou"
      ],
      "owner": "China",
      "source": {
@@ -1401,7 +1403,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1814"
+      "CHN-1814",
+      "kiautschou"
      ],
      "owner": "China",
      "source": {
@@ -1689,7 +1692,8 @@
     },
     {
      "pieces": [
-      "CHN-1814"
+      "CHN-1814",
+      "kiautschou"
      ],
      "owner": "China",
      "source": {
@@ -2173,7 +2177,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1814"
+      "CHN-1814",
+      "kiautschou"
      ],
      "owner": "China",
      "source": {
@@ -2636,6 +2641,937 @@
      "source": {
       "title": "Mukden Incident (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mukden_Incident"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-12-10",
+   "what": "Japan hands Tsingtao and the old German leased territory back to China",
+   "source": {
+    "title": "Shandong Problem (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shandong_Problem"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kiautschou"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Kiautschou Bay Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory"
+     },
+     "territory": "Kiautschou Bay Leased Territory"
+    }
+   ]
+  },
+  {
+   "date": "1921-02-04",
+   "what": "The White Russian army of Baron Ungern takes Urga and drives out the Chinese garrison; the Bogd Khan is restored",
+   "source": {
+    "title": "Occupation of Mongolia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Mongolia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3208",
+      "MNG-3297",
+      "MNG-3298",
+      "MNG-3315",
+      "MNG-3316",
+      "MNG-3317",
+      "MNG-3318",
+      "MNG-3319",
+      "MNG-3320",
+      "MNG-3321",
+      "MNG-3322",
+      "MNG-3323",
+      "MNG-3324",
+      "MNG-3325",
+      "MNG-3326",
+      "MNG-3327",
+      "MNG-3328",
+      "MNG-3329",
+      "MNG-3330",
+      "MNG-3331",
+      "MNG-3332",
+      "MNG-3333"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     },
+     "hatch": {
+      "by": "China",
+      "since": "1919-11-22",
+      "note": "Occupied by Chinese troops, which abolished Mongolia's autonomy in November 1919, until Baron Ungern took Urga in February 1921",
+      "source": {
+       "title": "Occupation of Mongolia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Mongolia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-01-10",
+   "what": "The Treaty of Versailles comes into force, giving Germany's rights in Shandong to Japan",
+   "source": {
+    "title": "Shandong Problem (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shandong_Problem"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kiautschou"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Kiautschou Bay Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory"
+     },
+     "territory": "Kiautschou Bay Leased Territory",
+     "hatch": {
+      "by": "Japan",
+      "since": "1914-11-07",
+      "note": "Taken by Japan and Britain from Germany in the siege of Tsingtao (November 1914)",
+      "source": {
+       "title": "Siege of Tsingtao (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Tsingtao"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-11-22",
+   "what": "China abolishes the autonomy of Outer Mongolia, occupied by its troops since October",
+   "source": {
+    "title": "Occupation of Mongolia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Mongolia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3208",
+      "MNG-3297",
+      "MNG-3298",
+      "MNG-3315",
+      "MNG-3316",
+      "MNG-3317",
+      "MNG-3318",
+      "MNG-3319",
+      "MNG-3320",
+      "MNG-3321",
+      "MNG-3322",
+      "MNG-3323",
+      "MNG-3324",
+      "MNG-3325",
+      "MNG-3326",
+      "MNG-3327",
+      "MNG-3328",
+      "MNG-3329",
+      "MNG-3330",
+      "MNG-3331",
+      "MNG-3332",
+      "MNG-3333"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-04-15",
+   "what": "The Tibetan army takes Chamdo from the Chinese garrison",
+   "source": {
+    "title": "Tibet (1912–1951) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tibet_(1912–1951)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chamdo"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xikang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xikang"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-11-07",
+   "what": "Japanese and British troops take Tsingtao from Germany",
+   "source": {
+    "title": "Siege of Tsingtao (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Tsingtao"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kiautschou"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Kiautschou Bay Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory"
+     },
+     "territory": "Kiautschou Bay Leased Territory"
+    }
+   ]
+  },
+  {
+   "date": "1912-08-20",
+   "what": "Mongolian troops take Kobdo, the last Chinese stronghold in western Mongolia",
+   "source": {
+    "title": "Kobdo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kobdo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3208",
+      "MNG-3320"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Kobdo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kobdo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-08-12",
+   "what": "The Chinese garrison of Lhasa surrenders; it leaves Tibet by January 1913 and the 13th Dalai Lama returns",
+   "source": {
+    "title": "Tibet (1912–1951) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tibet_(1912–1951)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1662"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-01-01",
+   "what": "Sun Yat-sen proclaims the Republic of China at Nanjing; the last Qing emperor abdicates on 12 February",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1807"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-10-10",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Hubei, where the Wuchang Uprising began the revolution (10 October 1911)",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1808"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-10-22",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Hunan, which joined the revolution on 22 October 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1804",
+      "shaan-gan-ning"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-10-22",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Shaanxi, which joined the revolution on 22 October 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1817",
+      "jiangxi-soviet"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-10-23",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Jiangxi, which joined the revolution in late October 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1805"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-10-29",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Shanxi, which joined the revolution on 29 October 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1810"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-10-30",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Yunnan, which joined the revolution on 30 October 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1819"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-03",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Shanghai, taken by the revolutionaries on 3 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1153"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-04",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Guizhou, which joined the revolution on 4 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1820"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-05",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Zhejiang, which joined the revolution on 5 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1818"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-05",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Jiangsu, which joined the revolution on 5 November 1911 (Nanjing taken on 2 December)",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1152"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-07",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Guangxi, which joined the revolution on 7 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1179"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-08",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Anhui, which joined the revolution on 8 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1178"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-09",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Fujian, which joined the revolution on 9 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1180",
+      "CHN-1775"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-09",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Guangdong, which joined the revolution on 9 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1154"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-22",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Chongqing, taken by the revolutionaries on 22 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1809"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinhai Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+     },
+     "hatch": {
+      "by": "Chinese revolutionaries",
+      "since": "1911-11-27",
+      "note": "Held by the revolutionaries who rose against the Qing dynasty: Sichuan, which joined the revolution on 27 November 1911",
+      "source": {
+       "title": "Xinhai Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-12-01",
+   "what": "Outer Mongolia declares its independence from the Qing; the Bogd Khan is enthroned on 29 December",
+   "source": {
+    "title": "Bogd Khanate of Mongolia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3297",
+      "MNG-3298",
+      "MNG-3315",
+      "MNG-3316",
+      "MNG-3317",
+      "MNG-3318",
+      "MNG-3319",
+      "MNG-3321",
+      "MNG-3322",
+      "MNG-3323",
+      "MNG-3324",
+      "MNG-3325",
+      "MNG-3326",
+      "MNG-3327",
+      "MNG-3328",
+      "MNG-3329",
+      "MNG-3330",
+      "MNG-3331",
+      "MNG-3332",
+      "MNG-3333"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-27",
+   "what": "Sichuan breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1809"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-22",
+   "what": "Chongqing breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1154"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-09",
+   "what": "Fujian breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1178"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-09",
+   "what": "Guangdong breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1180",
+      "CHN-1775"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-08",
+   "what": "Anhui breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1179"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-07",
+   "what": "Guangxi breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1152"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-05",
+   "what": "Zhejiang breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1820"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-05",
+   "what": "Jiangsu breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1818"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-04",
+   "what": "Guizhou breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1153"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-11-03",
+   "what": "Shanghai breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1819"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-30",
+   "what": "Yunnan breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1810"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-29",
+   "what": "Shanxi breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1805"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-23",
+   "what": "Jiangxi breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1817",
+      "jiangxi-soviet"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-22",
+   "what": "Hunan breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1808"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-22",
+   "what": "Shaanxi breaks with the Qing dynasty",
+   "source": {
+    "title": "Xinhai Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Xinhai_Revolution"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1804",
+      "shaan-gan-ning"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-10",
+   "what": "The Wuchang Uprising begins the revolution against the Qing",
+   "source": {
+    "title": "Wuchang uprising (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wuchang_uprising"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1807"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Qing dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
      }
     }
    ]
