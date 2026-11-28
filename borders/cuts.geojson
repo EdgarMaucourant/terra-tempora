@@ -25820,6 +25820,45 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiautschou",
+    "from": "CHN-1814",
+    "note": "Kiautschou, the German leased territory around Tsingtao (Qingdao) and Jiaozhou Bay, 1898-1914, traced roughly",
+    "source": {
+     "title": "Kiautschou Bay Leased Territory (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       120.0,
+       36.38
+      ],
+      [
+       120.7,
+       36.38
+      ],
+      [
+       120.7,
+       35.9
+      ],
+      [
+       120.0,
+       35.9
+      ],
+      [
+       120.0,
+       36.38
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
