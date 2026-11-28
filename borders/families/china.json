@@ -35,28 +35,6 @@
     "CHN-1828",
     "CHN-1838",
     "CHN-1839",
-    "PFA+00?",
-    "TWN-1156",
-    "TWN-1158",
-    "TWN-1160",
-    "TWN-1161",
-    "TWN-1162",
-    "TWN-1163",
-    "TWN-1164",
-    "TWN-1165",
-    "TWN-1166",
-    "TWN-1167",
-    "TWN-1168",
-    "TWN-1169",
-    "TWN-1170",
-    "TWN-1171",
-    "TWN-1172",
-    "TWN-1173",
-    "TWN-1174",
-    "TWN-1176",
-    "TWN-1177",
-    "TWN-3414",
-    "TWN-3415",
     "MNG-3208",
     "MNG-3297",
     "MNG-3298",
@@ -79,13 +57,41 @@
     "MNG-3331",
     "MNG-3332",
     "MNG-3333",
-    "shaan-gan-ning",
+    "PFA+00?",
+    "TWN-1156",
+    "TWN-1158",
+    "TWN-1160",
+    "TWN-1161",
+    "TWN-1162",
+    "TWN-1163",
+    "TWN-1164",
+    "TWN-1165",
+    "TWN-1166",
+    "TWN-1167",
+    "TWN-1168",
+    "TWN-1169",
+    "TWN-1170",
+    "TWN-1171",
+    "TWN-1172",
+    "TWN-1173",
+    "TWN-1174",
+    "TWN-1176",
+    "TWN-1177",
+    "TWN-3414",
+    "TWN-3415",
+    "chamdo",
     "east-inner-mongolia",
-    "three-districts",
-    "chamdo"
+    "jehol-chifeng",
+    "jehol-hebei",
+    "jiangxi-soviet",
+    "kashgaria",
+    "mengjiang",
+    "port-arthur",
+    "shaan-gan-ning",
+    "three-districts"
    ],
-   "from": 1945,
-   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from the end of the Second World War"
+   "from": 1931,
+   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from the Mukden Incident; the Kwantung Leased Territory (port-arthur)"
   }
  ],
  "changes": [
@@ -411,11 +417,11 @@
      },
      "hatch": {
       "by": "Chinese Communists",
-      "since": "1937-09-06",
-      "note": "Held by the Communists during the Civil War: the Shaan-Gan-Ning Border Region, run by the Communists from Yan'an since 1937 (the Nationalists held Yan'an itself from March 1947 to April 1948)",
+      "since": "1935-10-19",
+      "note": "Held by the Communists since the Long March reached northern Shaanxi (October 1935); the Shaan-Gan-Ning Border Region from 1937 (the Nationalists held Yan'an itself from March 1947 to April 1948)",
       "source": {
-       "title": "Chinese Civil War (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Chinese_Civil_War"
+       "title": "Shaan-Gan-Ning Border Region (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Shaan-Gan-Ning_Border_Region"
       }
      }
     },
@@ -459,7 +465,8 @@
     },
     {
      "pieces": [
-      "CHN-1811"
+      "CHN-1811",
+      "jehol-hebei"
      ],
      "owner": "China",
      "source": {
@@ -706,7 +713,8 @@
     },
     {
      "pieces": [
-      "CHN-1817"
+      "CHN-1817",
+      "jiangxi-soviet"
      ],
      "owner": "China",
      "source": {
@@ -820,7 +828,9 @@
     },
     {
      "pieces": [
-      "CHN-1838"
+      "CHN-1838",
+      "jehol-chifeng",
+      "mengjiang"
      ],
      "owner": "China",
      "source": {
@@ -858,7 +868,8 @@
     },
     {
      "pieces": [
-      "CHN-1756"
+      "CHN-1756",
+      "kashgaria"
      ],
      "owner": "China",
      "source": {
@@ -1008,7 +1019,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1756"
+      "CHN-1756",
+      "kashgaria"
      ],
      "owner": "China",
      "source": {
@@ -1050,7 +1062,9 @@
    "before": [
     {
      "pieces": [
-      "CHN-1838"
+      "CHN-1838",
+      "jehol-chifeng",
+      "mengjiang"
      ],
      "owner": "China",
      "source": {
@@ -1176,7 +1190,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1817"
+      "CHN-1817",
+      "jiangxi-soviet"
      ],
      "owner": "China",
      "source": {
@@ -1449,7 +1464,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1811"
+      "CHN-1811",
+      "jehol-hebei"
      ],
      "owner": "China",
      "source": {
@@ -1543,6 +1559,462 @@
    ]
   },
   {
+   "date": "1945-09-09",
+   "what": "Japan surrenders in China at Nanjing; its army hands the land it held back to the Republic of China",
+   "source": {
+    "title": "Surrender of Japan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Surrender_of_Japan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1155"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-07-29",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Beiping, taken by the Japanese army in July 1937",
+      "source": {
+       "title": "Battle of Beiping–Tianjin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Beiping–Tianjin"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1816"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-07-30",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Tianjin, taken by the Japanese army in July 1937",
+      "source": {
+       "title": "Battle of Beiping–Tianjin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Beiping–Tianjin"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1811"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-09-24",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Hebei, taken by the Japanese army from the fall of Baoding (September 1937); Communist guerrillas held much of the countryside",
+      "source": {
+       "title": "Beiping–Hankou Railway Operation (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Beiping–Hankou_Railway_Operation"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1805"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-11-08",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Shanxi, held by the Japanese army from the fall of Taiyuan (November 1937), with Chinese and Communist forces in its mountains",
+      "source": {
+       "title": "Battle of Taiyuan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Taiyuan"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1819"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-11-12",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Shanghai, taken by the Japanese army in November 1937 (the International Settlement until December 1941)",
+      "source": {
+       "title": "Battle of Shanghai (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Shanghai"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1818"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-12-13",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Jiangsu, held by the Japanese army from the fall of Nanjing (December 1937)",
+      "source": {
+       "title": "Battle of Nanking (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Nanking"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1814"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-12-27",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Shandong, held by the Japanese army from the fall of Jinan (December 1937)",
+      "source": {
+       "title": "Second Sino-Japanese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1179"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1938-05-14",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Anhui, held by the Japanese army from the fall of Hefei (May 1938)",
+      "source": {
+       "title": "Battle of Xuzhou (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Xuzhou"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1812"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1938-06-06",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Henan, held by the Japanese army from the fall of Kaifeng (June 1938) and wholly after Operation Ichi-Go (1944)",
+      "source": {
+       "title": "1938 Yellow River flood (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1180"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1938-10-21",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Guangdong, held by the Japanese army from the fall of Guangzhou (October 1938)",
+      "source": {
+       "title": "Canton Operation (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Canton_Operation"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1807"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1938-10-25",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Hubei, held by the Japanese army from the fall of Wuhan (October 1938)",
+      "source": {
+       "title": "Battle of Wuhan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Wuhan"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1775",
+      "PFA+00?"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1939-02-10",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Hainan, taken by the Japanese army in February 1939",
+      "source": {
+       "title": "Hainan Island Operation (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hainan_Island_Operation"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1808"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1944-06-18",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Hunan, taken by the Japanese army in Operation Ichi-Go (Changsha fell in June 1944)",
+      "source": {
+       "title": "Operation Ichi-Go (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1152"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1944-11-24",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Guangxi, taken by the Japanese army in Operation Ichi-Go (Guilin and Liuzhou in November 1944, Nanning on 24 November)",
+      "source": {
+       "title": "Operation Ichi-Go (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "TWN-3415"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1937-10-26",
+      "note": "Kinmen, taken by the Japanese navy in October 1937",
+      "source": {
+       "title": "Second Sino-Japanese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-22",
+   "what": "Soviet troops land at Port Arthur and Dalian, ending Japanese rule in the Kwantung Leased Territory",
+   "source": {
+    "title": "Soviet invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "port-arthur"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Kwantung Leased Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
+     },
+     "territory": "Kwantung Leased Territory"
+    }
+   ]
+  },
+  {
+   "date": "1945-08-19",
+   "what": "Manchukuo and Mengjiang collapse under the Soviet and Mongolian invasion; Puyi is captured at Mukden",
+   "source": {
+    "title": "Soviet invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "east-inner-mongolia"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Manchukuo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Manchukuo"
+     },
+     "hatch": {
+      "by": "Manchukuo",
+      "since": "1932-03-01",
+      "note": "Part of Manchukuo, the state set up by Japan in Manchuria in March 1932 under the last Qing emperor, Puyi; occupied by the Japanese army since 1931",
+      "source": {
+       "title": "Manchukuo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Manchukuo"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "jehol-chifeng",
+      "jehol-hebei"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Manchukuo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Manchukuo"
+     },
+     "hatch": {
+      "by": "Manchukuo",
+      "since": "1933-03-04",
+      "note": "Jehol, taken into Manchukuo by the Japanese army in February-March 1933",
+      "source": {
+       "title": "Manchukuo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Manchukuo"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "mengjiang"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Mengjiang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mengjiang"
+     },
+     "hatch": {
+      "by": "Mengjiang",
+      "since": "1937-10-14",
+      "note": "Held by Mengjiang, the Mongol state set up under Prince Demchugdongrub with Japanese backing; taken by the Japanese army in August-October 1937",
+      "source": {
+       "title": "Mengjiang (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mengjiang"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-09",
+   "what": "The Soviet Union invades Manchuria",
+   "source": {
+    "title": "Soviet invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1839",
+      "CHN-1828",
+      "CHN-1813"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Manchukuo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Manchukuo"
+     },
+     "hatch": {
+      "by": "Manchukuo",
+      "since": "1932-03-01",
+      "note": "Part of Manchukuo, the state set up by Japan in Manchuria in March 1932 under the last Qing emperor, Puyi; occupied by the Japanese army since 1931",
+      "source": {
+       "title": "Manchukuo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Manchukuo"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-24",
+   "what": "In Operation Ichi-Go the Japanese army takes Guilin, Liuzhou and Nanning",
+   "source": {
+    "title": "Operation Ichi-Go (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1152"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Operation Ichi-Go (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
+     }
+    }
+   ]
+  },
+  {
    "date": "1944-11-12",
    "what": "The Ili Rebellion: the Second East Turkestan Republic is proclaimed at Ghulja (Yining)",
    "source": {
@@ -1564,13 +2036,329 @@
    ]
   },
   {
-   "date": "1937-09-06",
-   "what": "The Communist base in northern Shaanxi becomes the Shaan-Gan-Ning Border Region of the Republic of China",
+   "date": "1944-06-18",
+   "what": "In Operation Ichi-Go the Japanese army takes Changsha",
    "source": {
-    "title": "Shaan-Gan-Ning Border Region (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Shaan-Gan-Ning_Border_Region"
+    "title": "Operation Ichi-Go (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1808"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Operation Ichi-Go (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-02-10",
+   "what": "The Japanese army lands on Hainan",
+   "source": {
+    "title": "Hainan Island Operation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hainan_Island_Operation"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1775",
+      "PFA+00?"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Hainan Island Operation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hainan_Island_Operation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-10-25",
+   "what": "The Japanese army takes Wuhan",
+   "source": {
+    "title": "Battle of Wuhan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Wuhan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1807"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Wuhan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wuhan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-10-21",
+   "what": "The Japanese army takes Guangzhou",
+   "source": {
+    "title": "Canton Operation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Canton_Operation"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1180"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Canton Operation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Canton_Operation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-06-06",
+   "what": "The Japanese army takes Kaifeng; the Yellow River dykes are breached to stop it",
+   "source": {
+    "title": "1938 Yellow River flood (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1812"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "1938 Yellow River flood (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1938_Yellow_River_flood"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-05-14",
+   "what": "The Japanese army takes Hefei",
+   "source": {
+    "title": "Battle of Xuzhou (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Xuzhou"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1179"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Xuzhou (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Xuzhou"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-12-27",
+   "what": "The Japanese army takes Jinan",
+   "source": {
+    "title": "Second Sino-Japanese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1814"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Second Sino-Japanese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-12-13",
+   "what": "The Japanese army takes Nanjing, the Chinese capital",
+   "source": {
+    "title": "Battle of Nanking (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nanking"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1818"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Nanking (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Nanking"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-11-12",
+   "what": "Shanghai falls to the Japanese army after three months of fighting",
+   "source": {
+    "title": "Battle of Shanghai (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shanghai"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1819"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Shanghai (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Shanghai"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-11-08",
+   "what": "The Japanese army takes Taiyuan",
+   "source": {
+    "title": "Battle of Taiyuan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Taiyuan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1805"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Taiyuan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Taiyuan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-10-26",
+   "what": "The Japanese navy takes Kinmen",
+   "source": {
+    "title": "Second Sino-Japanese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
    },
    "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TWN-3415"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "China (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/China"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-10-14",
+   "what": "The Japanese army takes Guisui (Hohhot), then Baotou; Prince Demchugdongrub's Mongol government rules central Inner Mongolia under Japanese control",
+   "source": {
+    "title": "Mengjiang (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mengjiang"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mengjiang"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Suiyuan Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Suiyuan_Province"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-09-24",
+   "what": "The Japanese army takes Baoding, capital of Hebei",
+   "source": {
+    "title": "Beiping–Hankou Railway Operation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Beiping–Hankou_Railway_Operation"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1811"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Beiping–Hankou Railway Operation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Beiping–Hankou_Railway_Operation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-07-30",
+   "what": "The Japanese army takes Tianjin",
+   "source": {
+    "title": "Battle of Beiping–Tianjin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Beiping–Tianjin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1816"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Beiping–Tianjin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Beiping–Tianjin"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-07-29",
+   "what": "The Japanese army takes Beiping (Beijing)",
+   "source": {
+    "title": "Battle of Beiping–Tianjin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Beiping–Tianjin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1155"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Battle of Beiping–Tianjin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Beiping–Tianjin"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1935-10-19",
+   "what": "The Long March reaches the Communist base in northern Shaanxi",
+   "source": {
+    "title": "Long March (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Long_March"
+   },
+   "confidence": "rough",
    "before": [
     {
      "pieces": [
@@ -1578,8 +2366,276 @@
      ],
      "owner": "China",
      "source": {
-      "title": "Shaan-Gan-Ning Border Region (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Shaan-Gan-Ning_Border_Region"
+      "title": "Shaanxi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shaanxi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-11-10",
+   "what": "Nationalist troops take Ruijin after the Communists leave on the Long March",
+   "source": {
+    "title": "Long March (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Long_March"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "jiangxi-soviet"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Chinese Soviet Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chinese_Soviet_Republic"
+     },
+     "hatch": {
+      "by": "Chinese Soviet Republic",
+      "since": "1931-11-07",
+      "note": "The Central Soviet Area around Ruijin, capital of the Chinese Soviet Republic proclaimed by the Communists in November 1931, until the Long March (October 1934)",
+      "source": {
+       "title": "Chinese Soviet Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Chinese_Soviet_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-04-16",
+   "what": "Dungan troops take Kashgar and end the First East Turkestan Republic",
+   "source": {
+    "title": "First East Turkestan Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_East_Turkestan_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kashgaria"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "First East Turkestan Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_East_Turkestan_Republic"
+     },
+     "hatch": {
+      "by": "First East Turkestan Republic",
+      "since": "1933-11-12",
+      "note": "Held by the First East Turkestan Republic, proclaimed at Kashgar in November 1933 and crushed by Dungan troops in 1934",
+      "source": {
+       "title": "First East Turkestan Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_East_Turkestan_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-11-12",
+   "what": "The First East Turkestan Republic is proclaimed at Kashgar",
+   "source": {
+    "title": "First East Turkestan Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_East_Turkestan_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kashgaria"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Xinjiang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Xinjiang"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-03-04",
+   "what": "The Japanese army takes Chengde: Jehol becomes part of Manchukuo",
+   "source": {
+    "title": "Operation Nekka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Nekka"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "jehol-chifeng",
+      "jehol-hebei"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Jehol Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jehol_Province"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-03-01",
+   "what": "Japan sets up the state of Manchukuo in Manchuria",
+   "source": {
+    "title": "Manchukuo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Manchukuo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1813"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Mukden Incident (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mukden_Incident"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1931-09-19",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Mukden and southern Manchuria, occupied by the Japanese Kwantung Army after the Mukden Incident (September 1931)",
+      "source": {
+       "title": "Mukden Incident (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mukden_Incident"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1828"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Japanese invasion of Manchuria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1931-09-21",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Jilin, occupied by the Japanese Kwantung Army in September 1931",
+      "source": {
+       "title": "Japanese invasion of Manchuria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "CHN-1839"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Japanese invasion of Manchuria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1931-11-19",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Qiqihar and western Heilongjiang, taken by the Japanese Kwantung Army in November 1931 (Harbin in February 1932)",
+      "source": {
+       "title": "Japanese invasion of Manchuria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "east-inner-mongolia"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Japanese invasion of Manchuria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-11-19",
+   "what": "The Japanese army takes Qiqihar",
+   "source": {
+    "title": "Japanese invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1839"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Japanese invasion of Manchuria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-11-07",
+   "what": "The Communists proclaim the Chinese Soviet Republic at Ruijin",
+   "source": {
+    "title": "Chinese Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chinese_Soviet_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jiangxi-soviet"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Jiangxi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jiangxi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-09-21",
+   "what": "The Japanese army takes Jilin",
+   "source": {
+    "title": "Japanese invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1828"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Japanese invasion of Manchuria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-09-19",
+   "what": "The Mukden Incident: the Japanese Kwantung Army seizes Mukden",
+   "source": {
+    "title": "Mukden Incident (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mukden_Incident"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHN-1813"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Mukden Incident (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mukden_Incident"
      }
     }
    ]
