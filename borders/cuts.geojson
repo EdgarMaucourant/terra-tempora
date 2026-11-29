@@ -26031,6 +26031,242 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "canal-zone-colon",
+    "from": "PAN-1337",
+    "note": "The Panama Canal Zone in Colón province: a strip about ten miles wide along the canal with Gatun Lake, traced roughly (the city of Colón, outside the Zone, is left in)",
+    "source": {
+     "title": "Panama Canal Zone (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Panama_Canal_Zone"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.06,
+       9.42
+      ],
+      [
+       -79.86,
+       9.42
+      ],
+      [
+       -79.82,
+       9.3
+      ],
+      [
+       -79.7,
+       9.24
+      ],
+      [
+       -79.62,
+       9.17
+      ],
+      [
+       -79.56,
+       9.08
+      ],
+      [
+       -79.555,
+       8.99
+      ],
+      [
+       -79.545,
+       8.85
+      ],
+      [
+       -79.66,
+       8.85
+      ],
+      [
+       -79.74,
+       8.95
+      ],
+      [
+       -79.84,
+       9.0
+      ],
+      [
+       -79.98,
+       9.0
+      ],
+      [
+       -80.1,
+       9.1
+      ],
+      [
+       -80.1,
+       9.28
+      ],
+      [
+       -80.06,
+       9.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "canal-zone-panama",
+    "from": "PAN-1340",
+    "note": "The Panama Canal Zone in Panamá province: a strip about ten miles wide along the canal from the Culebra Cut to Balboa, traced roughly west of Panama City",
+    "source": {
+     "title": "Panama Canal Zone (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Panama_Canal_Zone"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -80.06,
+       9.42
+      ],
+      [
+       -79.86,
+       9.42
+      ],
+      [
+       -79.82,
+       9.3
+      ],
+      [
+       -79.7,
+       9.24
+      ],
+      [
+       -79.62,
+       9.17
+      ],
+      [
+       -79.56,
+       9.08
+      ],
+      [
+       -79.555,
+       8.99
+      ],
+      [
+       -79.545,
+       8.85
+      ],
+      [
+       -79.66,
+       8.85
+      ],
+      [
+       -79.74,
+       8.95
+      ],
+      [
+       -79.84,
+       9.0
+      ],
+      [
+       -79.98,
+       9.0
+      ],
+      [
+       -80.1,
+       9.1
+      ],
+      [
+       -80.1,
+       9.28
+      ],
+      [
+       -80.06,
+       9.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "amami",
+    "from": "JPN-3501",
+    "note": "The Amami Islands of Kagoshima prefecture, under US rule from 1945 to 1953",
+    "source": {
+     "title": "Amami Islands (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Amami_Islands"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       128.2,
+       26.9
+      ],
+      [
+       130.3,
+       26.9
+      ],
+      [
+       130.3,
+       28.7
+      ],
+      [
+       128.2,
+       28.7
+      ],
+      [
+       128.2,
+       26.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bonin-islands",
+    "from": "JPN-1860",
+    "note": "The Bonin (Ogasawara) and Volcano Islands with the outlying islets of Tokyo south of 28°N, under US rule from 1945 to 1968",
+    "source": {
+     "title": "Bonin Islands (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bonin_Islands"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       135.5,
+       19.5
+      ],
+      [
+       155.0,
+       19.5
+      ],
+      [
+       155.0,
+       28.3
+      ],
+      [
+       135.5,
+       28.3
+      ],
+      [
+       135.5,
+       19.5
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
