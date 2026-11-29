@@ -25859,6 +25859,100 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ili",
+    "from": "three-districts",
+    "note": "The Ili valley around Kuldja (Yining), occupied by Russia 1871-1883, traced roughly",
+    "source": {
+     "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       80.1,
+       42.3
+      ],
+      [
+       80.1,
+       44.9
+      ],
+      [
+       82.5,
+       45.0
+      ],
+      [
+       84.2,
+       44.3
+      ],
+      [
+       84.8,
+       43.2
+      ],
+      [
+       84.0,
+       42.5
+      ],
+      [
+       80.1,
+       42.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dali",
+    "from": "CHN-1810",
+    "note": "Western Yunnan around Dali, held by the Pingnan Guo of Du Wenxiu 1856-1873, traced roughly",
+    "source": {
+     "title": "Panthay Rebellion (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Panthay_Rebellion"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       98.4,
+       27.0
+      ],
+      [
+       101.3,
+       27.0
+      ],
+      [
+       101.8,
+       25.4
+      ],
+      [
+       101.0,
+       24.0
+      ],
+      [
+       99.5,
+       23.6
+      ],
+      [
+       98.4,
+       24.5
+      ],
+      [
+       98.4,
+       27.0
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
