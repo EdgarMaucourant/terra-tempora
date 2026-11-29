@@ -25953,6 +25953,84 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zhoushan",
+    "from": "CHN-1820",
+    "note": "Zhoushan (Chusan) island, occupied by Britain 1840-41 and 1841-46, traced roughly",
+    "source": {
+     "title": "Zhoushan (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zhoushan"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       121.9,
+       29.9
+      ],
+      [
+       122.35,
+       29.9
+      ],
+      [
+       122.35,
+       30.2
+      ],
+      [
+       121.9,
+       30.2
+      ],
+      [
+       121.9,
+       29.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "canton",
+    "from": "CHN-1180",
+    "note": "The walled city of Canton (Guangzhou) and its suburbs, occupied by Britain and France 1858-61, traced roughly",
+    "source": {
+     "title": "Battle of Canton (1857) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Canton_(1857)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       113.15,
+       23.05
+      ],
+      [
+       113.42,
+       23.05
+      ],
+      [
+       113.42,
+       23.2
+      ],
+      [
+       113.15,
+       23.2
+      ],
+      [
+       113.15,
+       23.05
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
