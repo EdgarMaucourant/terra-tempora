@@ -1,0 +1,337 @@
+{
+ "family": "United States",
+ "note": "The United States with the land it held, walked back from 2026. Already drawn by other families: Puerto Rico, Guam, the Philippines, the Northern Mariana Islands and the Trust Territory of the Pacific Islands, and the Guantanamo Bay base (Spain), Alaska before 1867 (Russia), Canton and Enderbury (United Kingdom). Left to their own rebuilds: the occupations of mainland Japan, South Korea, Germany and Austria.",
+ "reviewed": [
+  {
+   "pieces": [
+    "USA-3513",
+    "USA-3514",
+    "USA-3515",
+    "USA-3516",
+    "USA-3517",
+    "USA-3518",
+    "USA-3519",
+    "USA-3520",
+    "USA-3521",
+    "USA-3522",
+    "USA-3523",
+    "USA-3524",
+    "USA-3525",
+    "USA-3526",
+    "USA-3527",
+    "USA-3528",
+    "USA-3529",
+    "USA-3530",
+    "USA-3531",
+    "USA-3532",
+    "USA-3533",
+    "USA-3534",
+    "USA-3535",
+    "USA-3536",
+    "USA-3537",
+    "USA-3538",
+    "USA-3539",
+    "USA-3540",
+    "USA-3541",
+    "USA-3542",
+    "USA-3543",
+    "USA-3544",
+    "USA-3545",
+    "USA-3546",
+    "USA-3547",
+    "USA-3548",
+    "USA-3549",
+    "USA-3550",
+    "USA-3551",
+    "USA-3552",
+    "USA-3553",
+    "USA-3554",
+    "USA-3555",
+    "USA-3556",
+    "USA-3557",
+    "USA-3558",
+    "USA-3559",
+    "USA-3560",
+    "USA-3561",
+    "USA-3562",
+    "USA-3563",
+    "ASM-4998",
+    "ASM-4999",
+    "ASM-5000",
+    "ASM-5001",
+    "ASM-5002",
+    "UMI-5171",
+    "UMI-5172",
+    "UMI-5173",
+    "UMI-5174",
+    "UMI-5176",
+    "UMI-5177",
+    "UMI-5178",
+    "UMI-5179",
+    "VIR-4868",
+    "VIR-4869",
+    "VIR-4870",
+    "JPN-3502",
+    "canal-zone-colon",
+    "canal-zone-panama",
+    "amami",
+    "bonin-islands"
+   ],
+   "from": 1945,
+   "why": "The United States, its territories and the land it held abroad, from the end of the Second World War"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1999-12-31",
+   "what": "The United States hands the Panama Canal over to Panama and its last troops leave",
+   "source": {
+    "title": "Torrijos–Carter Treaties (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Torrijos–Carter_Treaties"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "canal-zone-colon",
+      "canal-zone-panama"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Panama Canal Zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal_Zone"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1979-10-01",
+      "note": "The canal, its lands and the US bases, run by the United States under the Panama Canal Treaty until the end of 1999",
+      "source": {
+       "title": "Torrijos–Carter Treaties (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Torrijos–Carter_Treaties"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-10-01",
+   "what": "The Panama Canal Treaty comes into force: the Canal Zone is abolished and goes back to Panama",
+   "source": {
+    "title": "Torrijos–Carter Treaties (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Torrijos–Carter_Treaties"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "canal-zone-colon",
+      "canal-zone-panama"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Panama Canal Zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal_Zone"
+     },
+     "territory": "Panama Canal Zone"
+    }
+   ]
+  },
+  {
+   "date": "1972-05-15",
+   "what": "The United States hands Okinawa and the Ryukyu Islands back to Japan",
+   "source": {
+    "title": "Okinawa Reversion Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Okinawa_Reversion_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "JPN-3502"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "United States Civil Administration of the Ryukyu Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_Civil_Administration_of_the_Ryukyu_Islands"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-06-22",
+      "note": "Taken by US forces in the battle of Okinawa and ruled by the United States (from 1950 the US Civil Administration of the Ryukyu Islands), Japan keeping residual sovereignty",
+      "source": {
+       "title": "United States Civil Administration of the Ryukyu Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_States_Civil_Administration_of_the_Ryukyu_Islands"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1968-06-26",
+   "what": "The United States hands the Bonin and Volcano Islands back to Japan",
+   "source": {
+    "title": "Bonin Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bonin_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "bonin-islands"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Bonin Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bonin_Islands"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-03",
+      "note": "Ruled by the US Navy after the Japanese garrison of Chichijima surrendered (Iwo Jima was taken in March 1945)",
+      "source": {
+       "title": "Bonin Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bonin_Islands"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1959-08-21",
+   "what": "Hawaii becomes the 50th state",
+   "source": {
+    "title": "Admission to the Union (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Admission_to_the_Union"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "USA-3517"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Territory of Hawaii (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Hawaii"
+     },
+     "territory": "Hawaii"
+    }
+   ]
+  },
+  {
+   "date": "1959-01-03",
+   "what": "Alaska becomes the 49th state",
+   "source": {
+    "title": "Alaska Statehood Act (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Statehood_Act"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "USA-3563"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Territory of Alaska (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Alaska"
+     },
+     "territory": "Alaska"
+    }
+   ]
+  },
+  {
+   "date": "1953-12-25",
+   "what": "The United States hands the Amami Islands back to Japan",
+   "source": {
+    "title": "Amami Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amami_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "amami"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Amami Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Amami_Islands"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-07",
+      "note": "Ruled by the United States with the rest of the Ryukyu Islands after the Japanese surrender",
+      "source": {
+       "title": "Amami Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Amami_Islands"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-07",
+   "what": "Japanese forces in the Ryukyu Islands surrender to the United States",
+   "source": {
+    "title": "Amami Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amami_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "amami"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Amami Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Amami_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-03",
+   "what": "The Japanese garrison of the Bonin Islands surrenders aboard USS Dunlap off Chichijima",
+   "source": {
+    "title": "Bonin Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bonin_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bonin-islands"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Bonin Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bonin_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-06-22",
+   "what": "US forces end the battle of Okinawa",
+   "source": {
+    "title": "Battle of Okinawa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JPN-3502"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Battle of Okinawa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa"
+     }
+    }
+   ]
+  }
+ ]
+}
