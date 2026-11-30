@@ -26384,6 +26384,139 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "east-tennessee",
+    "from": "USA-3551",
+    "note": "East Tennessee, east of the Cumberland Plateau, held by the Confederacy until the fall of Knoxville in September 1863, traced roughly",
+    "source": {
+     "title": "Knoxville campaign (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Knoxville_campaign"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -85.6,
+       34.9
+      ],
+      [
+       -81.5,
+       34.9
+      ],
+      [
+       -81.5,
+       36.8
+      ],
+      [
+       -85.6,
+       36.8
+      ],
+      [
+       -85.6,
+       34.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "se-louisiana",
+    "from": "USA-3535",
+    "note": "South-eastern Louisiana (New Orleans, Baton Rouge and the Lafourche country), held by the Union from 1862, traced roughly",
+    "source": {
+     "title": "Capture of New Orleans (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Capture_of_New_Orleans"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -91.8,
+       28.8
+      ],
+      [
+       -88.8,
+       28.8
+      ],
+      [
+       -88.8,
+       30.8
+      ],
+      [
+       -91.3,
+       30.8
+      ],
+      [
+       -91.8,
+       30.0
+      ],
+      [
+       -91.8,
+       28.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "south-arkansas",
+    "from": "USA-3528",
+    "note": "South-western Arkansas below the Arkansas River, left to the Confederacy after Little Rock fell in September 1863, traced roughly",
+    "source": {
+     "title": "Little Rock campaign (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Little_Rock_campaign"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -94.7,
+       33.0
+      ],
+      [
+       -91.0,
+       33.0
+      ],
+      [
+       -91.0,
+       34.0
+      ],
+      [
+       -92.0,
+       34.25
+      ],
+      [
+       -92.3,
+       34.75
+      ],
+      [
+       -94.4,
+       35.3
+      ],
+      [
+       -94.7,
+       35.3
+      ],
+      [
+       -94.7,
+       33.0
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
