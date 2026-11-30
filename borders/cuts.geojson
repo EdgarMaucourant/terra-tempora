@@ -26345,6 +26345,45 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "san-juan-islands",
+    "from": "USA-3519",
+    "note": "The San Juan Islands between Vancouver Island and the mainland, disputed by Britain and the United States from 1846 and held jointly from 1860 until the 1872 arbitration",
+    "source": {
+     "title": "Pig War (1859) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Pig_War_(1859)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.32,
+       48.4
+      ],
+      [
+       -122.76,
+       48.4
+      ],
+      [
+       -122.76,
+       48.8
+      ],
+      [
+       -123.32,
+       48.8
+      ],
+      [
+       -123.32,
+       48.4
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
