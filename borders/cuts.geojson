@@ -26267,6 +26267,84 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "attu",
+    "from": "USA-3563",
+    "note": "Attu and the other Near Islands at the western end of the Aleutians, held by Japan from June 1942 to May 1943",
+    "source": {
+     "title": "Battle of Attu (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Attu"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       171.8,
+       52.2
+      ],
+      [
+       174.8,
+       52.2
+      ],
+      [
+       174.8,
+       53.2
+      ],
+      [
+       171.8,
+       53.2
+      ],
+      [
+       171.8,
+       52.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiska",
+    "from": "USA-3563",
+    "note": "Kiska island in the Rat Islands of the Aleutians, held by Japan from June 1942 to July 1943",
+    "source": {
+     "title": "Operation Cottage (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Operation_Cottage"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       177.2,
+       51.75
+      ],
+      [
+       177.75,
+       51.75
+      ],
+      [
+       177.75,
+       52.2
+      ],
+      [
+       177.2,
+       52.2
+      ],
+      [
+       177.2,
+       51.75
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

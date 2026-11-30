@@ -79,6 +79,108 @@
    ],
    "from": 1945,
    "why": "The United States, its territories and the land it held abroad, from the end of the Second World War"
+  },
+  {
+   "pieces": [
+    "USA-3513",
+    "USA-3514",
+    "USA-3515",
+    "USA-3516",
+    "USA-3517",
+    "USA-3518",
+    "USA-3519",
+    "USA-3520",
+    "USA-3521",
+    "USA-3522",
+    "USA-3523",
+    "USA-3524",
+    "USA-3525",
+    "USA-3526",
+    "USA-3527",
+    "USA-3528",
+    "USA-3529",
+    "USA-3530",
+    "USA-3531",
+    "USA-3532",
+    "USA-3533",
+    "USA-3534",
+    "USA-3535",
+    "USA-3536",
+    "USA-3537",
+    "USA-3538",
+    "USA-3539",
+    "USA-3540",
+    "USA-3541",
+    "USA-3542",
+    "USA-3543",
+    "USA-3544",
+    "USA-3545",
+    "USA-3546",
+    "USA-3547",
+    "USA-3548",
+    "USA-3549",
+    "USA-3550",
+    "USA-3551",
+    "USA-3552",
+    "USA-3553",
+    "USA-3554",
+    "USA-3555",
+    "USA-3556",
+    "USA-3557",
+    "USA-3558",
+    "USA-3559",
+    "USA-3560",
+    "USA-3561",
+    "USA-3562",
+    "USA-3563",
+    "ASM-4998",
+    "ASM-4999",
+    "ASM-5000",
+    "ASM-5001",
+    "ASM-5002",
+    "UMI-5171",
+    "UMI-5172",
+    "UMI-5173",
+    "UMI-5174",
+    "UMI-5176",
+    "UMI-5177",
+    "UMI-5178",
+    "UMI-5179",
+    "VIR-4868",
+    "VIR-4869",
+    "VIR-4870",
+    "canal-zone-colon",
+    "canal-zone-panama",
+    "attu",
+    "kiska",
+    "HTI-1359",
+    "HTI-1360",
+    "HTI-1361",
+    "HTI-1362",
+    "HTI-1384",
+    "HTI-1385",
+    "HTI-1386",
+    "HTI-1387",
+    "HTI-1388",
+    "HTI-1389",
+    "NIC-24",
+    "NIC-4800",
+    "NIC-654",
+    "NIC-655",
+    "NIC-656",
+    "NIC-658",
+    "NIC-659",
+    "NIC-660",
+    "NIC-663",
+    "NIC-664",
+    "NIC-665",
+    "NIC-666",
+    "NIC-667",
+    "NIC-668",
+    "NIC-669"
+   ],
+   "from": 1914,
+   "why": "The United States and its territories from 1914, with the Japanese-held Aleutians and Wake and the occupations of Haiti and Nicaragua"
   }
  ],
  "changes": [
@@ -229,7 +331,9 @@
    "before": [
     {
      "pieces": [
-      "USA-3563"
+      "USA-3563",
+      "attu",
+      "kiska"
      ],
      "owner": "United States",
      "source": {
@@ -292,6 +396,36 @@
    ]
   },
   {
+   "date": "1945-09-04",
+   "what": "The Japanese garrison of Wake Island surrenders to the United States",
+   "source": {
+    "title": "Battle of Wake Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Wake_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "UMI-5179"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Battle of Wake Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Wake_Island"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1941-12-23",
+      "note": "Taken by Japan after a two-week battle in December 1941 and held until the end of the war",
+      "source": {
+       "title": "Battle of Wake Island (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Wake_Island"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-09-03",
    "what": "The Japanese garrison of the Bonin Islands surrenders aboard USS Dunlap off Chichijima",
    "source": {
@@ -329,6 +463,384 @@
      "source": {
       "title": "Battle of Okinawa (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Okinawa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-07-29",
+   "what": "The Japanese garrison slips away from Kiska under fog; US and Canadian troops land on the empty island in August",
+   "source": {
+    "title": "Operation Cottage (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Cottage"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kiska"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Territory of Alaska (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Alaska"
+     },
+     "territory": "Alaska",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-06-06",
+      "note": "Held by Japan, which landed on Kiska during the Aleutian Islands campaign",
+      "source": {
+       "title": "Aleutian Islands campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-05-30",
+   "what": "US forces retake Attu after nearly three weeks of fighting",
+   "source": {
+    "title": "Battle of Attu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Attu"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "attu"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Territory of Alaska (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Alaska"
+     },
+     "territory": "Alaska",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-06-07",
+      "note": "Held by Japan, which landed on Attu during the Aleutian Islands campaign",
+      "source": {
+       "title": "Aleutian Islands campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-06-07",
+   "what": "Japan lands on Attu",
+   "source": {
+    "title": "Aleutian Islands campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "attu"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Territory of Alaska (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Alaska"
+     },
+     "territory": "Alaska"
+    }
+   ]
+  },
+  {
+   "date": "1942-06-06",
+   "what": "Japan lands on Kiska",
+   "source": {
+    "title": "Aleutian Islands campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aleutian_Islands_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kiska"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Territory of Alaska (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Alaska"
+     },
+     "territory": "Alaska"
+    }
+   ]
+  },
+  {
+   "date": "1941-12-23",
+   "what": "Japan takes Wake Island",
+   "source": {
+    "title": "Battle of Wake Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Wake_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "UMI-5179"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Wake Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wake_Island"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-08-15",
+   "what": "The last US Marines leave Haiti, ending the occupation",
+   "source": {
+    "title": "United States occupation of Haiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HTI-1359",
+      "HTI-1360",
+      "HTI-1361",
+      "HTI-1362",
+      "HTI-1384",
+      "HTI-1385",
+      "HTI-1386",
+      "HTI-1387",
+      "HTI-1388",
+      "HTI-1389"
+     ],
+     "owner": "Haiti",
+     "source": {
+      "title": "United States occupation of Haiti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1915-07-28",
+      "note": "Occupied by the United States, which ran the country's finances, customs and army behind a Haitian government",
+      "source": {
+       "title": "United States occupation of Haiti (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-01-02",
+   "what": "The last US Marines leave Nicaragua",
+   "source": {
+    "title": "United States occupation of Nicaragua (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NIC-24",
+      "NIC-4800",
+      "NIC-654",
+      "NIC-655",
+      "NIC-656",
+      "NIC-658",
+      "NIC-659",
+      "NIC-660",
+      "NIC-663",
+      "NIC-664",
+      "NIC-665",
+      "NIC-666",
+      "NIC-667",
+      "NIC-668",
+      "NIC-669"
+     ],
+     "owner": "Nicaragua",
+     "source": {
+      "title": "United States occupation of Nicaragua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1927-01-06",
+      "note": "US Marines land again during the Constitutionalist War and fight Sandino's rebels until 1933",
+      "source": {
+       "title": "United States occupation of Nicaragua (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1927-01-06",
+   "what": "US Marines land in Nicaragua again during the Constitutionalist War",
+   "source": {
+    "title": "United States occupation of Nicaragua (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NIC-24",
+      "NIC-4800",
+      "NIC-654",
+      "NIC-655",
+      "NIC-656",
+      "NIC-658",
+      "NIC-659",
+      "NIC-660",
+      "NIC-663",
+      "NIC-664",
+      "NIC-665",
+      "NIC-666",
+      "NIC-667",
+      "NIC-668",
+      "NIC-669"
+     ],
+     "owner": "Nicaragua",
+     "source": {
+      "title": "United States occupation of Nicaragua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-08-04",
+   "what": "The US Marine legation guard leaves Managua",
+   "source": {
+    "title": "United States occupation of Nicaragua (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NIC-24",
+      "NIC-4800",
+      "NIC-654",
+      "NIC-655",
+      "NIC-656",
+      "NIC-658",
+      "NIC-659",
+      "NIC-660",
+      "NIC-663",
+      "NIC-664",
+      "NIC-665",
+      "NIC-666",
+      "NIC-667",
+      "NIC-668",
+      "NIC-669"
+     ],
+     "owner": "Nicaragua",
+     "source": {
+      "title": "United States occupation of Nicaragua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1912-08-04",
+      "note": "US Marines land to put down a revolt against President Adolfo Díaz and keep a garrison in Managua until 1925",
+      "source": {
+       "title": "United States occupation of Nicaragua (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-03-31",
+   "what": "Denmark hands the Danish West Indies over to the United States, which bought them for 25 million dollars",
+   "source": {
+    "title": "Treaty of the Danish West Indies (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_the_Danish_West_Indies"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VIR-4868",
+      "VIR-4869",
+      "VIR-4870"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Danish West Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Danish_West_Indies"
+     },
+     "territory": "Danish West Indies"
+    }
+   ]
+  },
+  {
+   "date": "1915-07-28",
+   "what": "US Marines land at Port-au-Prince after President Vilbrun Guillaume Sam is killed",
+   "source": {
+    "title": "United States occupation of Haiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HTI-1359",
+      "HTI-1360",
+      "HTI-1361",
+      "HTI-1362",
+      "HTI-1384",
+      "HTI-1385",
+      "HTI-1386",
+      "HTI-1387",
+      "HTI-1388",
+      "HTI-1389"
+     ],
+     "owner": "Haiti",
+     "source": {
+      "title": "Haiti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Haiti"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-08-04",
+   "what": "US Marines land in Nicaragua to put down the revolt against President Adolfo Díaz",
+   "source": {
+    "title": "United States occupation of Nicaragua (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NIC-24",
+      "NIC-4800",
+      "NIC-654",
+      "NIC-655",
+      "NIC-656",
+      "NIC-658",
+      "NIC-659",
+      "NIC-660",
+      "NIC-663",
+      "NIC-664",
+      "NIC-665",
+      "NIC-666",
+      "NIC-667",
+      "NIC-668",
+      "NIC-669"
+     ],
+     "owner": "Nicaragua",
+     "source": {
+      "title": "Nicaragua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nicaragua"
      }
     }
    ]
