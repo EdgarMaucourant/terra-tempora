@@ -5638,7 +5638,32 @@
   "wikipedia": "Territory of Alaska",
   "wikidata": "Q1811372",
   "fr": "Alaska",
-  "es": "Alaska"
+  "es": "Alaska",
+  "periods": [
+   {
+    "from": "1867-10-18",
+    "name": "Department of Alaska",
+    "wikipedia": "Department of Alaska",
+    "fr": "Département de l'Alaska",
+    "es": "Departamento de Alaska"
+   },
+   {
+    "from": "1884-05-17",
+    "name": "District of Alaska",
+    "wikipedia": "District of Alaska",
+    "wikidata": "Q163801",
+    "fr": "District de l'Alaska",
+    "es": "Distrito de Alaska"
+   },
+   {
+    "from": "1912-08-24",
+    "name": "Territory of Alaska",
+    "wikipedia": "Territory of Alaska",
+    "wikidata": "Q1811372",
+    "fr": "Territoire de l'Alaska",
+    "es": "Territorio de Alaska"
+   }
+  ]
  },
  "Hawaii": {
   "wikipedia": "Territory of Hawaii",
@@ -5658,5 +5683,59 @@
   "fr": "Antilles danoises",
   "es": "Indias Occidentales Danesas",
   "withOwner": false
+ },
+ "Kingdom of Hawaii": {
+  "wikipedia": "Kingdom of Hawaii",
+  "wikidata": "Q156418",
+  "fr": "Royaume d'Hawaï",
+  "es": "Reino de Hawái",
+  "periods": [
+   {
+    "from": "1893-01-17",
+    "name": "Provisional Government of Hawaii",
+    "wikipedia": "Provisional Government of Hawaii",
+    "fr": "Gouvernement provisoire d'Hawaï",
+    "es": "Gobierno Provisional de Hawái",
+    "label": "Provisional Government of Hawaii",
+    "labelFr": "Gouvernement provisoire d'Hawaï",
+    "labelEs": "Gobierno Provisional de Hawái",
+    "note": "Set up by the planters and businessmen who overthrew Queen Liliʻuokalani, with US Marines ashore"
+   },
+   {
+    "from": "1894-07-04",
+    "name": "Republic of Hawaii",
+    "wikipedia": "Republic of Hawaii",
+    "wikidata": "Q1057542",
+    "fr": "République d'Hawaï",
+    "es": "República de Hawái",
+    "label": "Republic of Hawaii",
+    "labelFr": "République d'Hawaï",
+    "labelEs": "República de Hawái"
+   }
+  ]
+ },
+ "Manu'a": {
+  "wikipedia": "Manuʻa",
+  "wikidata": "Q17562867",
+  "fr": "Manu'a",
+  "es": "Manu'a"
+ },
+ "San Juan Islands": {
+  "wikipedia": "Pig War (1859)",
+  "wikidata": "Q1196315",
+  "fr": "Îles San Juan",
+  "es": "Islas San Juan",
+  "notACountry": true,
+  "periods": [
+   {
+    "from": "1860-03-21",
+    "name": "San Juan Islands",
+    "detail": "United Kingdom and United States",
+    "detailFr": "Royaume-Uni et États-Unis",
+    "detailEs": "Reino Unido y Estados Unidos",
+    "note": "Joint British-American military occupation while both claimed the islands",
+    "jointly": true
+   }
+  ]
  }
 }
