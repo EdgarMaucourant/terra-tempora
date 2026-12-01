@@ -5744,5 +5744,29 @@
   "fr": "États confédérés",
   "es": "Estados Confederados",
   "hatchOnly": true
+ },
+ "Republic of Texas": {
+  "wikipedia": "Republic of Texas",
+  "wikidata": "Q170588",
+  "fr": "République du Texas",
+  "es": "República de Texas"
+ },
+ "Oregon Country": {
+  "wikipedia": "Oregon Country",
+  "wikidata": "Q388164",
+  "fr": "Pays de l'Oregon",
+  "es": "País de Oregón",
+  "notACountry": true,
+  "periods": [
+   {
+    "from": "1818-10-20",
+    "name": "Oregon Country",
+    "detail": "United Kingdom and United States",
+    "detailFr": "Royaume-Uni et États-Unis",
+    "detailEs": "Reino Unido y Estados Unidos",
+    "note": "Held jointly by Britain and the United States under the Treaty of 1818",
+    "jointly": true
+   }
+  ]
  }
 }
