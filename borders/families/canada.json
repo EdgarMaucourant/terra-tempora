@@ -1,0 +1,283 @@
+{
+ "family": "Canada",
+ "note": "Canada with the land it held, walked back from 2026, and the British colonies and territories it grew from. Newfoundland and Labrador, a separate colony and dominion until 1949, is in the United Kingdom family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "CAN-630",
+    "CAN-631",
+    "CAN-632",
+    "CAN-633",
+    "CAN-634",
+    "CAN-635",
+    "CAN-636",
+    "CAN-682",
+    "CAN-683",
+    "CAN-684",
+    "CAN-685",
+    "CAN-687",
+    "arctic-islands-nu",
+    "arctic-islands-nt",
+    "kivalliq-rupert",
+    "ontario-rupert",
+    "quebec-rupert",
+    "alberta-nwt",
+    "saskatchewan-nwt",
+    "red-river"
+   ],
+   "from": 1867,
+   "why": "Canada since Confederation"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1880-09-01",
+   "what": "The Adjacent Territories Order hands Britain's Arctic islands to Canada",
+   "source": {
+    "title": "Adjacent Territories Order (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Adjacent_Territories_Order"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "arctic-islands-nu",
+      "arctic-islands-nt"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Arctic Archipelago (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Archipelago"
+     },
+     "note": "Claimed by Britain from the voyages of its explorers, but held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1873-07-01",
+   "what": "Prince Edward Island joins Canada",
+   "source": {
+    "title": "Prince Edward Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Prince_Edward_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-687"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of Prince Edward Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Prince_Edward_Island"
+     },
+     "territory": "Prince Edward Island"
+    }
+   ]
+  },
+  {
+   "date": "1871-07-20",
+   "what": "British Columbia joins Canada",
+   "source": {
+    "title": "British Columbia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-633"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of British Columbia (1866–1871) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_British_Columbia_(1866–1871)"
+     },
+     "territory": "British Columbia"
+    }
+   ]
+  },
+  {
+   "date": "1870-08-24",
+   "what": "The Wolseley expedition reaches Upper Fort Garry and the Red River provisional government ends",
+   "source": {
+    "title": "Red River Rebellion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Red_River_Rebellion"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "red-river"
+     ],
+     "owner": "Canada",
+     "source": {
+      "title": "Red River Rebellion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Red_River_Rebellion"
+     },
+     "hatch": {
+      "by": "Provisional Government of Assiniboia",
+      "since": "1869-12-08",
+      "note": "The Métis of Red River, led by Louis Riel, hold Upper Fort Garry and set up their own provisional government, which negotiates the entry of Manitoba into Canada",
+      "source": {
+       "title": "Red River Rebellion (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Red_River_Rebellion"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-07-15",
+   "what": "Canada takes over Rupert's Land and the North-Western Territory; Manitoba becomes a province",
+   "source": {
+    "title": "Rupert's Land Act 1868 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rupert's_Land_Act_1868"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CAN-630",
+      "CAN-631",
+      "CAN-632",
+      "kivalliq-rupert",
+      "ontario-rupert",
+      "quebec-rupert"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Rupert's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+     },
+     "territory": "Rupert's Land"
+    },
+    {
+     "pieces": [
+      "red-river"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Rupert's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+     },
+     "territory": "Rupert's Land",
+     "hatch": {
+      "by": "Provisional Government of Assiniboia",
+      "since": "1869-12-08",
+      "note": "The Métis of Red River, led by Louis Riel, hold Upper Fort Garry and set up their own provisional government, which negotiates the entry of Manitoba into Canada",
+      "source": {
+       "title": "Red River Rebellion (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Red_River_Rebellion"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CAN-635",
+      "CAN-636",
+      "CAN-634",
+      "alberta-nwt",
+      "saskatchewan-nwt"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "North-Western Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
+     },
+     "territory": "North-Western Territory"
+    },
+    {
+     "pieces": [
+      "arctic-islands-nu",
+      "arctic-islands-nt"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Arctic Archipelago (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arctic_Archipelago"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-12-08",
+   "what": "Louis Riel proclaims a provisional government at Red River",
+   "source": {
+    "title": "Red River Rebellion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Red_River_Rebellion"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "red-river"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Rupert's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+     },
+     "territory": "Rupert's Land"
+    }
+   ]
+  },
+  {
+   "date": "1867-07-01",
+   "what": "Confederation: the Province of Canada, Nova Scotia and New Brunswick unite as Canada",
+   "source": {
+    "title": "Canadian Confederation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Canadian_Confederation"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-682",
+      "CAN-683"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Province of Canada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Canada"
+     },
+     "territory": "Province of Canada"
+    },
+    {
+     "pieces": [
+      "ontario-rupert",
+      "quebec-rupert"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Rupert's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+     },
+     "territory": "Rupert's Land"
+    },
+    {
+     "pieces": [
+      "CAN-684"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "New Brunswick (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Brunswick"
+     },
+     "territory": "New Brunswick"
+    },
+    {
+     "pieces": [
+      "CAN-685"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of Nova Scotia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Nova_Scotia"
+     },
+     "territory": "Nova Scotia"
+    }
+   ]
+  }
+ ]
+}

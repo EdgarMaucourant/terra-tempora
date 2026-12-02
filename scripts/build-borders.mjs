@@ -99,6 +99,8 @@ const pieces = new Map();
 // line, beside a larger one): a hole made of slivers is not drawn as a hole.
 const sliverPoints = [];
 const SLIVER_AREA = 400;
+// Each province's points by 1° cell (provincePoints).
+const provinceIndex = new Map();
 for (const f of provinces) {
   const p = f.properties;
   pieces.set(p.adm1_code, { id: p.adm1_code, unit: p.adm0_a3, ground: p.gu_a3, name: p.name, geometry: f.geometry });
@@ -107,8 +109,9 @@ for (const cut of cuts.features) {
   const from = pieces.get(cut.properties.from);
   if (!from) throw new Error(`cuts.geojson: no piece ${cut.properties.from}`);
   const outline = polygonsOf(cut.geometry);
-  const inside = orient(polygonClipping.intersection(polygonsOf(from.geometry), outline));
-  const outside = orient(polygonClipping.difference(polygonsOf(from.geometry), outline));
+  const lost = provincePoints(cut.properties.from);
+  const inside = orient(withLostPoints(polygonClipping.intersection(polygonsOf(from.geometry), outline), lost));
+  const outside = orient(withLostPoints(polygonClipping.difference(polygonsOf(from.geometry), outline), lost));
   pieces.set(cut.properties.id, { ...from, id: cut.properties.id, name: cut.properties.note, keep: !!cut.properties.keep, geometry: { type: "MultiPolygon", coordinates: inside } });
   from.geometry = { type: "MultiPolygon", coordinates: outside };
   for (const side of [inside, outside]) {
@@ -117,6 +120,53 @@ for (const cut of cuts.features) {
     const largest = Math.max(...areas);
     side.forEach((poly, i) => areas[i] < SLIVER_AREA && areas[i] < largest && sliverPoints.push(polylabel(poly, 0.001)));
   }
+}
+
+/**
+ * The points of a Natural Earth province, indexed by 1° cell. Clipping drops
+ * the points that lie on a straight line between two others (60° north along
+ * Alberta), so a cut piece would no longer share that edge point for point
+ * with its neighbour, and the two would not merge cleanly when drawn as one.
+ */
+function provincePoints(id) {
+  if (provinceIndex.has(id)) return provinceIndex.get(id);
+  const province = provinces.find((q) => q.properties.adm1_code === id);
+  // A cut made from another cut goes by that cut's points as they are now.
+  if (!province) return indexPoints(pieces.get(id).geometry);
+  provinceIndex.set(id, indexPoints(province.geometry));
+  return provinceIndex.get(id);
+}
+function indexPoints(geometry) {
+  const grid = new Map();
+  for (const poly of polygonsOf(geometry))
+    for (const ring of poly)
+      for (const pt of ring) {
+        const key = `${Math.floor(pt[0])},${Math.floor(pt[1])}`;
+        (grid.get(key) ?? grid.set(key, []).get(key)).push(pt);
+      }
+  return grid;
+}
+
+/** Puts back, along each long edge of clipped polygons, the province points that clipping dropped from it. */
+function withLostPoints(polygons, grid) {
+  const along = (a, b) => {
+    const [dx, dy] = [b[0] - a[0], b[1] - a[1]];
+    const len2 = dx * dx + dy * dy;
+    if (len2 < 0.01) return [];
+    const found = [];
+    for (let x = Math.floor(Math.min(a[0], b[0])); x <= Math.floor(Math.max(a[0], b[0])); x++)
+      for (let y = Math.floor(Math.min(a[1], b[1])); y <= Math.floor(Math.max(a[1], b[1])); y++)
+        for (const p of grid.get(`${x},${y}`) ?? []) {
+          const t = ((p[0] - a[0]) * dx + (p[1] - a[1]) * dy) / len2;
+          if (t <= 1e-9 || t >= 1 - 1e-9) continue;
+          const off = Math.abs((p[0] - a[0]) * dy - (p[1] - a[1]) * dx) / Math.sqrt(len2);
+          if (off < 1e-6) found.push([t, p]);
+        }
+    return found.sort((u, v) => u[0] - v[0]).map(([, p]) => p);
+  };
+  return polygons.map((poly) =>
+    poly.map((ring) => ring.flatMap((pt, i) => (i === ring.length - 1 ? [pt] : [pt, ...along(pt, ring[i + 1])]))),
+  );
 }
 
 /**
