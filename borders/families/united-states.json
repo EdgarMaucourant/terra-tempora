@@ -85,7 +85,12 @@
     "kansas-southwest",
     "oklahoma-panhandle",
     "nueces-strip",
-    "el-paso-texas"
+    "el-paso-texas",
+    "neutral-ground",
+    "west-florida",
+    "red-river-nd",
+    "red-river-mn",
+    "madawaska"
    ],
    "from": 1945,
    "why": "The United States, its territories and the land it held abroad, from the end of the Second World War"
@@ -198,7 +203,12 @@
     "kansas-southwest",
     "oklahoma-panhandle",
     "nueces-strip",
-    "el-paso-texas"
+    "el-paso-texas",
+    "neutral-ground",
+    "west-florida",
+    "red-river-nd",
+    "red-river-mn",
+    "madawaska"
    ],
    "from": 1914,
    "why": "The United States and its territories from 1914, with the Japanese-held Aleutians and Wake and the occupations of Haiti and Nicaragua"
@@ -285,7 +295,12 @@
     "kansas-southwest",
     "oklahoma-panhandle",
     "nueces-strip",
-    "el-paso-texas"
+    "el-paso-texas",
+    "neutral-ground",
+    "west-florida",
+    "red-river-nd",
+    "red-river-mn",
+    "madawaska"
    ],
    "from": 1865,
    "why": "The United States and its territories after the Civil War, with Hawaii, Samoa and the Canal Zone before they became American"
@@ -375,7 +390,12 @@
     "kansas-southwest",
     "oklahoma-panhandle",
     "nueces-strip",
-    "el-paso-texas"
+    "el-paso-texas",
+    "neutral-ground",
+    "west-florida",
+    "red-river-nd",
+    "red-river-mn",
+    "madawaska"
    ],
    "from": 1860,
    "why": "The United States and its territories through the Civil War"
@@ -465,10 +485,110 @@
     "kansas-southwest",
     "oklahoma-panhandle",
     "nueces-strip",
-    "el-paso-texas"
+    "el-paso-texas",
+    "neutral-ground",
+    "west-florida",
+    "red-river-nd",
+    "red-river-mn",
+    "madawaska"
    ],
    "from": 1845,
    "why": "The United States from the annexation of Texas, with the Oregon Country, the Mexican Cession and the Gadsden Purchase before they became American"
+  },
+  {
+   "pieces": [
+    "USA-3513",
+    "USA-3514",
+    "USA-3515",
+    "USA-3516",
+    "USA-3517",
+    "USA-3518",
+    "USA-3519",
+    "USA-3520",
+    "USA-3521",
+    "USA-3522",
+    "USA-3523",
+    "USA-3524",
+    "USA-3525",
+    "USA-3526",
+    "USA-3527",
+    "USA-3528",
+    "USA-3529",
+    "USA-3530",
+    "USA-3531",
+    "USA-3532",
+    "USA-3533",
+    "USA-3534",
+    "USA-3535",
+    "USA-3536",
+    "USA-3537",
+    "USA-3538",
+    "USA-3539",
+    "USA-3540",
+    "USA-3541",
+    "USA-3542",
+    "USA-3543",
+    "USA-3544",
+    "USA-3545",
+    "USA-3546",
+    "USA-3547",
+    "USA-3548",
+    "USA-3549",
+    "USA-3550",
+    "USA-3551",
+    "USA-3552",
+    "USA-3553",
+    "USA-3554",
+    "USA-3555",
+    "USA-3556",
+    "USA-3557",
+    "USA-3558",
+    "USA-3559",
+    "USA-3560",
+    "USA-3561",
+    "USA-3562",
+    "USA-3563",
+    "ASM-4998",
+    "ASM-4999",
+    "ASM-5000",
+    "ASM-5002",
+    "UMI-5171",
+    "UMI-5172",
+    "UMI-5173",
+    "UMI-5174",
+    "UMI-5176",
+    "UMI-5177",
+    "UMI-5178",
+    "UMI-5179",
+    "VIR-4868",
+    "VIR-4869",
+    "VIR-4870",
+    "canal-zone-colon",
+    "canal-zone-panama",
+    "san-juan-islands",
+    "attu",
+    "kiska",
+    "east-tennessee",
+    "se-louisiana",
+    "south-arkansas",
+    "gadsden-arizona",
+    "gadsden-newmexico",
+    "colorado-louisiana",
+    "wyoming-mexico",
+    "wyoming-oregon",
+    "montana-oregon",
+    "kansas-southwest",
+    "oklahoma-panhandle",
+    "nueces-strip",
+    "el-paso-texas",
+    "neutral-ground",
+    "west-florida",
+    "red-river-nd",
+    "red-river-mn",
+    "madawaska"
+   ],
+   "from": 1815,
+   "why": "The United States from 1815, with Spanish Florida, New Spain, Mexico, Texas, the Oregon Country and the British Red River basin before they became American"
   }
  ],
  "changes": [
@@ -1417,7 +1537,8 @@
    "before": [
     {
      "pieces": [
-      "USA-3535"
+      "USA-3535",
+      "neutral-ground"
      ],
      "owner": "United States",
      "source": {
@@ -1555,7 +1676,8 @@
     },
     {
      "pieces": [
-      "USA-3542"
+      "USA-3542",
+      "west-florida"
      ],
      "owner": "United States",
      "source": {
@@ -1974,7 +2096,8 @@
    "before": [
     {
      "pieces": [
-      "USA-3535"
+      "USA-3535",
+      "neutral-ground"
      ],
      "owner": "United States",
      "source": {
@@ -2047,7 +2170,8 @@
    "before": [
     {
      "pieces": [
-      "USA-3542"
+      "USA-3542",
+      "west-florida"
      ],
      "owner": "United States",
      "source": {
@@ -2488,6 +2612,242 @@
       "title": "Republic of Texas (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Republic_of_Texas"
      }
+    }
+   ]
+  },
+  {
+   "date": "1842-11-10",
+   "what": "The Webster–Ashburton Treaty comes into force, settling the Maine–New Brunswick border",
+   "source": {
+    "title": "Webster–Ashburton Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Webster–Ashburton_Treaty"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "madawaska"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Aroostook War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aroostook_War"
+     },
+     "territory": "New Brunswick"
+    }
+   ]
+  },
+  {
+   "date": "1836-03-02",
+   "what": "Texas declares its independence from Mexico",
+   "source": {
+    "title": "Texas Declaration of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Texas_Declaration_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "USA-3536"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Texas Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Texas_Revolution"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-11-28",
+   "what": "Panama breaks away from Spain and joins Gran Colombia",
+   "source": {
+    "title": "Independence of Panama from Spain (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Independence_of_Panama_from_Spain"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "canal-zone-colon",
+      "canal-zone-panama"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1821-09-27",
+   "what": "The Army of the Three Guarantees enters Mexico City: Mexico is independent of Spain",
+   "source": {
+    "title": "Mexican War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "USA-3536",
+      "nueces-strip",
+      "el-paso-texas",
+      "USA-3521",
+      "USA-3523",
+      "USA-3526",
+      "USA-3520",
+      "USA-3524",
+      "USA-3522",
+      "gadsden-arizona",
+      "gadsden-newmexico",
+      "wyoming-mexico",
+      "kansas-southwest",
+      "oklahoma-panhandle"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "New Spain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Spain"
+     },
+     "territory": "New Spain"
+    }
+   ]
+  },
+  {
+   "date": "1821-07-17",
+   "what": "Spain hands West Florida over to the United States at Pensacola (East Florida followed on 10 July at St. Augustine)",
+   "source": {
+    "title": "Adams–Onís Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Adams–Onís_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "USA-3542",
+      "west-florida"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Spanish Florida (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Florida"
+     },
+     "territory": "Spanish Florida"
+    }
+   ]
+  },
+  {
+   "date": "1821-02-22",
+   "what": "The Adams–Onís Treaty comes into force: the Sabine River becomes the border with Spanish Texas",
+   "source": {
+    "title": "Adams–Onís Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Adams–Onís_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "neutral-ground"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Sabine Free State (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sabine_Free_State"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-02-08",
+   "what": "Pensacola is handed back to Spain",
+   "source": {
+    "title": "First Seminole War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Seminole_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "west-florida"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "First Seminole War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Seminole_War"
+     },
+     "territory": "Spanish Florida",
+     "hatch": {
+      "by": "United States",
+      "since": "1818-05-24",
+      "note": "Held by Andrew Jackson's troops, who took Pensacola during the First Seminole War; handed back to Spain in 1819",
+      "source": {
+       "title": "First Seminole War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Seminole_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-10-20",
+   "what": "The Treaty of 1818: the border follows 49° north to the Rockies, and Oregon is to be held jointly by Britain and the United States",
+   "source": {
+    "title": "Treaty of 1818 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_1818"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "USA-3519",
+      "san-juan-islands",
+      "USA-3525",
+      "USA-3518",
+      "montana-oregon",
+      "wyoming-oregon"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Oregon Country (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oregon_Country"
+     }
+    },
+    {
+     "pieces": [
+      "red-river-nd",
+      "red-river-mn"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Rupert's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+     },
+     "territory": "Rupert's Land"
+    }
+   ]
+  },
+  {
+   "date": "1818-05-24",
+   "what": "Andrew Jackson takes Pensacola",
+   "source": {
+    "title": "First Seminole War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Seminole_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "west-florida"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "First Seminole War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Seminole_War"
+     },
+     "territory": "Spanish Florida"
     }
    ]
   }
