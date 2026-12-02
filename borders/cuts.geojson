@@ -28815,12 +28815,142 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "alaska-interior",
+    "id": "inupiat-lands",
     "from": "USA-3563",
-    "note": "Interior, western and northern Alaska, held by the Yup'ik, Iñupiat and Athabaskan peoples beyond the Russian coastal posts, traced roughly",
+    "note": "Arctic and north-western Alaska, held by the Iñupiat, traced roughly",
     "source": {
-     "title": "Alaska Natives (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Alaska_Natives"
+     "title": "Iñupiat (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Iñupiat"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -172.0,
+       72.0
+      ],
+      [
+       -141.0,
+       72.0
+      ],
+      [
+       -141.0,
+       69.0
+      ],
+      [
+       -150.0,
+       68.3
+      ],
+      [
+       -156.0,
+       67.5
+      ],
+      [
+       -160.0,
+       66.8
+      ],
+      [
+       -161.0,
+       65.5
+      ],
+      [
+       -161.0,
+       64.3
+      ],
+      [
+       -166.0,
+       64.3
+      ],
+      [
+       -172.0,
+       65.0
+      ],
+      [
+       -172.0,
+       72.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yupik-lands",
+    "from": "USA-3563",
+    "note": "South-western Alaska (Yukon–Kuskokwim delta, Bristol Bay, Nunivak, St Lawrence Island), held by the Yup'ik beyond the Russian posts, traced roughly",
+    "source": {
+     "title": "Yup'ik (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yup'ik"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -172.0,
+       65.0
+      ],
+      [
+       -166.0,
+       64.3
+      ],
+      [
+       -161.0,
+       64.3
+      ],
+      [
+       -160.0,
+       63.0
+      ],
+      [
+       -158.0,
+       62.0
+      ],
+      [
+       -156.5,
+       60.5
+      ],
+      [
+       -156.0,
+       59.0
+      ],
+      [
+       -158.0,
+       59.2
+      ],
+      [
+       -162.0,
+       59.8
+      ],
+      [
+       -165.0,
+       60.5
+      ],
+      [
+       -172.0,
+       62.5
+      ],
+      [
+       -172.0,
+       65.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "athabaskan-lands",
+    "from": "USA-3563",
+    "note": "Interior Alaska along the Yukon and Tanana rivers, held by the Athabaskan (Dene) peoples, traced roughly",
+    "source": {
+     "title": "Alaskan Athabaskans (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Alaskan_Athabaskans"
     }
    },
    "geometry": {
