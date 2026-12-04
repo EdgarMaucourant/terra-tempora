@@ -33685,6 +33685,346 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yukon-coast-yt",
+    "from": "CAN-636",
+    "note": "The Yukon Arctic coast (Inuvialuit land) in Yukon, traced roughly",
+    "source": {
+     "title": "Herschel Island (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Herschel_Island"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -141.5,
+       68.9
+      ],
+      [
+       -136.2,
+       68.9
+      ],
+      [
+       -136.2,
+       70.5
+      ],
+      [
+       -141.5,
+       70.5
+      ],
+      [
+       -141.5,
+       68.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "inuvialuit-nt",
+    "from": "CAN-635",
+    "note": "The Mackenzie Delta and Arctic coast (Inuvialuit land) in the Northwest Territories, traced roughly",
+    "source": {
+     "title": "Herschel Island (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Herschel_Island"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -137.5,
+       68.3
+      ],
+      [
+       -131,
+       68.4
+      ],
+      [
+       -126,
+       68.6
+      ],
+      [
+       -122,
+       69.0
+      ],
+      [
+       -119.5,
+       69.0
+      ],
+      [
+       -119.5,
+       71.5
+      ],
+      [
+       -137.5,
+       71.5
+      ],
+      [
+       -137.5,
+       68.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "treaty-8-nwt-nt",
+    "from": "CAN-635",
+    "note": "Treaty 8 land south and east of Great Slave Lake in the Northwest Territories, traced roughly",
+    "source": {
+     "title": "Treaty 8 (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_8"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -124,
+       59.9
+      ],
+      [
+       -101.5,
+       59.9
+      ],
+      [
+       -101.5,
+       62.5
+      ],
+      [
+       -108,
+       63.0
+      ],
+      [
+       -112,
+       63.0
+      ],
+      [
+       -117,
+       62.0
+      ],
+      [
+       -121,
+       61.3
+      ],
+      [
+       -123.5,
+       60.6
+      ],
+      [
+       -124,
+       59.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "islands-west-nt-islands",
+    "from": "arctic-islands-nt",
+    "note": "Victoria and Banks islands in the Northwest Territories, traced roughly",
+    "source": {
+     "title": "Copper Inuit (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Copper_Inuit"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -126.5,
+       68
+      ],
+      [
+       -100,
+       68
+      ],
+      [
+       -100,
+       74.6
+      ],
+      [
+       -126.5,
+       74.6
+      ],
+      [
+       -126.5,
+       68
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kivalliq-nu-hudson",
+    "from": "kivalliq-rupert",
+    "note": "The Kivalliq coast of Hudson Bay in Nunavut, traced roughly",
+    "source": {
+     "title": "Kivalliq Region (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kivalliq_Region"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -102.5,
+       51.5
+      ],
+      [
+       -85,
+       51.5
+      ],
+      [
+       -85,
+       70
+      ],
+      [
+       -102.5,
+       70
+      ],
+      [
+       -102.5,
+       51.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "islands-west-nu-islands",
+    "from": "arctic-islands-nu",
+    "note": "Victoria and Banks islands in Nunavut, traced roughly",
+    "source": {
+     "title": "Copper Inuit (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Copper_Inuit"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -126.5,
+       68
+      ],
+      [
+       -100,
+       68
+      ],
+      [
+       -100,
+       74.6
+      ],
+      [
+       -126.5,
+       74.6
+      ],
+      [
+       -126.5,
+       68
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kitikmeot-islands-nu-islands",
+    "from": "arctic-islands-nu",
+    "note": "King William, Somerset and Prince of Wales islands in Nunavut, traced roughly",
+    "source": {
+     "title": "Copper Inuit (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Copper_Inuit"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -100,
+       67
+      ],
+      [
+       -90,
+       67
+      ],
+      [
+       -90,
+       74.2
+      ],
+      [
+       -100,
+       74.2
+      ],
+      [
+       -100,
+       67
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "baffin-nu-islands",
+    "from": "arctic-islands-nu",
+    "note": "Baffin Island and the islands of Hudson Bay and Hudson Strait in Nunavut, traced roughly",
+    "source": {
+     "title": "Qikiqtaaluk Region (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Qikiqtaaluk_Region"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -90,
+       51.5
+      ],
+      [
+       -60,
+       51.5
+      ],
+      [
+       -60,
+       74.2
+      ],
+      [
+       -90,
+       74.2
+      ],
+      [
+       -90,
+       51.5
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
