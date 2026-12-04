@@ -38,10 +38,20 @@
     "soldau-lubawa",
     "POL-3144",
     "POL-3146",
-    "cieszyn-3146"
+    "rhine-belgian",
+    "cologne-bridgehead",
+    "duisburg-duesseldorf",
+    "ruhr",
+    "mainz-bridgehead",
+    "koblenz-zone",
+    "opole-west",
+    "rhine-british",
+    "eupen-malmedy",
+    "hlucin",
+    "north-schleswig"
    ],
-   "from": 1933,
-   "why": "Germany and its former eastern lands since the Nazi seizure of power"
+   "from": 1918,
+   "why": "Germany and the land it lost after the First World War, since the end of the German Empire"
   },
   {
    "pieces": [
@@ -61,7 +71,6 @@
     "AUT-2325",
     "AUT-2323",
     "CZE-1590",
-    "hlucin",
     "sudeten-cze-10368",
     "sudeten-cze-1597",
     "sudeten-cze-10369",
@@ -91,10 +100,10 @@
   },
   {
    "pieces": [
-    "eupen-malmedy"
+    "cieszyn-3146"
    ],
-   "from": 1933,
-   "why": "Eupen-Malmedy: annexed by Germany in 1940-44"
+   "from": 1918,
+   "why": "Polish Cieszyn Silesia and Bielsko: Austrian until 1918, annexed by Germany in 1939-45"
   }
  ],
  "changes": [
@@ -917,7 +926,12 @@
     },
     {
      "pieces": [
-      "DEU-1572"
+      "DEU-1572",
+      "rhine-belgian",
+      "cologne-bridgehead",
+      "duisburg-duesseldorf",
+      "ruhr",
+      "rhine-british"
      ],
      "owner": "Germany",
      "source": {
@@ -937,7 +951,8 @@
     },
     {
      "pieces": [
-      "DEU-1574"
+      "DEU-1574",
+      "mainz-bridgehead"
      ],
      "owner": "Germany",
      "source": {
@@ -957,7 +972,8 @@
     },
     {
      "pieces": [
-      "DEU-1580"
+      "DEU-1580",
+      "koblenz-zone"
      ],
      "owner": "Germany",
      "source": {
@@ -1351,7 +1367,8 @@
     {
      "pieces": [
       "POL-3167",
-      "upper-silesia-de-3146"
+      "upper-silesia-de-3146",
+      "opole-west"
      ],
      "owner": "Germany",
      "source": {
@@ -1444,7 +1461,8 @@
    "before": [
     {
      "pieces": [
-      "DEU-1580"
+      "DEU-1580",
+      "koblenz-zone"
      ],
      "owner": "Germany",
      "source": {
@@ -1637,7 +1655,12 @@
     },
     {
      "pieces": [
-      "DEU-1572"
+      "DEU-1572",
+      "rhine-belgian",
+      "cologne-bridgehead",
+      "duisburg-duesseldorf",
+      "ruhr",
+      "rhine-british"
      ],
      "owner": "Germany",
      "source": {
@@ -1951,6 +1974,26 @@
       "title": "Nazi Germany (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
      }
+    },
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "German occupation of Denmark (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Denmark"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-04-09",
+      "note": "Occupied by Germany with the rest of Denmark",
+      "source": {
+       "title": "German occupation of Denmark (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Denmark"
+      },
+      "occupied": true
+     }
     }
    ]
   },
@@ -2224,7 +2267,12 @@
    "before": [
     {
      "pieces": [
-      "DEU-1572"
+      "DEU-1572",
+      "rhine-belgian",
+      "cologne-bridgehead",
+      "duisburg-duesseldorf",
+      "ruhr",
+      "rhine-british"
      ],
      "owner": "Germany",
      "source": {
@@ -2380,7 +2428,8 @@
    "before": [
     {
      "pieces": [
-      "DEU-1574"
+      "DEU-1574",
+      "mainz-bridgehead"
      ],
      "owner": "Germany",
      "source": {
@@ -2442,7 +2491,8 @@
    "before": [
     {
      "pieces": [
-      "DEU-1580"
+      "DEU-1580",
+      "koblenz-zone"
      ],
      "owner": "Germany",
      "source": {
@@ -2683,7 +2733,8 @@
     {
      "pieces": [
       "POL-3167",
-      "upper-silesia-de-3146"
+      "upper-silesia-de-3146",
+      "opole-west"
      ],
      "owner": "Germany",
      "source": {
@@ -2824,6 +2875,27 @@
      "source": {
       "title": "Eupen-Malmedy (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-04-09",
+   "what": "Germany occupies Denmark",
+   "source": {
+    "title": "German occupation of Denmark (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_occupation_of_Denmark"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Southern Jutland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Southern_Jutland"
      }
     }
    ]
@@ -3299,6 +3371,584 @@
      "source": {
       "title": "Federal State of Austria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-06-30",
+   "what": "The last Allied troops leave the Rhineland",
+   "source": {
+    "title": "Occupation of the Rhineland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1580",
+      "mainz-bridgehead"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1918-12-14",
+      "note": "The French zone of the Allied occupation of the Rhineland: the Palatinate, Rheinhessen and the Mainz bridgehead",
+      "source": {
+       "title": "Occupation of the Rhineland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1929-11-30",
+   "what": "Allied troops leave the Koblenz zone and the Belgian zone around Aachen",
+   "source": {
+    "title": "Occupation of the Rhineland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "rhine-belgian"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "Belgium",
+      "since": "1918-12-01",
+      "note": "The Belgian zone of the Allied occupation of the Rhineland after the Armistice",
+      "source": {
+       "title": "Occupation of the Rhineland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "koblenz-zone"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1923-01-24",
+      "note": "The Koblenz zone of the occupied Rhineland, French after the Americans left in January 1923",
+      "source": {
+       "title": "Occupation of the Rhineland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1926-01-31",
+   "what": "British troops leave Cologne",
+   "source": {
+    "title": "British Army of the Rhine (1919–1929) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Army_of_the_Rhine_(1919–1929)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "rhine-british",
+      "cologne-bridgehead"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1918-12-06",
+      "note": "The British zone of the Allied occupation of the Rhineland, around Cologne",
+      "source": {
+       "title": "British Army of the Rhine (1919–1929) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Army_of_the_Rhine_(1919–1929)"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-08-25",
+   "what": "French and Belgian troops leave Duisburg and Düsseldorf",
+   "source": {
+    "title": "Occupation of the Ruhr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "duisburg-duesseldorf"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1921-03-08",
+      "note": "Occupied by France and Belgium in March 1921 to force Germany to pay reparations; the Ruhr followed in 1923",
+      "source": {
+       "title": "Occupation of the Ruhr (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+      },
+      "occupied": true,
+      "with": "Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-07-31",
+   "what": "The last French and Belgian troops leave the Ruhr",
+   "source": {
+    "title": "Occupation of the Ruhr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ruhr"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1923-01-11",
+      "note": "Occupied by France and Belgium after Germany fell behind on reparations",
+      "source": {
+       "title": "Occupation of the Ruhr (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+      },
+      "occupied": true,
+      "with": "Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-01-24",
+   "what": "The last American troops leave Koblenz; France takes over the zone",
+   "source": {
+    "title": "American Forces in Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/American_Forces_in_Germany"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "koblenz-zone"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Occupation of the Rhineland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1918-12-08",
+      "note": "The American zone of the Allied occupation of the Rhineland, around Koblenz",
+      "source": {
+       "title": "American Forces in Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/American_Forces_in_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-01-11",
+   "what": "France and Belgium occupy the Ruhr",
+   "source": {
+    "title": "Occupation of the Ruhr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ruhr"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Weimar Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Weimar_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-07-10",
+   "what": "Germany takes back the part of Upper Silesia left to it after the plebiscite",
+   "source": {
+    "title": "Upper Silesia plebiscite (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3167",
+      "upper-silesia-de-3146"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Upper Silesia plebiscite (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+     },
+     "hatch": {
+      "by": "Inter-Allied Commission for Upper Silesia",
+      "since": "1920-02-11",
+      "note": "Run by an Inter-Allied Commission until the plebiscite of 1921 and the partition of 1922",
+      "source": {
+       "title": "Upper Silesia plebiscite (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-06-20",
+   "what": "Polish troops enter Katowice: East Upper Silesia passes to Poland",
+   "source": {
+    "title": "Upper Silesia plebiscite (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3146"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Upper Silesia plebiscite (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+     },
+     "hatch": {
+      "by": "Inter-Allied Commission for Upper Silesia",
+      "since": "1920-02-11",
+      "note": "Run by an Inter-Allied Commission until the plebiscite of 1921 and the partition of 1922",
+      "source": {
+       "title": "Upper Silesia plebiscite (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-03-08",
+   "what": "France and Belgium occupy Duisburg and Düsseldorf",
+   "source": {
+    "title": "Occupation of the Ruhr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "duisburg-duesseldorf"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Weimar Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Weimar_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-06-15",
+   "what": "North Schleswig passes to Denmark after the plebiscite",
+   "source": {
+    "title": "Schleswig plebiscites (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Schleswig_plebiscites"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Province of Schleswig-Holstein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Schleswig-Holstein"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-02-11",
+   "what": "An Inter-Allied Commission takes over the Upper Silesia plebiscite area",
+   "source": {
+    "title": "Upper Silesia plebiscite (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Silesia_plebiscite"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3146"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Province of Silesia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Silesia"
+     }
+    },
+    {
+     "pieces": [
+      "POL-3167",
+      "upper-silesia-de-3146"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Province of Silesia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Silesia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-02-04",
+   "what": "Germany hands the Hlučín Region to Czechoslovakia",
+   "source": {
+    "title": "Hlučín Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hlučín_Region"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "hlucin"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Hlučín Region (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hlučín_Region"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-01-10",
+   "what": "The Treaty of Versailles comes into force: Posen, West Prussia, Danzig and Eupen-Malmedy are detached from Germany",
+   "source": {
+    "title": "Treaty of Versailles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "POL-3144"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Province of Posen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Posen"
+     },
+     "hatch": {
+      "by": "Poland",
+      "since": "1918-12-27",
+      "note": "Held by the Polish insurgents of the Greater Poland uprising until the Treaty of Versailles gave the province to Poland",
+      "source": {
+       "title": "Greater Poland uprising (1918–1919) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Greater_Poland_uprising_(1918–1919)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3145",
+      "POL-3140",
+      "soldau-lubawa"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "West Prussia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/West_Prussia"
+     }
+    },
+    {
+     "pieces": [
+      "danzig"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "West Prussia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/West_Prussia"
+     }
+    },
+    {
+     "pieces": [
+      "eupen-malmedy"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Eupen-Malmedy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-27",
+   "what": "The Greater Poland uprising begins in Posen",
+   "source": {
+    "title": "Greater Poland uprising (1918–1919) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Greater_Poland_uprising_(1918–1919)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "POL-3144"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Province of Posen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Posen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-14",
+   "what": "French troops take up their zone of the Rhineland at Mainz",
+   "source": {
+    "title": "Occupation of the Rhineland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1580",
+      "mainz-bridgehead"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-08",
+   "what": "American troops reach Koblenz",
+   "source": {
+    "title": "American Forces in Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/American_Forces_in_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "koblenz-zone"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-06",
+   "what": "British troops reach Cologne",
+   "source": {
+    "title": "British Army of the Rhine (1919–1929) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Army_of_the_Rhine_(1919–1929)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "rhine-british",
+      "cologne-bridgehead"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "Belgian troops enter the northern Rhineland",
+   "source": {
+    "title": "Occupation of the Rhineland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "rhine-belgian"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-05",
+   "what": "The Polish and Czech councils divide Cieszyn Silesia",
+   "source": {
+    "title": "Cieszyn Silesia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cieszyn_Silesia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "cieszyn-3146"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austrian Silesia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Silesia"
      }
     }
    ]

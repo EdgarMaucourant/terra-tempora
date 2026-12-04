@@ -41860,6 +41860,533 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rhine-belgian",
+    "from": "DEU-1572",
+    "note": "The left bank of the Rhine in North Rhine-Westphalia outside the Cologne zone: the Belgian zone of the occupied Rhineland (Aachen, Mönchengladbach, Krefeld, Kleve)",
+    "source": {
+     "title": "Occupation of the Rhineland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.25,
+       50.58
+      ],
+      [
+       7.2,
+       50.66
+      ],
+      [
+       7.12,
+       50.74
+      ],
+      [
+       7.03,
+       50.85
+      ],
+      [
+       6.98,
+       50.94
+      ],
+      [
+       6.98,
+       51.03
+      ],
+      [
+       6.9,
+       51.1
+      ],
+      [
+       6.82,
+       51.18
+      ],
+      [
+       6.76,
+       51.24
+      ],
+      [
+       6.73,
+       51.32
+      ],
+      [
+       6.73,
+       51.4
+      ],
+      [
+       6.7,
+       51.48
+      ],
+      [
+       6.62,
+       51.58
+      ],
+      [
+       6.6,
+       51.66
+      ],
+      [
+       6.45,
+       51.75
+      ],
+      [
+       6.25,
+       51.82
+      ],
+      [
+       6.1,
+       51.86
+      ],
+      [
+       5.8,
+       51.95
+      ],
+      [
+       5.8,
+       50.3
+      ],
+      [
+       7.25,
+       50.3
+      ],
+      [
+       7.25,
+       50.58
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rhine-british",
+    "from": "rhine-belgian",
+    "note": "The Cologne zone on the left bank (Cologne, Bonn, Düren): the British zone of the occupied Rhineland",
+    "source": {
+     "title": "British Army of the Rhine (1919–1929) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/British_Army_of_the_Rhine_(1919–1929)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.4,
+       50.3
+      ],
+      [
+       6.4,
+       50.95
+      ],
+      [
+       6.75,
+       51.15
+      ],
+      [
+       6.9,
+       51.15
+      ],
+      [
+       7.3,
+       50.6
+      ],
+      [
+       7.3,
+       50.3
+      ],
+      [
+       6.4,
+       50.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cologne-bridgehead",
+    "from": "DEU-1572",
+    "note": "The Cologne bridgehead on the right bank of the Rhine (Leverkusen, Solingen, Siegburg)",
+    "source": {
+     "title": "Occupation of the Rhineland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.85,
+       51.13
+      ],
+      [
+       7.0,
+       51.17
+      ],
+      [
+       7.2,
+       51.2
+      ],
+      [
+       7.4,
+       51.08
+      ],
+      [
+       7.5,
+       50.88
+      ],
+      [
+       7.42,
+       50.7
+      ],
+      [
+       7.22,
+       50.6
+      ],
+      [
+       7.0,
+       50.9
+      ],
+      [
+       6.85,
+       51.13
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "duisburg-duesseldorf",
+    "from": "DEU-1572",
+    "note": "Duisburg and Düsseldorf on the right bank, occupied by France and Belgium from 1921",
+    "source": {
+     "title": "Occupation of the Ruhr (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.7,
+       51.12
+      ],
+      [
+       6.92,
+       51.12
+      ],
+      [
+       6.92,
+       51.35
+      ],
+      [
+       6.85,
+       51.5
+      ],
+      [
+       6.7,
+       51.5
+      ],
+      [
+       6.7,
+       51.12
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ruhr",
+    "from": "DEU-1572",
+    "note": "The Ruhr (Essen, Gelsenkirchen, Bochum, Dortmund, Recklinghausen), occupied by France and Belgium in 1923-25",
+    "source": {
+     "title": "Occupation of the Ruhr (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Ruhr"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.7,
+       51.33
+      ],
+      [
+       7.2,
+       51.3
+      ],
+      [
+       7.55,
+       51.3
+      ],
+      [
+       7.72,
+       51.45
+      ],
+      [
+       7.72,
+       51.66
+      ],
+      [
+       7.3,
+       51.73
+      ],
+      [
+       6.95,
+       51.7
+      ],
+      [
+       6.7,
+       51.62
+      ],
+      [
+       6.7,
+       51.33
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "koblenz-zone",
+    "from": "DEU-1580",
+    "note": "The Koblenz zone: the north of Rhineland-Palatinate with the Koblenz bridgehead, American then French in 1918-29",
+    "source": {
+     "title": "Occupation of the Rhineland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.0,
+       50.05
+      ],
+      [
+       7.85,
+       50.05
+      ],
+      [
+       8.2,
+       50.1
+      ],
+      [
+       8.3,
+       50.5
+      ],
+      [
+       8.3,
+       50.95
+      ],
+      [
+       6.0,
+       50.95
+      ],
+      [
+       6.0,
+       50.05
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mainz-bridgehead",
+    "from": "DEU-1574",
+    "note": "The Mainz bridgehead on the right bank (Wiesbaden, the Rheingau), French in 1918-30",
+    "source": {
+     "title": "Occupation of the Rhineland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.8,
+       49.95
+      ],
+      [
+       7.8,
+       50.25
+      ],
+      [
+       8.1,
+       50.3
+      ],
+      [
+       8.4,
+       50.2
+      ],
+      [
+       8.55,
+       50.08
+      ],
+      [
+       8.55,
+       49.85
+      ],
+      [
+       8.3,
+       49.85
+      ],
+      [
+       7.8,
+       49.95
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "opole-west",
+    "from": "POL-3167",
+    "note": "The west of the Opole Voivodeship (Nysa, Brzeg, Namysłów): Lower Silesia, outside the 1921 plebiscite area",
+    "source": {
+     "title": "Province of Upper Silesia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Upper_Silesia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.5,
+       50.0
+      ],
+      [
+       17.45,
+       50.25
+      ],
+      [
+       17.55,
+       50.45
+      ],
+      [
+       17.6,
+       50.65
+      ],
+      [
+       17.75,
+       50.85
+      ],
+      [
+       17.85,
+       51.0
+      ],
+      [
+       17.95,
+       51.25
+      ],
+      [
+       16.5,
+       51.25
+      ],
+      [
+       16.5,
+       50.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "north-schleswig",
+    "from": "DNK-3417",
+    "note": "North Schleswig (Sønderjylland): Danish Schleswig until 1864, Prussian and German until 1920",
+    "source": {
+     "title": "Southern Jutland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Southern_Jutland"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.3,
+       54.75
+      ],
+      [
+       10.1,
+       54.75
+      ],
+      [
+       10.1,
+       55.05
+      ],
+      [
+       9.8,
+       55.15
+      ],
+      [
+       9.65,
+       55.3
+      ],
+      [
+       9.55,
+       55.45
+      ],
+      [
+       9.45,
+       55.48
+      ],
+      [
+       9.28,
+       55.44
+      ],
+      [
+       9.05,
+       55.4
+      ],
+      [
+       8.85,
+       55.28
+      ],
+      [
+       8.62,
+       55.24
+      ],
+      [
+       8.3,
+       55.22
+      ],
+      [
+       8.3,
+       54.75
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
