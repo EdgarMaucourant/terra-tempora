@@ -27,10 +27,12 @@
     "vancouver-island",
     "haida-gwaii",
     "stickeen-territories",
-    "bc-northeast"
+    "bc-northeast",
+    "cape-breton",
+    "north-shore-anticosti"
    ],
-   "from": 1841,
-   "why": "Canada since Confederation, and the British colonies it grew from since the Act of Union"
+   "from": 1815,
+   "why": "Canada since Confederation, and the British colonies and territories it grew from since 1815"
   }
  ],
  "changes": [
@@ -242,7 +244,8 @@
     {
      "pieces": [
       "CAN-682",
-      "CAN-683"
+      "CAN-683",
+      "north-shore-anticosti"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -276,7 +279,8 @@
     },
     {
      "pieces": [
-      "CAN-685"
+      "CAN-685",
+      "cape-breton"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -542,7 +546,8 @@
     },
     {
      "pieces": [
-      "CAN-683"
+      "CAN-683",
+      "north-shore-anticosti"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -562,6 +567,73 @@
       "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
      },
      "territory": "Rupert's Land"
+    }
+   ]
+  },
+  {
+   "date": "1825-07-05",
+   "what": "Britain hands Anticosti and the North Shore back from Newfoundland to Lower Canada",
+   "source": {
+    "title": "Labrador (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Labrador"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "north-shore-anticosti"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Newfoundland Colony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Newfoundland_Colony"
+     },
+     "territory": "Newfoundland Colony"
+    }
+   ]
+  },
+  {
+   "date": "1820-10-16",
+   "what": "Cape Breton Island rejoins Nova Scotia",
+   "source": {
+    "title": "Colony of Cape Breton (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Cape_Breton"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "cape-breton"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of Cape Breton (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Cape_Breton"
+     },
+     "territory": "Cape Breton"
+    }
+   ]
+  },
+  {
+   "date": "1818-10-20",
+   "what": "The Treaty of 1818: Britain and the United States agree to hold the Oregon Country jointly",
+   "source": {
+    "title": "Treaty of 1818 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_1818"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-633",
+      "vancouver-island",
+      "haida-gwaii"
+     ],
+     "owner": "Oregon Country",
+     "source": {
+      "title": "Oregon Country (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oregon_Country"
+     }
     }
    ]
   }
