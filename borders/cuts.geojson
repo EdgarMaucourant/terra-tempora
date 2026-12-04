@@ -45183,6 +45183,100 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "selfkant",
+    "from": "DEU-1572",
+    "note": "The Selfkant (Tüddern, Millen, Havert, Höngen, Saeffelen, Süsterseel): under Dutch administration 1949-63; line estimated",
+    "source": {
+     "title": "Selfkant (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Selfkant"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.8,
+       51.12
+      ],
+      [
+       5.99,
+       51.12
+      ],
+      [
+       5.99,
+       51.06
+      ],
+      [
+       5.995,
+       51.02
+      ],
+      [
+       5.985,
+       50.98
+      ],
+      [
+       5.95,
+       50.95
+      ],
+      [
+       5.8,
+       50.95
+      ],
+      [
+       5.8,
+       51.12
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "elten",
+    "from": "DEU-1572",
+    "note": "Elten and Hoch-Elten: under Dutch administration 1949-63; line estimated",
+    "source": {
+     "title": "Elten (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Elten"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.08,
+       51.92
+      ],
+      [
+       6.205,
+       51.92
+      ],
+      [
+       6.205,
+       51.86
+      ],
+      [
+       6.19,
+       51.845
+      ],
+      [
+       6.08,
+       51.845
+      ],
+      [
+       6.08,
+       51.92
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

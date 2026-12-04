@@ -1,0 +1,2511 @@
+{
+ "family": "Netherlands",
+ "note": "The Netherlands with the land it held, walked back from 2026: the Caribbean islands, Suriname and the Dutch East Indies (Indonesia), and Belgium and Luxembourg, joined to it from 1815.",
+ "reviewed": [
+  {
+   "pieces": [
+    "NLD-3484",
+    "NLD-3486",
+    "NLD-3485",
+    "NLD-896",
+    "NLD-899",
+    "NLD-894",
+    "NLD-895",
+    "NLD-897",
+    "NLD-902",
+    "NLD-898",
+    "NLD-3483",
+    "NLD-903",
+    "NLD-5149",
+    "NLD-5148",
+    "NLD-5147",
+    "CUW",
+    "SXM",
+    "ABW",
+    "SUR-69",
+    "SUR-37",
+    "SUR-67",
+    "SUR-71",
+    "SUR-73",
+    "SUR-74",
+    "SUR-72",
+    "SUR-70",
+    "SUR-68",
+    "SUR-66",
+    "BEL-2",
+    "BEL-3474",
+    "BEL-3475",
+    "BEL-3482",
+    "BEL-3480",
+    "BEL-3478",
+    "BEL-3476",
+    "BEL-3481",
+    "BEL-3",
+    "BEL-3479",
+    "BEL-3477",
+    "LUX-907",
+    "LUX-908",
+    "LUX-906",
+    "IDN-540",
+    "IDN-1224",
+    "IDN-1226",
+    "IDN-1233",
+    "IDN-1223",
+    "IDN-1227",
+    "IDN-1136",
+    "IDN-1230",
+    "IDN-381",
+    "IDN-539",
+    "IDN-492",
+    "IDN-1930",
+    "IDN-1225",
+    "IDN-1229",
+    "IDN-1231",
+    "IDN-1796",
+    "IDN-1228",
+    "IDN-1234",
+    "IDN-1931",
+    "IDN-1185",
+    "IDN-513",
+    "IDN-1837",
+    "IDN-557",
+    "IDN-556",
+    "IDN-1236",
+    "IDN-1237",
+    "IDN-554",
+    "IDN-538",
+    "IDN-1232",
+    "IDN-1235",
+    "IDN-555",
+    "IDN-1933",
+    "IDN-558"
+   ],
+   "from": 1940,
+   "why": "The Netherlands, its former colonies, Belgium and Luxembourg since 1940"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2010-10-10",
+   "what": "The Netherlands Antilles are dissolved: Curaçao and Sint Maarten become countries within the Kingdom, Bonaire, Sint Eustatius and Saba special municipalities of the Netherlands",
+   "source": {
+    "title": "Dissolution of the Netherlands Antilles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Netherlands_Antilles"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NLD-5149",
+      "NLD-5148",
+      "NLD-5147",
+      "CUW",
+      "SXM"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands Antilles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands_Antilles"
+     },
+     "territory": "Netherlands Antilles"
+    }
+   ]
+  },
+  {
+   "date": "1986-01-01",
+   "what": "Aruba leaves the Netherlands Antilles and becomes a separate country within the Kingdom",
+   "source": {
+    "title": "Aruba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aruba"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ABW"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands Antilles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands_Antilles"
+     },
+     "territory": "Netherlands Antilles"
+    }
+   ]
+  },
+  {
+   "date": "1975-11-25",
+   "what": "Suriname becomes independent",
+   "source": {
+    "title": "Suriname (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Suriname"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SUR-69",
+      "SUR-37",
+      "SUR-67",
+      "SUR-71",
+      "SUR-73",
+      "SUR-74",
+      "SUR-72",
+      "SUR-70",
+      "SUR-68",
+      "SUR-66"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Surinam (Dutch colony) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Surinam_(Dutch_colony)"
+     },
+     "territory": "Suriname"
+    }
+   ]
+  },
+  {
+   "date": "1963-08-01",
+   "what": "The Netherlands gives Elten and the Selfkant back to West Germany",
+   "source": {
+    "title": "Dutch annexation of German territory after the Second World War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_annexation_of_German_territory_after_the_Second_World_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "selfkant",
+      "elten"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Dutch annexation of German territory after the Second World War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_annexation_of_German_territory_after_the_Second_World_War"
+     },
+     "hatch": {
+      "by": "Netherlands",
+      "since": "1949-04-23",
+      "note": "Put under Dutch administration in 1949 as a border correction; given back to West Germany in 1963 under the treaty of 1960",
+      "source": {
+       "title": "Dutch annexation of German territory after the Second World War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Dutch_annexation_of_German_territory_after_the_Second_World_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1963-05-01",
+   "what": "The United Nations hands West New Guinea to Indonesia",
+   "source": {
+    "title": "United Nations Temporary Executive Authority (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_Temporary_Executive_Authority"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1933"
+     ],
+     "owner": "Indonesia",
+     "source": {
+      "title": "United Nations Temporary Executive Authority (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_Temporary_Executive_Authority"
+     },
+     "hatch": {
+      "by": "United Nations",
+      "since": "1962-10-01",
+      "note": "Run by the United Nations Temporary Executive Authority under the New York Agreement, until its handover to Indonesia on 1 May 1963",
+      "source": {
+       "title": "United Nations Temporary Executive Authority (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_Temporary_Executive_Authority"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IDN-558"
+     ],
+     "owner": "Indonesia",
+     "source": {
+      "title": "United Nations Temporary Executive Authority (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Nations_Temporary_Executive_Authority"
+     },
+     "hatch": {
+      "by": "United Nations",
+      "since": "1962-10-01",
+      "note": "Run by the United Nations Temporary Executive Authority under the New York Agreement, until its handover to Indonesia on 1 May 1963",
+      "source": {
+       "title": "United Nations Temporary Executive Authority (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_Temporary_Executive_Authority"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-10-01",
+   "what": "Under the New York Agreement the Netherlands hands Netherlands New Guinea to a United Nations authority",
+   "source": {
+    "title": "New York Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/New_York_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1933"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands_New_Guinea"
+     },
+     "territory": "Netherlands New Guinea"
+    },
+    {
+     "pieces": [
+      "IDN-558"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands_New_Guinea"
+     },
+     "territory": "Netherlands New Guinea"
+    }
+   ]
+  },
+  {
+   "date": "1949-12-27",
+   "what": "The Netherlands transfers sovereignty over the Dutch East Indies, except West New Guinea, to the United States of Indonesia",
+   "source": {
+    "title": "Dutch–Indonesian Round Table Conference (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch–Indonesian_Round_Table_Conference"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-540"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1949-06-30",
+      "note": "Given back to the Republic of Indonesia after the Roem–Van Roijen Agreement",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1224",
+      "IDN-1226",
+      "IDN-1233"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1223"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1227"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1136"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1945-08-17",
+      "note": "Held by the Republic of Indonesia from its proclamation; the Dutch never came back to Aceh",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1230"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-381",
+      "IDN-539",
+      "IDN-492",
+      "IDN-1930",
+      "IDN-1225",
+      "IDN-1229"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1231"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1796"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1228"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1234",
+      "IDN-1931"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1185"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-513",
+      "IDN-1837",
+      "IDN-557"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-556"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1236",
+      "IDN-1237"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-554",
+      "IDN-538"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1232"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1235"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-555"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1933"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-558"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1949-06-30",
+   "what": "Dutch troops leave Yogyakarta, which returns to the Republic of Indonesia",
+   "source": {
+    "title": "Roem–Van Roijen Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Roem–Van_Roijen_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-540"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1948-12-19",
+   "what": "Operation Kraai: Dutch forces take Yogyakarta and the Republican areas of Java and Sumatra, except Aceh",
+   "source": {
+    "title": "Operation Kraai (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Kraai"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-540"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1945-08-17",
+      "note": "Held by the Republic of Indonesia, proclaimed on 17 August 1945, while the Netherlands fought to restore its rule",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1224",
+      "IDN-1226",
+      "IDN-1233"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1945-08-17",
+      "note": "Held by the Republic of Indonesia, proclaimed on 17 August 1945, while the Netherlands fought to restore its rule",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1230"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1945-08-17",
+      "note": "Held by the Republic of Indonesia, proclaimed on 17 August 1945, while the Netherlands fought to restore its rule",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IDN-381",
+      "IDN-539",
+      "IDN-492",
+      "IDN-1930",
+      "IDN-1225",
+      "IDN-1229"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1945-08-17",
+      "note": "Held by the Republic of Indonesia, proclaimed on 17 August 1945, while the Netherlands fought to restore its rule",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-09-20",
+   "what": "The Territory of Curaçao is renamed the Netherlands Antilles",
+   "source": {
+    "title": "Netherlands Antilles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Netherlands_Antilles"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-5149",
+      "NLD-5148",
+      "NLD-5147",
+      "CUW",
+      "SXM"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Territory of Curaçao (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Curaçao"
+     },
+     "territory": "Curaçao and Dependencies"
+    },
+    {
+     "pieces": [
+      "ABW"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Territory of Curaçao (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Curaçao"
+     },
+     "territory": "Curaçao and Dependencies"
+    }
+   ]
+  },
+  {
+   "date": "1947-08-05",
+   "what": "Operation Product ends: Dutch forces hold West Java and the plantation and oil areas of Sumatra and East Java",
+   "source": {
+    "title": "Operation Product (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Product"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1223"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Indonesian National Revolution (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Indonesia",
+      "since": "1945-08-17",
+      "note": "Held by the Republic of Indonesia, proclaimed on 17 August 1945, while the Netherlands fought to restore its rule",
+      "source": {
+       "title": "Indonesian National Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indonesian_National_Revolution"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-29",
+   "what": "British troops land in Batavia and Dutch rule returns to the city",
+   "source": {
+    "title": "Battle of Surabaya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Surabaya"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1227"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-05",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-02",
+   "what": "Japan surrenders; Allied and Dutch forces take over the outer islands",
+   "source": {
+    "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1231"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-16",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1796"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-15",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1228"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-01-29",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1234",
+      "IDN-1931"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-10",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1185"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-01-24",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-513",
+      "IDN-1837",
+      "IDN-557"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-01-11",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-556"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-01-24",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1236",
+      "IDN-1237"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-09",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-554",
+      "IDN-538"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-03",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1232"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-19",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1235"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-20",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-555"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-08",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1933"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-04-12",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-17",
+   "what": "Sukarno and Hatta proclaim the independence of Indonesia",
+   "source": {
+    "title": "Proclamation of Indonesian Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Proclamation_of_Indonesian_Independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-540"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-08",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1224",
+      "IDN-1226",
+      "IDN-1233"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-08",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1223"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-08",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1136"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-12",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-1230"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-02-15",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "IDN-381",
+      "IDN-539",
+      "IDN-492",
+      "IDN-1930",
+      "IDN-1225",
+      "IDN-1229"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-28",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-05",
+   "what": "The German forces in the Netherlands surrender at Wageningen",
+   "source": {
+    "title": "Liberation Day (Netherlands) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_Day_(Netherlands)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NLD-3484"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "NLD-3486"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "NLD-3485"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-18",
+   "what": "Canadian forces free the Noordoostpolder",
+   "source": {
+    "title": "Liberation of the Netherlands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_the_Netherlands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-902"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-17",
+   "what": "Allied forces free Arnhem and Apeldoorn",
+   "source": {
+    "title": "Liberation of Arnhem (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Arnhem"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-896"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-16",
+   "what": "Canadian forces free Groningen",
+   "source": {
+    "title": "Battle of Groningen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Groningen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NLD-897"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-15",
+   "what": "Canadian forces free Leeuwarden and Friesland",
+   "source": {
+    "title": "Liberation of the Netherlands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_the_Netherlands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-895"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-14",
+   "what": "Canadian forces free Zwolle",
+   "source": {
+    "title": "Liberation of the Netherlands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_the_Netherlands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-899"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-13",
+   "what": "Canadian and Polish forces free Drenthe",
+   "source": {
+    "title": "Liberation of the Netherlands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_the_Netherlands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-894"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-01",
+   "what": "American forces free Venlo and Roermond, the last of Limburg",
+   "source": {
+    "title": "Operation Grenade (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Grenade"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NLD-898"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-02-12",
+   "what": "American forces retake Vianden, the last of Luxembourg held by the Germans",
+   "source": {
+    "title": "Battle of the Bulge (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LUX-906"
+     ],
+     "owner": "Luxembourg",
+     "source": {
+      "title": "German occupation of Luxembourg during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-10",
+      "note": "Occupied by Germany on the first day of its western offensive and annexed in 1942; the annexation was not recognised, and the grand duchess and government went into exile",
+      "source": {
+       "title": "German occupation of Luxembourg during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-25",
+   "what": "The Battle of the Bulge ends: the Ardennes are retaken",
+   "source": {
+    "title": "Battle of the Bulge (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3477"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-28",
+      "note": "Occupied by Germany after the Belgian surrender of 28 May 1940 and run by a German military administration",
+      "source": {
+       "title": "German occupation of Belgium during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-08",
+   "what": "The Battle of the Scheldt ends with the taking of Walcheren",
+   "source": {
+    "title": "Battle of the Scheldt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Scheldt"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NLD-903"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-17",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-05",
+   "what": "Allied forces clear Noord-Brabant up to the Maas",
+   "source": {
+    "title": "Operation Pheasant (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Pheasant"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NLD-3483"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "German occupation of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-15",
+      "note": "Occupied by Germany after the invasion of May 1940 and run by a German Reichskommissar; the government and the queen went into exile in London",
+      "source": {
+       "title": "German occupation of the Netherlands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Netherlands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-10",
+   "what": "American forces free the city of Luxembourg",
+   "source": {
+    "title": "Liberation of Luxembourg (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Luxembourg"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Luxembourg",
+     "source": {
+      "title": "German occupation of Luxembourg during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-10",
+      "note": "Occupied by Germany on the first day of its western offensive and annexed in 1942; the annexation was not recognised, and the grand duchess and government went into exile",
+      "source": {
+       "title": "German occupation of Luxembourg during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Luxembourg_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-09",
+   "what": "Allied forces free Ostend and Bruges",
+   "source": {
+    "title": "Liberation of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Belgium"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3479"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-28",
+      "note": "Occupied by Germany after the Belgian surrender of 28 May 1940 and run by a German military administration",
+      "source": {
+       "title": "German occupation of Belgium during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-08",
+   "what": "Allied forces free Liège and Hasselt",
+   "source": {
+    "title": "Liberation of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Belgium"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3481",
+      "BEL-3"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-28",
+      "note": "Occupied by Germany after the Belgian surrender of 28 May 1940 and run by a German military administration",
+      "source": {
+       "title": "German occupation of Belgium during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-06",
+   "what": "Allied forces free Ghent and Namur",
+   "source": {
+    "title": "Liberation of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Belgium"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3478",
+      "BEL-3476"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-28",
+      "note": "Occupied by Germany after the Belgian surrender of 28 May 1940 and run by a German military administration",
+      "source": {
+       "title": "German occupation of Belgium during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-04",
+   "what": "British forces free Antwerp and Leuven",
+   "source": {
+    "title": "Liberation of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Belgium"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3475",
+      "BEL-3482",
+      "BEL-3480"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-28",
+      "note": "Occupied by Germany after the Belgian surrender of 28 May 1940 and run by a German military administration",
+      "source": {
+       "title": "German occupation of Belgium during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-03",
+   "what": "British forces free Brussels",
+   "source": {
+    "title": "Liberation of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Belgium"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-2",
+      "BEL-3474"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-28",
+      "note": "Occupied by Germany after the Belgian surrender of 28 May 1940 and run by a German military administration",
+      "source": {
+       "title": "German occupation of Belgium during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-04-22",
+   "what": "American forces land at Hollandia in Netherlands New Guinea",
+   "source": {
+    "title": "Western New Guinea campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-558"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-04-19",
+      "note": "Occupied by Japan after the invasion of the Dutch East Indies, until the Japanese surrender",
+      "source": {
+       "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-04-19",
+   "what": "Japan lands at Hollandia",
+   "source": {
+    "title": "Western New Guinea campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-558"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-04-12",
+   "what": "Japan lands at Manokwari and on the Bird's Head",
+   "source": {
+    "title": "Western New Guinea campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_New_Guinea_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1933"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-03-28",
+   "what": "The Dutch forces in Sumatra surrender to Japan",
+   "source": {
+    "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-381",
+      "IDN-539",
+      "IDN-492",
+      "IDN-1930",
+      "IDN-1225",
+      "IDN-1229"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-03-12",
+   "what": "Japan lands in Aceh",
+   "source": {
+    "title": "Japanese occupation of the Dutch East Indies (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Dutch_East_Indies"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1136"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-03-08",
+   "what": "The Dutch East Indies surrender to Japan at Kalijati",
+   "source": {
+    "title": "Dutch East Indies campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-540"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1224",
+      "IDN-1226",
+      "IDN-1233"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1223"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-555"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-03-05",
+   "what": "Japan takes Batavia",
+   "source": {
+    "title": "Battle of Java (1942) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Java_(1942)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1227"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-20",
+   "what": "Japan lands on Timor",
+   "source": {
+    "title": "Battle of Timor (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Timor"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1235"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-19",
+   "what": "Japan lands on Bali",
+   "source": {
+    "title": "Battle of Badung Strait (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Badung_Strait"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1232"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-16",
+   "what": "Japan takes Bangka",
+   "source": {
+    "title": "Battle of Palembang (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Palembang"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1231"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-15",
+   "what": "Japan takes Palembang; Singapore falls and the Riau Islands with it",
+   "source": {
+    "title": "Battle of Palembang (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Palembang"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1230"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-1796"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-10",
+   "what": "Japan takes Banjarmasin",
+   "source": {
+    "title": "Dutch East Indies campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1234",
+      "IDN-1931"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-09",
+   "what": "Japan lands at Makassar",
+   "source": {
+    "title": "Dutch East Indies campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1236",
+      "IDN-1237"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-02-03",
+   "what": "Japan takes Ambon",
+   "source": {
+    "title": "Battle of Ambon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ambon"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-554",
+      "IDN-538"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-01-29",
+   "what": "Japan takes Pontianak in West Borneo",
+   "source": {
+    "title": "Dutch East Indies campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1228"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-01-24",
+   "what": "Japan takes Balikpapan and Kendari",
+   "source": {
+    "title": "Battle of Balikpapan (1942) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Balikpapan_(1942)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1185"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    },
+    {
+     "pieces": [
+      "IDN-556"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1942-01-11",
+   "what": "Japan invades the Dutch East Indies at Tarakan and Manado",
+   "source": {
+    "title": "Battle of Manado (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Manado"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-513",
+      "IDN-1837",
+      "IDN-557"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "territory": "Dutch East Indies"
+    }
+   ]
+  },
+  {
+   "date": "1940-05-28",
+   "what": "Belgium surrenders to Germany",
+   "source": {
+    "title": "Battle of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Belgium"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-2",
+      "BEL-3474"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3475",
+      "BEL-3482",
+      "BEL-3480"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3478",
+      "BEL-3476"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3481",
+      "BEL-3"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3479"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3477"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-05-17",
+   "what": "Zeeland, the last Dutch province fighting, falls to Germany",
+   "source": {
+    "title": "Battle of Zeeland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Zeeland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NLD-903"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-05-15",
+   "what": "The Netherlands surrenders to Germany after the bombing of Rotterdam",
+   "source": {
+    "title": "Battle of the Netherlands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Netherlands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NLD-3484"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-3486"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-3485"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-896"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-899"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-894"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-895"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-897"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-902"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-898"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "NLD-3483"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Netherlands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-05-10",
+   "what": "Germany invades the Netherlands, Belgium and Luxembourg",
+   "source": {
+    "title": "Battle of France (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_France"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Luxembourg",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     }
+    },
+    {
+     "pieces": [
+      "LUX-906"
+     ],
+     "owner": "Luxembourg",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     }
+    }
+   ]
+  }
+ ]
+}
