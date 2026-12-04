@@ -78,10 +78,19 @@
     "IDN-1235",
     "IDN-555",
     "IDN-1933",
-    "IDN-558"
+    "IDN-558",
+    "south-bali",
+    "bone",
+    "wissel-lakes",
+    "baliem",
+    "lanfang",
+    "batak-highlands",
+    "lombok",
+    "luwu-toraja",
+    "aceh-besar"
    ],
-   "from": 1940,
-   "why": "The Netherlands, its former colonies, Belgium and Luxembourg since 1940"
+   "from": 1870,
+   "why": "The Netherlands, its colonies, Belgium and Luxembourg since 1870"
   }
  ],
  "changes": [
@@ -225,7 +234,9 @@
     },
     {
      "pieces": [
-      "IDN-558"
+      "IDN-558",
+      "wissel-lakes",
+      "baliem"
      ],
      "owner": "Indonesia",
      "source": {
@@ -266,7 +277,9 @@
     },
     {
      "pieces": [
-      "IDN-558"
+      "IDN-558",
+      "wissel-lakes",
+      "baliem"
      ],
      "owner": "Netherlands",
      "source": {
@@ -274,6 +287,27 @@
       "url": "https://en.wikipedia.org/wiki/Netherlands_New_Guinea"
      },
      "territory": "Netherlands New Guinea"
+    }
+   ]
+  },
+  {
+   "date": "1956-12-10",
+   "what": "The Dutch open a government post at Wamena in the Baliem Valley",
+   "source": {
+    "title": "Baliem Valley (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Baliem_Valley"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "baliem"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "Baliem Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baliem_Valley"
+     }
     }
    ]
   },
@@ -343,7 +377,8 @@
     },
     {
      "pieces": [
-      "IDN-1136"
+      "IDN-1136",
+      "aceh-besar"
      ],
      "owner": "Netherlands",
      "source": {
@@ -379,7 +414,8 @@
       "IDN-492",
       "IDN-1930",
       "IDN-1225",
-      "IDN-1229"
+      "IDN-1229",
+      "batak-highlands"
      ],
      "owner": "Netherlands",
      "source": {
@@ -412,7 +448,8 @@
     },
     {
      "pieces": [
-      "IDN-1228"
+      "IDN-1228",
+      "lanfang"
      ],
      "owner": "Netherlands",
      "source": {
@@ -471,7 +508,9 @@
     {
      "pieces": [
       "IDN-1236",
-      "IDN-1237"
+      "IDN-1237",
+      "bone",
+      "luwu-toraja"
      ],
      "owner": "Netherlands",
      "source": {
@@ -494,7 +533,8 @@
     },
     {
      "pieces": [
-      "IDN-1232"
+      "IDN-1232",
+      "south-bali"
      ],
      "owner": "Netherlands",
      "source": {
@@ -516,7 +556,8 @@
     },
     {
      "pieces": [
-      "IDN-555"
+      "IDN-555",
+      "lombok"
      ],
      "owner": "Netherlands",
      "source": {
@@ -538,7 +579,8 @@
     },
     {
      "pieces": [
-      "IDN-558"
+      "IDN-558",
+      "wissel-lakes"
      ],
      "owner": "Netherlands",
      "source": {
@@ -649,7 +691,8 @@
       "IDN-492",
       "IDN-1930",
       "IDN-1225",
-      "IDN-1229"
+      "IDN-1229",
+      "batak-highlands"
      ],
      "owner": "Netherlands",
      "source": {
@@ -822,7 +865,8 @@
     },
     {
      "pieces": [
-      "IDN-1228"
+      "IDN-1228",
+      "lanfang"
      ],
      "owner": "Netherlands",
      "source": {
@@ -931,7 +975,9 @@
     {
      "pieces": [
       "IDN-1236",
-      "IDN-1237"
+      "IDN-1237",
+      "bone",
+      "luwu-toraja"
      ],
      "owner": "Netherlands",
      "source": {
@@ -974,7 +1020,8 @@
     },
     {
      "pieces": [
-      "IDN-1232"
+      "IDN-1232",
+      "south-bali"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1016,7 +1063,8 @@
     },
     {
      "pieces": [
-      "IDN-555"
+      "IDN-555",
+      "lombok"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1134,7 +1182,8 @@
     },
     {
      "pieces": [
-      "IDN-1136"
+      "IDN-1136",
+      "aceh-besar"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1181,7 +1230,8 @@
       "IDN-492",
       "IDN-1930",
       "IDN-1225",
-      "IDN-1229"
+      "IDN-1229",
+      "batak-highlands"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1817,7 +1867,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-558"
+      "IDN-558",
+      "wissel-lakes"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1849,7 +1900,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-558"
+      "IDN-558",
+      "wissel-lakes"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1898,7 +1950,8 @@
       "IDN-492",
       "IDN-1930",
       "IDN-1225",
-      "IDN-1229"
+      "IDN-1229",
+      "batak-highlands"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1920,7 +1973,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-1136"
+      "IDN-1136",
+      "aceh-besar"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1977,7 +2031,8 @@
     },
     {
      "pieces": [
-      "IDN-555"
+      "IDN-555",
+      "lombok"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2043,7 +2098,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-1232"
+      "IDN-1232",
+      "south-bali"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2144,7 +2200,9 @@
     {
      "pieces": [
       "IDN-1236",
-      "IDN-1237"
+      "IDN-1237",
+      "bone",
+      "luwu-toraja"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2189,7 +2247,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-1228"
+      "IDN-1228",
+      "lanfang"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2503,6 +2562,726 @@
      "source": {
       "title": "Luxembourg (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-12-01",
+   "what": "The Dutch open a government post at Enarotali on the Wissel Lakes",
+   "source": {
+    "title": "Paniai Lakes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Paniai_Lakes"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "wissel-lakes"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "Paniai Lakes (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paniai_Lakes"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-11",
+   "what": "The armistice: German troops leave Belgium and Luxembourg",
+   "source": {
+    "title": "Armistice of 11 November 1918 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_11_November_1918"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3481"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-16",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-18",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3477"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-22",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3474",
+      "BEL-3475",
+      "BEL-3482"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-20",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-2"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-24",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3476"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-25",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3480"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-10-10",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3478"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-10-12",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "LUX-906",
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Luxembourg",
+     "source": {
+      "title": "Luxembourg in World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg_in_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-02",
+      "note": "Occupied by Germany for the whole of the First World War, though its government stayed in place",
+      "source": {
+       "title": "Luxembourg in World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Luxembourg_in_World_War_I"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-19",
+   "what": "Belgian and British forces free Bruges and the Flemish coast",
+   "source": {
+    "title": "Liberation of Belgium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Belgium"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3479"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "German occupation of Belgium during World War I (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-10-15",
+      "note": "Occupied by Germany in the First World War and run by a German governor-general in Brussels; only a strip behind the Yser stayed free",
+      "source": {
+       "title": "German occupation of Belgium during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Belgium_during_World_War_I"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-10-15",
+   "what": "German forces take Ostend and the Flemish coast up to the Yser",
+   "source": {
+    "title": "Battle of the Yser (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yser"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3479"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-10-12",
+   "what": "German forces take Ghent",
+   "source": {
+    "title": "German invasion of Belgium (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_invasion_of_Belgium_(1914)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3478"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-10-10",
+   "what": "Antwerp surrenders to the Germans",
+   "source": {
+    "title": "Siege of Antwerp (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Antwerp_(1914)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3480"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-25",
+   "what": "Namur falls to the Germans",
+   "source": {
+    "title": "Siege of Namur (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Namur_(1914)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3476"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-24",
+   "what": "The British retreat from Mons; the Germans take Hainaut",
+   "source": {
+    "title": "Battle of Mons (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mons"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-2"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-22",
+   "what": "The Battle of the Ardennes: the Germans overrun Belgian Luxembourg",
+   "source": {
+    "title": "Battle of the Ardennes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ardennes"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3477"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-20",
+   "what": "German troops enter Brussels",
+   "source": {
+    "title": "German invasion of Belgium (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_invasion_of_Belgium_(1914)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3474",
+      "BEL-3475",
+      "BEL-3482"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-18",
+   "what": "German troops cross Limburg",
+   "source": {
+    "title": "German invasion of Belgium (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_invasion_of_Belgium_(1914)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-16",
+   "what": "The last forts of Liège fall to the Germans",
+   "source": {
+    "title": "Battle of Liège (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Liège"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3481"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Belgium (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Belgium"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-08-02",
+   "what": "Germany occupies Luxembourg",
+   "source": {
+    "title": "Luxembourg in World War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Luxembourg_in_World_War_I"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LUX-906",
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Luxembourg",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1907-06-17",
+   "what": "Sisingamangaraja XII is killed; the Batak highlands come under Dutch rule",
+   "source": {
+    "title": "Sisingamangaraja XII (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sisingamangaraja_XII"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "batak-highlands"
+     ],
+     "owner": "Batak",
+     "source": {
+      "title": "Batak (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Batak"
+     },
+     "note": "The Batak peoples of the highlands around Lake Toba, under their own chiefs and the priest-king Sisingamangaraja"
+    }
+   ]
+  },
+  {
+   "date": "1906-09-20",
+   "what": "The puputan of Badung: the Dutch conquer southern Bali",
+   "source": {
+    "title": "Dutch intervention in Bali (1906) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_Bali_(1906)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "south-bali"
+     ],
+     "owner": "Balinese kingdoms",
+     "source": {
+      "title": "Dutch intervention in Bali (1906) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_Bali_(1906)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-01-01",
+   "what": "The Dutch bring Luwu and the Toraja highlands under their rule",
+   "source": {
+    "title": "Luwu Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Luwu_Kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "luwu-toraja"
+     ],
+     "owner": "Luwu",
+     "source": {
+      "title": "Luwu Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luwu_Kingdom"
+     },
+     "note": "The Kingdom of Luwu and the Toraja highlands, outside Dutch rule until the expeditions of 1905-06"
+    }
+   ]
+  },
+  {
+   "date": "1905-07-30",
+   "what": "The Dutch take Watampone and depose the king of Bone",
+   "source": {
+    "title": "Bone State (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bone_State"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bone"
+     ],
+     "owner": "Bone",
+     "source": {
+      "title": "Bone State (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bone_State"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-04-27",
+   "what": "Sultan Taha of Jambi is killed and Jambi comes under Dutch rule",
+   "source": {
+    "title": "Jambi Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jambi_Sultanate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1930"
+     ],
+     "owner": "Jambi Sultanate",
+     "source": {
+      "title": "Jambi Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jambi_Sultanate"
+     },
+     "note": "The Dutch held a post at Jambi from 1858, but the sultan Taha ruled the interior until 1904"
+    }
+   ]
+  },
+  {
+   "date": "1903-01-20",
+   "what": "Sultan Muhammad Daud Syah of Aceh surrenders to the Dutch",
+   "source": {
+    "title": "Aceh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aceh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1136"
+     ],
+     "owner": "Aceh Sultanate",
+     "source": {
+      "title": "Aceh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aceh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-02-14",
+   "what": "The Dutch found Merauke, their first post in southern New Guinea",
+   "source": {
+    "title": "Merauke (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Merauke"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-558"
+     ],
+     "owner": "Peoples of New Guinea",
+     "source": {
+      "title": "Western New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Western_New_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-11-01",
+   "what": "The Dutch open posts at Manokwari and Fakfak in western New Guinea",
+   "source": {
+    "title": "Western New Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_New_Guinea"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1933"
+     ],
+     "owner": "Peoples of New Guinea",
+     "source": {
+      "title": "Western New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Western_New_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-11-20",
+   "what": "The Dutch take Cakranegara and end Balinese rule in Lombok",
+   "source": {
+    "title": "Dutch intervention in Lombok and Karangasem (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_Lombok_and_Karangasem"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "lombok"
+     ],
+     "owner": "Lombok",
+     "source": {
+      "title": "Dutch intervention in Lombok and Karangasem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_Lombok_and_Karangasem"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-11-23",
+   "what": "King William III dies: Luxembourg passes to Adolphe of Nassau and leaves its union with the Netherlands",
+   "source": {
+    "title": "Luxembourg (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Luxembourg"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LUX-906",
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     },
+     "territory": "Luxembourg",
+     "note": "The Grand Duchy of Luxembourg, a separate state ruled by the King of the Netherlands as Grand Duke"
+    }
+   ]
+  },
+  {
+   "date": "1884-10-01",
+   "what": "The Dutch abolish the Lanfang Republic in West Borneo",
+   "source": {
+    "title": "Lanfang Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lanfang_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lanfang"
+     ],
+     "owner": "Lanfang Republic",
+     "source": {
+      "title": "Lanfang Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lanfang_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1874-01-24",
+   "what": "The Dutch take the sultan's palace at Kutaraja in the second Aceh expedition",
+   "source": {
+    "title": "Aceh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aceh_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "aceh-besar"
+     ],
+     "owner": "Aceh Sultanate",
+     "source": {
+      "title": "Aceh Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aceh_Sultanate"
      }
     }
    ]
