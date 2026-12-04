@@ -21994,17 +21994,8 @@
     1841,
     1845
    ],
-   "realm": "Oregon Country",
-   "why": "Oregon Country, held jointly",
-   "heldBy": [
-    {
-     "years": [
-      1841,
-      1845
-     ],
-     "by": "United Kingdom"
-    }
-   ]
+   "realm": "Coast Salish",
+   "why": "Snuneymuxw land"
   },
   {
    "place": "Nanaimo area",
@@ -22016,8 +22007,8 @@
     1846,
     1848
    ],
-   "realm": "New Caledonia",
-   "why": "Hudson's Bay Company land after the Oregon Treaty"
+   "realm": "Coast Salish",
+   "why": "Snuneymuxw land"
   },
   {
    "place": "Nanaimo area",
@@ -22042,8 +22033,8 @@
     1846,
     1857
    ],
-   "realm": "New Caledonia",
-   "why": "Hudson's Bay Company post"
+   "realm": "Interior Salish",
+   "why": "Secwepemc land around the Hudson's Bay Company post"
   },
   {
    "place": "Kamloops",
@@ -22057,19 +22048,6 @@
    ],
    "realm": "British Columbia",
    "why": "Colony of British Columbia"
-  },
-  {
-   "place": "Telegraph Creek",
-   "lonLat": [
-    -131.16,
-    57.9
-   ],
-   "years": [
-    1862,
-    1862
-   ],
-   "realm": "Stickeen Territories",
-   "why": "Stikine gold rush"
   },
   {
    "place": "Telegraph Creek",
@@ -22094,8 +22072,8 @@
     1841,
     1862
    ],
-   "realm": "North-Western Territory",
-   "why": "East of the Rockies"
+   "realm": "Dene",
+   "why": "Dane-zaa land until Treaty 8"
   },
   {
    "place": "Fort St. John",
@@ -22107,8 +22085,8 @@
     1863,
     1870
    ],
-   "realm": "British Columbia",
-   "why": "Peace River country, British Columbia from 1863"
+   "realm": "Dene",
+   "why": "Dane-zaa land until Treaty 8"
   },
   {
    "place": "Haida Gwaii",
@@ -22263,8 +22241,8 @@
     1815,
     1817
    ],
-   "realm": "Oregon Country",
-   "why": "Oregon Country, claimed but held by none"
+   "realm": "Interior Salish",
+   "why": "Secwepemc land, claimed in the Oregon Country"
   },
   {
    "place": "Kamloops",
@@ -22276,17 +22254,8 @@
     1818,
     1845
    ],
-   "realm": "Oregon Country",
-   "why": "Oregon Country, held jointly",
-   "heldBy": [
-    {
-     "years": [
-      1818,
-      1845
-     ],
-     "by": "United Kingdom"
-    }
-   ]
+   "realm": "Interior Salish",
+   "why": "Secwepemc land around the fur-trade post"
   },
   {
    "place": "Calgary",
@@ -22586,6 +22555,162 @@
    ],
    "realm": "Canada",
    "why": "Eastern Arctic"
+  },
+  {
+   "place": "Fort St. John",
+   "lonLat": [
+    -120.85,
+    56.25
+   ],
+   "years": [
+    1900,
+    2026
+   ],
+   "realm": "Canada",
+   "why": "Treaty 8 land"
+  },
+  {
+   "place": "Telegraph Creek",
+   "lonLat": [
+    -131.16,
+    57.9
+   ],
+   "years": [
+    1815,
+    1861
+   ],
+   "realm": "Dene",
+   "why": "Tahltan land"
+  },
+  {
+   "place": "Haida Gwaii",
+   "lonLat": [
+    -132.2,
+    53.3
+   ],
+   "years": [
+    1815,
+    1852
+   ],
+   "realm": "Haida",
+   "why": "Haida land"
+  },
+  {
+   "place": "Clayoquot country",
+   "lonLat": [
+    -125.5,
+    49.4
+   ],
+   "years": [
+    1815,
+    1848
+   ],
+   "realm": "Nuu-chah-nulth",
+   "why": "Nuu-chah-nulth land"
+  },
+  {
+   "place": "Prince Rupert",
+   "lonLat": [
+    -130.32,
+    54.31
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Tsimshian",
+   "why": "Tsimshian land"
+  },
+  {
+   "place": "Prince George",
+   "lonLat": [
+    -122.75,
+    53.92
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Dakelh",
+   "why": "Dakelh land"
+  },
+  {
+   "place": "Williams Lake",
+   "lonLat": [
+    -122.14,
+    52.13
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Interior Salish",
+   "why": "Secwepemc land"
+  },
+  {
+   "place": "Alexis Creek",
+   "lonLat": [
+    -123.28,
+    52.08
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Tsilhqot'in",
+   "why": "Tsilhqot'in land"
+  },
+  {
+   "place": "Cranbrook",
+   "lonLat": [
+    -115.77,
+    49.51
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Ktunaxa",
+   "why": "Ktunaxa land"
+  },
+  {
+   "place": "Kuujjuaq",
+   "lonLat": [
+    -68.4,
+    58.1
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Inuit",
+   "why": "Inuit land"
+  },
+  {
+   "place": "Chisasibi",
+   "lonLat": [
+    -78.9,
+    53.8
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Cree",
+   "why": "Cree land"
+  },
+  {
+   "place": "Schefferville",
+   "lonLat": [
+    -66.8,
+    54.8
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Innu",
+   "why": "Innu land"
   }
  ]
 }
