@@ -42387,6 +42387,53 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "walvis-bay",
+    "from": "NAM-3348",
+    "note": "The Walvis Bay enclave, British then South African until 1994 (rough line)",
+    "source": {
+     "title": "Walvis Bay (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       14.38,
+       -22.725
+      ],
+      [
+       14.56,
+       -22.725
+      ],
+      [
+       14.72,
+       -22.84
+      ],
+      [
+       14.72,
+       -23.02
+      ],
+      [
+       14.6,
+       -23.16
+      ],
+      [
+       14.38,
+       -23.16
+      ],
+      [
+       14.38,
+       -22.725
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
