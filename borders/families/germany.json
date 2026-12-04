@@ -1,0 +1,1760 @@
+{
+ "family": "Germany",
+ "note": "Germany with the land it held, walked back from 2026: the German states it grew from, the eastern lands it lost in 1945 and 1919-22, and its colonies.",
+ "reviewed": [
+  {
+   "pieces": [
+    "DEU-1579",
+    "DEU-1578",
+    "DEU-1576",
+    "DEU-1575",
+    "DEU-1572",
+    "DEU-1574",
+    "DEU-1580",
+    "DEU-1591",
+    "DEU-1573",
+    "south-baden-wuerttemberg",
+    "DEU-3488",
+    "DEU-3487",
+    "DEU-1601",
+    "DEU-1600",
+    "DEU-1577",
+    "east-berlin",
+    "DEU-1599",
+    "berlin-british-sector",
+    "berlin-french-sector",
+    "POL-3142",
+    "pomerania-west-3140",
+    "marienwerder-3140",
+    "POL-3139",
+    "POL-3143",
+    "grenzmark-3144",
+    "POL-3141",
+    "POL-3167",
+    "upper-silesia-de-3146",
+    "danzig",
+    "POL-3140",
+    "POL-3145",
+    "soldau-lubawa",
+    "POL-3144",
+    "POL-3146",
+    "cieszyn-3146"
+   ],
+   "from": 1945,
+   "why": "Germany and its former eastern lands since the end of the Second World War"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1990-10-03",
+   "what": "Reunification: East Germany and West Berlin join the Federal Republic of Germany",
+   "source": {
+    "title": "German reunification (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_reunification"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-3488"
+     ],
+     "owner": "East Germany",
+     "source": {
+      "title": "East Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-3487"
+     ],
+     "owner": "East Germany",
+     "source": {
+      "title": "East Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1601"
+     ],
+     "owner": "East Germany",
+     "source": {
+      "title": "East Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1600"
+     ],
+     "owner": "East Germany",
+     "source": {
+      "title": "East Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1577"
+     ],
+     "owner": "East Germany",
+     "source": {
+      "title": "East Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "east-berlin"
+     ],
+     "owner": "East Germany",
+     "source": {
+      "title": "East Berlin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Berlin"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1599"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "West Berlin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/West_Berlin"
+     },
+     "territory": "West Berlin",
+     "hatch": {
+      "by": "United States",
+      "since": "1945-07-04",
+      "note": "The American sector of Berlin: West Berlin stayed under the occupation of the three Western Allies until reunification",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "berlin-british-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "West Berlin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/West_Berlin"
+     },
+     "territory": "West Berlin",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-07-04",
+      "note": "The British sector of Berlin: West Berlin stayed under the occupation of the three Western Allies until reunification",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "berlin-french-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "West Berlin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/West_Berlin"
+     },
+     "territory": "West Berlin",
+     "hatch": {
+      "by": "France",
+      "since": "1945-08-12",
+      "note": "The French sector of Berlin: West Berlin stayed under the occupation of the three Western Allies until reunification",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1952-03-01",
+   "what": "Britain hands Heligoland back to West Germany",
+   "source": {
+    "title": "Heligoland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Heligoland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "heligoland"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-05-11",
+      "note": "Held by Britain after the war and used as a bombing range until it was given back in 1952",
+      "source": {
+       "title": "Heligoland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Heligoland"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-10-07",
+   "what": "The German Democratic Republic (East Germany) is founded in the Soviet zone and East Berlin",
+   "source": {
+    "title": "East Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_Germany"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-3488"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-03",
+      "note": "Taken by Soviet forces in 1945; Mecklenburg was in the Soviet zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-3487"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-25",
+      "note": "Taken by Soviet forces in 1945; Brandenburg was in the Soviet zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1601"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-08",
+      "note": "Taken by Soviet forces in 1945; Saxony was in the Soviet zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1600"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-07-01",
+      "note": "Handed over by the Americans and British to the Soviet zone on 1 July 1945; Saxony-Anhalt was in the Soviet zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1577"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-07-01",
+      "note": "Handed over by the Americans and British to the Soviet zone on 1 July 1945; Thuringia was in the Soviet zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "east-berlin"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-02",
+      "note": "The Soviet sector of occupied Berlin",
+      "source": {
+       "title": "East Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_Berlin"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-05-23",
+   "what": "The Basic Law comes into force: the Federal Republic of Germany (West Germany) is founded in the three western zones",
+   "source": {
+    "title": "West Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/West_Germany"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-05-03",
+      "note": "Taken by British forces in 1945; Schleswig-Holstein was in the British zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1578"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-05-03",
+      "note": "Surrendered to British forces on 3 May 1945; Hamburg was in the British zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1576"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-04-10",
+      "note": "Taken by British and American forces of the 21st Army Group in April 1945; Lower Saxony was in the British zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1575"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-06-05",
+      "note": "Handed over to the American zone; Bremen was in the American zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1572"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-06-05",
+      "note": "Handed over to the British zone; North Rhine-Westphalia was in the British zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1574"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-03-29",
+      "note": "Taken by American forces in 1945; Hesse was in the American zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1580"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1945-07-10",
+      "note": "Handed over to the French zone; Rhineland-Palatinate was in the French zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1591"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-04-30",
+      "note": "Taken by American forces in 1945; Bavaria was in the American zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1573"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-04-22",
+      "note": "Taken by American forces in 1945; Württemberg-Baden was in the American zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "south-baden-wuerttemberg"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1945-04-22",
+      "note": "Taken by French forces in 1945; Württemberg-Hohenzollern and South Baden was in the French zone of occupied Germany",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1599"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-07-04",
+      "note": "The American sector of occupied Berlin",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "berlin-british-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-07-04",
+      "note": "The British sector of occupied Berlin",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "berlin-french-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1945-08-12",
+      "note": "The French sector of occupied Berlin",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-12",
+   "what": "French forces take over Reinickendorf and Wedding from the British sector of Berlin",
+   "source": {
+    "title": "West Berlin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/West_Berlin"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "berlin-french-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-07-04",
+      "note": "The British sector of occupied Berlin",
+      "source": {
+       "title": "West Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/West_Berlin"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-02",
+   "what": "The Potsdam Agreement places the German lands east of the Oder and Neisse under Polish administration",
+   "source": {
+    "title": "Potsdam Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Potsdam_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "POL-3142"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-03-20",
+      "note": "Taken by the Red Army in the East Pomeranian offensive; Stettin, west of the Oder, fell on 26 April",
+      "source": {
+       "title": "East Pomeranian offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "pomerania-west-3140"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-03-08",
+      "note": "Taken by the Red Army in the East Pomeranian offensive",
+      "source": {
+       "title": "East Pomeranian offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "marienwerder-3140"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-03-09",
+      "note": "Taken by the Red Army in early 1945; Marienburg fell on 9 March",
+      "source": {
+       "title": "East Prussian offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_Prussian_offensive"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3139"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-01-22",
+      "note": "Taken by the Red Army in the East Prussian offensive; Allenstein fell on 22 January",
+      "source": {
+       "title": "East Prussian offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_Prussian_offensive"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3143"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-02-03",
+      "note": "Taken by the Red Army in the Vistula–Oder offensive; Küstrin held out until 30 March",
+      "source": {
+       "title": "Vistula–Oder offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "grenzmark-3144"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-02-14",
+      "note": "Taken by the Red Army in the Vistula–Oder offensive; Schneidemühl fell on 14 February",
+      "source": {
+       "title": "Vistula–Oder offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3141"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-02-15",
+      "note": "Taken by the Red Army in the Lower Silesian offensive; Breslau, besieged from 15 February, held out until 6 May",
+      "source": {
+       "title": "Siege of Breslau (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Breslau"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3167",
+      "upper-silesia-de-3146"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-01-24",
+      "note": "Taken by the Red Army in the Vistula–Oder and Upper Silesian offensives (Gleiwitz and Oppeln in late January, Ratibor on 31 March)",
+      "source": {
+       "title": "Vistula–Oder offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-07-10",
+   "what": "France takes over its zone of occupation in the Palatinate and the south of the Rhineland from the Americans",
+   "source": {
+    "title": "Allied-occupied Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1580"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-03-21",
+      "note": "Taken by American forces in 1945",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-07-04",
+   "what": "American and British troops take over their sectors of Berlin",
+   "source": {
+    "title": "West Berlin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/West_Berlin"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1599"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-02",
+      "note": "Taken by the Red Army in the Battle of Berlin; the Western Allies took over their sectors in July and August 1945",
+      "source": {
+       "title": "Battle of Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "berlin-british-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-02",
+      "note": "Taken by the Red Army in the Battle of Berlin; the Western Allies took over their sectors in July and August 1945",
+      "source": {
+       "title": "Battle of Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "berlin-french-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-02",
+      "note": "Taken by the Red Army in the Battle of Berlin; the Western Allies took over their sectors in July and August 1945",
+      "source": {
+       "title": "Battle of Berlin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-07-01",
+   "what": "American and British troops withdraw from Thuringia, Saxony-Anhalt and western Saxony and Mecklenburg into their own zones",
+   "source": {
+    "title": "Allied-occupied Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1600"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-04-19",
+      "note": "Taken by American forces in April 1945, then handed to the Soviet zone",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1577"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-04-12",
+      "note": "Taken by American forces in April 1945, then handed to the Soviet zone",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-06-05",
+   "what": "The Berlin Declaration: the four Allies take supreme authority in Germany and set out their zones",
+   "source": {
+    "title": "Berlin Declaration (1945) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Berlin_Declaration_(1945)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1575"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-04-26",
+      "note": "Taken by British forces in 1945",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1572"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Allied-occupied Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-04-18",
+      "note": "Taken by American forces in 1945",
+      "source": {
+       "title": "Allied-occupied Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-11",
+   "what": "British forces take over Heligoland after the German surrender",
+   "source": {
+    "title": "Heligoland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Heligoland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "heligoland"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-08",
+   "what": "Germany surrenders; the Red Army takes Dresden",
+   "source": {
+    "title": "German Instrument of Surrender (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_Instrument_of_Surrender"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1601"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-03",
+   "what": "Hamburg surrenders to the British; the Red Army and the British meet on the Baltic coast of Mecklenburg",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1578"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-3488"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-02",
+   "what": "Berlin surrenders to the Red Army",
+   "source": {
+    "title": "Battle of Berlin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "east-berlin"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1599"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "berlin-british-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "berlin-french-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-30",
+   "what": "American forces take Munich",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1591"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-26",
+   "what": "British forces take Bremen",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1575"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-25",
+   "what": "The Red Army encircles Berlin",
+   "source": {
+    "title": "Battle of Berlin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Berlin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-3487"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-22",
+   "what": "French and American forces take Stuttgart and the south-west",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1573"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "south-baden-wuerttemberg"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-19",
+   "what": "American forces take Halle, Leipzig and Magdeburg",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1600"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-18",
+   "what": "The Ruhr Pocket surrenders",
+   "source": {
+    "title": "Ruhr Pocket (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ruhr_Pocket"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1572"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-12",
+   "what": "American forces take Erfurt and Thuringia",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1577"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-10",
+   "what": "Allied forces take Hanover",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1576"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-30",
+   "what": "The Red Army takes Danzig, which passes to Poland",
+   "source": {
+    "title": "Gdańsk (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gdańsk"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "danzig"
+     ],
+     "owner": "Free City of Danzig",
+     "source": {
+      "title": "Free City of Danzig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-01",
+      "note": "Annexed by Germany on the first day of the war; the annexation was not recognised",
+      "source": {
+       "title": "Free City of Danzig (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-29",
+   "what": "American forces take Frankfurt",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1574"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-28",
+   "what": "The Red Army and the Polish army take Gdynia and the Polish coast",
+   "source": {
+    "title": "East Pomeranian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3140"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-19",
+      "note": "The Polish Corridor, annexed by Germany in October 1939 as part of Reichsgau Danzig-West Prussia",
+      "source": {
+       "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-21",
+   "what": "American forces clear the Palatinate and the Saar",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1580"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-20",
+   "what": "The Red Army takes Pomerania east of the Oder",
+   "source": {
+    "title": "East Pomeranian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3142"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-09",
+   "what": "The Red Army takes Marienburg",
+   "source": {
+    "title": "East Prussian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_Prussian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "marienwerder-3140"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-08",
+   "what": "The Red Army takes Stolp and eastern Pomerania",
+   "source": {
+    "title": "East Pomeranian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_Pomeranian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pomerania-west-3140"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-02-15",
+   "what": "The Red Army overruns Lower Silesia and besieges Breslau",
+   "source": {
+    "title": "Siege of Breslau (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Breslau"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3141"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-02-14",
+   "what": "The Red Army takes Schneidemühl",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "grenzmark-3144"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-02-12",
+   "what": "The Red Army takes Bielsko",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cieszyn-3146"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-03",
+      "note": "Annexed by Germany in October 1939 and joined to the Province of Silesia",
+      "source": {
+       "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-02-03",
+   "what": "The Red Army reaches the Oder in East Brandenburg",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3143"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-27",
+   "what": "The Red Army takes Katowice and East Upper Silesia",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3146"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-04",
+      "note": "Annexed by Germany in October 1939 and joined to the Province of Silesia",
+      "source": {
+       "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-26",
+   "what": "The Red Army drives the Germans from Greater Poland (Poznań holds out until 23 February)",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3144"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-10",
+      "note": "Annexed by Germany in October 1939 as part of Reichsgau Wartheland",
+      "source": {
+       "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-24",
+   "what": "The Red Army takes Oppeln and Gleiwitz in Upper Silesia",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3167",
+      "upper-silesia-de-3146"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-23",
+   "what": "The Red Army takes Bydgoszcz",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3145"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-05",
+      "note": "Annexed by Germany in October 1939 as part of Reichsgau Danzig-West Prussia",
+      "source": {
+       "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-22",
+   "what": "The Red Army takes Allenstein in southern East Prussia",
+   "source": {
+    "title": "East Prussian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_Prussian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3139"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-19",
+   "what": "The Red Army takes Działdowo",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "soldau-lubawa"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-03",
+      "note": "Annexed by Germany in October 1939: Soldau went to East Prussia, Löbau and Neumark to Reichsgau Danzig-West Prussia",
+      "source": {
+       "title": "Polish areas annexed by Nazi Germany (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  }
+ ]
+}
