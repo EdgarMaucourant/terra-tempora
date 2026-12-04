@@ -29,13 +29,192 @@
     "stickeen-territories",
     "bc-northeast",
     "cape-breton",
-    "north-shore-anticosti"
+    "north-shore-anticosti",
+    "robinson-superior-on",
+    "robinson-huron-on",
+    "manitoulin-on",
+    "saugeen-on",
+    "treaty-3-on-north",
+    "treaty-9-west-on-north",
+    "treaty-9-east-on-north",
+    "treaty-5-on-on-north",
+    "treaty-1-mb",
+    "treaty-2-mb",
+    "treaty-3-mb",
+    "treaty-5-mb",
+    "treaty-5-dene-mb",
+    "treaty-4-sk",
+    "treaty-6-sk",
+    "treaty-8-dene-sk",
+    "treaty-8-dene-sk-north",
+    "treaty-10-cree-sk-north",
+    "treaty-7-ab",
+    "treaty-6-ab-north",
+    "treaty-8-cree-ab-north"
    ],
    "from": 1815,
    "why": "Canada since Confederation, and the British colonies and territories it grew from since 1815"
   }
  ],
  "changes": [
+  {
+   "date": "1930-07-01",
+   "what": "Adhesions to Treaty 9 bring in the Cree of Ontario north of the Albany River",
+   "source": {
+    "title": "Treaty 9 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_9"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ontario-rupert"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1910-08-01",
+   "what": "Adhesions to Treaty 5 bring in the Cree, Anishinaabe and Dene of northern Manitoba and north-western Ontario",
+   "source": {
+    "title": "Treaty 5 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_5"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "treaty-5-on-on-north"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-5-dene-mb"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "CAN-630"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-08-28",
+   "what": "Treaty 10 with the Cree and Dene of northern Saskatchewan",
+   "source": {
+    "title": "Treaty 10 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_10"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CAN-631",
+      "treaty-10-cree-sk-north"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "saskatchewan-nwt"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-07-12",
+   "what": "Treaty 9 with the Cree and Anishinaabe of northern Ontario, south of the Albany River",
+   "source": {
+    "title": "Treaty 9 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_9"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-9-west-on-north"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-9-east-on-north"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-06-21",
+   "what": "Treaty 8 with the Cree and Dene of the Peace and Athabasca country",
+   "source": {
+    "title": "Treaty 8 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_8"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-8-dene-sk",
+      "treaty-8-dene-sk-north",
+      "alberta-nwt"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-8-cree-ab-north"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
   {
    "date": "1880-09-01",
    "what": "The Adjacent Territories Order hands Britain's Arctic islands to Canada",
@@ -60,6 +239,114 @@
    ]
   },
   {
+   "date": "1877-09-22",
+   "what": "Treaty 7 with the Blackfoot Confederacy, Tsuut'ina and Stoney Nakoda at Blackfoot Crossing",
+   "source": {
+    "title": "Treaty 7 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_7"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-7-ab"
+     ],
+     "owner": "Blackfoot Confederacy",
+     "source": {
+      "title": "Blackfoot Confederacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Blackfoot_Confederacy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-08-23",
+   "what": "Treaty 6 with the Plains and Woods Cree, Assiniboine and Saulteaux at Fort Carlton and Fort Pitt",
+   "source": {
+    "title": "Treaty 6 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_6"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-6-sk",
+      "CAN-632",
+      "treaty-6-ab-north"
+     ],
+     "owner": "Iron Confederacy",
+     "source": {
+      "title": "Iron Confederacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iron_Confederacy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-09-20",
+   "what": "Treaty 5 with the Cree and Anishinaabe around Lake Winnipeg",
+   "source": {
+    "title": "Treaty 5 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_5"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-5-mb"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1874-09-15",
+   "what": "Treaty 4 with the Cree, Saulteaux and Assiniboine of southern Saskatchewan",
+   "source": {
+    "title": "Treaty 4 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_4"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-4-sk"
+     ],
+     "owner": "Iron Confederacy",
+     "source": {
+      "title": "Iron Confederacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iron_Confederacy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1873-10-03",
+   "what": "Treaty 3 with the Anishinaabe of the Lake of the Woods and Rainy River",
+   "source": {
+    "title": "Treaty 3 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_3"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-3-on-north",
+      "treaty-3-mb"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    }
+   ]
+  },
+  {
    "date": "1873-07-01",
    "what": "Prince Edward Island joins Canada",
    "source": {
@@ -78,6 +365,48 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_Prince_Edward_Island"
      },
      "territory": "Prince Edward Island"
+    }
+   ]
+  },
+  {
+   "date": "1871-08-21",
+   "what": "Treaty 2 with the Anishinaabe of south-western Manitoba",
+   "source": {
+    "title": "Treaty 2 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_2"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-2-mb"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-08-03",
+   "what": "Treaty 1 with the Anishinaabe and Swampy Cree of southern Manitoba",
+   "source": {
+    "title": "Treaty 1 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_1"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "treaty-1-mb"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
     }
    ]
   },
@@ -148,11 +477,7 @@
    "before": [
     {
      "pieces": [
-      "CAN-630",
-      "CAN-631",
-      "CAN-632",
       "kivalliq-rupert",
-      "ontario-rupert",
       "quebec-rupert"
      ],
      "owner": "United Kingdom",
@@ -186,9 +511,7 @@
      "pieces": [
       "CAN-635",
       "CAN-636",
-      "CAN-634",
-      "alberta-nwt",
-      "saskatchewan-nwt"
+      "CAN-634"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -206,6 +529,101 @@
      "source": {
       "title": "Arctic Archipelago (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Arctic_Archipelago"
+     }
+    },
+    {
+     "pieces": [
+      "CAN-630",
+      "CAN-631",
+      "ontario-rupert",
+      "treaty-9-east-on-north",
+      "treaty-5-mb"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "CAN-632",
+      "treaty-4-sk",
+      "treaty-6-sk"
+     ],
+     "owner": "Iron Confederacy",
+     "source": {
+      "title": "Iron Confederacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iron_Confederacy"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-3-on-north",
+      "treaty-9-west-on-north",
+      "treaty-5-on-on-north",
+      "treaty-1-mb",
+      "treaty-2-mb",
+      "treaty-3-mb"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-5-dene-mb",
+      "treaty-8-dene-sk"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-7-ab"
+     ],
+     "owner": "Blackfoot Confederacy",
+     "source": {
+      "title": "Blackfoot Confederacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Blackfoot_Confederacy"
+     }
+    },
+    {
+     "pieces": [
+      "alberta-nwt",
+      "saskatchewan-nwt",
+      "treaty-8-dene-sk-north"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-10-cree-sk-north",
+      "treaty-8-cree-ab-north"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-6-ab-north"
+     ],
+     "owner": "Iron Confederacy",
+     "source": {
+      "title": "Iron Confederacy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iron_Confederacy"
      }
     }
    ]
@@ -245,7 +663,11 @@
      "pieces": [
       "CAN-682",
       "CAN-683",
-      "north-shore-anticosti"
+      "north-shore-anticosti",
+      "robinson-superior-on",
+      "robinson-huron-on",
+      "manitoulin-on",
+      "saugeen-on"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -256,7 +678,6 @@
     },
     {
      "pieces": [
-      "ontario-rupert",
       "quebec-rupert"
      ],
      "owner": "United Kingdom",
@@ -288,6 +709,29 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_Nova_Scotia"
      },
      "territory": "Nova Scotia"
+    },
+    {
+     "pieces": [
+      "ontario-rupert",
+      "treaty-9-east-on-north"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-3-on-north",
+      "treaty-9-west-on-north",
+      "treaty-5-on-on-north"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
     }
    ]
   },
@@ -354,6 +798,27 @@
       "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
      },
      "territory": "North-Western Territory"
+    }
+   ]
+  },
+  {
+   "date": "1862-10-06",
+   "what": "The Manitoulin Island Treaty opens most of the island to settlers",
+   "source": {
+    "title": "Manitoulin Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Manitoulin_Island"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "manitoulin-on"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
     }
    ]
   },
@@ -436,6 +901,27 @@
    ]
   },
   {
+   "date": "1854-10-13",
+   "what": "The Saugeen Ojibwe cede the Bruce Peninsula (Treaty 72)",
+   "source": {
+    "title": "Saugeen First Nation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saugeen_First_Nation"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "saugeen-on"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    }
+   ]
+  },
+  {
    "date": "1853-01-01",
    "what": "Britain makes the Queen Charlotte Islands a colony after a gold find",
    "source": {
@@ -454,6 +940,48 @@
       "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
      },
      "territory": "New Caledonia"
+    }
+   ]
+  },
+  {
+   "date": "1850-09-09",
+   "what": "The Robinson Huron Treaty: the Anishinaabe of Lake Huron's north shore share their land with the Province of Canada",
+   "source": {
+    "title": "Robinson Treaties (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Robinson_Treaties"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "robinson-huron-on"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1850-09-07",
+   "what": "The Robinson Superior Treaty: the Anishinaabe of Lake Superior's north shore share their land with the Province of Canada",
+   "source": {
+    "title": "Robinson Treaties (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Robinson_Treaties"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "robinson-superior-on"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
     }
    ]
   },
@@ -558,7 +1086,6 @@
     },
     {
      "pieces": [
-      "ontario-rupert",
       "quebec-rupert"
      ],
      "owner": "United Kingdom",
@@ -567,6 +1094,42 @@
       "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
      },
      "territory": "Rupert's Land"
+    },
+    {
+     "pieces": [
+      "robinson-superior-on",
+      "robinson-huron-on",
+      "manitoulin-on",
+      "saugeen-on"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    },
+    {
+     "pieces": [
+      "ontario-rupert",
+      "treaty-9-east-on-north"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-3-on-north",
+      "treaty-9-west-on-north",
+      "treaty-5-on-on-north"
+     ],
+     "owner": "Anishinaabe",
+     "source": {
+      "title": "Anishinaabe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
     }
    ]
   },
