@@ -55,10 +55,56 @@
     "coburg",
     "baden-north",
     "hohenzollern",
-    "baden-south"
+    "baden-south",
+    "schleswig-south",
+    "luebeck",
+    "eutin",
+    "lauenburg",
+    "oldenburg",
+    "brunswick",
+    "brunswick-holzminden",
+    "brunswick-gandersheim",
+    "schaumburg-lippe",
+    "schaumburg-hesse",
+    "lippe",
+    "waldeck",
+    "hesse-homburg",
+    "frankfurt",
+    "nassau",
+    "upper-hesse",
+    "birkenfeld",
+    "vorpommern",
+    "mecklenburg-strelitz",
+    "ratzeburg",
+    "upper-lusatia",
+    "anhalt-dessau",
+    "anhalt-koethen",
+    "anhalt-bernburg",
+    "anhalt-ballenstedt",
+    "blankenburg",
+    "schmalkalden",
+    "reuss-greiz",
+    "reuss-gera",
+    "reuss-schleiz",
+    "altenburg-east",
+    "altenburg-west",
+    "saalfeld",
+    "schwarzburg-rudolstadt",
+    "saxe-gotha",
+    "sondershausen",
+    "arnstadt",
+    "weimar",
+    "weimar-ilmenau",
+    "weimar-neustadt",
+    "saxe-meiningen",
+    "eisenach",
+    "nassau-mainz",
+    "nassau-koblenz",
+    "hechingen",
+    "hildburghausen"
    ],
-   "from": 1867,
-   "why": "Germany and the land it lost after the First World War, since the North German Confederation (1867); the South German states join in 1871"
+   "from": 1815,
+   "why": "Germany and the land it lost after the First World War: the member states of the German Confederation from 1815, Prussia’s annexations of 1866, the North German Confederation (1867) and the German Empire (1871)"
   },
   {
    "pieces": [
@@ -333,7 +379,10 @@
    "before": [
     {
      "pieces": [
-      "DEU-3488"
+      "DEU-3488",
+      "vorpommern",
+      "mecklenburg-strelitz",
+      "ratzeburg"
      ],
      "owner": "East Germany",
      "source": {
@@ -353,7 +402,8 @@
     },
     {
      "pieces": [
-      "DEU-1601"
+      "DEU-1601",
+      "upper-lusatia"
      ],
      "owner": "East Germany",
      "source": {
@@ -363,7 +413,12 @@
     },
     {
      "pieces": [
-      "DEU-1600"
+      "DEU-1600",
+      "anhalt-dessau",
+      "anhalt-koethen",
+      "anhalt-bernburg",
+      "anhalt-ballenstedt",
+      "blankenburg"
      ],
      "owner": "East Germany",
      "source": {
@@ -373,7 +428,24 @@
     },
     {
      "pieces": [
-      "DEU-1577"
+      "DEU-1577",
+      "schmalkalden",
+      "reuss-greiz",
+      "reuss-gera",
+      "reuss-schleiz",
+      "altenburg-east",
+      "altenburg-west",
+      "saalfeld",
+      "schwarzburg-rudolstadt",
+      "saxe-gotha",
+      "sondershausen",
+      "arnstadt",
+      "weimar",
+      "weimar-ilmenau",
+      "weimar-neustadt",
+      "saxe-meiningen",
+      "eisenach",
+      "hildburghausen"
      ],
      "owner": "East Germany",
      "source": {
@@ -1118,7 +1190,10 @@
    "before": [
     {
      "pieces": [
-      "DEU-3488"
+      "DEU-3488",
+      "vorpommern",
+      "mecklenburg-strelitz",
+      "ratzeburg"
      ],
      "owner": "Germany",
      "source": {
@@ -1158,7 +1233,8 @@
     },
     {
      "pieces": [
-      "DEU-1601"
+      "DEU-1601",
+      "upper-lusatia"
      ],
      "owner": "Germany",
      "source": {
@@ -1178,7 +1254,12 @@
     },
     {
      "pieces": [
-      "DEU-1600"
+      "DEU-1600",
+      "anhalt-dessau",
+      "anhalt-koethen",
+      "anhalt-bernburg",
+      "anhalt-ballenstedt",
+      "blankenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -1198,7 +1279,24 @@
     },
     {
      "pieces": [
-      "DEU-1577"
+      "DEU-1577",
+      "schmalkalden",
+      "reuss-greiz",
+      "reuss-gera",
+      "reuss-schleiz",
+      "altenburg-east",
+      "altenburg-west",
+      "saalfeld",
+      "schwarzburg-rudolstadt",
+      "saxe-gotha",
+      "sondershausen",
+      "arnstadt",
+      "weimar",
+      "weimar-ilmenau",
+      "weimar-neustadt",
+      "saxe-meiningen",
+      "eisenach",
+      "hildburghausen"
      ],
      "owner": "Germany",
      "source": {
@@ -1249,7 +1347,11 @@
    "before": [
     {
      "pieces": [
-      "DEU-1579"
+      "DEU-1579",
+      "schleswig-south",
+      "luebeck",
+      "eutin",
+      "lauenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -1289,7 +1391,13 @@
     },
     {
      "pieces": [
-      "DEU-1576"
+      "DEU-1576",
+      "oldenburg",
+      "brunswick",
+      "brunswick-holzminden",
+      "brunswick-gandersheim",
+      "schaumburg-lippe",
+      "schaumburg-hesse"
      ],
      "owner": "Germany",
      "source": {
@@ -1334,7 +1442,8 @@
       "cologne-bridgehead",
       "duisburg-duesseldorf",
       "ruhr",
-      "rhine-british"
+      "rhine-british",
+      "lippe"
      ],
      "owner": "Germany",
      "source": {
@@ -1356,7 +1465,13 @@
      "pieces": [
       "DEU-1574",
       "mainz-bridgehead",
-      "starkenburg"
+      "starkenburg",
+      "waldeck",
+      "hesse-homburg",
+      "frankfurt",
+      "nassau",
+      "upper-hesse",
+      "nassau-mainz"
      ],
      "owner": "Germany",
      "source": {
@@ -1379,7 +1494,9 @@
       "DEU-1580",
       "koblenz-zone",
       "palatinate",
-      "rheinhessen"
+      "rheinhessen",
+      "birkenfeld",
+      "nassau-koblenz"
      ],
      "owner": "Germany",
      "source": {
@@ -1443,7 +1560,8 @@
      "pieces": [
       "south-baden-wuerttemberg",
       "hohenzollern",
-      "baden-south"
+      "baden-south",
+      "hechingen"
      ],
      "owner": "Germany",
      "source": {
@@ -2002,7 +2120,9 @@
       "DEU-1580",
       "koblenz-zone",
       "palatinate",
-      "rheinhessen"
+      "rheinhessen",
+      "birkenfeld",
+      "nassau-koblenz"
      ],
      "owner": "Germany",
      "source": {
@@ -2124,7 +2244,12 @@
    "before": [
     {
      "pieces": [
-      "DEU-1600"
+      "DEU-1600",
+      "anhalt-dessau",
+      "anhalt-koethen",
+      "anhalt-bernburg",
+      "anhalt-ballenstedt",
+      "blankenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -2144,7 +2269,24 @@
     },
     {
      "pieces": [
-      "DEU-1577"
+      "DEU-1577",
+      "schmalkalden",
+      "reuss-greiz",
+      "reuss-gera",
+      "reuss-schleiz",
+      "altenburg-east",
+      "altenburg-west",
+      "saalfeld",
+      "schwarzburg-rudolstadt",
+      "saxe-gotha",
+      "sondershausen",
+      "arnstadt",
+      "weimar",
+      "weimar-ilmenau",
+      "weimar-neustadt",
+      "saxe-meiningen",
+      "eisenach",
+      "hildburghausen"
      ],
      "owner": "Germany",
      "source": {
@@ -2200,7 +2342,8 @@
       "cologne-bridgehead",
       "duisburg-duesseldorf",
       "ruhr",
-      "rhine-british"
+      "rhine-british",
+      "lippe"
      ],
      "owner": "Germany",
      "source": {
@@ -2371,7 +2514,8 @@
    "before": [
     {
      "pieces": [
-      "DEU-1601"
+      "DEU-1601",
+      "upper-lusatia"
      ],
      "owner": "Germany",
      "source": {
@@ -2569,7 +2713,11 @@
    "before": [
     {
      "pieces": [
-      "DEU-1579"
+      "DEU-1579",
+      "schleswig-south",
+      "luebeck",
+      "eutin",
+      "lauenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -2589,7 +2737,10 @@
     },
     {
      "pieces": [
-      "DEU-3488"
+      "DEU-3488",
+      "vorpommern",
+      "mecklenburg-strelitz",
+      "ratzeburg"
      ],
      "owner": "Germany",
      "source": {
@@ -2769,7 +2920,8 @@
      "pieces": [
       "south-baden-wuerttemberg",
       "hohenzollern",
-      "baden-south"
+      "baden-south",
+      "hechingen"
      ],
      "owner": "Germany",
      "source": {
@@ -2790,7 +2942,12 @@
    "before": [
     {
      "pieces": [
-      "DEU-1600"
+      "DEU-1600",
+      "anhalt-dessau",
+      "anhalt-koethen",
+      "anhalt-bernburg",
+      "anhalt-ballenstedt",
+      "blankenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -2816,7 +2973,8 @@
       "cologne-bridgehead",
       "duisburg-duesseldorf",
       "ruhr",
-      "rhine-british"
+      "rhine-british",
+      "lippe"
      ],
      "owner": "Germany",
      "source": {
@@ -2899,7 +3057,24 @@
    "before": [
     {
      "pieces": [
-      "DEU-1577"
+      "DEU-1577",
+      "schmalkalden",
+      "reuss-greiz",
+      "reuss-gera",
+      "reuss-schleiz",
+      "altenburg-east",
+      "altenburg-west",
+      "saalfeld",
+      "schwarzburg-rudolstadt",
+      "saxe-gotha",
+      "sondershausen",
+      "arnstadt",
+      "weimar",
+      "weimar-ilmenau",
+      "weimar-neustadt",
+      "saxe-meiningen",
+      "eisenach",
+      "hildburghausen"
      ],
      "owner": "Germany",
      "source": {
@@ -2920,7 +3095,13 @@
    "before": [
     {
      "pieces": [
-      "DEU-1576"
+      "DEU-1576",
+      "oldenburg",
+      "brunswick",
+      "brunswick-holzminden",
+      "brunswick-gandersheim",
+      "schaumburg-lippe",
+      "schaumburg-hesse"
      ],
      "owner": "Germany",
      "source": {
@@ -2974,7 +3155,13 @@
      "pieces": [
       "DEU-1574",
       "mainz-bridgehead",
-      "starkenburg"
+      "starkenburg",
+      "waldeck",
+      "hesse-homburg",
+      "frankfurt",
+      "nassau",
+      "upper-hesse",
+      "nassau-mainz"
      ],
      "owner": "Germany",
      "source": {
@@ -3039,7 +3226,9 @@
       "DEU-1580",
       "koblenz-zone",
       "palatinate",
-      "rheinhessen"
+      "rheinhessen",
+      "birkenfeld",
+      "nassau-koblenz"
      ],
      "owner": "Germany",
      "source": {
@@ -4002,7 +4191,9 @@
       "DEU-1580",
       "mainz-bridgehead",
       "palatinate",
-      "rheinhessen"
+      "rheinhessen",
+      "birkenfeld",
+      "nassau-mainz"
      ],
      "owner": "Germany",
      "source": {
@@ -4053,7 +4244,8 @@
     },
     {
      "pieces": [
-      "koblenz-zone"
+      "koblenz-zone",
+      "nassau-koblenz"
      ],
      "owner": "Germany",
      "source": {
@@ -4180,7 +4372,8 @@
    "before": [
     {
      "pieces": [
-      "koblenz-zone"
+      "koblenz-zone",
+      "nassau-koblenz"
      ],
      "owner": "Germany",
      "source": {
@@ -4673,7 +4866,9 @@
       "DEU-1580",
       "mainz-bridgehead",
       "palatinate",
-      "rheinhessen"
+      "rheinhessen",
+      "birkenfeld",
+      "nassau-mainz"
      ],
      "owner": "Germany",
      "source": {
@@ -4694,7 +4889,8 @@
    "before": [
     {
      "pieces": [
-      "koblenz-zone"
+      "koblenz-zone",
+      "nassau-koblenz"
      ],
      "owner": "Germany",
      "source": {
@@ -5261,6 +5457,1155 @@
      "source": {
       "title": "Grand Duchy of Hesse (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Hesse"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-07-01",
+   "what": "The constitution of the North German Confederation comes into force, joining Prussia and the states north of the Main in one federal state",
+   "source": {
+    "title": "North German Confederation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_German_Confederation"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Peace of Prague (1866) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Prague_(1866)"
+     },
+     "territory": "Schleswig"
+    },
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Peace of Prague (1866) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Prague_(1866)"
+     },
+     "territory": "Schleswig"
+    },
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Peace of Prague (1866) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peace_of_Prague_(1866)"
+     },
+     "territory": "Holstein"
+    },
+    {
+     "pieces": [
+      "lauenburg"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Gastein Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+     },
+     "territory": "Lauenburg"
+    },
+    {
+     "pieces": [
+      "DEU-1576"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Austro-Prussian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1574",
+      "schaumburg-hesse",
+      "schmalkalden"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Austro-Prussian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+     }
+    },
+    {
+     "pieces": [
+      "nassau",
+      "nassau-mainz",
+      "nassau-koblenz"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Austro-Prussian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+     }
+    },
+    {
+     "pieces": [
+      "frankfurt"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Austro-Prussian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+     }
+    },
+    {
+     "pieces": [
+      "hesse-homburg"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Austro-Prussian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1601"
+     ],
+     "owner": "Saxony",
+     "source": {
+      "title": "Kingdom of Saxony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Saxony"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-3488"
+     ],
+     "owner": "Mecklenburg-Schwerin",
+     "source": {
+      "title": "Grand Duchy of Mecklenburg-Schwerin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Mecklenburg-Schwerin"
+     }
+    },
+    {
+     "pieces": [
+      "mecklenburg-strelitz",
+      "ratzeburg"
+     ],
+     "owner": "Mecklenburg-Strelitz",
+     "source": {
+      "title": "Grand Duchy of Mecklenburg-Strelitz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Mecklenburg-Strelitz"
+     }
+    },
+    {
+     "pieces": [
+      "oldenburg",
+      "eutin",
+      "birkenfeld"
+     ],
+     "owner": "Oldenburg",
+     "source": {
+      "title": "Grand Duchy of Oldenburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Oldenburg"
+     }
+    },
+    {
+     "pieces": [
+      "brunswick",
+      "brunswick-holzminden",
+      "brunswick-gandersheim",
+      "blankenburg"
+     ],
+     "owner": "Brunswick",
+     "source": {
+      "title": "Duchy of Brunswick (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Brunswick"
+     }
+    },
+    {
+     "pieces": [
+      "schaumburg-lippe"
+     ],
+     "owner": "Schaumburg-Lippe",
+     "source": {
+      "title": "Schaumburg-Lippe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Schaumburg-Lippe"
+     }
+    },
+    {
+     "pieces": [
+      "lippe"
+     ],
+     "owner": "Lippe",
+     "source": {
+      "title": "Principality of Lippe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Lippe"
+     }
+    },
+    {
+     "pieces": [
+      "waldeck"
+     ],
+     "owner": "Waldeck",
+     "source": {
+      "title": "Principality of Waldeck and Pyrmont (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Waldeck_and_Pyrmont"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1578"
+     ],
+     "owner": "Hamburg",
+     "source": {
+      "title": "Hamburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hamburg"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1575"
+     ],
+     "owner": "Bremen",
+     "source": {
+      "title": "Free Hanseatic City of Bremen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_Hanseatic_City_of_Bremen"
+     }
+    },
+    {
+     "pieces": [
+      "luebeck"
+     ],
+     "owner": "Lübeck",
+     "source": {
+      "title": "Free City of Lübeck (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Lübeck"
+     }
+    },
+    {
+     "pieces": [
+      "upper-hesse"
+     ],
+     "owner": "Hesse",
+     "source": {
+      "title": "Grand Duchy of Hesse (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Hesse"
+     }
+    },
+    {
+     "pieces": [
+      "weimar",
+      "weimar-ilmenau",
+      "weimar-neustadt",
+      "eisenach"
+     ],
+     "owner": "Saxe-Weimar-Eisenach",
+     "source": {
+      "title": "Saxe-Weimar-Eisenach (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Weimar-Eisenach"
+     }
+    },
+    {
+     "pieces": [
+      "schwarzburg-rudolstadt"
+     ],
+     "owner": "Schwarzburg-Rudolstadt",
+     "source": {
+      "title": "Schwarzburg-Rudolstadt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Schwarzburg-Rudolstadt"
+     }
+    },
+    {
+     "pieces": [
+      "sondershausen",
+      "arnstadt"
+     ],
+     "owner": "Schwarzburg-Sondershausen",
+     "source": {
+      "title": "Schwarzburg-Sondershausen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Schwarzburg-Sondershausen"
+     }
+    },
+    {
+     "pieces": [
+      "reuss-greiz"
+     ],
+     "owner": "Reuss-Greiz",
+     "source": {
+      "title": "Principality of Reuss-Greiz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Reuss-Greiz"
+     }
+    },
+    {
+     "pieces": [
+      "reuss-gera",
+      "reuss-schleiz"
+     ],
+     "owner": "Reuss-Gera",
+     "source": {
+      "title": "Principality of Reuss-Gera (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Reuss-Gera"
+     }
+    },
+    {
+     "pieces": [
+      "saxe-meiningen"
+     ],
+     "owner": "Saxe-Meiningen",
+     "source": {
+      "title": "Saxe-Meiningen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Meiningen"
+     }
+    },
+    {
+     "pieces": [
+      "anhalt-dessau"
+     ],
+     "owner": "Anhalt",
+     "source": {
+      "title": "Duchy of Anhalt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Anhalt"
+     }
+    },
+    {
+     "pieces": [
+      "anhalt-koethen"
+     ],
+     "owner": "Anhalt",
+     "source": {
+      "title": "Duchy of Anhalt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Anhalt"
+     }
+    },
+    {
+     "pieces": [
+      "anhalt-bernburg",
+      "anhalt-ballenstedt"
+     ],
+     "owner": "Anhalt",
+     "source": {
+      "title": "Duchy of Anhalt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Anhalt"
+     }
+    },
+    {
+     "pieces": [
+      "coburg"
+     ],
+     "owner": "Saxe-Coburg and Gotha",
+     "source": {
+      "title": "Saxe-Coburg and Gotha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Coburg_and_Gotha"
+     }
+    },
+    {
+     "pieces": [
+      "saxe-gotha"
+     ],
+     "owner": "Saxe-Coburg and Gotha",
+     "source": {
+      "title": "Saxe-Coburg and Gotha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Coburg_and_Gotha"
+     }
+    },
+    {
+     "pieces": [
+      "altenburg-east",
+      "altenburg-west"
+     ],
+     "owner": "Saxe-Altenburg",
+     "source": {
+      "title": "Saxe-Altenburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Altenburg"
+     }
+    },
+    {
+     "pieces": [
+      "saalfeld"
+     ],
+     "owner": "Saxe-Meiningen",
+     "source": {
+      "title": "Saxe-Meiningen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Meiningen"
+     }
+    },
+    {
+     "pieces": [
+      "hildburghausen"
+     ],
+     "owner": "Saxe-Meiningen",
+     "source": {
+      "title": "Saxe-Meiningen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Meiningen"
+     }
+    },
+    {
+     "pieces": [
+      "hohenzollern"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Province of Hohenzollern (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Hohenzollern"
+     }
+    },
+    {
+     "pieces": [
+      "hechingen"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Province of Hohenzollern (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Hohenzollern"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1572",
+      "DEU-1580",
+      "DEU-3487",
+      "DEU-1600",
+      "DEU-1577",
+      "east-berlin",
+      "DEU-1599",
+      "berlin-british-sector",
+      "berlin-french-sector",
+      "POL-3142",
+      "pomerania-west-3140",
+      "marienwerder-3140",
+      "POL-3139",
+      "POL-3143",
+      "grenzmark-3144",
+      "POL-3141",
+      "POL-3167",
+      "upper-silesia-de-3146",
+      "danzig",
+      "POL-3140",
+      "POL-3145",
+      "soldau-lubawa",
+      "POL-3144",
+      "POL-3146",
+      "rhine-belgian",
+      "cologne-bridgehead",
+      "duisburg-duesseldorf",
+      "ruhr",
+      "mainz-bridgehead",
+      "koblenz-zone",
+      "opole-west",
+      "rhine-british",
+      "eupen-malmedy",
+      "hlucin",
+      "vorpommern",
+      "upper-lusatia"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Kingdom of Prussia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Prussia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-09-20",
+   "what": "After the Austro-Prussian War, Prussia annexes Hanover, Hesse-Kassel, Nassau, Frankfurt and Hesse-Homburg",
+   "source": {
+    "title": "Austro-Prussian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1576"
+     ],
+     "owner": "Hanover",
+     "source": {
+      "title": "Kingdom of Hanover (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hanover"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1574",
+      "schaumburg-hesse",
+      "schmalkalden"
+     ],
+     "owner": "Hesse-Kassel",
+     "source": {
+      "title": "Electorate of Hesse (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Electorate_of_Hesse"
+     }
+    },
+    {
+     "pieces": [
+      "nassau",
+      "nassau-mainz",
+      "nassau-koblenz"
+     ],
+     "owner": "Nassau",
+     "source": {
+      "title": "Duchy of Nassau (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Nassau"
+     }
+    },
+    {
+     "pieces": [
+      "frankfurt"
+     ],
+     "owner": "Frankfurt",
+     "source": {
+      "title": "Free City of Frankfurt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Frankfurt"
+     }
+    },
+    {
+     "pieces": [
+      "hesse-homburg"
+     ],
+     "owner": "Hesse-Homburg",
+     "source": {
+      "title": "Hesse-Homburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hesse-Homburg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-08-23",
+   "what": "In the Peace of Prague, Austria gives up its share of Schleswig and Holstein to Prussia",
+   "source": {
+    "title": "Peace of Prague (1866) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peace_of_Prague_(1866)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Schleswig",
+     "source": {
+      "title": "Gastein Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1865-08-14",
+      "note": "Held jointly by Austria and Prussia since 1864; under the Gastein Convention Prussia ran Schleswig alone",
+      "source": {
+       "title": "Gastein Convention (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Schleswig",
+     "source": {
+      "title": "Gastein Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1865-08-14",
+      "note": "Held jointly by Austria and Prussia since 1864; under the Gastein Convention Prussia ran Schleswig alone",
+      "source": {
+       "title": "Gastein Convention (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Holstein",
+     "source": {
+      "title": "Austro-Prussian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1866-06-07",
+      "note": "Taken by Prussian troops, who marched in on 7 June 1866 and pushed out the Austrians",
+      "source": {
+       "title": "Austro-Prussian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-06-07",
+   "what": "Prussian troops march into Holstein, run by Austria since 1865, setting off the Austro-Prussian War",
+   "source": {
+    "title": "Austro-Prussian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Prussian_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Holstein",
+     "source": {
+      "title": "Gastein Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+     },
+     "hatch": {
+      "by": "Austria",
+      "since": "1865-08-14",
+      "note": "Held jointly by Austria and Prussia since 1864; under the Gastein Convention Austria ran Holstein alone",
+      "source": {
+       "title": "Gastein Convention (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-08-14",
+   "what": "In the Gastein Convention, Prussia takes over the running of Schleswig and buys Lauenburg, while Austria runs Holstein",
+   "source": {
+    "title": "Gastein Convention (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gastein_Convention"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Schleswig",
+     "source": {
+      "title": "Treaty of Vienna (1864) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1864-10-30",
+      "note": "Given up by Denmark to Austria and Prussia jointly in the Treaty of Vienna",
+      "source": {
+       "title": "Treaty of Vienna (1864) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+      },
+      "with": "Austria"
+     }
+    },
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Schleswig",
+     "source": {
+      "title": "Treaty of Vienna (1864) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1864-10-30",
+      "note": "Given up by Denmark to Austria and Prussia jointly in the Treaty of Vienna",
+      "source": {
+       "title": "Treaty of Vienna (1864) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+      },
+      "with": "Austria"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Holstein",
+     "source": {
+      "title": "Treaty of Vienna (1864) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1864-10-30",
+      "note": "Given up by Denmark to Austria and Prussia jointly in the Treaty of Vienna",
+      "source": {
+       "title": "Treaty of Vienna (1864) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+      },
+      "with": "Austria"
+     }
+    },
+    {
+     "pieces": [
+      "lauenburg"
+     ],
+     "owner": "Lauenburg",
+     "source": {
+      "title": "Treaty of Vienna (1864) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "since": "1864-10-30",
+      "note": "Given up by Denmark to Austria and Prussia jointly in the Treaty of Vienna",
+      "source": {
+       "title": "Treaty of Vienna (1864) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+      },
+      "with": "Austria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-10-30",
+   "what": "In the Treaty of Vienna, Denmark gives up Schleswig, Holstein and Lauenburg to Austria and Prussia",
+   "source": {
+    "title": "Treaty of Vienna (1864) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1864)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Schleswig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Schleswig"
+     },
+     "territory": "Schleswig",
+     "hatch": {
+      "by": "Prussia",
+      "since": "1864-02-01",
+      "note": "Taken by Prussian and Austrian troops in the Second Schleswig War",
+      "source": {
+       "title": "Second Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Schleswig_War"
+      },
+      "occupied": true,
+      "with": "Austria"
+     }
+    },
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Schleswig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Schleswig"
+     },
+     "territory": "Schleswig",
+     "hatch": {
+      "by": "Prussia",
+      "since": "1864-02-01",
+      "note": "Taken by Prussian and Austrian troops in the Second Schleswig War",
+      "source": {
+       "title": "Second Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Schleswig_War"
+      },
+      "occupied": true,
+      "with": "Austria"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Holstein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Holstein"
+     },
+     "territory": "Holstein",
+     "hatch": {
+      "by": "Germany",
+      "since": "1863-12-24",
+      "note": "Held by Saxon and Hanoverian troops of the German Confederation, sent against the Danish king as duke in a federal execution",
+      "source": {
+       "title": "Second Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Schleswig_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "lauenburg"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Saxe-Lauenburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Lauenburg"
+     },
+     "territory": "Lauenburg",
+     "hatch": {
+      "by": "Germany",
+      "since": "1863-12-24",
+      "note": "Held by Saxon and Hanoverian troops of the German Confederation, sent against the Danish king as duke in a federal execution",
+      "source": {
+       "title": "Second Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Schleswig_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-02-01",
+   "what": "Prussian and Austrian troops cross the Eider into Schleswig, starting the Second Schleswig War",
+   "source": {
+    "title": "Second Schleswig War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Schleswig_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "north-schleswig"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Schleswig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Schleswig"
+     },
+     "territory": "Schleswig"
+    },
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Schleswig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Schleswig"
+     },
+     "territory": "Schleswig"
+    }
+   ]
+  },
+  {
+   "date": "1863-12-24",
+   "what": "Saxon and Hanoverian troops of the German Confederation march into Holstein and Lauenburg in a federal execution against Denmark",
+   "source": {
+    "title": "Second Schleswig War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Schleswig_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Holstein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Holstein"
+     },
+     "territory": "Holstein"
+    },
+    {
+     "pieces": [
+      "lauenburg"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Saxe-Lauenburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Lauenburg"
+     },
+     "territory": "Lauenburg"
+    }
+   ]
+  },
+  {
+   "date": "1863-08-19",
+   "what": "The line of Anhalt-Bernburg dies out, and the Anhalt duchies are united as the Duchy of Anhalt",
+   "source": {
+    "title": "Duchy of Anhalt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duchy_of_Anhalt"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "anhalt-dessau"
+     ],
+     "owner": "Anhalt-Dessau",
+     "source": {
+      "title": "Anhalt-Dessau (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anhalt-Dessau"
+     }
+    },
+    {
+     "pieces": [
+      "anhalt-koethen"
+     ],
+     "owner": "Anhalt-Dessau",
+     "source": {
+      "title": "Anhalt-Dessau (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anhalt-Dessau"
+     }
+    },
+    {
+     "pieces": [
+      "anhalt-bernburg",
+      "anhalt-ballenstedt"
+     ],
+     "owner": "Anhalt-Bernburg",
+     "source": {
+      "title": "Anhalt-Bernburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anhalt-Bernburg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1852-02-18",
+   "what": "Austrian and Prussian troops hand Holstein back to the Danish king",
+   "source": {
+    "title": "First Schleswig War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Schleswig_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Holstein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Holstein"
+     },
+     "territory": "Holstein",
+     "hatch": {
+      "by": "Austria",
+      "since": "1851-02-01",
+      "note": "Held by Austrian and Prussian troops for the German Confederation after the Schleswig-Holstein army was disbanded, until they handed it back to the Danish king",
+      "source": {
+       "title": "First Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Schleswig_War"
+      },
+      "occupied": true,
+      "with": "Prussia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1851-02-01",
+   "what": "Austrian and Prussian troops take over Holstein for the German Confederation after the Schleswig-Holstein army is disbanded",
+   "source": {
+    "title": "First Schleswig War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Schleswig_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Holstein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Holstein"
+     },
+     "territory": "Holstein",
+     "hatch": {
+      "by": "Provisional Government of Schleswig-Holstein",
+      "since": "1848-03-24",
+      "note": "Held by the Provisional Government of Schleswig-Holstein, set up in Kiel on 24 March 1848 against Danish rule, with help from Prussia and the German Confederation",
+      "source": {
+       "title": "First Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Schleswig_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1850-07-25",
+   "what": "The Danish victory at Isstedt ends the Schleswig-Holstein rebels’ hold on Schleswig",
+   "source": {
+    "title": "Battle of Isted (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Isted"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Schleswig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Schleswig"
+     },
+     "territory": "Schleswig",
+     "hatch": {
+      "by": "Provisional Government of Schleswig-Holstein",
+      "since": "1848-03-24",
+      "note": "Held by the Provisional Government of Schleswig-Holstein, set up in Kiel on 24 March 1848 against Danish rule, with help from Prussia and the German Confederation",
+      "source": {
+       "title": "First Schleswig War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Schleswig_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1850-03-12",
+   "what": "The Hohenzollern principalities of Hechingen and Sigmaringen pass to Prussia",
+   "source": {
+    "title": "Province of Hohenzollern (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Province_of_Hohenzollern"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hohenzollern"
+     ],
+     "owner": "Hohenzollern-Sigmaringen",
+     "source": {
+      "title": "Hohenzollern-Sigmaringen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hohenzollern-Sigmaringen"
+     }
+    },
+    {
+     "pieces": [
+      "hechingen"
+     ],
+     "owner": "Hohenzollern-Hechingen",
+     "source": {
+      "title": "Hohenzollern-Hechingen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hohenzollern-Hechingen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-03-24",
+   "what": "A Provisional Government of Schleswig-Holstein is set up in Kiel against Danish rule, starting the First Schleswig War",
+   "source": {
+    "title": "First Schleswig War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Schleswig_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "schleswig-south"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Schleswig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Schleswig"
+     },
+     "territory": "Schleswig"
+    },
+    {
+     "pieces": [
+      "DEU-1579"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Duchy of Holstein (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Holstein"
+     },
+     "territory": "Holstein"
+    }
+   ]
+  },
+  {
+   "date": "1847-11-23",
+   "what": "The line of Anhalt-Köthen dies out and its land passes to Anhalt-Dessau",
+   "source": {
+    "title": "Anhalt-Köthen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anhalt-Köthen"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "anhalt-koethen"
+     ],
+     "owner": "Anhalt-Köthen",
+     "source": {
+      "title": "Anhalt-Köthen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anhalt-Köthen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-11-12",
+   "what": "The Saxon duchies are redrawn after the line of Saxe-Gotha-Altenburg dies out: Saxe-Coburg and Gotha, Saxe-Meiningen and Saxe-Altenburg take its land",
+   "source": {
+    "title": "Saxe-Gotha-Altenburg (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saxe-Gotha-Altenburg"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "coburg"
+     ],
+     "owner": "Saxe-Coburg-Saalfeld",
+     "source": {
+      "title": "Saxe-Coburg-Saalfeld (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Coburg-Saalfeld"
+     }
+    },
+    {
+     "pieces": [
+      "saxe-gotha"
+     ],
+     "owner": "Saxe-Gotha-Altenburg",
+     "source": {
+      "title": "Saxe-Gotha-Altenburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Gotha-Altenburg"
+     }
+    },
+    {
+     "pieces": [
+      "altenburg-east",
+      "altenburg-west"
+     ],
+     "owner": "Saxe-Gotha-Altenburg",
+     "source": {
+      "title": "Saxe-Gotha-Altenburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Gotha-Altenburg"
+     }
+    },
+    {
+     "pieces": [
+      "saalfeld"
+     ],
+     "owner": "Saxe-Coburg-Saalfeld",
+     "source": {
+      "title": "Saxe-Coburg-Saalfeld (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Coburg-Saalfeld"
+     }
+    },
+    {
+     "pieces": [
+      "hildburghausen"
+     ],
+     "owner": "Saxe-Hildburghausen",
+     "source": {
+      "title": "Saxe-Hildburghausen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saxe-Hildburghausen"
      }
     }
    ]
