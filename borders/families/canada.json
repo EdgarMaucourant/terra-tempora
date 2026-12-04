@@ -50,7 +50,15 @@
     "treaty-10-cree-sk-north",
     "treaty-7-ab",
     "treaty-6-ab-north",
-    "treaty-8-cree-ab-north"
+    "treaty-8-cree-ab-north",
+    "yukon-coast-yt",
+    "inuvialuit-nt",
+    "treaty-8-nwt-nt",
+    "islands-west-nt-islands",
+    "kivalliq-nu-hudson",
+    "islands-west-nu-islands",
+    "kitikmeot-islands-nu-islands",
+    "baffin-nu-islands"
    ],
    "from": 1815,
    "why": "Canada since Confederation, and the British colonies and territories it grew from since 1815"
@@ -74,6 +82,73 @@
      "source": {
       "title": "Cree (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-08-01",
+   "what": "The Mounted Police open posts at Craig Harbour and Pond Inlet in the eastern Arctic",
+   "source": {
+    "title": "Qikiqtaaluk Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qikiqtaaluk_Region"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kivalliq-rupert",
+      "baffin-nu-islands"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-06-27",
+   "what": "Treaty 11 with the Dene of the Mackenzie valley",
+   "source": {
+    "title": "Treaty 11 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_11"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CAN-635"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-08-01",
+   "what": "The Mounted Police set up posts among the Copper Inuit of the central Arctic",
+   "source": {
+    "title": "Copper Inuit (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Copper_Inuit"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "islands-west-nt-islands",
+      "CAN-634",
+      "islands-west-nu-islands",
+      "kitikmeot-islands-nu-islands"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
      }
     }
    ]
@@ -183,6 +258,49 @@
    ]
   },
   {
+   "date": "1903-09-01",
+   "what": "The Mounted Police winter at Fullerton Harbour on Hudson Bay, the first government post among the Inuit of the Kivalliq",
+   "source": {
+    "title": "Kivalliq Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kivalliq_Region"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kivalliq-nu-hudson"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-08-01",
+   "what": "The Mounted Police open posts at Herschel Island and Fort McPherson in the western Arctic",
+   "source": {
+    "title": "Herschel Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Herschel_Island"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yukon-coast-yt",
+      "inuvialuit-nt"
+     ],
+     "owner": "Inuvialuit",
+     "source": {
+      "title": "Inuvialuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuvialuit"
+     }
+    }
+   ]
+  },
+  {
    "date": "1899-06-21",
    "what": "Treaty 8 with the Cree and Dene of the Peace and Athabasca country",
    "source": {
@@ -212,6 +330,37 @@
       "title": "Cree (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cree"
      }
+    },
+    {
+     "pieces": [
+      "treaty-8-nwt-nt"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-10-02",
+   "what": "Canada makes the Yukon a district of the North-West Territories and sends the Mounted Police",
+   "source": {
+    "title": "Yukon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yukon"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CAN-636"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
     }
    ]
   },
@@ -235,6 +384,19 @@
       "url": "https://en.wikipedia.org/wiki/Arctic_Archipelago"
      },
      "note": "Claimed by Britain from the voyages of its explorers, but held by no state"
+    },
+    {
+     "pieces": [
+      "islands-west-nt-islands",
+      "islands-west-nu-islands",
+      "kitikmeot-islands-nu-islands",
+      "baffin-nu-islands"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
     }
    ]
   },
@@ -477,7 +639,6 @@
    "before": [
     {
      "pieces": [
-      "kivalliq-rupert",
       "quebec-rupert"
      ],
      "owner": "United Kingdom",
@@ -506,19 +667,6 @@
        "url": "https://en.wikipedia.org/wiki/Red_River_Rebellion"
       }
      }
-    },
-    {
-     "pieces": [
-      "CAN-635",
-      "CAN-636",
-      "CAN-634"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North-Western Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
-     },
-     "territory": "North-Western Territory"
     },
     {
      "pieces": [
@@ -624,6 +772,63 @@
      "source": {
       "title": "Iron Confederacy (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Iron_Confederacy"
+     }
+    },
+    {
+     "pieces": [
+      "kivalliq-rupert",
+      "kivalliq-nu-hudson"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "CAN-635",
+      "CAN-636",
+      "treaty-8-nwt-nt"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "CAN-634"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "yukon-coast-yt",
+      "inuvialuit-nt"
+     ],
+     "owner": "Inuvialuit",
+     "source": {
+      "title": "Inuvialuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuvialuit"
+     }
+    },
+    {
+     "pieces": [
+      "islands-west-nt-islands",
+      "islands-west-nu-islands",
+      "kitikmeot-islands-nu-islands",
+      "baffin-nu-islands"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
      }
     }
    ]
