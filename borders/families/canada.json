@@ -23,10 +23,14 @@
     "quebec-rupert",
     "alberta-nwt",
     "saskatchewan-nwt",
-    "red-river"
+    "red-river",
+    "vancouver-island",
+    "haida-gwaii",
+    "stickeen-territories",
+    "bc-northeast"
    ],
-   "from": 1867,
-   "why": "Canada since Confederation"
+   "from": 1841,
+   "why": "Canada since Confederation, and the British colonies it grew from since the Act of Union"
   }
  ],
  "changes": [
@@ -86,7 +90,11 @@
    "before": [
     {
      "pieces": [
-      "CAN-633"
+      "CAN-633",
+      "vancouver-island",
+      "haida-gwaii",
+      "stickeen-territories",
+      "bc-northeast"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -276,6 +284,284 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_Nova_Scotia"
      },
      "territory": "Nova Scotia"
+    }
+   ]
+  },
+  {
+   "date": "1866-11-19",
+   "what": "Vancouver Island and British Columbia unite as one colony",
+   "source": {
+    "title": "Colony of British Columbia (1866–1871) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_British_Columbia_(1866–1871)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "vancouver-island"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of Vancouver Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Vancouver_Island"
+     },
+     "territory": "Vancouver Island"
+    }
+   ]
+  },
+  {
+   "date": "1863-07-28",
+   "what": "British Columbia absorbs the Stickeen Territories, the Queen Charlotte Islands and the Peace River country",
+   "source": {
+    "title": "Colony of British Columbia (1858–1866) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_British_Columbia_(1858–1866)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "stickeen-territories"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Stickeen Territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Stickeen_Territories"
+     },
+     "territory": "Stickeen Territories"
+    },
+    {
+     "pieces": [
+      "haida-gwaii"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of the Queen Charlotte Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_the_Queen_Charlotte_Islands"
+     },
+     "territory": "Queen Charlotte Islands"
+    },
+    {
+     "pieces": [
+      "bc-northeast"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "North-Western Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
+     },
+     "territory": "North-Western Territory"
+    }
+   ]
+  },
+  {
+   "date": "1862-07-19",
+   "what": "Britain makes the Stikine country, in the gold rush, the Stickeen Territories",
+   "source": {
+    "title": "Stickeen Territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Stickeen_Territories"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "stickeen-territories"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "North-Western Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
+     },
+     "territory": "North-Western Territory"
+    }
+   ]
+  },
+  {
+   "date": "1858-08-02",
+   "what": "The Fraser River gold rush: Britain makes the mainland the Colony of British Columbia",
+   "source": {
+    "title": "Colony of British Columbia (1858–1866) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_British_Columbia_(1858–1866)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-633"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "New Caledonia (Canada) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
+     },
+     "territory": "New Caledonia"
+    },
+    {
+     "pieces": [
+      "vancouver-island"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of Vancouver Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Vancouver_Island"
+     },
+     "territory": "Vancouver Island"
+    },
+    {
+     "pieces": [
+      "haida-gwaii"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of the Queen Charlotte Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_the_Queen_Charlotte_Islands"
+     },
+     "territory": "Queen Charlotte Islands"
+    },
+    {
+     "pieces": [
+      "stickeen-territories",
+      "bc-northeast"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "North-Western Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
+     },
+     "territory": "North-Western Territory"
+    }
+   ]
+  },
+  {
+   "date": "1853-01-01",
+   "what": "Britain makes the Queen Charlotte Islands a colony after a gold find",
+   "source": {
+    "title": "Colony of the Queen Charlotte Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_the_Queen_Charlotte_Islands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "haida-gwaii"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "New Caledonia (Canada) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
+     },
+     "territory": "New Caledonia"
+    }
+   ]
+  },
+  {
+   "date": "1849-01-13",
+   "what": "Britain grants Vancouver Island to the Hudson's Bay Company as a colony",
+   "source": {
+    "title": "Colony of Vancouver Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Vancouver_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "vancouver-island"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "New Caledonia (Canada) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
+     },
+     "territory": "New Caledonia"
+    }
+   ]
+  },
+  {
+   "date": "1846-06-15",
+   "what": "The Oregon Treaty: the land north of 49° goes to Britain",
+   "source": {
+    "title": "Oregon Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oregon_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-633",
+      "vancouver-island",
+      "haida-gwaii"
+     ],
+     "owner": "Oregon Country",
+     "source": {
+      "title": "Oregon Country (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oregon_Country"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1818-10-20",
+      "note": "Held jointly by Britain and the United States under the Treaty of 1818: the Hudson's Bay Company ran the fur trade from Fort Vancouver, while American settlers set up a provisional government in the Willamette Valley in 1843",
+      "source": {
+       "title": "Oregon Country (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Oregon_Country"
+      },
+      "with": "United States"
+     }
+    },
+    {
+     "pieces": [
+      "stickeen-territories",
+      "bc-northeast"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "North-Western Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
+     },
+     "territory": "North-Western Territory"
+    }
+   ]
+  },
+  {
+   "date": "1841-02-10",
+   "what": "The Act of Union joins Upper and Lower Canada as the Province of Canada",
+   "source": {
+    "title": "Act of Union 1840 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Act_of_Union_1840"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CAN-682"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Upper Canada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Canada"
+     },
+     "territory": "Upper Canada"
+    },
+    {
+     "pieces": [
+      "CAN-683"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Lower Canada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lower_Canada"
+     },
+     "territory": "Lower Canada"
+    },
+    {
+     "pieces": [
+      "ontario-rupert",
+      "quebec-rupert"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Rupert's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
+     },
+     "territory": "Rupert's Land"
     }
    ]
   }
