@@ -40,11 +40,226 @@
     "POL-3146",
     "cieszyn-3146"
    ],
-   "from": 1945,
-   "why": "Germany and its former eastern lands since the end of the Second World War"
+   "from": 1933,
+   "why": "Germany and its former eastern lands since the Nazi seizure of power"
+  },
+  {
+   "pieces": [
+    "AUT-2330",
+    "AUT-2322",
+    "vienna-soviet",
+    "vienna-soviet-south",
+    "vienna-us",
+    "vienna-french",
+    "AUT-2331",
+    "muehlviertel",
+    "AUT-2326",
+    "AUT-2327",
+    "AUT-2329",
+    "AUT-2320",
+    "east-tyrol",
+    "AUT-2325",
+    "AUT-2323",
+    "CZE-1590",
+    "hlucin",
+    "sudeten-cze-10368",
+    "sudeten-cze-1597",
+    "sudeten-cze-10369",
+    "sudeten-cze-1593",
+    "sudeten-cze-1598",
+    "sudeten-cze-10373",
+    "sudeten-cze-10372",
+    "sudeten-cze-1612",
+    "sudeten-cze-10370",
+    "CZE-1595",
+    "CZE-1596",
+    "CZE-10368",
+    "CZE-1597",
+    "CZE-10369",
+    "CZE-1593",
+    "CZE-1598",
+    "CZE-10373",
+    "CZE-1594",
+    "CZE-10372",
+    "CZE-1612",
+    "CZE-10370",
+    "CZE-10371",
+    "zaolzie"
+   ],
+   "from": 1938,
+   "why": "Austria and the Czech lands: German from 1938 (Austria, the Sudetenland) or occupied from 1939 (Bohemia and Moravia)"
+  },
+  {
+   "pieces": [
+    "eupen-malmedy"
+   ],
+   "from": 1933,
+   "why": "Eupen-Malmedy: annexed by Germany in 1940-44"
   }
  ],
  "changes": [
+  {
+   "date": "1993-01-01",
+   "what": "Czechoslovakia splits: the Czech Republic becomes independent",
+   "source": {
+    "title": "Dissolution of Czechoslovakia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CZE-1590"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "hlucin"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10368"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1597"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10369"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1593"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1598"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10373"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10372"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1612"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10370"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "CZE-1595",
+      "CZE-1596",
+      "CZE-10368",
+      "CZE-1597",
+      "CZE-10369",
+      "CZE-1593",
+      "CZE-1598",
+      "CZE-10373",
+      "CZE-1594"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "CZE-10372",
+      "CZE-1612",
+      "CZE-10370",
+      "CZE-10371"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    },
+    {
+     "pieces": [
+      "zaolzie"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    }
+   ]
+  },
   {
    "date": "1990-10-03",
    "what": "Reunification: East Germany and West Berlin join the Federal Republic of Germany",
@@ -172,6 +387,279 @@
        "title": "West Berlin (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/West_Berlin"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1955-07-27",
+   "what": "The Austrian State Treaty comes into force: the occupation of Austria ends",
+   "source": {
+    "title": "Austrian State Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austrian_State_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2330"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-13",
+      "note": "Taken by Soviet forces in 1945; Lower Austria was in the Soviet zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2322"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-03-29",
+      "note": "Taken by Soviet forces in 1945; Burgenland was in the Soviet zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "vienna-soviet",
+      "vienna-soviet-south"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-13",
+      "note": "Taken by Soviet forces in 1945; This part of Vienna was in the Soviet sector of Vienna until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "vienna-us"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-01",
+      "note": "This part of Vienna was in the American sector of Vienna until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "vienna-french"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1945-09-01",
+      "note": "This part of Vienna was in the French sector of Vienna until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2331"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-09-01",
+      "note": "This part of Vienna was in the British sector of Vienna until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "muehlviertel"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-08-01",
+      "note": "The Mühlviertel was in the Soviet zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2326"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-05-05",
+      "note": "Taken by American forces in 1945; Upper Austria south of the Danube was in the American zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2327"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-05-04",
+      "note": "Taken by American forces in 1945; Salzburg was in the American zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2329"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1945-07-10",
+      "note": "North Tyrol was in the French zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2320"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1945-05-01",
+      "note": "Taken by French forces in 1945; Vorarlberg was in the French zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "east-tyrol",
+      "AUT-2325"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-05-08",
+      "note": "Taken by British forces in 1945; Carinthia and East Tyrol was in the British zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2323"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1945-07-24",
+      "note": "Styria was in the British zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
      }
     }
    ]
@@ -610,6 +1098,77 @@
    ]
   },
   {
+   "date": "1945-09-01",
+   "what": "The Western Allies take over their sectors of Vienna",
+   "source": {
+    "title": "Allied-occupied Austria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "vienna-us"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-13",
+      "note": "Taken by the Red Army in April 1945; the Western Allies took over their sectors in September",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "vienna-french"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-13",
+      "note": "Taken by the Red Army in April 1945; the Western Allies took over their sectors in September",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2331"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-13",
+      "note": "Taken by the Red Army in April 1945; the Western Allies took over their sectors in September",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-08-12",
    "what": "French forces take over Reinickendorf and Wedding from the British sector of Berlin",
    "source": {
@@ -813,8 +1372,70 @@
    ]
   },
   {
+   "date": "1945-08-01",
+   "what": "The Americans hand the Mühlviertel over to the Soviet zone of Austria",
+   "source": {
+    "title": "Allied-occupied Austria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "muehlviertel"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-05-05",
+      "note": "Taken by American forces in 1945, then handed over to the Soviet zone",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-07-24",
+   "what": "The Red Army hands Styria over to the British zone of Austria",
+   "source": {
+    "title": "Allied-occupied Austria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2323"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-05-09",
+      "note": "Taken by Soviet forces in 1945, then handed over to the British zone",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-07-10",
-   "what": "France takes over its zone of occupation in the Palatinate and the south of the Rhineland from the Americans",
+   "what": "France takes over its zones in the Palatinate and the Tyrol from the Americans",
    "source": {
     "title": "Allied-occupied Germany (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
@@ -837,6 +1458,26 @@
       "source": {
        "title": "Allied-occupied Germany (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Allied-occupied_Germany"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2329"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-05-03",
+      "note": "Taken by American forces in 1945, then handed over to the French zone",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
       },
       "occupied": true
      }
@@ -1038,8 +1679,127 @@
    ]
   },
   {
+   "date": "1945-05-09",
+   "what": "The Red Army enters Prague and Graz: Bohemia returns to Czechoslovakia",
+   "source": {
+    "title": "Prague offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Prague_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2323"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "CZE-1590"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10368"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1597"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10369"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1593"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1598"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10373"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "CZE-1595",
+      "CZE-1596",
+      "CZE-10368",
+      "CZE-1597",
+      "CZE-10369",
+      "CZE-1593",
+      "CZE-1598",
+      "CZE-10373",
+      "CZE-1594"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Protectorate of Bohemia and Moravia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Protectorate_of_Bohemia_and_Moravia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-03-15",
+      "note": "Occupied by Germany and ruled as the Protectorate of Bohemia and Moravia",
+      "source": {
+       "title": "Protectorate of Bohemia and Moravia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Protectorate_of_Bohemia_and_Moravia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-05-08",
-   "what": "Germany surrenders; the Red Army takes Dresden",
+   "what": "Germany surrenders; the Red Army takes Dresden and British troops enter Carinthia",
    "source": {
     "title": "German Instrument of Surrender (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/German_Instrument_of_Surrender"
@@ -1055,12 +1815,169 @@
       "title": "Nazi Germany (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
      }
+    },
+    {
+     "pieces": [
+      "east-tyrol",
+      "AUT-2325"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-07",
+   "what": "The Red Army completes the liberation of Moravia",
+   "source": {
+    "title": "Prague offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Prague_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hlucin"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10372"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1612"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10370"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Sudetenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sudetenland"
+     }
+    },
+    {
+     "pieces": [
+      "CZE-10372",
+      "CZE-1612",
+      "CZE-10370",
+      "CZE-10371"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Protectorate of Bohemia and Moravia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Protectorate_of_Bohemia_and_Moravia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-03-15",
+      "note": "Occupied by Germany and ruled as the Protectorate of Bohemia and Moravia",
+      "source": {
+       "title": "Protectorate of Bohemia and Moravia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Protectorate_of_Bohemia_and_Moravia"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "zaolzie"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Zaolzie (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zaolzie"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-02",
+      "note": "Taken by Germany at the start of the war and annexed to the Province of Silesia",
+      "source": {
+       "title": "Zaolzie (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Zaolzie"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-05",
+   "what": "American forces take Linz",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "muehlviertel"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2326"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-04",
+   "what": "American forces take Salzburg",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2327"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
     }
    ]
   },
   {
    "date": "1945-05-03",
-   "what": "Hamburg surrenders to the British; the Red Army and the British meet on the Baltic coast of Mecklenburg",
+   "what": "Hamburg surrenders to the British; American forces take Innsbruck; the Red Army and the British meet in Mecklenburg",
    "source": {
     "title": "Western Allied invasion of Germany (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
@@ -1090,6 +2007,16 @@
     {
      "pieces": [
       "DEU-3488"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2329"
      ],
      "owner": "Germany",
      "source": {
@@ -1141,6 +2068,27 @@
     {
      "pieces": [
       "berlin-french-sector"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-01",
+   "what": "French forces take Bregenz and Vorarlberg",
+   "source": {
+    "title": "Western Allied invasion of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2320"
      ],
      "owner": "Germany",
      "source": {
@@ -1287,6 +2235,68 @@
    ]
   },
   {
+   "date": "1945-04-13",
+   "what": "The Red Army takes Vienna",
+   "source": {
+    "title": "Vienna offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vienna_offensive"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2330"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "vienna-soviet",
+      "vienna-soviet-south"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "vienna-us"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "vienna-french"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2331"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-04-12",
    "what": "American forces take Erfurt and Thuringia",
    "source": {
@@ -1361,7 +2371,7 @@
   },
   {
    "date": "1945-03-29",
-   "what": "American forces take Frankfurt",
+   "what": "American forces take Frankfurt; the Red Army crosses into Austria",
    "source": {
     "title": "Western Allied invasion of Germany (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Western_Allied_invasion_of_Germany"
@@ -1371,6 +2381,16 @@
     {
      "pieces": [
       "DEU-1574"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Nazi Germany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nazi_Germany"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2322"
      ],
      "owner": "Germany",
      "source": {
@@ -1752,6 +2772,533 @@
        "url": "https://en.wikipedia.org/wiki/Polish_areas_annexed_by_Nazi_Germany"
       },
       "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-12",
+   "what": "American forces free Eupen-Malmedy",
+   "source": {
+    "title": "Eupen-Malmedy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "eupen-malmedy"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Eupen-Malmedy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-05-18",
+      "note": "Annexed by Germany after the invasion of Belgium; the annexation was not recognised",
+      "source": {
+       "title": "Eupen-Malmedy (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-05-18",
+   "what": "Germany annexes Eupen-Malmedy",
+   "source": {
+    "title": "Eupen-Malmedy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "eupen-malmedy"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Eupen-Malmedy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-19",
+   "what": "The last Polish defenders of the Gdynia coast surrender",
+   "source": {
+    "title": "Battle of the Border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Border"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3140"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish Corridor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish_Corridor"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-10",
+   "what": "German forces take Poznań",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3144"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Poznań Voivodeship (1921–1939) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Poznań_Voivodeship_(1921–1939)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-05",
+   "what": "German forces take Bydgoszcz",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3145"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Pomeranian Voivodeship (1919–1939) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pomeranian_Voivodeship_(1919–1939)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-04",
+   "what": "German forces take Katowice",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3146"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Silesian Voivodeship (1920–1939) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Silesian_Voivodeship_(1920–1939)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-03",
+   "what": "German forces take Soldau and Polish Cieszyn Silesia",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "soldau-lubawa",
+      "cieszyn-3146"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Second Polish Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Polish_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-02",
+   "what": "German forces take Zaolzie",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zaolzie"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Zaolzie (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zaolzie"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Germany invades Poland and annexes the Free City of Danzig",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "danzig"
+     ],
+     "owner": "Free City of Danzig",
+     "source": {
+      "title": "Free City of Danzig (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-03-15",
+   "what": "Germany occupies Bohemia and Moravia: the Protectorate of Bohemia and Moravia",
+   "source": {
+    "title": "German occupation of Czechoslovakia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_occupation_of_Czechoslovakia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CZE-1595",
+      "CZE-1596",
+      "CZE-10368",
+      "CZE-1597",
+      "CZE-10369",
+      "CZE-1593",
+      "CZE-1598",
+      "CZE-10373",
+      "CZE-1594"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Second Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "CZE-10372",
+      "CZE-1612",
+      "CZE-10370",
+      "CZE-10371"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Second Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-10-02",
+   "what": "Poland takes Zaolzie from Czechoslovakia",
+   "source": {
+    "title": "Zaolzie (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zaolzie"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "zaolzie"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-10-01",
+   "what": "Under the Munich Agreement, Germany occupies the Sudetenland",
+   "source": {
+    "title": "Munich Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Munich_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CZE-1590"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "hlucin"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10368"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1597"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10369"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1593"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1598"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10373"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10372"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-1612"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "sudeten-cze-10370"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-03-13",
+   "what": "The Anschluss: Germany annexes Austria",
+   "source": {
+    "title": "Anschluss (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anschluss"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2330"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2322"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "vienna-soviet",
+      "vienna-soviet-south"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "vienna-us"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "vienna-french"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2331"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "muehlviertel"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2326"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2327"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2329"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2320"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "east-tyrol",
+      "AUT-2325"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
+     }
+    },
+    {
+     "pieces": [
+      "AUT-2323"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Federal State of Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_State_of_Austria"
      }
     }
    ]
