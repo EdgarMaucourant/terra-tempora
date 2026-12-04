@@ -42434,6 +42434,571 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "hohenzollern",
+    "from": "south-baden-wuerttemberg",
+    "note": "The Prussian Province of Hohenzollern (rough line)",
+    "source": {
+     "title": "Province of Hohenzollern (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Hohenzollern"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.75,
+       48.42
+      ],
+      [
+       9.05,
+       48.42
+      ],
+      [
+       9.35,
+       48.25
+      ],
+      [
+       9.45,
+       48.0
+      ],
+      [
+       9.35,
+       47.93
+      ],
+      [
+       9.15,
+       48.03
+      ],
+      [
+       8.95,
+       48.25
+      ],
+      [
+       8.72,
+       48.32
+      ],
+      [
+       8.75,
+       48.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "baden-south",
+    "from": "south-baden-wuerttemberg",
+    "note": "The southern part of the Grand Duchy of Baden (rough line)",
+    "source": {
+     "title": "Grand Duchy of Baden (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Baden"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.3,
+       49.9
+      ],
+      [
+       9.65,
+       49.9
+      ],
+      [
+       9.65,
+       49.8
+      ],
+      [
+       9.7,
+       49.55
+      ],
+      [
+       9.35,
+       49.5
+      ],
+      [
+       9.25,
+       49.35
+      ],
+      [
+       9.05,
+       49.2
+      ],
+      [
+       8.95,
+       49.1
+      ],
+      [
+       8.8,
+       48.95
+      ],
+      [
+       8.8,
+       48.88
+      ],
+      [
+       8.62,
+       48.75
+      ],
+      [
+       8.45,
+       48.6
+      ],
+      [
+       8.33,
+       48.55
+      ],
+      [
+       8.3,
+       48.38
+      ],
+      [
+       8.33,
+       48.3
+      ],
+      [
+       8.33,
+       48.15
+      ],
+      [
+       8.5,
+       48.1
+      ],
+      [
+       8.52,
+       48.0
+      ],
+      [
+       8.7,
+       47.92
+      ],
+      [
+       8.9,
+       47.95
+      ],
+      [
+       9.05,
+       48.05
+      ],
+      [
+       9.2,
+       48.0
+      ],
+      [
+       9.3,
+       47.97
+      ],
+      [
+       9.32,
+       47.85
+      ],
+      [
+       9.4,
+       47.75
+      ],
+      [
+       9.38,
+       47.68
+      ],
+      [
+       9.42,
+       47.6
+      ],
+      [
+       9.42,
+       47.4
+      ],
+      [
+       7.3,
+       47.4
+      ],
+      [
+       7.3,
+       49.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "baden-north",
+    "from": "DEU-1573",
+    "note": "The northern part of the Grand Duchy of Baden (rough line)",
+    "source": {
+     "title": "Grand Duchy of Baden (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Baden"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.3,
+       49.9
+      ],
+      [
+       9.65,
+       49.9
+      ],
+      [
+       9.65,
+       49.8
+      ],
+      [
+       9.7,
+       49.55
+      ],
+      [
+       9.35,
+       49.5
+      ],
+      [
+       9.25,
+       49.35
+      ],
+      [
+       9.05,
+       49.2
+      ],
+      [
+       8.95,
+       49.1
+      ],
+      [
+       8.8,
+       48.95
+      ],
+      [
+       8.8,
+       48.88
+      ],
+      [
+       8.62,
+       48.75
+      ],
+      [
+       8.45,
+       48.6
+      ],
+      [
+       8.33,
+       48.55
+      ],
+      [
+       8.3,
+       48.38
+      ],
+      [
+       8.33,
+       48.3
+      ],
+      [
+       8.33,
+       48.15
+      ],
+      [
+       8.5,
+       48.1
+      ],
+      [
+       8.52,
+       48.0
+      ],
+      [
+       8.7,
+       47.92
+      ],
+      [
+       8.9,
+       47.95
+      ],
+      [
+       9.05,
+       48.05
+      ],
+      [
+       9.2,
+       48.0
+      ],
+      [
+       9.3,
+       47.97
+      ],
+      [
+       9.32,
+       47.85
+      ],
+      [
+       9.4,
+       47.75
+      ],
+      [
+       9.38,
+       47.68
+      ],
+      [
+       9.42,
+       47.6
+      ],
+      [
+       9.42,
+       47.4
+      ],
+      [
+       7.3,
+       47.4
+      ],
+      [
+       7.3,
+       49.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "palatinate",
+    "from": "DEU-1580",
+    "note": "The Bavarian Palatinate (rough line)",
+    "source": {
+     "title": "Palatinate (region) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Palatinate_(region)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.9,
+       49.62
+      ],
+      [
+       7.45,
+       49.62
+      ],
+      [
+       7.65,
+       49.7
+      ],
+      [
+       7.95,
+       49.72
+      ],
+      [
+       8.15,
+       49.62
+      ],
+      [
+       8.3,
+       49.58
+      ],
+      [
+       8.6,
+       49.58
+      ],
+      [
+       8.6,
+       48.9
+      ],
+      [
+       6.9,
+       48.9
+      ],
+      [
+       6.9,
+       49.62
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rheinhessen",
+    "from": "DEU-1580",
+    "note": "Rhenish Hesse, a province of the Grand Duchy of Hesse (rough line)",
+    "source": {
+     "title": "Rhenish Hesse (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rhenish_Hesse"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.88,
+       50.05
+      ],
+      [
+       8.4,
+       50.05
+      ],
+      [
+       8.6,
+       49.58
+      ],
+      [
+       8.3,
+       49.58
+      ],
+      [
+       8.15,
+       49.62
+      ],
+      [
+       7.95,
+       49.72
+      ],
+      [
+       7.92,
+       49.72
+      ],
+      [
+       7.92,
+       49.86
+      ],
+      [
+       7.84,
+       49.95
+      ],
+      [
+       7.8,
+       50.05
+      ],
+      [
+       7.88,
+       50.05
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "starkenburg",
+    "from": "DEU-1574",
+    "note": "Starkenburg, the province of the Grand Duchy of Hesse south of the Main (rough line)",
+    "source": {
+     "title": "Starkenburg (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Starkenburg"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.25,
+       50.02
+      ],
+      [
+       8.55,
+       50.02
+      ],
+      [
+       8.7,
+       50.08
+      ],
+      [
+       8.78,
+       50.12
+      ],
+      [
+       8.86,
+       50.1
+      ],
+      [
+       8.92,
+       50.08
+      ],
+      [
+       9.05,
+       49.95
+      ],
+      [
+       9.15,
+       49.75
+      ],
+      [
+       9.05,
+       49.55
+      ],
+      [
+       8.75,
+       49.4
+      ],
+      [
+       8.4,
+       49.4
+      ],
+      [
+       8.25,
+       49.7
+      ],
+      [
+       8.25,
+       50.02
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "coburg",
+    "from": "DEU-1591",
+    "note": "Coburg, part of Saxe-Coburg and Gotha until 1920 (rough line)",
+    "source": {
+     "title": "Free State of Coburg (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Free_State_of_Coburg"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       10.72,
+       50.45
+      ],
+      [
+       11.2,
+       50.45
+      ],
+      [
+       11.2,
+       50.18
+      ],
+      [
+       10.72,
+       50.18
+      ],
+      [
+       10.72,
+       50.45
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
