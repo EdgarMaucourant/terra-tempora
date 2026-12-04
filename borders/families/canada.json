@@ -78,6 +78,47 @@
  ],
  "changes": [
   {
+   "date": "1935-07-01",
+   "what": "The Mounted Police open a post at Port Harrison (Inukjuak), the first government post in northern Quebec",
+   "source": {
+    "title": "Inukjuak (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Inukjuak"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "nunavik-qc-north"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "innu-qc-north"
+     ],
+     "owner": "Innu",
+     "source": {
+      "title": "Innu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Innu"
+     }
+    },
+    {
+     "pieces": [
+      "quebec-rupert"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    }
+   ]
+  },
+  {
    "date": "1930-07-01",
    "what": "Adhesions to Treaty 9 bring in the Cree of Ontario north of the Albany River",
    "source": {
@@ -161,47 +202,6 @@
      "source": {
       "title": "Inuit (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Inuit"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1912-05-15",
-   "what": "The Quebec Boundaries Extension Act hands the District of Ungava to Quebec",
-   "source": {
-    "title": "Ungava (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ungava"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "nunavik-qc-north"
-     ],
-     "owner": "Inuit",
-     "source": {
-      "title": "Inuit (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Inuit"
-     }
-    },
-    {
-     "pieces": [
-      "innu-qc-north"
-     ],
-     "owner": "Innu",
-     "source": {
-      "title": "Innu (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Innu"
-     }
-    },
-    {
-     "pieces": [
-      "quebec-rupert"
-     ],
-     "owner": "Cree",
-     "source": {
-      "title": "Cree (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Cree"
      }
     }
    ]
