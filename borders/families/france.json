@@ -99,7 +99,9 @@
   },
   {
    "pieces": [
-    "DEU-1581"
+    "DEU-1581",
+    "saarpfalz",
+    "st-wendel"
    ],
    "from": 1815,
    "why": "The Saar: a League of Nations territory from 1920 to 1935, German again until 1945, occupied by France, a protectorate of France from 1946 until it joins West Germany in 1957, with today's Saarland borders"
@@ -953,7 +955,9 @@
    "before": [
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "France",
      "territory": "Saar Protectorate",
@@ -1779,7 +1783,9 @@
    "before": [
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "Germany",
      "source": {
@@ -2223,7 +2229,9 @@
    "before": [
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "Germany",
      "source": {
@@ -2253,7 +2261,9 @@
    "before": [
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "Germany",
      "source": {
@@ -3413,7 +3423,9 @@
    "before": [
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "Territory of the Saar Basin",
      "source": {
@@ -3938,7 +3950,9 @@
     },
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "Germany",
      "source": {
@@ -4150,7 +4164,9 @@
     },
     {
      "pieces": [
-      "DEU-1581"
+      "DEU-1581",
+      "saarpfalz",
+      "st-wendel"
      ],
      "owner": "Germany",
      "source": {
@@ -6627,6 +6643,16 @@
       "title": "French Senegal (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Senegal"
      }
+    },
+    {
+     "pieces": [
+      "saarpfalz"
+     ],
+     "owner": "Bavaria",
+     "source": {
+      "title": "Kingdom of Bavaria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Bavaria"
+     }
     }
    ]
   },
@@ -6682,6 +6708,37 @@
      "source": {
       "title": "Franco-Prussian War (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Franco-Prussian_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-07-01",
+   "what": "The constitution of the North German Confederation comes into force, joining Prussia and the states north of the Main in one federal state",
+   "source": {
+    "title": "North German Confederation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_German_Confederation"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DEU-1581"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Rhine Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rhine_Province"
+     }
+    },
+    {
+     "pieces": [
+      "st-wendel"
+     ],
+     "owner": "Prussia",
+     "source": {
+      "title": "Principality of Lichtenberg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Lichtenberg"
      }
     }
    ]
@@ -7859,6 +7916,27 @@
    ]
   },
   {
+   "date": "1834-09-22",
+   "what": "Saxe-Coburg and Gotha sells the Principality of Lichtenberg around St. Wendel to Prussia",
+   "source": {
+    "title": "Principality of Lichtenberg (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Lichtenberg"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "st-wendel"
+     ],
+     "owner": "Saxe-Coburg and Gotha",
+     "source": {
+      "title": "Principality of Lichtenberg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Lichtenberg"
+     }
+    }
+   ]
+  },
+  {
    "date": "1833-09-29",
    "what": "French troops take Bougie (Béjaïa)",
    "source": {
@@ -8017,6 +8095,27 @@
      "source": {
       "title": "Regency of Algiers (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Regency_of_Algiers"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-11-12",
+   "what": "The Saxon duchies are redrawn after the line of Saxe-Gotha-Altenburg dies out: Saxe-Coburg and Gotha, Saxe-Meiningen and Saxe-Altenburg take its land",
+   "source": {
+    "title": "Saxe-Gotha-Altenburg (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saxe-Gotha-Altenburg"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "st-wendel"
+     ],
+     "owner": "Saxe-Coburg-Saalfeld",
+     "source": {
+      "title": "Principality of Lichtenberg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Lichtenberg"
      }
     }
    ]
