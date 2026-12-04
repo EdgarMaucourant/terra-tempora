@@ -58,7 +58,19 @@
     "kivalliq-nu-hudson",
     "islands-west-nu-islands",
     "kitikmeot-islands-nu-islands",
-    "baffin-nu-islands"
+    "baffin-nu-islands",
+    "vi-salish-vi",
+    "vi-kwakwakawakw-vi",
+    "kt-bc",
+    "cs-bc",
+    "kw-bc",
+    "tc-bc",
+    "is-bc",
+    "ts-bc",
+    "tl-stikine",
+    "treaty-8-bc-bc-north",
+    "nunavik-qc-north",
+    "innu-qc-north"
    ],
    "from": 1815,
    "why": "Canada since Confederation, and the British colonies and territories it grew from since 1815"
@@ -149,6 +161,47 @@
      "source": {
       "title": "Inuit (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-05-15",
+   "what": "The Quebec Boundaries Extension Act hands the District of Ungava to Quebec",
+   "source": {
+    "title": "Ungava (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ungava"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "nunavik-qc-north"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "innu-qc-north"
+     ],
+     "owner": "Innu",
+     "source": {
+      "title": "Innu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Innu"
+     }
+    },
+    {
+     "pieces": [
+      "quebec-rupert"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
      }
     }
    ]
@@ -334,6 +387,16 @@
     {
      "pieces": [
       "treaty-8-nwt-nt"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "treaty-8-bc-bc-north"
      ],
      "owner": "Dene",
      "source": {
@@ -587,7 +650,16 @@
       "vancouver-island",
       "haida-gwaii",
       "stickeen-territories",
-      "bc-northeast"
+      "bc-northeast",
+      "vi-salish-vi",
+      "vi-kwakwakawakw-vi",
+      "kt-bc",
+      "cs-bc",
+      "kw-bc",
+      "tc-bc",
+      "is-bc",
+      "ts-bc",
+      "tl-stikine"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -595,6 +667,16 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_British_Columbia_(1866–1871)"
      },
      "territory": "British Columbia"
+    },
+    {
+     "pieces": [
+      "treaty-8-bc-bc-north"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
     }
    ]
   },
@@ -637,17 +719,6 @@
    },
    "confidence": "close",
    "before": [
-    {
-     "pieces": [
-      "quebec-rupert"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Rupert's Land (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
-     },
-     "territory": "Rupert's Land"
-    },
     {
      "pieces": [
       "red-river"
@@ -830,6 +901,36 @@
       "title": "Inuit (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Inuit"
      }
+    },
+    {
+     "pieces": [
+      "quebec-rupert"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "nunavik-qc-north"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "innu-qc-north"
+     ],
+     "owner": "Innu",
+     "source": {
+      "title": "Innu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Innu"
+     }
     }
    ]
   },
@@ -883,17 +984,6 @@
     },
     {
      "pieces": [
-      "quebec-rupert"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Rupert's Land (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
-     },
-     "territory": "Rupert's Land"
-    },
-    {
-     "pieces": [
       "CAN-684"
      ],
      "owner": "United Kingdom",
@@ -937,6 +1027,36 @@
       "title": "Anishinaabe (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Anishinaabe"
      }
+    },
+    {
+     "pieces": [
+      "quebec-rupert"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "nunavik-qc-north"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "innu-qc-north"
+     ],
+     "owner": "Innu",
+     "source": {
+      "title": "Innu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Innu"
+     }
     }
    ]
   },
@@ -951,7 +1071,9 @@
    "before": [
     {
      "pieces": [
-      "vancouver-island"
+      "vancouver-island",
+      "vi-salish-vi",
+      "vi-kwakwakawakw-vi"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -973,7 +1095,8 @@
    "before": [
     {
      "pieces": [
-      "stickeen-territories"
+      "stickeen-territories",
+      "tl-stikine"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -995,14 +1118,23 @@
     },
     {
      "pieces": [
+      "treaty-8-bc-bc-north"
+     ],
+     "owner": "Dene",
+     "source": {
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
       "bc-northeast"
      ],
-     "owner": "United Kingdom",
+     "owner": "Dene",
      "source": {
-      "title": "North-Western Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
-     },
-     "territory": "North-Western Territory"
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
     }
    ]
   },
@@ -1038,14 +1170,23 @@
    "before": [
     {
      "pieces": [
+      "tl-stikine"
+     ],
+     "owner": "Tlingit",
+     "source": {
+      "title": "Tlingit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tlingit"
+     }
+    },
+    {
+     "pieces": [
       "stickeen-territories"
      ],
-     "owner": "United Kingdom",
+     "owner": "Dene",
      "source": {
-      "title": "North-Western Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
-     },
-     "territory": "North-Western Territory"
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
     }
    ]
   },
@@ -1060,18 +1201,9 @@
    "before": [
     {
      "pieces": [
-      "CAN-633"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "New Caledonia (Canada) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
-     },
-     "territory": "New Caledonia"
-    },
-    {
-     "pieces": [
-      "vancouver-island"
+      "vancouver-island",
+      "vi-salish-vi",
+      "vi-kwakwakawakw-vi"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -1094,14 +1226,94 @@
     {
      "pieces": [
       "stickeen-territories",
-      "bc-northeast"
+      "bc-northeast",
+      "treaty-8-bc-bc-north"
      ],
-     "owner": "United Kingdom",
+     "owner": "Dene",
      "source": {
-      "title": "North-Western Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
-     },
-     "territory": "North-Western Territory"
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "tl-stikine"
+     ],
+     "owner": "Tlingit",
+     "source": {
+      "title": "Tlingit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tlingit"
+     }
+    },
+    {
+     "pieces": [
+      "kt-bc"
+     ],
+     "owner": "Ktunaxa",
+     "source": {
+      "title": "Ktunaxa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ktunaxa"
+     }
+    },
+    {
+     "pieces": [
+      "cs-bc"
+     ],
+     "owner": "Coast Salish",
+     "source": {
+      "title": "Coast Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Coast_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "kw-bc"
+     ],
+     "owner": "Kwakwaka'wakw",
+     "source": {
+      "title": "Kwakwaka'wakw (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwakwaka'wakw"
+     }
+    },
+    {
+     "pieces": [
+      "tc-bc"
+     ],
+     "owner": "Tsilhqot'in",
+     "source": {
+      "title": "Tsilhqot'in (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsilhqot'in"
+     }
+    },
+    {
+     "pieces": [
+      "is-bc"
+     ],
+     "owner": "Interior Salish",
+     "source": {
+      "title": "Interior Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interior_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "ts-bc"
+     ],
+     "owner": "Tsimshian",
+     "source": {
+      "title": "Tsimshian (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsimshian"
+     }
+    },
+    {
+     "pieces": [
+      "CAN-633"
+     ],
+     "owner": "Dakelh",
+     "source": {
+      "title": "Dakelh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dakelh"
+     }
     }
    ]
   },
@@ -1139,12 +1351,11 @@
      "pieces": [
       "haida-gwaii"
      ],
-     "owner": "United Kingdom",
+     "owner": "Haida",
      "source": {
-      "title": "New Caledonia (Canada) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
-     },
-     "territory": "New Caledonia"
+      "title": "Haida people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Haida_people"
+     }
     }
    ]
   },
@@ -1201,14 +1412,33 @@
    "before": [
     {
      "pieces": [
+      "vi-salish-vi"
+     ],
+     "owner": "Coast Salish",
+     "source": {
+      "title": "Coast Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Coast_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "vi-kwakwakawakw-vi"
+     ],
+     "owner": "Kwakwaka'wakw",
+     "source": {
+      "title": "Kwakwaka'wakw (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwakwaka'wakw"
+     }
+    },
+    {
+     "pieces": [
       "vancouver-island"
      ],
-     "owner": "United Kingdom",
+     "owner": "Nuu-chah-nulth",
      "source": {
-      "title": "New Caledonia (Canada) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/New_Caledonia_(Canada)"
-     },
-     "territory": "New Caledonia"
+      "title": "Nuu-chah-nulth (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nuu-chah-nulth"
+     }
     }
    ]
   },
@@ -1223,37 +1453,117 @@
    "before": [
     {
      "pieces": [
-      "CAN-633",
-      "vancouver-island",
+      "CAN-633"
+     ],
+     "owner": "Dakelh",
+     "source": {
+      "title": "Dakelh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dakelh"
+     }
+    },
+    {
+     "pieces": [
+      "vancouver-island"
+     ],
+     "owner": "Nuu-chah-nulth",
+     "source": {
+      "title": "Nuu-chah-nulth (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nuu-chah-nulth"
+     }
+    },
+    {
+     "pieces": [
       "haida-gwaii"
      ],
-     "owner": "Oregon Country",
+     "owner": "Haida",
      "source": {
-      "title": "Oregon Country (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Oregon_Country"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1818-10-20",
-      "note": "Held jointly by Britain and the United States under the Treaty of 1818: the Hudson's Bay Company ran the fur trade from Fort Vancouver, while American settlers set up a provisional government in the Willamette Valley in 1843",
-      "source": {
-       "title": "Oregon Country (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Oregon_Country"
-      },
-      "with": "United States"
+      "title": "Haida people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Haida_people"
+     }
+    },
+    {
+     "pieces": [
+      "vi-salish-vi",
+      "cs-bc"
+     ],
+     "owner": "Coast Salish",
+     "source": {
+      "title": "Coast Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Coast_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "vi-kwakwakawakw-vi",
+      "kw-bc"
+     ],
+     "owner": "Kwakwaka'wakw",
+     "source": {
+      "title": "Kwakwaka'wakw (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwakwaka'wakw"
+     }
+    },
+    {
+     "pieces": [
+      "kt-bc"
+     ],
+     "owner": "Ktunaxa",
+     "source": {
+      "title": "Ktunaxa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ktunaxa"
+     }
+    },
+    {
+     "pieces": [
+      "tc-bc"
+     ],
+     "owner": "Tsilhqot'in",
+     "source": {
+      "title": "Tsilhqot'in (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsilhqot'in"
+     }
+    },
+    {
+     "pieces": [
+      "is-bc"
+     ],
+     "owner": "Interior Salish",
+     "source": {
+      "title": "Interior Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interior_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "ts-bc"
+     ],
+     "owner": "Tsimshian",
+     "source": {
+      "title": "Tsimshian (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsimshian"
      }
     },
     {
      "pieces": [
       "stickeen-territories",
-      "bc-northeast"
+      "bc-northeast",
+      "treaty-8-bc-bc-north"
      ],
-     "owner": "United Kingdom",
+     "owner": "Dene",
      "source": {
-      "title": "North-Western Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Territory"
-     },
-     "territory": "North-Western Territory"
+      "title": "Dene (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dene"
+     }
+    },
+    {
+     "pieces": [
+      "tl-stikine"
+     ],
+     "owner": "Tlingit",
+     "source": {
+      "title": "Tlingit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tlingit"
+     }
     }
    ]
   },
@@ -1291,17 +1601,6 @@
     },
     {
      "pieces": [
-      "quebec-rupert"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Rupert's Land (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rupert's_Land"
-     },
-     "territory": "Rupert's Land"
-    },
-    {
-     "pieces": [
       "robinson-superior-on",
       "robinson-huron-on",
       "manitoulin-on",
@@ -1334,6 +1633,36 @@
      "source": {
       "title": "Anishinaabe (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Anishinaabe"
+     }
+    },
+    {
+     "pieces": [
+      "quebec-rupert"
+     ],
+     "owner": "Cree",
+     "source": {
+      "title": "Cree (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cree"
+     }
+    },
+    {
+     "pieces": [
+      "nunavik-qc-north"
+     ],
+     "owner": "Inuit",
+     "source": {
+      "title": "Inuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inuit"
+     }
+    },
+    {
+     "pieces": [
+      "innu-qc-north"
+     ],
+     "owner": "Innu",
+     "source": {
+      "title": "Innu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Innu"
      }
     }
    ]
@@ -1393,14 +1722,94 @@
    "before": [
     {
      "pieces": [
-      "CAN-633",
-      "vancouver-island",
+      "CAN-633"
+     ],
+     "owner": "Dakelh",
+     "source": {
+      "title": "Dakelh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dakelh"
+     }
+    },
+    {
+     "pieces": [
+      "vancouver-island"
+     ],
+     "owner": "Nuu-chah-nulth",
+     "source": {
+      "title": "Nuu-chah-nulth (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nuu-chah-nulth"
+     }
+    },
+    {
+     "pieces": [
       "haida-gwaii"
      ],
-     "owner": "Oregon Country",
+     "owner": "Haida",
      "source": {
-      "title": "Oregon Country (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Oregon_Country"
+      "title": "Haida people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Haida_people"
+     }
+    },
+    {
+     "pieces": [
+      "vi-salish-vi",
+      "cs-bc"
+     ],
+     "owner": "Coast Salish",
+     "source": {
+      "title": "Coast Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Coast_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "vi-kwakwakawakw-vi",
+      "kw-bc"
+     ],
+     "owner": "Kwakwaka'wakw",
+     "source": {
+      "title": "Kwakwaka'wakw (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwakwaka'wakw"
+     }
+    },
+    {
+     "pieces": [
+      "kt-bc"
+     ],
+     "owner": "Ktunaxa",
+     "source": {
+      "title": "Ktunaxa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ktunaxa"
+     }
+    },
+    {
+     "pieces": [
+      "tc-bc"
+     ],
+     "owner": "Tsilhqot'in",
+     "source": {
+      "title": "Tsilhqot'in (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsilhqot'in"
+     }
+    },
+    {
+     "pieces": [
+      "is-bc"
+     ],
+     "owner": "Interior Salish",
+     "source": {
+      "title": "Interior Salish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interior_Salish"
+     }
+    },
+    {
+     "pieces": [
+      "ts-bc"
+     ],
+     "owner": "Tsimshian",
+     "source": {
+      "title": "Tsimshian (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsimshian"
      }
     }
    ]
