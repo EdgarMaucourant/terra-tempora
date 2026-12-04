@@ -37939,6 +37939,887 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "east-berlin",
+    "from": "DEU-1599",
+    "note": "East Berlin: the Soviet sector of Berlin (Mitte, Prenzlauer Berg, Friedrichshain, Pankow, Weissensee, Lichtenberg, Treptow, Köpenick and the later eastern boroughs)",
+    "source": {
+     "title": "East Berlin (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/East_Berlin"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.36,
+       52.8
+      ],
+      [
+       13.34,
+       52.66
+      ],
+      [
+       13.345,
+       52.62
+      ],
+      [
+       13.355,
+       52.585
+      ],
+      [
+       13.385,
+       52.555
+      ],
+      [
+       13.395,
+       52.545
+      ],
+      [
+       13.385,
+       52.535
+      ],
+      [
+       13.373,
+       52.528
+      ],
+      [
+       13.376,
+       52.519
+      ],
+      [
+       13.377,
+       52.51
+      ],
+      [
+       13.381,
+       52.5085
+      ],
+      [
+       13.39,
+       52.507
+      ],
+      [
+       13.405,
+       52.506
+      ],
+      [
+       13.415,
+       52.506
+      ],
+      [
+       13.425,
+       52.508
+      ],
+      [
+       13.446,
+       52.502
+      ],
+      [
+       13.455,
+       52.497
+      ],
+      [
+       13.455,
+       52.485
+      ],
+      [
+       13.47,
+       52.47
+      ],
+      [
+       13.49,
+       52.455
+      ],
+      [
+       13.505,
+       52.43
+      ],
+      [
+       13.52,
+       52.4
+      ],
+      [
+       13.53,
+       52.3
+      ],
+      [
+       14.0,
+       52.3
+      ],
+      [
+       14.0,
+       52.8
+      ],
+      [
+       13.36,
+       52.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "berlin-french-sector",
+    "from": "DEU-1599",
+    "note": "The French sector of Berlin (Reinickendorf and Wedding)",
+    "source": {
+     "title": "West Berlin (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/West_Berlin"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.0,
+       52.75
+      ],
+      [
+       13.215,
+       52.7
+      ],
+      [
+       13.22,
+       52.6
+      ],
+      [
+       13.24,
+       52.565
+      ],
+      [
+       13.28,
+       52.545
+      ],
+      [
+       13.33,
+       52.54
+      ],
+      [
+       13.37,
+       52.536
+      ],
+      [
+       13.4,
+       52.536
+      ],
+      [
+       13.4,
+       52.75
+      ],
+      [
+       13.0,
+       52.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "berlin-british-sector",
+    "from": "DEU-1599",
+    "note": "The British sector of Berlin (Spandau, Charlottenburg, Tiergarten and Wilmersdorf)",
+    "source": {
+     "title": "West Berlin (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/West_Berlin"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       12.9,
+       52.75
+      ],
+      [
+       13.45,
+       52.75
+      ],
+      [
+       13.45,
+       52.508
+      ],
+      [
+       13.376,
+       52.509
+      ],
+      [
+       13.36,
+       52.505
+      ],
+      [
+       13.345,
+       52.5
+      ],
+      [
+       13.335,
+       52.48
+      ],
+      [
+       13.32,
+       52.47
+      ],
+      [
+       13.29,
+       52.468
+      ],
+      [
+       13.25,
+       52.465
+      ],
+      [
+       13.2,
+       52.45
+      ],
+      [
+       13.16,
+       52.43
+      ],
+      [
+       13.1,
+       52.4
+      ],
+      [
+       12.9,
+       52.4
+      ],
+      [
+       12.9,
+       52.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "south-baden-wuerttemberg",
+    "from": "DEU-1573",
+    "note": "The French zone in Baden-Württemberg: South Baden and Württemberg-Hohenzollern, south of the line along the Karlsruhe–Stuttgart–Ulm autobahn",
+    "source": {
+     "title": "Württemberg-Hohenzollern (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Württemberg-Hohenzollern"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.0,
+       47.0
+      ],
+      [
+       10.6,
+       47.0
+      ],
+      [
+       10.6,
+       48.3
+      ],
+      [
+       10.1,
+       48.32
+      ],
+      [
+       9.95,
+       48.36
+      ],
+      [
+       9.75,
+       48.48
+      ],
+      [
+       9.5,
+       48.58
+      ],
+      [
+       9.3,
+       48.58
+      ],
+      [
+       9.1,
+       48.6
+      ],
+      [
+       8.9,
+       48.66
+      ],
+      [
+       8.75,
+       48.78
+      ],
+      [
+       8.55,
+       48.85
+      ],
+      [
+       8.3,
+       48.92
+      ],
+      [
+       7.9,
+       48.95
+      ],
+      [
+       7.0,
+       48.95
+      ],
+      [
+       7.0,
+       47.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pomerania-west-3140",
+    "from": "POL-3140",
+    "note": "The west of today's Pomeranian Voivodeship (Słupsk, Lębork, Bytów, Człuchów): German until 1945",
+    "source": {
+     "title": "Province of Pomerania (1815–1945) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Pomerania_(1815–1945)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.5,
+       55.0
+      ],
+      [
+       17.94,
+       55.0
+      ],
+      [
+       17.94,
+       54.83
+      ],
+      [
+       17.95,
+       54.68
+      ],
+      [
+       17.88,
+       54.52
+      ],
+      [
+       17.8,
+       54.38
+      ],
+      [
+       17.7,
+       54.22
+      ],
+      [
+       17.6,
+       54.05
+      ],
+      [
+       17.5,
+       53.85
+      ],
+      [
+       17.45,
+       53.72
+      ],
+      [
+       17.4,
+       53.55
+      ],
+      [
+       17.35,
+       53.3
+      ],
+      [
+       16.5,
+       53.3
+      ],
+      [
+       16.5,
+       55.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "danzig",
+    "from": "POL-3140",
+    "note": "The Free City of Danzig (1920-39): Danzig, Zoppot and the Vistula delta between the Vistula and the Nogat",
+    "source": {
+     "title": "Free City of Danzig (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Free_City_of_Danzig"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       18.55,
+       54.463
+      ],
+      [
+       18.6,
+       54.55
+      ],
+      [
+       19.0,
+       54.55
+      ],
+      [
+       19.33,
+       54.45
+      ],
+      [
+       19.33,
+       54.3
+      ],
+      [
+       19.2,
+       54.17
+      ],
+      [
+       19.1,
+       54.08
+      ],
+      [
+       19.03,
+       54.04
+      ],
+      [
+       18.98,
+       53.98
+      ],
+      [
+       18.9,
+       53.93
+      ],
+      [
+       18.82,
+       54.0
+      ],
+      [
+       18.8,
+       54.12
+      ],
+      [
+       18.7,
+       54.15
+      ],
+      [
+       18.6,
+       54.18
+      ],
+      [
+       18.52,
+       54.25
+      ],
+      [
+       18.45,
+       54.33
+      ],
+      [
+       18.45,
+       54.4
+      ],
+      [
+       18.5,
+       54.44
+      ],
+      [
+       18.55,
+       54.463
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "marienwerder-3140",
+    "from": "POL-3140",
+    "note": "Marienburg, Stuhm and Marienwerder east of the Vistula: German after the 1920 plebiscite, until 1945",
+    "source": {
+     "title": "East Prussian plebiscite (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/East_Prussian_plebiscite"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       18.9,
+       53.93
+      ],
+      [
+       18.86,
+       53.8
+      ],
+      [
+       18.8,
+       53.65
+      ],
+      [
+       18.75,
+       53.4
+      ],
+      [
+       19.8,
+       53.4
+      ],
+      [
+       19.8,
+       54.0
+      ],
+      [
+       19.4,
+       54.3
+      ],
+      [
+       19.33,
+       54.3
+      ],
+      [
+       19.2,
+       54.17
+      ],
+      [
+       19.1,
+       54.08
+      ],
+      [
+       19.03,
+       54.04
+      ],
+      [
+       18.98,
+       53.98
+      ],
+      [
+       18.9,
+       53.93
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "soldau-lubawa",
+    "from": "POL-3139",
+    "note": "Soldau (Działdowo), Lautenburg, Neumark and Löbau: Polish from 1920",
+    "source": {
+     "title": "Działdowo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Działdowo"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       19.2,
+       53.0
+      ],
+      [
+       19.2,
+       53.5
+      ],
+      [
+       19.45,
+       53.55
+      ],
+      [
+       19.7,
+       53.55
+      ],
+      [
+       19.85,
+       53.45
+      ],
+      [
+       20.0,
+       53.38
+      ],
+      [
+       20.2,
+       53.35
+      ],
+      [
+       20.4,
+       53.3
+      ],
+      [
+       20.45,
+       53.15
+      ],
+      [
+       20.45,
+       53.0
+      ],
+      [
+       19.2,
+       53.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "grenzmark-3144",
+    "from": "POL-3144",
+    "note": "Schneidemühl, Flatow, Deutsch Krone side of the Netze: the part of the Province of Posen left to Germany in 1920 (Grenzmark Posen-West Prussia)",
+    "source": {
+     "title": "Grenzmark Posen-West Prussia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Grenzmark_Posen-West_Prussia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       15.6,
+       53.6
+      ],
+      [
+       17.4,
+       53.6
+      ],
+      [
+       17.35,
+       53.4
+      ],
+      [
+       17.2,
+       53.38
+      ],
+      [
+       17.1,
+       53.3
+      ],
+      [
+       17.0,
+       53.2
+      ],
+      [
+       16.85,
+       53.1
+      ],
+      [
+       16.75,
+       53.05
+      ],
+      [
+       16.5,
+       52.98
+      ],
+      [
+       16.2,
+       52.9
+      ],
+      [
+       16.0,
+       52.86
+      ],
+      [
+       15.6,
+       52.86
+      ],
+      [
+       15.6,
+       53.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cieszyn-3146",
+    "from": "POL-3146",
+    "note": "The Polish part of Cieszyn Silesia with Bielsko, and Żywiec: Austrian until 1918",
+    "source": {
+     "title": "Cieszyn Silesia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cieszyn_Silesia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       18.3,
+       49.95
+      ],
+      [
+       18.55,
+       49.92
+      ],
+      [
+       18.75,
+       49.92
+      ],
+      [
+       18.85,
+       49.95
+      ],
+      [
+       19.0,
+       49.95
+      ],
+      [
+       19.1,
+       49.98
+      ],
+      [
+       19.25,
+       50.0
+      ],
+      [
+       19.5,
+       50.0
+      ],
+      [
+       19.5,
+       49.3
+      ],
+      [
+       18.3,
+       49.3
+      ],
+      [
+       18.3,
+       49.95
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "upper-silesia-de-3146",
+    "from": "POL-3146",
+    "note": "Gleiwitz, Hindenburg (Zabrze), Beuthen and Ratibor: the part of Upper Silesia left to Germany in 1922, until 1945",
+    "source": {
+     "title": "Province of Upper Silesia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Upper_Silesia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       18.0,
+       50.0
+      ],
+      [
+       18.3,
+       49.93
+      ],
+      [
+       18.38,
+       50.0
+      ],
+      [
+       18.42,
+       50.1
+      ],
+      [
+       18.5,
+       50.18
+      ],
+      [
+       18.62,
+       50.22
+      ],
+      [
+       18.72,
+       50.26
+      ],
+      [
+       18.8,
+       50.28
+      ],
+      [
+       18.88,
+       50.31
+      ],
+      [
+       18.95,
+       50.33
+      ],
+      [
+       18.98,
+       50.36
+      ],
+      [
+       18.95,
+       50.4
+      ],
+      [
+       18.88,
+       50.4
+      ],
+      [
+       18.75,
+       50.42
+      ],
+      [
+       18.65,
+       50.48
+      ],
+      [
+       18.55,
+       50.55
+      ],
+      [
+       18.4,
+       50.6
+      ],
+      [
+       18.3,
+       50.7
+      ],
+      [
+       18.0,
+       50.7
+      ],
+      [
+       18.0,
+       50.0
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
