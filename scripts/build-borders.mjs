@@ -704,6 +704,46 @@ const homeColours = {};
     (a, b) => Number(standsToday(b)) - Number(standsToday(a)) || sizes.get(b) - sizes.get(a) || a.localeCompare(b),
   );
   const distance = ([a, b], [c, d]) => Math.hypot((a - c) * Math.cos((((b + d) / 2) * Math.PI) / 180), b - d);
+  // Realms whose colours must differ because they meet on the same land in
+  // the same years: two states holding parts of one country (Germany and the
+  // Soviet Union in Poland, 1939-41), the rulers of a land held jointly, and
+  // a holder and the owner of the land it holds.
+  // Each pair is weighed by the years they meet, so that when no colour is
+  // free the longest meetings keep theirs apart.
+  const clashes = new Map(); // realm -> Map of realm -> years
+  const clash = (a, b, years) => {
+    if (!a || !b || a === b) return;
+    for (const [x, y] of [[a, b], [b, a]]) {
+      const m = clashes.get(x) ?? clashes.set(x, new Map()).get(x);
+      m.set(y, (m.get(y) ?? 0) + years);
+    }
+  };
+  {
+    const held = new Map(); // owner -> [{ holder, from, to }]
+    for (const s of shapes) {
+      if (s.kind !== "hatch" || !s.by || !s.name) continue;
+      const owner = homeRealmOf(s);
+      const list = held.get(owner) ?? held.set(owner, []).get(owner);
+      for (const holder of [s.by, s.with].filter(Boolean)) {
+        clash(holder, owner, s.to - s.from + 1);
+        list.push({ holder, from: s.from, to: s.to });
+      }
+      clash(s.by, s.with, s.to - s.from + 1);
+    }
+    for (const list of held.values())
+      for (let i = 0; i < list.length; i++)
+        for (let j = i + 1; j < list.length; j++)
+          if (list[i].from <= list[j].to && list[j].from <= list[i].to)
+            clash(list[i].holder, list[j].holder, Math.min(list[i].to, list[j].to) - Math.max(list[i].from, list[j].from) + 1);
+  }
+  // For each colour, the years a realm meets realms that have it already.
+  const clashing = (realm) => {
+    const count = new Array(HOME_PALETTE).fill(0);
+    for (const [o, years] of clashes.get(realm) ?? []) if (homeColours[o] !== undefined) count[homeColours[o]] += years;
+    return count;
+  };
+  // The colours least shared with the realms met (none, when one is free).
+  const leastMet = (count, among) => among.filter((c) => count[c] === Math.min(...among.map((d) => count[d])));
   const placed = []; // { at, from, to, colour }
   // Places this close (in degrees) are the same land, for the hand-over rule.
   const SAME_PLACE = 1.5;
@@ -722,8 +762,10 @@ const homeColours = {};
         if (touching && distance(spot.at, x.at) < SAME_PLACE) handedOver.add(x.colour);
       }
     }
-    const free = [...Array(HOME_PALETTE).keys()].filter((c) => !handedOver.has(c));
-    const choices = free.length ? free : [...Array(HOME_PALETTE).keys()];
+    // Meeting on the same land matters most, then the hand-over rule.
+    const least = leastMet(clashing(realm), [...Array(HOME_PALETTE).keys()]);
+    const free = least.filter((c) => !handedOver.has(c));
+    const choices = free.length ? free : least;
     const colour = choices.reduce((best, c) => (score[c] < score[best] ? c : best), choices[0]);
     homeColours[realm] = colour;
     for (const spot of spots.get(realm)) placed.push({ ...spot, colour });
@@ -750,7 +792,7 @@ const homeColours = {};
     }
     const taken = new Set([...owners].map((o) => homeColours[o]).filter((c) => c !== undefined));
     const free = [...Array(HOME_PALETTE).keys()].filter((c) => !taken.has(c));
-    const choices = free.length ? free : [...Array(HOME_PALETTE).keys()];
+    const choices = leastMet(clashing(holder), free.length ? free : [...Array(HOME_PALETTE).keys()]);
     homeColours[holder] = choices.reduce((best, c) => (score[c] < score[best] ? c : best), choices[0]);
     // Neighbouring holders (Manchukuo and Mengjiang) take different colours.
     for (const spot of at) placed.push({ ...spot, colour: homeColours[holder] });
