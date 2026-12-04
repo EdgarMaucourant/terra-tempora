@@ -46,7 +46,88 @@
     "sa-west",
     "sa-middle",
     "qld-west",
-    "king-george-sound"
+    "king-george-sound",
+    "ngunnawal-nsw",
+    "bathurst-nsw",
+    "hunter-nsw",
+    "monaro-nsw",
+    "yuin-nsw",
+    "gamilaraay-nsw",
+    "bundjalung-nsw",
+    "riverina-nsw",
+    "murray-west-nsw",
+    "darling-plains-nsw",
+    "barkindji-nsw",
+    "darling-downs-nsw",
+    "monaro-vic",
+    "riverina-vic",
+    "murray-west-vic",
+    "kulin-vic",
+    "gunditjmara-vic",
+    "gunai-vic",
+    "wimmera-vic",
+    "yorta-yorta-vic",
+    "palawa-west-tas",
+    "palawa-northeast-tas",
+    "palawa-east-tas",
+    "murray-west-sa",
+    "barkindji-sa",
+    "gunditjmara-sa",
+    "kaurna-sa",
+    "lower-murray-sa",
+    "eyre-sa",
+    "flinders-sa",
+    "dieri-sa",
+    "wirangu-sam",
+    "ooldea-sam",
+    "mirning-sa-saw",
+    "ooldea-saw",
+    "arnhem-nt",
+    "warumungu-nt",
+    "arrernte-nt",
+    "barkly-nt",
+    "alyawarre-nt",
+    "tiwi-ntw",
+    "larrakia-ntw",
+    "arnhem-ntw",
+    "top-end-ntw",
+    "victoria-river-ntw",
+    "tanami-ntw",
+    "nt-desert-ntw",
+    "warumungu-ntw",
+    "arrernte-ntw",
+    "gamilaraay-qld",
+    "bundjalung-qld",
+    "darling-plains-qld",
+    "barkindji-qld",
+    "moreton-qld",
+    "darling-downs-qld",
+    "wide-bay-qld",
+    "maranoa-qld",
+    "fitzroy-qld",
+    "kennedy-qld",
+    "far-north-qld",
+    "cape-york-qld",
+    "gulf-qld",
+    "channel-qld",
+    "central-west-qld",
+    "gulf-qldw",
+    "channel-qldw",
+    "perth-wa",
+    "south-west-wa",
+    "mid-west-wa",
+    "murchison-wa",
+    "pilbara-wa",
+    "north-kimberley-wa",
+    "west-kimberley-wa",
+    "east-kimberley-wa",
+    "goldfields-wa",
+    "nullarbor-wa",
+    "ngaanyatjarra-wa",
+    "martu-wa",
+    "fly",
+    "telefomin",
+    "ambunti"
    ],
    "from": 1815,
    "why": "Australia and the colonies it grew from, back to 1815"
@@ -235,7 +316,8 @@
     },
     {
      "pieces": [
-      "PNG-1239"
+      "PNG-1239",
+      "ambunti"
      ],
      "owner": "Australia",
      "source": {
@@ -256,7 +338,8 @@
     },
     {
      "pieces": [
-      "PNG-1241"
+      "PNG-1241",
+      "telefomin"
      ],
      "owner": "Australia",
      "source": {
@@ -282,7 +365,8 @@
       "PNG-1249",
       "PNG-1254",
       "PNG-1252",
-      "PNG-1246"
+      "PNG-1246",
+      "fly"
      ],
      "owner": "Australia",
      "source": {
@@ -377,6 +461,48 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_Singapore"
      },
      "territory": "Singapore"
+    }
+   ]
+  },
+  {
+   "date": "1951-01-01",
+   "what": "Patrol posts reach the upper Fly and Strickland rivers (Kiunga, Lake Murray)",
+   "source": {
+    "title": "Kiunga (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kiunga"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fly"
+     ],
+     "owner": "Peoples of New Guinea",
+     "source": {
+      "title": "Papua New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1950-01-01",
+   "what": "A patrol post is founded at Mendi in the Southern Highlands",
+   "source": {
+    "title": "Mendi, Papua New Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mendi,_Papua_New_Guinea"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PNG-1246"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "New Guinea Highlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_Highlands"
+     }
     }
    ]
   },
@@ -562,7 +688,8 @@
     },
     {
      "pieces": [
-      "PNG-1239"
+      "PNG-1239",
+      "ambunti"
      ],
      "owner": "Australia",
      "source": {
@@ -583,7 +710,8 @@
     },
     {
      "pieces": [
-      "PNG-1241"
+      "PNG-1241",
+      "telefomin"
      ],
      "owner": "Australia",
      "source": {
@@ -608,8 +736,7 @@
       "PNG-1244",
       "PNG-1249",
       "PNG-1254",
-      "PNG-1252",
-      "PNG-1246"
+      "PNG-1252"
      ],
      "owner": "Australia",
      "source": {
@@ -628,6 +755,27 @@
       "url": "https://en.wikipedia.org/wiki/Territory_of_Papua"
      },
      "territory": "Territory of Papua"
+    }
+   ]
+  },
+  {
+   "date": "1948-01-01",
+   "what": "A patrol post is founded at Telefomin in the upper Sepik",
+   "source": {
+    "title": "Telefomin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Telefomin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "telefomin"
+     ],
+     "owner": "Peoples of New Guinea",
+     "source": {
+      "title": "Papua New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea"
+     }
     }
    ]
   },
@@ -876,7 +1024,8 @@
     },
     {
      "pieces": [
-      "PNG-1239"
+      "PNG-1239",
+      "ambunti"
      ],
      "owner": "Australia",
      "source": {
@@ -950,6 +1099,37 @@
       "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
      },
      "territory": "Straits Settlements"
+    }
+   ]
+  },
+  {
+   "date": "1946-01-01",
+   "what": "The Yuendumu settlement is founded in the Tanami",
+   "source": {
+    "title": "Yuendumu, Northern Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yuendumu,_Northern_Territory"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tanami-ntw"
+     ],
+     "owner": "Warlpiri",
+     "source": {
+      "title": "Warlpiri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Warlpiri"
+     }
+    },
+    {
+     "pieces": [
+      "martu-wa"
+     ],
+     "owner": "Martu",
+     "source": {
+      "title": "Martu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Martu"
+     }
     }
    ]
   },
@@ -1108,7 +1288,8 @@
    "before": [
     {
      "pieces": [
-      "PNG-1239"
+      "PNG-1239",
+      "ambunti"
      ],
      "owner": "Australia",
      "source": {
@@ -1347,7 +1528,8 @@
     },
     {
      "pieces": [
-      "PNG-1239"
+      "PNG-1239",
+      "ambunti"
      ],
      "owner": "Australia",
      "source": {
@@ -1656,6 +1838,91 @@
    ]
   },
   {
+   "date": "1941-01-01",
+   "what": "A ration depot opens at Haasts Bluff",
+   "source": {
+    "title": "Haasts Bluff (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Haasts_Bluff"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "nt-desert-ntw"
+     ],
+     "owner": "Pintupi",
+     "source": {
+      "title": "Pintupi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pintupi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-01-01",
+   "what": "The Hagen–Sepik patrol reaches Enga; a post follows at Wabag",
+   "source": {
+    "title": "Wabag (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wabag"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PNG-1238"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "New Guinea Highlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_Highlands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-01-01",
+   "what": "The Ernabella mission is founded in the Musgrave Ranges",
+   "source": {
+    "title": "Pukatja, South Australia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pukatja,_South_Australia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sa-middle"
+     ],
+     "owner": "Anangu",
+     "source": {
+      "title": "Anangu Pitjantjatjara Yankunytjatjara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anangu_Pitjantjatjara_Yankunytjatjara"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1935-01-01",
+   "what": "After the Caledon Bay crisis, missions and patrols reach north-east Arnhem Land (Yirrkala 1935)",
+   "source": {
+    "title": "Caledon Bay crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caledon_Bay_crisis"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "arnhem-nt",
+      "arnhem-ntw"
+     ],
+     "owner": "Yolngu",
+     "source": {
+      "title": "Yolngu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yolngu"
+     }
+    }
+   ]
+  },
+  {
    "date": "1934-05-10",
    "what": "Britain hands the Ashmore and Cartier Islands to Australia",
    "source": {
@@ -1674,6 +1941,111 @@
       "url": "https://en.wikipedia.org/wiki/Ashmore_and_Cartier_Islands"
      },
      "note": "Claimed by Britain (Ashmore Reef 1878, Cartier Island 1909) but held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1934-01-01",
+   "what": "The Warburton Ranges mission is founded",
+   "source": {
+    "title": "Warburton, Western Australia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Warburton,_Western_Australia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ngaanyatjarra-wa"
+     ],
+     "owner": "Ngaanyatjarra",
+     "source": {
+      "title": "Ngaanyatjarra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ngaanyatjarra"
+     }
+    },
+    {
+     "pieces": [
+      "PNG-1242"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "New Guinea Highlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_Highlands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-01-01",
+   "what": "Daisy Bates and then a mission settle at Ooldea on the transcontinental railway",
+   "source": {
+    "title": "Ooldea, South Australia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ooldea,_South_Australia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ooldea-sam",
+      "ooldea-saw"
+     ],
+     "owner": "Anangu",
+     "source": {
+      "title": "Anangu Pitjantjatjara Yankunytjatjara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anangu_Pitjantjatjara_Yankunytjatjara"
+     }
+    },
+    {
+     "pieces": [
+      "PNG-1247"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "New Guinea Highlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_Highlands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-01-01",
+   "what": "A patrol post is founded at Kainantu in the Eastern Highlands",
+   "source": {
+    "title": "Eastern Highlands Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eastern_Highlands_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PNG-1243"
+     ],
+     "owner": "Highlanders of New Guinea",
+     "source": {
+      "title": "New Guinea Highlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Guinea_Highlands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-01-01",
+   "what": "A patrol post is founded at Ambunti on the middle Sepik",
+   "source": {
+    "title": "Ambunti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ambunti"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ambunti"
+     ],
+     "owner": "Peoples of New Guinea",
+     "source": {
+      "title": "Papua New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papua_New_Guinea"
+     }
     }
    ]
   },
@@ -1708,30 +2080,6 @@
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "PNG-1242",
-      "PNG-1238",
-      "PNG-1247",
-      "PNG-1243"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "territory": "German New Guinea",
-     "hatch": {
-      "by": "Australia",
-      "since": "1914-09-17",
-      "note": "Taken from Germany by the Australian Naval and Military Expeditionary Force in September 1914 and held under military rule",
-      "source": {
-       "title": "Australian Naval and Military Expeditionary Force (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Australian_Naval_and_Military_Expeditionary_Force"
-      },
-      "occupied": true
-     }
-    },
     {
      "pieces": [
       "PNG-1250"
@@ -1977,20 +2325,6 @@
    "before": [
     {
      "pieces": [
-      "PNG-1242",
-      "PNG-1238",
-      "PNG-1247",
-      "PNG-1243"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "territory": "German New Guinea"
-    },
-    {
-     "pieces": [
       "PNG-1250"
      ],
      "owner": "Germany",
@@ -2113,6 +2447,48 @@
    ]
   },
   {
+   "date": "1911-01-01",
+   "what": "A Catholic mission is founded on Bathurst Island",
+   "source": {
+    "title": "Tiwi Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tiwi_Islands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tiwi-ntw"
+     ],
+     "owner": "Tiwi",
+     "source": {
+      "title": "Tiwi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tiwi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1908-01-01",
+   "what": "Missions reach the north Kimberley (Drysdale River 1908, Kunmunya 1912)",
+   "source": {
+    "title": "Kalumburu, Western Australia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kalumburu,_Western_Australia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "north-kimberley-wa"
+     ],
+     "owner": "Wunambal",
+     "source": {
+      "title": "Wunambal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wunambal"
+     }
+    }
+   ]
+  },
+  {
    "date": "1906-09-01",
    "what": "The Papua Act comes into force: British New Guinea becomes the Australian Territory of Papua",
    "source": {
@@ -2127,8 +2503,7 @@
       "PNG-1244",
       "PNG-1249",
       "PNG-1254",
-      "PNG-1252",
-      "PNG-1246"
+      "PNG-1252"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2151,6 +2526,27 @@
    ]
   },
   {
+   "date": "1904-01-01",
+   "what": "Missions and police reach the west of Cape York (Mapoon 1891, Aurukun 1904)",
+   "source": {
+    "title": "Aurukun, Queensland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aurukun,_Queensland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cape-york-qld"
+     ],
+     "owner": "Wik",
+     "source": {
+      "title": "Wik peoples (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wik_peoples"
+     }
+    }
+   ]
+  },
+  {
    "date": "1901-01-01",
    "what": "Federation: the six colonies unite as the Commonwealth of Australia",
    "source": {
@@ -2164,7 +2560,19 @@
       "AUS-2654",
       "AUS-2653",
       "AUS-1932",
-      "AUS-2659"
+      "AUS-2659",
+      "ngunnawal-nsw",
+      "bathurst-nsw",
+      "hunter-nsw",
+      "monaro-nsw",
+      "yuin-nsw",
+      "gamilaraay-nsw",
+      "bundjalung-nsw",
+      "riverina-nsw",
+      "murray-west-nsw",
+      "darling-plains-nsw",
+      "barkindji-nsw",
+      "darling-downs-nsw"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2175,7 +2583,15 @@
     },
     {
      "pieces": [
-      "AUS-2656"
+      "AUS-2656",
+      "monaro-vic",
+      "riverina-vic",
+      "murray-west-vic",
+      "kulin-vic",
+      "gunditjmara-vic",
+      "gunai-vic",
+      "wimmera-vic",
+      "yorta-yorta-vic"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2187,7 +2603,23 @@
     {
      "pieces": [
       "AUS-2657",
-      "qld-west"
+      "qld-west",
+      "gamilaraay-qld",
+      "bundjalung-qld",
+      "darling-plains-qld",
+      "barkindji-qld",
+      "moreton-qld",
+      "darling-downs-qld",
+      "wide-bay-qld",
+      "maranoa-qld",
+      "fitzroy-qld",
+      "kennedy-qld",
+      "far-north-qld",
+      "gulf-qld",
+      "channel-qld",
+      "central-west-qld",
+      "gulf-qldw",
+      "channel-qldw"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2202,7 +2634,25 @@
       "AUS-2650",
       "nt-west",
       "sa-west",
-      "sa-middle"
+      "murray-west-sa",
+      "barkindji-sa",
+      "gunditjmara-sa",
+      "kaurna-sa",
+      "lower-murray-sa",
+      "eyre-sa",
+      "flinders-sa",
+      "dieri-sa",
+      "wirangu-sam",
+      "mirning-sa-saw",
+      "warumungu-nt",
+      "arrernte-nt",
+      "barkly-nt",
+      "alyawarre-nt",
+      "larrakia-ntw",
+      "top-end-ntw",
+      "victoria-river-ntw",
+      "warumungu-ntw",
+      "arrernte-ntw"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2214,7 +2664,16 @@
     {
      "pieces": [
       "AUS-2651",
-      "king-george-sound"
+      "king-george-sound",
+      "perth-wa",
+      "south-west-wa",
+      "mid-west-wa",
+      "murchison-wa",
+      "pilbara-wa",
+      "west-kimberley-wa",
+      "east-kimberley-wa",
+      "goldfields-wa",
+      "nullarbor-wa"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2226,7 +2685,10 @@
     {
      "pieces": [
       "AUS-2660",
-      "AUS+00?"
+      "AUS+00?",
+      "palawa-west-tas",
+      "palawa-northeast-tas",
+      "palawa-east-tas"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2260,6 +2722,27 @@
    ]
   },
   {
+   "date": "1893-01-01",
+   "what": "Gold rushes at Coolgardie and Kalgoorlie open the Eastern Goldfields",
+   "source": {
+    "title": "Coolgardie, Western Australia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Coolgardie,_Western_Australia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "goldfields-wa"
+     ],
+     "owner": "Wangkatha",
+     "source": {
+      "title": "Wangkatha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wangkatha"
+     }
+    }
+   ]
+  },
+  {
    "date": "1888-10-02",
    "what": "Germany annexes Nauru",
    "source": {
@@ -2272,12 +2755,11 @@
      "pieces": [
       "NRU"
      ],
-     "owner": null,
+     "owner": "Nauruans",
      "source": {
-      "title": "Nauru (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nauru"
-     },
-     "note": "Held by its twelve clans; no colonial state"
+      "title": "Nauruans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nauruans"
+     }
     }
    ]
   },
@@ -2316,12 +2798,11 @@
      "pieces": [
       "PNG-1245"
      ],
-     "owner": null,
+     "owner": "Peoples of New Guinea",
      "source": {
-      "title": "Bougainville Island (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bougainville_Island"
-     },
-     "note": "Held by its own peoples; no colonial state"
+      "title": "History of Papua New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Papua_New_Guinea"
+     }
     }
    ]
   },
@@ -2348,6 +2829,47 @@
    ]
   },
   {
+   "date": "1885-01-01",
+   "what": "Pastoralists take up the Barkly Tableland and the Gulf country",
+   "source": {
+    "title": "Barkly Tableland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barkly_Tableland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "barkly-nt"
+     ],
+     "owner": "Wambaya",
+     "source": {
+      "title": "Wambaya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wambaya"
+     }
+    },
+    {
+     "pieces": [
+      "alyawarre-nt"
+     ],
+     "owner": "Alyawarre",
+     "source": {
+      "title": "Alyawarre (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alyawarre"
+     }
+    },
+    {
+     "pieces": [
+      "east-kimberley-wa"
+     ],
+     "owner": "Gija",
+     "source": {
+      "title": "Gija (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gija"
+     }
+    }
+   ]
+  },
+  {
    "date": "1884-11-06",
    "what": "Britain proclaims a protectorate over south-eastern New Guinea at Port Moresby",
    "source": {
@@ -2363,15 +2885,13 @@
       "PNG-1249",
       "PNG-1254",
       "PNG-1252",
-      "PNG-1246",
       "PNG-1256"
      ],
-     "owner": null,
+     "owner": "Peoples of New Guinea",
      "source": {
-      "title": "British New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_New_Guinea"
-     },
-     "note": "Held by its own peoples; no colonial state"
+      "title": "History of Papua New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Papua_New_Guinea"
+     }
     }
    ]
   },
@@ -2390,21 +2910,90 @@
       "PNG-1239",
       "PNG-1240",
       "PNG-1253",
-      "PNG-1242",
-      "PNG-1238",
-      "PNG-1247",
-      "PNG-1243",
       "PNG-1257",
       "PNG-1250",
       "PNG-1255",
       "PNG-1251"
      ],
-     "owner": null,
+     "owner": "Peoples of New Guinea",
      "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "note": "Held by its own peoples; no colonial state"
+      "title": "History of Papua New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Papua_New_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-01-01",
+   "what": "The Kalkadoon are defeated at Battle Mountain",
+   "source": {
+    "title": "Kalkadoon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kalkadoon"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gulf-qld",
+      "gulf-qldw"
+     ],
+     "owner": "Kalkadoon",
+     "source": {
+      "title": "Kalkadoon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kalkadoon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-01-01",
+   "what": "Victoria River Downs station is founded",
+   "source": {
+    "title": "Victoria River Downs Station (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Victoria_River_Downs_Station"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "victoria-river-ntw"
+     ],
+     "owner": "Gurindji",
+     "source": {
+      "title": "Gurindji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gurindji"
+     }
+    },
+    {
+     "pieces": [
+      "west-kimberley-wa"
+     ],
+     "owner": "Bunuba",
+     "source": {
+      "title": "Bunuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bunuba"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-01-01",
+   "what": "Miners and settlers spread from Pine Creek to the Daly River",
+   "source": {
+    "title": "Pine Creek, Northern Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pine_Creek,_Northern_Territory"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "top-end-ntw"
+     ],
+     "owner": "Jawoyn",
+     "source": {
+      "title": "Jawoyn (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jawoyn"
+     }
     }
    ]
   },
@@ -2427,6 +3016,229 @@
       "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
      },
      "territory": "Cocos (Keeling) Islands"
+    }
+   ]
+  },
+  {
+   "date": "1877-01-01",
+   "what": "The Eucla telegraph station opens on the Nullarbor coast",
+   "source": {
+    "title": "Eucla (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eucla"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mirning-sa-saw",
+      "nullarbor-wa"
+     ],
+     "owner": "Mirning",
+     "source": {
+      "title": "Mirning (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mirning"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-01-01",
+   "what": "The Palmer River gold rush and the founding of Cooktown and Cairns open the far north of Queensland",
+   "source": {
+    "title": "Palmer River Gold Rush (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Palmer_River_Gold_Rush"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "far-north-qld"
+     ],
+     "owner": "Kuku Yalanji",
+     "source": {
+      "title": "Kuku Yalanji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kuku_Yalanji"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-01-01",
+   "what": "Pastoralists take up the upper Murchison",
+   "source": {
+    "title": "Murchison (region) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Murchison_(region)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "murchison-wa"
+     ],
+     "owner": "Wajarri",
+     "source": {
+      "title": "Wajarri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wajarri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-08-22",
+   "what": "The Overland Telegraph line is completed through Central Australia",
+   "source": {
+    "title": "Australian Overland Telegraph Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Australian_Overland_Telegraph_Line"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "warumungu-nt",
+      "warumungu-ntw"
+     ],
+     "owner": "Warumungu",
+     "source": {
+      "title": "Warumungu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Warumungu"
+     }
+    },
+    {
+     "pieces": [
+      "arrernte-nt",
+      "arrernte-ntw"
+     ],
+     "owner": "Arrernte",
+     "source": {
+      "title": "Arrernte people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arrernte_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-01-01",
+   "what": "Pastoralists and missionaries reach the Lake Eyre basin",
+   "source": {
+    "title": "Dieri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dieri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dieri-sa"
+     ],
+     "owner": "Dieri",
+     "source": {
+      "title": "Dieri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dieri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-01-01",
+   "what": "Pastoralists take up the Channel Country and western Queensland",
+   "source": {
+    "title": "Channel Country (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Channel_Country"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "channel-qld",
+      "channel-qldw"
+     ],
+     "owner": "Wangkumara",
+     "source": {
+      "title": "Wangkumara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wangkumara"
+     }
+    },
+    {
+     "pieces": [
+      "central-west-qld"
+     ],
+     "owner": "Iningai",
+     "source": {
+      "title": "Iningai (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iningai"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-02-05",
+   "what": "George Goyder founds Palmerston (Darwin) on Larrakia land",
+   "source": {
+    "title": "Darwin, Northern Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "larrakia-ntw"
+     ],
+     "owner": "Larrakia",
+     "source": {
+      "title": "Larrakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Larrakia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-01-01",
+   "what": "Pastoralists settle the Pilbara around Roebourne",
+   "source": {
+    "title": "Roebourne (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Roebourne"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pilbara-wa"
+     ],
+     "owner": "Ngarluma",
+     "source": {
+      "title": "Ngarluma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ngarluma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-01-01",
+   "what": "Pastoralists take up the far west coast of South Australia",
+   "source": {
+    "title": "Wirangu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wirangu"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "wirangu-sam"
+     ],
+     "owner": "Wirangu",
+     "source": {
+      "title": "Wirangu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wirangu"
+     }
+    },
+    {
+     "pieces": [
+      "kennedy-qld"
+     ],
+     "owner": "Birri Gubba",
+     "source": {
+      "title": "Birri Gubba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Birri_Gubba"
+     }
     }
    ]
   },
@@ -2476,6 +3288,27 @@
    ]
   },
   {
+   "date": "1861-01-01",
+   "what": "Squatters take up central Queensland (Hornet Bank 1857, Cullin-la-ringo 1861)",
+   "source": {
+    "title": "Cullin-la-ringo massacre (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cullin-la-ringo_massacre"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fitzroy-qld"
+     ],
+     "owner": "Darumbal",
+     "source": {
+      "title": "Darumbal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Darumbal"
+     }
+    }
+   ]
+  },
+  {
    "date": "1860-12-01",
    "what": "South Australia's western border moves from 132° to 129°E, taking in \"No Man's Land\"",
    "source": {
@@ -2498,6 +3331,39 @@
    ]
   },
   {
+   "date": "1860-01-01",
+   "what": "Pastoralists take up the Darling River runs",
+   "source": {
+    "title": "Barkindji (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barkindji"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "barkindji-nsw",
+      "barkindji-sa",
+      "barkindji-qld"
+     ],
+     "owner": "Barkindji",
+     "source": {
+      "title": "Barkindji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barkindji"
+     }
+    },
+    {
+     "pieces": [
+      "mid-west-wa"
+     ],
+     "owner": "Yamatji",
+     "source": {
+      "title": "Yamatji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yamatji"
+     }
+    }
+   ]
+  },
+  {
    "date": "1859-12-10",
    "what": "Queensland separates from New South Wales",
    "source": {
@@ -2509,7 +3375,14 @@
     {
      "pieces": [
       "AUS-2657",
-      "qld-west"
+      "qld-west",
+      "gamilaraay-qld",
+      "bundjalung-qld",
+      "darling-plains-qld",
+      "moreton-qld",
+      "darling-downs-qld",
+      "wide-bay-qld",
+      "maranoa-qld"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2576,7 +3449,10 @@
     {
      "pieces": [
       "AUS-2660",
-      "AUS+00?"
+      "AUS+00?",
+      "palawa-west-tas",
+      "palawa-northeast-tas",
+      "palawa-east-tas"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2584,6 +3460,37 @@
       "url": "https://en.wikipedia.org/wiki/Van_Diemen's_Land"
      },
      "territory": "Van Diemen's Land"
+    }
+   ]
+  },
+  {
+   "date": "1855-01-01",
+   "what": "Pastoralists take up Eyre Peninsula, Yorke Peninsula and the Flinders Ranges",
+   "source": {
+    "title": "Eyre Peninsula (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eyre_Peninsula"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "eyre-sa"
+     ],
+     "owner": "Barngarla",
+     "source": {
+      "title": "Barngarla (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barngarla"
+     }
+    },
+    {
+     "pieces": [
+      "flinders-sa"
+     ],
+     "owner": "Adnyamathanha",
+     "source": {
+      "title": "Adnyamathanha (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Adnyamathanha"
+     }
     }
    ]
   },
@@ -2598,7 +3505,15 @@
    "before": [
     {
      "pieces": [
-      "AUS-2656"
+      "AUS-2656",
+      "monaro-vic",
+      "riverina-vic",
+      "murray-west-vic",
+      "kulin-vic",
+      "gunditjmara-vic",
+      "gunai-vic",
+      "wimmera-vic",
+      "yorta-yorta-vic"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2606,6 +3521,114 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
      },
      "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1850-01-01",
+   "what": "Settlers take up the Burnett and Wide Bay",
+   "source": {
+    "title": "Wide Bay–Burnett (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wide_Bay–Burnett"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "wide-bay-qld"
+     ],
+     "owner": "Kabi Kabi",
+     "source": {
+      "title": "Kabi Kabi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kabi_Kabi"
+     }
+    },
+    {
+     "pieces": [
+      "maranoa-qld"
+     ],
+     "owner": "Mandandanji",
+     "source": {
+      "title": "Mandandanji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandandanji"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-01-01",
+   "what": "Squatters take up the plains of the Barwon and Darling",
+   "source": {
+    "title": "Ngiyampaa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ngiyampaa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "darling-plains-nsw",
+      "darling-plains-qld"
+     ],
+     "owner": "Ngiyampaa",
+     "source": {
+      "title": "Ngiyampaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ngiyampaa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-01-01",
+   "what": "Squatters take up the Wimmera and the lower Murrumbidgee",
+   "source": {
+    "title": "Wotjobaluk (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wotjobaluk"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "murray-west-nsw",
+      "murray-west-vic",
+      "wimmera-vic",
+      "murray-west-sa"
+     ],
+     "owner": "Wotjobaluk",
+     "source": {
+      "title": "Wotjobaluk (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wotjobaluk"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1845-01-01",
+   "what": "Settlers take up the Lower Murray and the South East of South Australia",
+   "source": {
+    "title": "Ngarrindjeri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ngarrindjeri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lower-murray-sa"
+     ],
+     "owner": "Ngarrindjeri",
+     "source": {
+      "title": "Ngarrindjeri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ngarrindjeri"
+     }
+    },
+    {
+     "pieces": [
+      "south-west-wa"
+     ],
+     "owner": "Noongar",
+     "source": {
+      "title": "Noongar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Noongar"
+     }
     }
    ]
   },
@@ -2632,6 +3655,177 @@
    ]
   },
   {
+   "date": "1844-01-01",
+   "what": "Squatters take up Gippsland",
+   "source": {
+    "title": "Gunaikurnai (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gunaikurnai"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gunai-vic"
+     ],
+     "owner": "Gunai",
+     "source": {
+      "title": "Gunaikurnai (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gunaikurnai"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-02-11",
+   "what": "Moreton Bay is opened to free settlers after the penal settlement closes",
+   "source": {
+    "title": "Moreton Bay penal settlement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Moreton_Bay_penal_settlement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "moreton-qld"
+     ],
+     "owner": "Yuggera",
+     "source": {
+      "title": "Yuggera (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yuggera"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-01-01",
+   "what": "Squatters and cedar cutters take up the Clarence and Richmond rivers",
+   "source": {
+    "title": "Bundjalung people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bundjalung_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bundjalung-nsw",
+      "bundjalung-qld"
+     ],
+     "owner": "Bundjalung",
+     "source": {
+      "title": "Bundjalung people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bundjalung_people"
+     }
+    },
+    {
+     "pieces": [
+      "gunditjmara-vic",
+      "gunditjmara-sa"
+     ],
+     "owner": "Gunditjmara",
+     "source": {
+      "title": "Gunditjmara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gunditjmara"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-01-01",
+   "what": "Squatters take up the Murrumbidgee and the Riverina",
+   "source": {
+    "title": "Riverina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Riverina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "riverina-nsw",
+      "riverina-vic"
+     ],
+     "owner": "Wiradjuri",
+     "source": {
+      "title": "Wiradjuri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wiradjuri"
+     }
+    },
+    {
+     "pieces": [
+      "darling-downs-nsw",
+      "darling-downs-qld"
+     ],
+     "owner": "Jarowair",
+     "source": {
+      "title": "Jarowair (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jarowair"
+     }
+    },
+    {
+     "pieces": [
+      "yorta-yorta-vic"
+     ],
+     "owner": "Yorta Yorta",
+     "source": {
+      "title": "Yorta Yorta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yorta_Yorta"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1838-01-01",
+   "what": "Squatters take up the Liverpool Plains and New England (Myall Creek massacre, June 1838)",
+   "source": {
+    "title": "Myall Creek massacre (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Myall_Creek_massacre"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gamilaraay-nsw",
+      "gamilaraay-qld"
+     ],
+     "owner": "Gamilaraay",
+     "source": {
+      "title": "Gamilaraay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gamilaraay"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1837-01-01",
+   "what": "Settlers from Van Diemen's Land take up the Kulin land around Port Phillip",
+   "source": {
+    "title": "Port Phillip District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Port_Phillip_District"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kulin-vic"
+     ],
+     "owner": "Kulin",
+     "source": {
+      "title": "Kulin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kulin"
+     }
+    },
+    {
+     "pieces": [
+      "kaurna-sa"
+     ],
+     "owner": "Kaurna",
+     "source": {
+      "title": "Kaurna (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kaurna"
+     }
+    }
+   ]
+  },
+  {
    "date": "1836-12-28",
    "what": "The Province of South Australia is proclaimed at Holdfast Bay",
    "source": {
@@ -2643,8 +3837,7 @@
     {
      "pieces": [
       "AUS-2655",
-      "sa-west",
-      "sa-middle"
+      "sa-west"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2652,6 +3845,29 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
      },
      "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1832-01-01",
+   "what": "The Black War ends: the last Big River and Oyster Bay people come in to George Augustus Robinson",
+   "source": {
+    "title": "Black War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Black_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "palawa-west-tas",
+      "palawa-northeast-tas",
+      "palawa-east-tas"
+     ],
+     "owner": "Palawa",
+     "source": {
+      "title": "Aboriginal Tasmanians (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aboriginal_Tasmanians"
+     }
     }
    ]
   },
@@ -2674,6 +3890,48 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
      },
      "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1830-01-01",
+   "what": "Settlers take up the Monaro and the south coast",
+   "source": {
+    "title": "Monaro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Monaro"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "monaro-nsw",
+      "monaro-vic"
+     ],
+     "owner": "Ngarigo",
+     "source": {
+      "title": "Ngarigo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ngarigo"
+     }
+    },
+    {
+     "pieces": [
+      "yuin-nsw"
+     ],
+     "owner": "Yuin",
+     "source": {
+      "title": "Yuin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yuin"
+     }
+    },
+    {
+     "pieces": [
+      "perth-wa"
+     ],
+     "owner": "Noongar",
+     "source": {
+      "title": "Noongar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Noongar"
+     }
     }
    ]
   },
@@ -2723,12 +3981,32 @@
      "pieces": [
       "king-george-sound"
      ],
-     "owner": null,
+     "owner": "Noongar",
      "source": {
-      "title": "King George Sound (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/King_George_Sound"
-     },
-     "note": "Not yet claimed by Britain, held by no state"
+      "title": "Noongar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Noongar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-01-01",
+   "what": "Settlers take up the upper Hunter Valley",
+   "source": {
+    "title": "Hunter Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hunter_Region"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hunter-nsw"
+     ],
+     "owner": "Wonnarua",
+     "source": {
+      "title": "Wonnarua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wonnarua"
+     }
     }
    ]
   },
@@ -2767,8 +4045,7 @@
     {
      "pieces": [
       "nt-west",
-      "sa-west",
-      "sa-middle"
+      "sa-west"
      ],
      "owner": null,
      "source": {
@@ -2798,6 +4075,49 @@
       "url": "https://en.wikipedia.org/wiki/Norfolk_Island"
      },
      "note": "Abandoned in 1814; held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1825-01-01",
+   "what": "Settlers take up the Limestone Plains and the southern tablelands",
+   "source": {
+    "title": "Ngunnawal (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ngunnawal"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ngunnawal-nsw",
+      "AUS-2653"
+     ],
+     "owner": "Ngunnawal",
+     "source": {
+      "title": "Ngunnawal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ngunnawal"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-12-11",
+   "what": "Martial law ends west of the Blue Mountains after the Bathurst War: the colony holds the Wiradjuri land around Bathurst",
+   "source": {
+    "title": "Bathurst War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bathurst_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bathurst-nsw"
+     ],
+     "owner": "Wiradjuri",
+     "source": {
+      "title": "Wiradjuri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wiradjuri"
+     }
     }
    ]
   }
