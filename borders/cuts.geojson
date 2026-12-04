@@ -34585,6 +34585,201 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "nt-west",
+    "from": "AUS-2650",
+    "note": "The Northern Territory west of 135°E, outside New South Wales until its boundary moved to 129°E in 1825",
+    "source": {
+     "title": "Northern Territory borders (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Northern_Territory_borders"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       128.5,
+       -26.5
+      ],
+      [
+       135.0,
+       -26.5
+      ],
+      [
+       135.0,
+       -10.0
+      ],
+      [
+       128.5,
+       -10.0
+      ],
+      [
+       128.5,
+       -26.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sa-west",
+    "from": "AUS-2655",
+    "note": "South Australia west of 132°E, the strip left with New South Wales (\"No Man's Land\") until it was added to South Australia",
+    "source": {
+     "title": "South Australian borders (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/South_Australian_borders"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       128.5,
+       -38.0
+      ],
+      [
+       132.0,
+       -38.0
+      ],
+      [
+       132.0,
+       -25.5
+      ],
+      [
+       128.5,
+       -25.5
+      ],
+      [
+       128.5,
+       -38.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sa-middle",
+    "from": "AUS-2655",
+    "note": "South Australia between 132° and 135°E, outside New South Wales until its boundary moved to 129°E in 1825",
+    "source": {
+     "title": "South Australian borders (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/South_Australian_borders"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       132.0,
+       -38.0
+      ],
+      [
+       135.0,
+       -38.0
+      ],
+      [
+       135.0,
+       -25.5
+      ],
+      [
+       132.0,
+       -25.5
+      ],
+      [
+       132.0,
+       -38.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "qld-west",
+    "from": "AUS-2657",
+    "note": "Queensland west of 141°E and north of 26°S, added to the colony in 1862",
+    "source": {
+     "title": "Queensland borders (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Queensland_borders"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       137.5,
+       -26.0
+      ],
+      [
+       141.0,
+       -26.0
+      ],
+      [
+       141.0,
+       -10.0
+      ],
+      [
+       137.5,
+       -10.0
+      ],
+      [
+       137.5,
+       -26.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "king-george-sound",
+    "from": "AUS-2651",
+    "note": "King George Sound (Albany), a New South Wales military post from 1826 until it was handed to the Swan River Colony in 1831",
+    "source": {
+     "title": "King George Sound (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/King_George_Sound"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       117.2,
+       -35.3
+      ],
+      [
+       118.6,
+       -35.3
+      ],
+      [
+       118.6,
+       -34.6
+      ],
+      [
+       117.2,
+       -34.6
+      ],
+      [
+       117.2,
+       -35.3
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
