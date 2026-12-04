@@ -104,9 +104,55 @@
    ],
    "from": 1918,
    "why": "Polish Cieszyn Silesia and Bielsko: Austrian until 1918, annexed by Germany in 1939-45"
+  },
+  {
+   "pieces": [
+    "NAM-3339",
+    "NAM-3348",
+    "NAM-3340",
+    "NAM-3349",
+    "NAM-3353",
+    "NAM-3338",
+    "NAM-3347",
+    "NAM-3350",
+    "NAM-3351",
+    "NAM-3352",
+    "NAM-3355",
+    "NAM-3354",
+    "NAM-3356",
+    "walvis-bay",
+    "RWA",
+    "BDI",
+    "WSM",
+    "MHL-4969",
+    "MHL-4968"
+   ],
+   "from": 1815,
+   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994), Rwanda, Burundi, Samoa and the Marshall Islands"
   }
  ],
  "changes": [
+  {
+   "date": "1994-03-01",
+   "what": "South Africa hands Walvis Bay to Namibia",
+   "source": {
+    "title": "Walvis Bay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "walvis-bay"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "Walvis Bay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
+     }
+    }
+   ]
+  },
   {
    "date": "1993-01-01",
    "what": "Czechoslovakia splits: the Czech Republic becomes independent",
@@ -396,6 +442,356 @@
        "title": "West Berlin (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/West_Berlin"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-03-21",
+   "what": "Namibia becomes independent",
+   "source": {
+    "title": "Namibia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Namibia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3339",
+      "NAM-3348",
+      "NAM-3340",
+      "NAM-3349",
+      "NAM-3353"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1966-10-27",
+      "note": "The UN ended South Africa’s mandate in October 1966 and took the territory under its own responsibility; South Africa kept ruling it, illegally in the view of the International Court of Justice (1971), until independence in 1990",
+      "source": {
+       "title": "United Nations General Assembly Resolution 2145 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2145"
+      },
+      "trust": true
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3338"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1966-10-27",
+      "note": "The UN ended South Africa’s mandate in October 1966 and took the territory under its own responsibility; South Africa kept ruling it, illegally in the view of the International Court of Justice (1971), until independence in 1990",
+      "source": {
+       "title": "United Nations General Assembly Resolution 2145 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2145"
+      },
+      "trust": true
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3347",
+      "NAM-3350",
+      "NAM-3351",
+      "NAM-3352",
+      "NAM-3355",
+      "NAM-3354"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1966-10-27",
+      "note": "The UN ended South Africa’s mandate in October 1966 and took the territory under its own responsibility; South Africa kept ruling it, illegally in the view of the International Court of Justice (1971), until independence in 1990",
+      "source": {
+       "title": "United Nations General Assembly Resolution 2145 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2145"
+      },
+      "trust": true
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3356"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1966-10-27",
+      "note": "The UN ended South Africa’s mandate in October 1966 and took the territory under its own responsibility; South Africa kept ruling it, illegally in the view of the International Court of Justice (1971), until independence in 1990",
+      "source": {
+       "title": "United Nations General Assembly Resolution 2145 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2145"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1986-10-21",
+   "what": "The trusteeship ends for the Marshall Islands, independent in free association with the United States",
+   "source": {
+    "title": "Marshall Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+     },
+     "territory": "Trust Territory of the Pacific Islands",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1947-07-18",
+      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
+      "source": {
+       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+      },
+      "trust": true
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+     },
+     "territory": "Trust Territory of the Pacific Islands",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1947-07-18",
+      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
+      "source": {
+       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1966-10-27",
+   "what": "The UN General Assembly ends South Africa’s mandate over South West Africa",
+   "source": {
+    "title": "United Nations General Assembly Resolution 2145 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2145"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3339",
+      "NAM-3348",
+      "NAM-3340",
+      "NAM-3349",
+      "NAM-3353"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by South Africa under a League of Nations class C mandate, given out under the Treaty of Versailles; South Africa refused to place it under UN trusteeship after 1946, and the International Court of Justice held in 1950 that the mandate still stood",
+      "source": {
+       "title": "South West Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3338"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by South Africa under a League of Nations class C mandate, given out under the Treaty of Versailles; South Africa refused to place it under UN trusteeship after 1946, and the International Court of Justice held in 1950 that the mandate still stood",
+      "source": {
+       "title": "South West Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3347",
+      "NAM-3350",
+      "NAM-3351",
+      "NAM-3352",
+      "NAM-3355",
+      "NAM-3354"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by South Africa under a League of Nations class C mandate, given out under the Treaty of Versailles; South Africa refused to place it under UN trusteeship after 1946, and the International Court of Justice held in 1950 that the mandate still stood",
+      "source": {
+       "title": "South West Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3356"
+     ],
+     "owner": "South Africa",
+     "source": {
+      "title": "South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+     },
+     "territory": "South West Africa",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by South Africa under a League of Nations class C mandate, given out under the Treaty of Versailles; South Africa refused to place it under UN trusteeship after 1946, and the International Court of Justice held in 1950 that the mandate still stood",
+      "source": {
+       "title": "South West Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-07-01",
+   "what": "Rwanda and Burundi become independent",
+   "source": {
+    "title": "Ruanda-Urundi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "RWA"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "territory": "Ruanda-Urundi",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1946-12-13",
+      "note": "A United Nations trust territory administered by Belgium",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      },
+      "trust": true
+     }
+    },
+    {
+     "pieces": [
+      "BDI"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "territory": "Ruanda-Urundi",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1946-12-13",
+      "note": "A United Nations trust territory administered by Belgium",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-01-01",
+   "what": "Western Samoa becomes independent",
+   "source": {
+    "title": "Samoa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Samoa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "WSM"
+     ],
+     "owner": "New Zealand",
+     "source": {
+      "title": "Western Samoa Trust Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Western_Samoa_Trust_Territory"
+     },
+     "territory": "Western Samoa",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1946-12-13",
+      "note": "A United Nations trust territory administered by New Zealand",
+      "source": {
+       "title": "Western Samoa Trust Territory (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Western_Samoa_Trust_Territory"
+      },
+      "trust": true
      }
     }
    ]
@@ -1109,6 +1505,134 @@
        "url": "https://en.wikipedia.org/wiki/West_Berlin"
       },
       "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-07-18",
+   "what": "The UN places the former Japanese mandate under US trusteeship as the Trust Territory of the Pacific Islands",
+   "source": {
+    "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1944-01-31",
+      "note": "Taken by US forces in the Gilbert and Marshall Islands campaign; the Japanese garrisons the US bypassed (Jaluit, Mili, Maloelap, Wotje) held out until the surrender in September 1945",
+      "source": {
+       "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1944-02-04",
+      "note": "Taken by US forces in the Gilbert and Marshall Islands campaign; the Japanese garrisons the US bypassed (Jaluit, Mili, Maloelap, Wotje) held out until the surrender in September 1945",
+      "source": {
+       "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-12-13",
+   "what": "Ruanda-Urundi and Western Samoa become UN trust territories instead of League of Nations mandates",
+   "source": {
+    "title": "United Nations trust territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "RWA"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "territory": "Ruanda-Urundi",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      },
+      "trust": true,
+      "confirmed": "1922-07-20"
+     }
+    },
+    {
+     "pieces": [
+      "BDI"
+     ],
+     "owner": "Belgium",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "territory": "Ruanda-Urundi",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      },
+      "trust": true,
+      "confirmed": "1922-07-20"
+     }
+    },
+    {
+     "pieces": [
+      "WSM"
+     ],
+     "owner": "New Zealand",
+     "source": {
+      "title": "Territory of Western Samoa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Western_Samoa"
+     },
+     "territory": "Western Samoa",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by New Zealand under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Territory of Western Samoa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Territory_of_Western_Samoa"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
      }
     }
    ]
@@ -2859,6 +3383,72 @@
    ]
   },
   {
+   "date": "1944-02-04",
+   "what": "US forces take Kwajalein in the Ralik Chain",
+   "source": {
+    "title": "Battle of Kwajalein (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kwajalein"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-01-31",
+   "what": "US forces land on Majuro in the Ratak Chain",
+   "source": {
+    "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
    "date": "1940-05-18",
    "what": "Germany annexes Eupen-Malmedy",
    "source": {
@@ -3764,7 +4354,7 @@
   },
   {
    "date": "1920-01-10",
-   "what": "The Treaty of Versailles comes into force: Posen, West Prussia, Danzig and Eupen-Malmedy are detached from Germany",
+   "what": "The Treaty of Versailles comes into force: Posen, West Prussia, Danzig and Eupen-Malmedy are detached from Germany; its colonies become League of Nations mandates",
    "source": {
     "title": "Treaty of Versailles (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
@@ -3821,6 +4411,204 @@
      "source": {
       "title": "Eupen-Malmedy (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Eupen-Malmedy"
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3339",
+      "NAM-3348",
+      "NAM-3340",
+      "NAM-3349",
+      "NAM-3353"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+     },
+     "territory": "German South West Africa",
+     "hatch": {
+      "by": "South Africa",
+      "since": "1915-07-09",
+      "note": "Conquered by South Africa in the South West Africa campaign; the German forces surrendered at Khorab on 9 July 1915",
+      "source": {
+       "title": "South West Africa campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa_campaign"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3338"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+     },
+     "territory": "German South West Africa",
+     "hatch": {
+      "by": "South Africa",
+      "since": "1915-07-09",
+      "note": "Conquered by South Africa in the South West Africa campaign; the German forces surrendered at Khorab on 9 July 1915",
+      "source": {
+       "title": "South West Africa campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa_campaign"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3347",
+      "NAM-3350",
+      "NAM-3351",
+      "NAM-3352",
+      "NAM-3355",
+      "NAM-3354"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+     },
+     "territory": "German South West Africa",
+     "hatch": {
+      "by": "South Africa",
+      "since": "1915-07-09",
+      "note": "Conquered by South Africa in the South West Africa campaign; the German forces surrendered at Khorab on 9 July 1915",
+      "source": {
+       "title": "South West Africa campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_West_Africa_campaign"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "NAM-3356"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Caprivi Strip (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
+     },
+     "territory": "German South West Africa",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1914-09-21",
+      "note": "Taken by the Northern Rhodesia Police at Schuckmannsburg in September 1914, at the start of the First World War",
+      "source": {
+       "title": "Caprivi Strip (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "RWA"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     },
+     "territory": "German East Africa",
+     "hatch": {
+      "by": "Belgium",
+      "since": "1916-05-06",
+      "note": "Taken by the Force Publique of the Belgian Congo in the East African campaign of 1916 and held under Belgian military rule",
+      "source": {
+       "title": "East African campaign (World War I) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "BDI"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     },
+     "territory": "German East Africa",
+     "hatch": {
+      "by": "Belgium",
+      "since": "1916-06-06",
+      "note": "Taken by the Force Publique of the Belgian Congo in the East African campaign of 1916 and held under Belgian military rule",
+      "source": {
+       "title": "East African campaign (World War I) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "WSM"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German Samoa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_Samoa"
+     },
+     "territory": "German Samoa",
+     "hatch": {
+      "by": "New Zealand",
+      "since": "1914-08-29",
+      "note": "Taken without a fight by the Samoa Expeditionary Force from New Zealand on 29 August 1914",
+      "source": {
+       "title": "Occupation of German Samoa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_German_Samoa"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea",
+     "hatch": {
+      "by": "Japan",
+      "since": "1914-10-03",
+      "note": "Taken by the Japanese navy, which landed at Jaluit on 3 October 1914, at the start of the First World War",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea",
+     "hatch": {
+      "by": "Japan",
+      "since": "1914-10-03",
+      "note": "Taken by the Japanese navy, which landed at Jaluit on 3 October 1914, at the start of the First World War",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "occupied": true
      }
     }
    ]
@@ -3949,6 +4737,448 @@
      "source": {
       "title": "Austrian Silesia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Austrian_Silesia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-06-06",
+   "what": "Belgian Congo troops take Usumbura in Burundi",
+   "source": {
+    "title": "East African campaign (World War I) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BDI"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     },
+     "territory": "German East Africa"
+    }
+   ]
+  },
+  {
+   "date": "1916-05-06",
+   "what": "Belgian Congo troops take Kigali in Rwanda",
+   "source": {
+    "title": "East African campaign (World War I) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "RWA"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     },
+     "territory": "German East Africa"
+    }
+   ]
+  },
+  {
+   "date": "1915-07-09",
+   "what": "The German forces in South West Africa surrender to South Africa at Khorab",
+   "source": {
+    "title": "South West Africa campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_West_Africa_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3339",
+      "NAM-3348",
+      "NAM-3340",
+      "NAM-3349",
+      "NAM-3353"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+     },
+     "territory": "German South West Africa"
+    },
+    {
+     "pieces": [
+      "NAM-3338"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+     },
+     "territory": "German South West Africa"
+    },
+    {
+     "pieces": [
+      "NAM-3347",
+      "NAM-3350",
+      "NAM-3351",
+      "NAM-3352",
+      "NAM-3355",
+      "NAM-3354"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Ovamboland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ovamboland"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-10-03",
+   "what": "Japan lands at Jaluit and takes the Marshall Islands from Germany",
+   "source": {
+    "title": "South Seas Mandate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea"
+    },
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea"
+    }
+   ]
+  },
+  {
+   "date": "1914-09-21",
+   "what": "The Northern Rhodesia Police take the Caprivi Strip from Germany",
+   "source": {
+    "title": "Caprivi Strip (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3356"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German South West Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+     },
+     "territory": "German South West Africa"
+    }
+   ]
+  },
+  {
+   "date": "1914-08-29",
+   "what": "New Zealand forces occupy German Samoa",
+   "source": {
+    "title": "Occupation of German Samoa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_German_Samoa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "WSM"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German Samoa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_Samoa"
+     },
+     "territory": "German Samoa"
+    }
+   ]
+  },
+  {
+   "date": "1910-05-31",
+   "what": "The Cape Colony, with Walvis Bay, joins the Union of South Africa",
+   "source": {
+    "title": "Union of South Africa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Union_of_South_Africa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "walvis-bay"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Cape Colony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cape_Colony"
+     },
+     "territory": "Cape Colony"
+    }
+   ]
+  },
+  {
+   "date": "1909-02-03",
+   "what": "Germany sets up a post at Schuckmannsburg and takes control of the Caprivi Strip",
+   "source": {
+    "title": "Caprivi Strip (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3356"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Caprivi Strip (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-04-01",
+   "what": "The Marshall Islands are joined to German New Guinea",
+   "source": {
+    "title": "Marshall Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+     },
+     "territory": "Marshall Islands"
+    },
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+     },
+     "territory": "Marshall Islands"
+    }
+   ]
+  },
+  {
+   "date": "1903-06-06",
+   "what": "By the Treaty of Kiganda, King Mwezi Gisabo of Burundi accepts German rule",
+   "source": {
+    "title": "Kingdom of Burundi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BDI"
+     ],
+     "owner": "Burundi",
+     "source": {
+      "title": "Kingdom of Burundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-03-01",
+   "what": "Germany raises its flag over Upolu and Savai’i, given to it by the Tripartite Convention of 1899",
+   "source": {
+    "title": "German Samoa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_Samoa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "WSM"
+     ],
+     "owner": "Samoa",
+     "source": {
+      "title": "Samoan Civil War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Samoan_Civil_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-03-01",
+   "what": "King Musinga of Rwanda accepts German protection and German posts follow",
+   "source": {
+    "title": "Kingdom of Rwanda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "RWA"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Kingdom of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-10-18",
+   "what": "German troops found Windhoek and take hold of central South West Africa",
+   "source": {
+    "title": "Windhoek (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Windhoek"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3339",
+      "NAM-3348",
+      "NAM-3340",
+      "NAM-3349",
+      "NAM-3353"
+     ],
+     "owner": null,
+     "source": {
+      "title": "History of Namibia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Namibia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-07-01",
+   "what": "The Heligoland–Zanzibar Treaty gives Germany the Caprivi Strip",
+   "source": {
+    "title": "Heligoland–Zanzibar Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Heligoland–Zanzibar_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3356"
+     ],
+     "owner": "Barotseland",
+     "source": {
+      "title": "Barotseland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barotseland"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-10-15",
+   "what": "Germany declares a protectorate over the Marshall Islands at Jaluit",
+   "source": {
+    "title": "Marshall Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4968"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-08-07",
+   "what": "Germany takes the coast of South West Africa under its protection at Lüderitz Bay; the Cape Colony annexes Walvis Bay",
+   "source": {
+    "title": "German South West Africa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_South_West_Africa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NAM-3338"
+     ],
+     "owner": null,
+     "source": {
+      "title": "History of Namibia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Namibia"
+     }
+    },
+    {
+     "pieces": [
+      "walvis-bay"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Walvis Bay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
+     },
+     "territory": "Walvis Bay"
+    }
+   ]
+  },
+  {
+   "date": "1878-03-12",
+   "what": "Britain annexes Walvis Bay",
+   "source": {
+    "title": "Walvis Bay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "walvis-bay"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Walvis Bay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
      }
     }
    ]
