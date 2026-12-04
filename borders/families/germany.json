@@ -48,10 +48,17 @@
     "rhine-british",
     "eupen-malmedy",
     "hlucin",
-    "north-schleswig"
+    "north-schleswig",
+    "starkenburg",
+    "palatinate",
+    "rheinhessen",
+    "coburg",
+    "baden-north",
+    "hohenzollern",
+    "baden-south"
    ],
-   "from": 1918,
-   "why": "Germany and the land it lost after the First World War, since the end of the German Empire"
+   "from": 1867,
+   "why": "Germany and the land it lost after the First World War, since the North German Confederation (1867); the South German states join in 1871"
   },
   {
    "pieces": [
@@ -1348,7 +1355,8 @@
     {
      "pieces": [
       "DEU-1574",
-      "mainz-bridgehead"
+      "mainz-bridgehead",
+      "starkenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -1369,7 +1377,9 @@
     {
      "pieces": [
       "DEU-1580",
-      "koblenz-zone"
+      "koblenz-zone",
+      "palatinate",
+      "rheinhessen"
      ],
      "owner": "Germany",
      "source": {
@@ -1389,7 +1399,8 @@
     },
     {
      "pieces": [
-      "DEU-1591"
+      "DEU-1591",
+      "coburg"
      ],
      "owner": "Germany",
      "source": {
@@ -1409,7 +1420,8 @@
     },
     {
      "pieces": [
-      "DEU-1573"
+      "DEU-1573",
+      "baden-north"
      ],
      "owner": "Germany",
      "source": {
@@ -1429,7 +1441,9 @@
     },
     {
      "pieces": [
-      "south-baden-wuerttemberg"
+      "south-baden-wuerttemberg",
+      "hohenzollern",
+      "baden-south"
      ],
      "owner": "Germany",
      "source": {
@@ -1986,7 +2000,9 @@
     {
      "pieces": [
       "DEU-1580",
-      "koblenz-zone"
+      "koblenz-zone",
+      "palatinate",
+      "rheinhessen"
      ],
      "owner": "Germany",
      "source": {
@@ -2676,7 +2692,8 @@
    "before": [
     {
      "pieces": [
-      "DEU-1591"
+      "DEU-1591",
+      "coburg"
      ],
      "owner": "Germany",
      "source": {
@@ -2739,7 +2756,8 @@
    "before": [
     {
      "pieces": [
-      "DEU-1573"
+      "DEU-1573",
+      "baden-north"
      ],
      "owner": "Germany",
      "source": {
@@ -2749,7 +2767,9 @@
     },
     {
      "pieces": [
-      "south-baden-wuerttemberg"
+      "south-baden-wuerttemberg",
+      "hohenzollern",
+      "baden-south"
      ],
      "owner": "Germany",
      "source": {
@@ -2953,7 +2973,8 @@
     {
      "pieces": [
       "DEU-1574",
-      "mainz-bridgehead"
+      "mainz-bridgehead",
+      "starkenburg"
      ],
      "owner": "Germany",
      "source": {
@@ -3016,7 +3037,9 @@
     {
      "pieces": [
       "DEU-1580",
-      "koblenz-zone"
+      "koblenz-zone",
+      "palatinate",
+      "rheinhessen"
      ],
      "owner": "Germany",
      "source": {
@@ -3977,7 +4000,9 @@
     {
      "pieces": [
       "DEU-1580",
-      "mainz-bridgehead"
+      "mainz-bridgehead",
+      "palatinate",
+      "rheinhessen"
      ],
      "owner": "Germany",
      "source": {
@@ -4646,7 +4671,9 @@
     {
      "pieces": [
       "DEU-1580",
-      "mainz-bridgehead"
+      "mainz-bridgehead",
+      "palatinate",
+      "rheinhessen"
      ],
      "owner": "Germany",
      "source": {
@@ -5179,6 +5206,61 @@
      "source": {
       "title": "Walvis Bay (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Walvis_Bay"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-01-01",
+   "what": "Bavaria, Württemberg, Baden and southern Hesse join the North German Confederation, which becomes the German Empire",
+   "source": {
+    "title": "Unification of Germany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Unification_of_Germany"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "baden-north",
+      "baden-south"
+     ],
+     "owner": "Baden",
+     "source": {
+      "title": "Grand Duchy of Baden (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Baden"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1573",
+      "south-baden-wuerttemberg"
+     ],
+     "owner": "Württemberg",
+     "source": {
+      "title": "Kingdom of Württemberg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Württemberg"
+     }
+    },
+    {
+     "pieces": [
+      "DEU-1591",
+      "palatinate"
+     ],
+     "owner": "Bavaria",
+     "source": {
+      "title": "Kingdom of Bavaria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Bavaria"
+     }
+    },
+    {
+     "pieces": [
+      "rheinhessen",
+      "starkenburg"
+     ],
+     "owner": "Hesse",
+     "source": {
+      "title": "Grand Duchy of Hesse (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Hesse"
      }
     }
    ]
