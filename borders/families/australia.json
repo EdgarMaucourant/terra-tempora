@@ -41,10 +41,15 @@
     "CXR",
     "ATC",
     "HMD",
-    "CSI"
+    "CSI",
+    "nt-west",
+    "sa-west",
+    "sa-middle",
+    "qld-west",
+    "king-george-sound"
    ],
-   "from": 1901,
-   "why": "Australia since Federation"
+   "from": 1815,
+   "why": "Australia and the colonies it grew from, back to 1815"
   }
  ],
  "changes": [
@@ -2181,7 +2186,8 @@
     },
     {
      "pieces": [
-      "AUS-2657"
+      "AUS-2657",
+      "qld-west"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2193,7 +2199,10 @@
     {
      "pieces": [
       "AUS-2655",
-      "AUS-2650"
+      "AUS-2650",
+      "nt-west",
+      "sa-west",
+      "sa-middle"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2204,7 +2213,8 @@
     },
     {
      "pieces": [
-      "AUS-2651"
+      "AUS-2651",
+      "king-george-sound"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2224,6 +2234,570 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_Tasmania"
      },
      "territory": "Tasmania"
+    }
+   ]
+  },
+  {
+   "date": "1900-01-01",
+   "what": "Christmas Island is placed under the Straits Settlements",
+   "source": {
+    "title": "Christmas Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CXR"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Christmas Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+     },
+     "territory": "Christmas Island"
+    }
+   ]
+  },
+  {
+   "date": "1888-10-02",
+   "what": "Germany annexes Nauru",
+   "source": {
+    "title": "Nauru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nauru"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NRU"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Nauru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nauru"
+     },
+     "note": "Held by its twelve clans; no colonial state"
+    }
+   ]
+  },
+  {
+   "date": "1888-06-06",
+   "what": "Britain annexes Christmas Island",
+   "source": {
+    "title": "Christmas Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CXR"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Christmas Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Christmas_Island"
+     },
+     "note": "Uninhabited, held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1886-10-28",
+   "what": "Germany takes Bougainville and Buka under its protection, after the Anglo-German division of the Solomon Islands",
+   "source": {
+    "title": "German New Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PNG-1245"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Bougainville Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bougainville_Island"
+     },
+     "note": "Held by its own peoples; no colonial state"
+    }
+   ]
+  },
+  {
+   "date": "1886-03-01",
+   "what": "The Cocos Islands are placed under the governor of the Straits Settlements",
+   "source": {
+    "title": "Cocos (Keeling) Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CCK"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Ceylon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Ceylon"
+     },
+     "territory": "British Ceylon"
+    }
+   ]
+  },
+  {
+   "date": "1884-11-06",
+   "what": "Britain proclaims a protectorate over south-eastern New Guinea at Port Moresby",
+   "source": {
+    "title": "British New Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_New_Guinea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PNG-1248",
+      "PNG-1244",
+      "PNG-1249",
+      "PNG-1254",
+      "PNG-1252",
+      "PNG-1246",
+      "PNG-1256"
+     ],
+     "owner": null,
+     "source": {
+      "title": "British New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_New_Guinea"
+     },
+     "note": "Held by its own peoples; no colonial state"
+    }
+   ]
+  },
+  {
+   "date": "1884-11-03",
+   "what": "Germany raises its flag over north-eastern New Guinea and the Bismarck Archipelago",
+   "source": {
+    "title": "German New Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PNG-1241",
+      "PNG-1239",
+      "PNG-1240",
+      "PNG-1253",
+      "PNG-1242",
+      "PNG-1238",
+      "PNG-1247",
+      "PNG-1243",
+      "PNG-1257",
+      "PNG-1250",
+      "PNG-1255",
+      "PNG-1251"
+     ],
+     "owner": null,
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "note": "Held by its own peoples; no colonial state"
+    }
+   ]
+  },
+  {
+   "date": "1878-11-22",
+   "what": "The Cocos Islands are placed under the governor of Ceylon",
+   "source": {
+    "title": "Cocos (Keeling) Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CCK"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Cocos (Keeling) Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
+     },
+     "territory": "Cocos (Keeling) Islands"
+    }
+   ]
+  },
+  {
+   "date": "1863-07-06",
+   "what": "The Northern Territory is annexed to South Australia",
+   "source": {
+    "title": "Northern Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Northern_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2650",
+      "nt-west"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1862-03-13",
+   "what": "Queensland's western border moves from 141° to 138°E",
+   "source": {
+    "title": "Queensland borders (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Queensland_borders"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "qld-west"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1860-12-01",
+   "what": "South Australia's western border moves from 132° to 129°E, taking in \"No Man's Land\"",
+   "source": {
+    "title": "South Australian borders (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Australian_borders"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sa-west"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1859-12-10",
+   "what": "Queensland separates from New South Wales",
+   "source": {
+    "title": "Colony of Queensland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Queensland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2657",
+      "qld-west"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1857-04-01",
+   "what": "Britain annexes the Cocos (Keeling) Islands",
+   "source": {
+    "title": "Cocos (Keeling) Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CCK"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Cocos (Keeling) Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocos_(Keeling)_Islands"
+     },
+     "note": "Settled from 1827 by the Clunies-Ross family; held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1856-11-01",
+   "what": "Norfolk Island becomes a distinct settlement, home to the Pitcairn Islanders",
+   "source": {
+    "title": "Norfolk Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Norfolk_Island"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NFK"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Van Diemen's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Van_Diemen's_Land"
+     },
+     "territory": "Van Diemen's Land"
+    }
+   ]
+  },
+  {
+   "date": "1856-01-01",
+   "what": "Van Diemen's Land is renamed Tasmania",
+   "source": {
+    "title": "Colony of Tasmania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Tasmania"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2660",
+      "AUS+00?"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Van Diemen's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Van_Diemen's_Land"
+     },
+     "territory": "Van Diemen's Land"
+    }
+   ]
+  },
+  {
+   "date": "1851-07-01",
+   "what": "Victoria separates from New South Wales",
+   "source": {
+    "title": "Colony of Victoria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Victoria"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2656"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1844-09-29",
+   "what": "Norfolk Island passes from New South Wales to Van Diemen's Land",
+   "source": {
+    "title": "Norfolk Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Norfolk_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NFK"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1836-12-28",
+   "what": "The Province of South Australia is proclaimed at Holdfast Bay",
+   "source": {
+    "title": "Province of South Australia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Province_of_South_Australia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2655",
+      "sa-west",
+      "sa-middle"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1831-03-07",
+   "what": "King George Sound passes from New South Wales to the Swan River Colony",
+   "source": {
+    "title": "King George Sound (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/King_George_Sound"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "king-george-sound"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1829-06-18",
+   "what": "The Swan River Colony is proclaimed",
+   "source": {
+    "title": "Swan River Colony (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Swan_River_Colony"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2651"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Swan River Colony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Swan_River_Colony"
+     },
+     "note": "Not yet claimed by Britain, held by no state"
+    },
+    {
+     "pieces": [
+      "king-george-sound"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1826-12-25",
+   "what": "New South Wales founds a military post at King George Sound",
+   "source": {
+    "title": "King George Sound (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/King_George_Sound"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "king-george-sound"
+     ],
+     "owner": null,
+     "source": {
+      "title": "King George Sound (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/King_George_Sound"
+     },
+     "note": "Not yet claimed by Britain, held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1825-12-03",
+   "what": "Van Diemen's Land becomes a colony separate from New South Wales",
+   "source": {
+    "title": "Van Diemen's Land (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Van_Diemen's_Land"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUS-2660",
+      "AUS+00?"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of New South Wales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_New_South_Wales"
+     },
+     "territory": "New South Wales"
+    }
+   ]
+  },
+  {
+   "date": "1825-07-16",
+   "what": "New South Wales' western boundary moves from 135° to 129°E",
+   "source": {
+    "title": "Northern Territory borders (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Northern_Territory_borders"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "nt-west",
+      "sa-west",
+      "sa-middle"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Northern Territory borders (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Territory_borders"
+     },
+     "note": "Not yet claimed by Britain, held by no state"
+    }
+   ]
+  },
+  {
+   "date": "1825-06-06",
+   "what": "A second penal settlement is founded on Norfolk Island",
+   "source": {
+    "title": "Norfolk Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Norfolk_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NFK"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Norfolk Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norfolk_Island"
+     },
+     "note": "Abandoned in 1814; held by no state"
     }
    ]
   }
