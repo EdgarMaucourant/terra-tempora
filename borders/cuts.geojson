@@ -46334,6 +46334,776 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pula",
+    "from": "HRV-1592",
+    "note": "Pula (Pola) and its surroundings: the Allied-held enclave of Zone A, 1945-47; line estimated",
+    "source": {
+     "title": "Pula (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Pula"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.78,
+       44.82
+      ],
+      [
+       13.98,
+       44.82
+      ],
+      [
+       13.98,
+       44.93
+      ],
+      [
+       13.86,
+       44.95
+      ],
+      [
+       13.78,
+       44.92
+      ],
+      [
+       13.78,
+       44.82
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "buje",
+    "from": "HRV-1592",
+    "note": "North-western Istria between the Dragonja and the Mirna (Buje, Umag, Novigrad): Zone B of the Free Territory of Trieste, 1947-54; line estimated",
+    "source": {
+     "title": "Free Territory of Trieste (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Free_Territory_of_Trieste"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.4,
+       45.3
+      ],
+      [
+       13.6,
+       45.31
+      ],
+      [
+       13.66,
+       45.34
+      ],
+      [
+       13.78,
+       45.36
+      ],
+      [
+       13.84,
+       45.43
+      ],
+      [
+       13.75,
+       45.52
+      ],
+      [
+       13.4,
+       45.52
+      ],
+      [
+       13.4,
+       45.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiume",
+    "from": "HRV-1586",
+    "note": "Fiume (Rijeka) west of the Rječina and the Liburnian coast to Učka, without Kastav: Italian 1924-47; line estimated",
+    "source": {
+     "title": "Province of Fiume (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Fiume"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       14.05,
+       45.12
+      ],
+      [
+       14.28,
+       45.18
+      ],
+      [
+       14.34,
+       45.3
+      ],
+      [
+       14.43,
+       45.325
+      ],
+      [
+       14.445,
+       45.345
+      ],
+      [
+       14.42,
+       45.355
+      ],
+      [
+       14.37,
+       45.35
+      ],
+      [
+       14.335,
+       45.36
+      ],
+      [
+       14.32,
+       45.39
+      ],
+      [
+       14.3,
+       45.5
+      ],
+      [
+       14.05,
+       45.5
+      ],
+      [
+       14.05,
+       45.12
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cres-losinj",
+    "from": "HRV-1586",
+    "note": "The islands of Cres and Lošinj: Italian 1920-47; line estimated",
+    "source": {
+     "title": "Cres (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cres"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       14.05,
+       44.4
+      ],
+      [
+       14.6,
+       44.4
+      ],
+      [
+       14.6,
+       44.75
+      ],
+      [
+       14.46,
+       44.93
+      ],
+      [
+       14.43,
+       45.05
+      ],
+      [
+       14.38,
+       45.14
+      ],
+      [
+       14.33,
+       45.22
+      ],
+      [
+       14.05,
+       45.22
+      ],
+      [
+       14.05,
+       44.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiume-1941",
+    "from": "HRV-1586",
+    "note": "Kastav, Sušak, Bakar, Čabar and the islands of Krk and Rab: added to the Italian province of Fiume in 1941; line estimated",
+    "source": {
+     "title": "Province of Fiume (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Fiume"
+    }
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        14.445,
+        45.345
+       ],
+       [
+        14.43,
+        45.325
+       ],
+       [
+        14.5,
+        45.29
+       ],
+       [
+        14.555,
+        45.285
+       ],
+       [
+        14.6,
+        45.33
+       ],
+       [
+        14.55,
+        45.4
+       ],
+       [
+        14.45,
+        45.42
+       ],
+       [
+        14.32,
+        45.42
+       ],
+       [
+        14.32,
+        45.39
+       ],
+       [
+        14.335,
+        45.36
+       ],
+       [
+        14.37,
+        45.35
+       ],
+       [
+        14.42,
+        45.355
+       ],
+       [
+        14.445,
+        45.345
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        14.4,
+        45.1
+       ],
+       [
+        14.48,
+        44.92
+       ],
+       [
+        14.62,
+        44.88
+       ],
+       [
+        14.82,
+        44.92
+       ],
+       [
+        14.8,
+        45.04
+       ],
+       [
+        14.68,
+        45.15
+       ],
+       [
+        14.6,
+        45.25
+       ],
+       [
+        14.45,
+        45.22
+       ],
+       [
+        14.4,
+        45.1
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        14.62,
+        44.86
+       ],
+       [
+        14.7,
+        44.66
+       ],
+       [
+        14.82,
+        44.66
+       ],
+       [
+        14.88,
+        44.75
+       ],
+       [
+        14.8,
+        44.86
+       ],
+       [
+        14.62,
+        44.86
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        14.52,
+        45.55
+       ],
+       [
+        14.7,
+        45.53
+       ],
+       [
+        14.78,
+        45.6
+       ],
+       [
+        14.7,
+        45.66
+       ],
+       [
+        14.55,
+        45.64
+       ],
+       [
+        14.52,
+        45.55
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zara",
+    "from": "HRV-1493",
+    "note": "Zara (Zadar) and its surroundings: an Italian enclave 1920-47; line estimated",
+    "source": {
+     "title": "Zadar (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zadar"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       15.205,
+       44.14
+      ],
+      [
+       15.225,
+       44.095
+      ],
+      [
+       15.27,
+       44.07
+      ],
+      [
+       15.31,
+       44.11
+      ],
+      [
+       15.27,
+       44.17
+      ],
+      [
+       15.22,
+       44.165
+      ],
+      [
+       15.205,
+       44.14
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dalmatia-zadar",
+    "from": "HRV-1493",
+    "note": "The coast and islands around Zadar added to the Italian province of Zara in 1941 (Pag and the inland stayed in Croatia); line estimated",
+    "source": {
+     "title": "Governorate of Dalmatia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       14.4,
+       44.38
+      ],
+      [
+       14.7,
+       44.3
+      ],
+      [
+       14.95,
+       44.25
+      ],
+      [
+       15.15,
+       44.2
+      ],
+      [
+       15.205,
+       44.14
+      ],
+      [
+       15.225,
+       44.095
+      ],
+      [
+       15.27,
+       44.07
+      ],
+      [
+       15.31,
+       44.11
+      ],
+      [
+       15.27,
+       44.17
+      ],
+      [
+       15.22,
+       44.165
+      ],
+      [
+       15.2,
+       44.25
+      ],
+      [
+       15.35,
+       44.22
+      ],
+      [
+       15.5,
+       44.08
+      ],
+      [
+       15.6,
+       43.95
+      ],
+      [
+       15.68,
+       43.85
+      ],
+      [
+       15.55,
+       43.72
+      ],
+      [
+       15.1,
+       43.75
+      ],
+      [
+       14.4,
+       44.2
+      ],
+      [
+       14.4,
+       44.38
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dalmatia-sibenik",
+    "from": "HRV-1491",
+    "note": "Šibenik, Trogir's hinterland coast and the islands: annexed by Italy in 1941 (Knin and Drniš stayed in Croatia); line estimated",
+    "source": {
+     "title": "Governorate of Dalmatia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       15.4,
+       43.8
+      ],
+      [
+       15.62,
+       43.9
+      ],
+      [
+       15.85,
+       43.86
+      ],
+      [
+       16.02,
+       43.74
+      ],
+      [
+       16.1,
+       43.55
+      ],
+      [
+       15.95,
+       43.4
+      ],
+      [
+       15.55,
+       43.45
+      ],
+      [
+       15.4,
+       43.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dalmatia-split",
+    "from": "HRV-1492",
+    "note": "Split, Trogir, Kaštela, Solin and the islands of Šolta and Vis: annexed by Italy in 1941 (Brač, Hvar and the inland stayed in Croatia); line estimated",
+    "source": {
+     "title": "Governorate of Dalmatia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       15.95,
+       43.62
+      ],
+      [
+       16.25,
+       43.6
+      ],
+      [
+       16.47,
+       43.57
+      ],
+      [
+       16.52,
+       43.5
+      ],
+      [
+       16.42,
+       43.43
+      ],
+      [
+       16.37,
+       43.36
+      ],
+      [
+       16.3,
+       43.3
+      ],
+      [
+       16.3,
+       43.1
+      ],
+      [
+       16.25,
+       42.9
+      ],
+      [
+       15.9,
+       42.9
+      ],
+      [
+       15.9,
+       43.4
+      ],
+      [
+       15.95,
+       43.62
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "korcula",
+    "from": "HRV-1490",
+    "note": "The island of Korčula: annexed by Italy in 1941; line estimated",
+    "source": {
+     "title": "Korčula (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Korčula"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.6,
+       42.86
+      ],
+      [
+       17.24,
+       42.86
+      ],
+      [
+       17.24,
+       42.935
+      ],
+      [
+       17.15,
+       42.958
+      ],
+      [
+       16.95,
+       42.985
+      ],
+      [
+       16.6,
+       42.99
+      ],
+      [
+       16.6,
+       42.86
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mljet",
+    "from": "HRV-1490",
+    "note": "The island of Mljet: annexed by Italy in 1941; line estimated",
+    "source": {
+     "title": "Mljet (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mljet"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       17.28,
+       42.66
+      ],
+      [
+       17.8,
+       42.66
+      ],
+      [
+       17.8,
+       42.82
+      ],
+      [
+       17.28,
+       42.82
+      ],
+      [
+       17.28,
+       42.66
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "lastovo",
+    "from": "HRV-1490",
+    "note": "The island of Lastovo (Lagosta): Italian 1920-47; line estimated",
+    "source": {
+     "title": "Lastovo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lastovo"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.62,
+       42.66
+      ],
+      [
+       17.02,
+       42.66
+      ],
+      [
+       17.02,
+       42.82
+      ],
+      [
+       16.62,
+       42.82
+      ],
+      [
+       16.62,
+       42.66
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
