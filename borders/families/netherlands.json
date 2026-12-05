@@ -92,7 +92,14 @@
     "east-flores",
     "east-sumatra",
     "luxembourg-fortress",
-    "maastricht"
+    "maastricht",
+    "south-suriname",
+    "central-borneo",
+    "central-sulawesi",
+    "kupang",
+    "east-borneo-interior",
+    "seram-interior",
+    "kapuas-hulu"
    ],
    "from": 1815,
    "why": "The Netherlands, its colonies, Belgium and Luxembourg since 1815"
@@ -167,7 +174,8 @@
       "SUR-72",
       "SUR-70",
       "SUR-68",
-      "SUR-66"
+      "SUR-66",
+      "south-suriname"
      ],
      "owner": "Netherlands",
      "source": {
@@ -292,6 +300,27 @@
       "url": "https://en.wikipedia.org/wiki/Netherlands_New_Guinea"
      },
      "territory": "Netherlands New Guinea"
+    }
+   ]
+  },
+  {
+   "date": "1960-01-01",
+   "what": "Operation Grasshopper opens airstrips and posts in southern Suriname",
+   "source": {
+    "title": "Operation Grasshopper (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Grasshopper"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "south-suriname"
+     ],
+     "owner": "Peoples of southern Suriname",
+     "source": {
+      "title": "Operation Grasshopper (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operation_Grasshopper"
+     }
     }
    ]
   },
@@ -456,7 +485,8 @@
     {
      "pieces": [
       "IDN-1228",
-      "lanfang"
+      "lanfang",
+      "kapuas-hulu"
      ],
      "owner": "Netherlands",
      "source": {
@@ -468,7 +498,8 @@
     {
      "pieces": [
       "IDN-1234",
-      "IDN-1931"
+      "IDN-1931",
+      "central-borneo"
      ],
      "owner": "Netherlands",
      "source": {
@@ -479,7 +510,8 @@
     },
     {
      "pieces": [
-      "IDN-1185"
+      "IDN-1185",
+      "east-borneo-interior"
      ],
      "owner": "Netherlands",
      "source": {
@@ -492,7 +524,8 @@
      "pieces": [
       "IDN-513",
       "IDN-1837",
-      "IDN-557"
+      "IDN-557",
+      "central-sulawesi"
      ],
      "owner": "Netherlands",
      "source": {
@@ -529,7 +562,8 @@
     {
      "pieces": [
       "IDN-554",
-      "IDN-538"
+      "IDN-538",
+      "seram-interior"
      ],
      "owner": "Netherlands",
      "source": {
@@ -553,7 +587,8 @@
     {
      "pieces": [
       "IDN-1235",
-      "east-flores"
+      "east-flores",
+      "kupang"
      ],
      "owner": "Netherlands",
      "source": {
@@ -876,7 +911,8 @@
     {
      "pieces": [
       "IDN-1228",
-      "lanfang"
+      "lanfang",
+      "kapuas-hulu"
      ],
      "owner": "Netherlands",
      "source": {
@@ -898,7 +934,8 @@
     {
      "pieces": [
       "IDN-1234",
-      "IDN-1931"
+      "IDN-1931",
+      "central-borneo"
      ],
      "owner": "Netherlands",
      "source": {
@@ -919,7 +956,8 @@
     },
     {
      "pieces": [
-      "IDN-1185"
+      "IDN-1185",
+      "east-borneo-interior"
      ],
      "owner": "Netherlands",
      "source": {
@@ -942,7 +980,8 @@
      "pieces": [
       "IDN-513",
       "IDN-1837",
-      "IDN-557"
+      "IDN-557",
+      "central-sulawesi"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1009,7 +1048,8 @@
     {
      "pieces": [
       "IDN-554",
-      "IDN-538"
+      "IDN-538",
+      "seram-interior"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1053,7 +1093,8 @@
     {
      "pieces": [
       "IDN-1235",
-      "east-flores"
+      "east-flores",
+      "kupang"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2094,7 +2135,8 @@
     {
      "pieces": [
       "IDN-1235",
-      "east-flores"
+      "east-flores",
+      "kupang"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2195,7 +2237,8 @@
     {
      "pieces": [
       "IDN-1234",
-      "IDN-1931"
+      "IDN-1931",
+      "central-borneo"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2243,7 +2286,8 @@
     {
      "pieces": [
       "IDN-554",
-      "IDN-538"
+      "IDN-538",
+      "seram-interior"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2266,7 +2310,8 @@
     {
      "pieces": [
       "IDN-1228",
-      "lanfang"
+      "lanfang",
+      "kapuas-hulu"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2288,7 +2333,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-1185"
+      "IDN-1185",
+      "east-borneo-interior"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2323,7 +2369,8 @@
      "pieces": [
       "IDN-513",
       "IDN-1837",
-      "IDN-557"
+      "IDN-557",
+      "central-sulawesi"
      ],
      "owner": "Netherlands",
      "source": {
@@ -3050,6 +3097,27 @@
    ]
   },
   {
+   "date": "1910-01-01",
+   "what": "Dutch expeditions bring the interior of Seram under Dutch rule",
+   "source": {
+    "title": "Seram Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Seram_Island"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "seram-interior"
+     ],
+     "owner": "Peoples of Seram",
+     "source": {
+      "title": "Seram Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seram_Island"
+     }
+    }
+   ]
+  },
+  {
    "date": "1907-06-17",
    "what": "Sisingamangaraja XII is killed; the Batak highlands come under Dutch rule",
    "source": {
@@ -3068,6 +3136,48 @@
       "url": "https://en.wikipedia.org/wiki/Batak"
      },
      "note": "The Batak peoples of the highlands around Lake Toba, under their own chiefs and the priest-king Sisingamangaraja"
+    }
+   ]
+  },
+  {
+   "date": "1907-06-01",
+   "what": "Dutch campaigns bring Sumba, western Timor and Flores under Dutch rule",
+   "source": {
+    "title": "Lesser Sunda Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lesser_Sunda_Islands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1235"
+     ],
+     "owner": "Lesser Sunda kingdoms",
+     "source": {
+      "title": "Lesser Sunda Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lesser_Sunda_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1907-01-01",
+   "what": "A Dutch expedition brings the Apo Kayan and the upper Mahakam under Dutch rule",
+   "source": {
+    "title": "Apo Kayan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Apo_Kayan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "east-borneo-interior"
+     ],
+     "owner": "Dayak peoples",
+     "source": {
+      "title": "Apo Kayan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apo_Kayan"
+     }
     }
    ]
   },
@@ -3111,6 +3221,27 @@
       "url": "https://en.wikipedia.org/wiki/Luwu_Kingdom"
      },
      "note": "The Kingdom of Luwu and the Toraja highlands, outside Dutch rule until the expeditions of 1905-06"
+    }
+   ]
+  },
+  {
+   "date": "1905-12-01",
+   "what": "Dutch expeditions conquer the highlands of Central Sulawesi",
+   "source": {
+    "title": "Poso Regency (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Poso_Regency"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "central-sulawesi"
+     ],
+     "owner": "Peoples of Central Sulawesi",
+     "source": {
+      "title": "Poso Regency (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Poso_Regency"
+     }
     }
    ]
   },
@@ -3221,6 +3352,27 @@
    ]
   },
   {
+   "date": "1895-01-01",
+   "what": "The Dutch set up a post at Putussibau on the upper Kapuas",
+   "source": {
+    "title": "Kapuas Hulu Regency (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kapuas_Hulu_Regency"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kapuas-hulu"
+     ],
+     "owner": "Dayak peoples",
+     "source": {
+      "title": "Kapuas Hulu Regency (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kapuas_Hulu_Regency"
+     }
+    }
+   ]
+  },
+  {
    "date": "1894-11-20",
    "what": "The Dutch take Cakranegara and end Balinese rule in Lombok",
    "source": {
@@ -3237,6 +3389,27 @@
      "source": {
       "title": "Dutch intervention in Lombok and Karangasem (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_Lombok_and_Karangasem"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-07-24",
+   "what": "The peace of Tumbang Anoi brings the Dayak uplands of central Borneo under Dutch rule",
+   "source": {
+    "title": "Tumbang Anoi Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tumbang_Anoi_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "central-borneo"
+     ],
+     "owner": "Dayak peoples",
+     "source": {
+      "title": "Tumbang Anoi Agreement (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tumbang_Anoi_Agreement"
      }
     }
    ]
