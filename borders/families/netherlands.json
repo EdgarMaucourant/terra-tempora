@@ -87,10 +87,15 @@
     "batak-highlands",
     "lombok",
     "luwu-toraja",
-    "aceh-besar"
+    "aceh-besar",
+    "padri-north",
+    "east-flores",
+    "east-sumatra",
+    "luxembourg-fortress",
+    "maastricht"
    ],
-   "from": 1870,
-   "why": "The Netherlands, its colonies, Belgium and Luxembourg since 1870"
+   "from": 1815,
+   "why": "The Netherlands, its colonies, Belgium and Luxembourg since 1815"
   }
  ],
  "changes": [
@@ -415,7 +420,9 @@
       "IDN-1930",
       "IDN-1225",
       "IDN-1229",
-      "batak-highlands"
+      "batak-highlands",
+      "padri-north",
+      "east-sumatra"
      ],
      "owner": "Netherlands",
      "source": {
@@ -545,7 +552,8 @@
     },
     {
      "pieces": [
-      "IDN-1235"
+      "IDN-1235",
+      "east-flores"
      ],
      "owner": "Netherlands",
      "source": {
@@ -692,7 +700,9 @@
       "IDN-1930",
       "IDN-1225",
       "IDN-1229",
-      "batak-highlands"
+      "batak-highlands",
+      "padri-north",
+      "east-sumatra"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1042,7 +1052,8 @@
     },
     {
      "pieces": [
-      "IDN-1235"
+      "IDN-1235",
+      "east-flores"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1231,7 +1242,9 @@
       "IDN-1930",
       "IDN-1225",
       "IDN-1229",
-      "batak-highlands"
+      "batak-highlands",
+      "padri-north",
+      "east-sumatra"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1520,7 +1533,8 @@
    "before": [
     {
      "pieces": [
-      "NLD-898"
+      "NLD-898",
+      "maastricht"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1676,7 +1690,8 @@
     {
      "pieces": [
       "LUX-907",
-      "LUX-908"
+      "LUX-908",
+      "luxembourg-fortress"
      ],
      "owner": "Luxembourg",
      "source": {
@@ -1951,7 +1966,9 @@
       "IDN-1930",
       "IDN-1225",
       "IDN-1229",
-      "batak-highlands"
+      "batak-highlands",
+      "padri-north",
+      "east-sumatra"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2076,7 +2093,8 @@
    "before": [
     {
      "pieces": [
-      "IDN-1235"
+      "IDN-1235",
+      "east-flores"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2514,7 +2532,8 @@
     },
     {
      "pieces": [
-      "NLD-898"
+      "NLD-898",
+      "maastricht"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2546,7 +2565,8 @@
     {
      "pieces": [
       "LUX-907",
-      "LUX-908"
+      "LUX-908",
+      "luxembourg-fortress"
      ],
      "owner": "Luxembourg",
      "source": {
@@ -2762,7 +2782,8 @@
      "pieces": [
       "LUX-906",
       "LUX-907",
-      "LUX-908"
+      "LUX-908",
+      "luxembourg-fortress"
      ],
      "owner": "Luxembourg",
      "source": {
@@ -3017,7 +3038,8 @@
      "pieces": [
       "LUX-906",
       "LUX-907",
-      "LUX-908"
+      "LUX-908",
+      "luxembourg-fortress"
      ],
      "owner": "Luxembourg",
      "source": {
@@ -3232,7 +3254,8 @@
      "pieces": [
       "LUX-906",
       "LUX-907",
-      "LUX-908"
+      "LUX-908",
+      "luxembourg-fortress"
      ],
      "owner": "Netherlands",
      "source": {
@@ -3282,6 +3305,595 @@
      "source": {
       "title": "Aceh Sultanate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Aceh_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-04-06",
+   "what": "The Netherlands hands Elmina and the Dutch Gold Coast to Britain",
+   "source": {
+    "title": "Anglo-Dutch Gold Coast Treaty (1871) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Dutch_Gold_Coast_Treaty_(1871)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "dutch-gold-coast",
+      "elmina"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Dutch Gold Coast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_Gold_Coast"
+     },
+     "territory": "Dutch Gold Coast"
+    }
+   ]
+  },
+  {
+   "date": "1859-04-20",
+   "what": "By the Treaty of Lisbon, Portugal gives eastern Flores, Solor and Adonara to the Netherlands",
+   "source": {
+    "title": "Treaty of Lisbon (1859) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon_(1859)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "east-flores"
+     ],
+     "owner": "Portugal",
+     "source": {
+      "title": "Treaty of Lisbon (1859) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon_(1859)"
+     },
+     "territory": "Portuguese Timor"
+    }
+   ]
+  },
+  {
+   "date": "1858-02-01",
+   "what": "The Sultan of Siak places his lands under the Netherlands",
+   "source": {
+    "title": "Sultanate of Siak Sri Indrapura (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Siak_Sri_Indrapura"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "east-sumatra",
+      "IDN-492"
+     ],
+     "owner": "Siak Sultanate",
+     "source": {
+      "title": "Sultanate of Siak Sri Indrapura (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Siak_Sri_Indrapura"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-10-05",
+   "what": "Raden Intan II is killed and the Dutch take Lampung",
+   "source": {
+    "title": "Raden Intan II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Raden_Intan_II"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1229"
+     ],
+     "owner": "Lampung",
+     "source": {
+      "title": "Lampung people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lampung_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-04-16",
+   "what": "The Dutch take Jagaraga and conquer northern Bali",
+   "source": {
+    "title": "Dutch intervention in northern Bali (1849) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_northern_Bali_(1849)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1232"
+     ],
+     "owner": "Balinese kingdoms",
+     "source": {
+      "title": "Dutch intervention in northern Bali (1849) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_intervention_in_northern_Bali_(1849)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-01-01",
+   "what": "The Dutch bring Kutai and eastern Borneo under their rule and open a post at Samarinda",
+   "source": {
+    "title": "Kutai Kartanegara Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kutai_Kartanegara_Sultanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1185"
+     ],
+     "owner": "Kutai Sultanate",
+     "source": {
+      "title": "Kutai Kartanegara Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kutai_Kartanegara_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-04-19",
+   "what": "The Treaty of London: the Netherlands recognises Belgium, which gets western Luxembourg and western Limburg",
+   "source": {
+    "title": "Treaty of London (1839) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1839)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-3477",
+      "LUX-906",
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     },
+     "territory": "Luxembourg",
+     "note": "The Grand Duchy of Luxembourg, a separate state ruled by the King of the Netherlands as Grand Duke",
+     "hatch": {
+      "by": "Belgium",
+      "since": "1830-10-04",
+      "note": "Held by Belgium after the Belgian Revolution; the Netherlands kept its claim until the Treaty of London of 1839",
+      "source": {
+       "title": "Belgian Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Belgian_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "NLD-898"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Duchy of Limburg (1839–1867) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Limburg_(1839–1867)"
+     },
+     "hatch": {
+      "by": "Belgium",
+      "since": "1830-10-04",
+      "note": "Held by Belgium after the Belgian Revolution; the Netherlands kept its claim until the Treaty of London of 1839",
+      "source": {
+       "title": "Belgian Revolution (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Belgian_Revolution"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "maastricht"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Siege of Maastricht (1830–1833) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Maastricht_(1830–1833)"
+     }
+    },
+    {
+     "pieces": [
+      "luxembourg-fortress"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Luxembourg Fortress (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg_Fortress"
+     },
+     "territory": "Luxembourg",
+     "note": "The Grand Duchy of Luxembourg, a separate state ruled by the King of the Netherlands as Grand Duke"
+    }
+   ]
+  },
+  {
+   "date": "1837-08-16",
+   "what": "The Dutch take Bonjol, ending the Padri War",
+   "source": {
+    "title": "Padri War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Padri_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "padri-north"
+     ],
+     "owner": "Padri",
+     "source": {
+      "title": "Padri War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Padri_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-01-01",
+   "what": "The Dutch take Mandailing and southern Tapanuli in the Padri War",
+   "source": {
+    "title": "Padri War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Padri_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-381"
+     ],
+     "owner": "Batak",
+     "source": {
+      "title": "Batak (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Batak"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-10-04",
+   "what": "The Belgian provisional government declares independence from the Netherlands",
+   "source": {
+    "title": "Belgian Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Belgian_Revolution"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEL-2",
+      "BEL-3474",
+      "BEL-3475",
+      "BEL-3482",
+      "BEL-3480",
+      "BEL-3478",
+      "BEL-3476",
+      "BEL-3481",
+      "BEL-3",
+      "BEL-3479"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "United Kingdom of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "BEL-3477",
+      "LUX-906",
+      "LUX-907",
+      "LUX-908"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     },
+     "territory": "Luxembourg",
+     "note": "The Grand Duchy of Luxembourg, a separate state ruled by the King of the Netherlands as Grand Duke"
+    },
+    {
+     "pieces": [
+      "NLD-898"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "United Kingdom of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "maastricht"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "United Kingdom of the Netherlands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Kingdom_of_the_Netherlands"
+     }
+    },
+    {
+     "pieces": [
+      "luxembourg-fortress"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Luxembourg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Luxembourg"
+     },
+     "territory": "Luxembourg",
+     "note": "The Grand Duchy of Luxembourg, a separate state ruled by the King of the Netherlands as Grand Duke"
+    }
+   ]
+  },
+  {
+   "date": "1825-03-01",
+   "what": "Britain hands Bencoolen to the Netherlands under the Anglo-Dutch Treaty of 1824",
+   "source": {
+    "title": "Anglo-Dutch Treaty of 1824 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Dutch_Treaty_of_1824"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1225"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Bencoolen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Bencoolen"
+     },
+     "territory": "Bencoolen"
+    }
+   ]
+  },
+  {
+   "date": "1821-06-24",
+   "what": "The Dutch take Palembang and exile Sultan Mahmud Badaruddin II",
+   "source": {
+    "title": "Palembang Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Palembang_Sultanate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1230"
+     ],
+     "owner": "Palembang Sultanate",
+     "source": {
+      "title": "Palembang Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Palembang_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-02-10",
+   "what": "Minangkabau chiefs cede Pagaruyung to the Dutch, who enter the Padri War",
+   "source": {
+    "title": "Padri War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Padri_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-539"
+     ],
+     "owner": "Padri",
+     "source": {
+      "title": "Padri War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Padri_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1817-03-25",
+   "what": "Britain hands the Moluccas back to the Netherlands",
+   "source": {
+    "title": "Maluku Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Maluku_Islands"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-554",
+      "IDN-538"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Maluku Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maluku_Islands"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1810-02-19",
+      "note": "Taken by Britain in 1810; given back under the Anglo-Dutch Convention of 1814",
+      "source": {
+       "title": "Maluku Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Maluku_Islands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-12-10",
+   "what": "Britain hands Bangka back to the Netherlands",
+   "source": {
+    "title": "Bangka Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bangka_Island"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1231"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Bangka Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bangka_Island"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1812-05-20",
+      "note": "Taken by Britain in 1812 and named Duke of York Island; given back under the Anglo-Dutch Convention of 1814",
+      "source": {
+       "title": "Bangka Island (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bangka_Island"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-08-19",
+   "what": "Britain hands Java back to the Netherlands",
+   "source": {
+    "title": "British rule in Java (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_rule_in_Java"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IDN-1223",
+      "IDN-1224",
+      "IDN-1226",
+      "IDN-1227",
+      "IDN-540",
+      "IDN-1233"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "British rule in Java (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_rule_in_Java"
+     },
+     "territory": "Dutch East Indies",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1811-09-18",
+      "note": "Taken by Britain from the French-ruled Dutch in 1811 and run by Stamford Raffles; given back under the Anglo-Dutch Convention of 1814",
+      "source": {
+       "title": "British rule in Java (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_rule_in_Java"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-03-01",
+   "what": "Britain hands Curaçao, Sint Eustatius and the other Dutch Caribbean islands back to the Netherlands",
+   "source": {
+    "title": "Territory of Curaçao (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Territory_of_Curaçao"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CUW",
+      "ABW",
+      "NLD-5149"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Territory of Curaçao (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_Curaçao"
+     },
+     "territory": "Curaçao and Dependencies",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1807-01-01",
+      "note": "Taken by Britain in 1807; given back under the Anglo-Dutch Convention of 1814",
+      "source": {
+       "title": "Territory of Curaçao (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Territory_of_Curaçao"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "SXM",
+      "NLD-5148",
+      "NLD-5147"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Sint Eustatius (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sint_Eustatius"
+     },
+     "territory": "Curaçao and Dependencies",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1810-02-21",
+      "note": "Taken by Britain in 1810; given back under the Anglo-Dutch Convention of 1814",
+      "source": {
+       "title": "Sint Eustatius (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sint_Eustatius"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-02-27",
+   "what": "Britain hands Suriname back to the Netherlands",
+   "source": {
+    "title": "Surinam (Dutch colony) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Surinam_(Dutch_colony)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SUR-69",
+      "SUR-37",
+      "SUR-67",
+      "SUR-71",
+      "SUR-73",
+      "SUR-74",
+      "SUR-72",
+      "SUR-70",
+      "SUR-68",
+      "SUR-66"
+     ],
+     "owner": "Netherlands",
+     "source": {
+      "title": "Surinam (Dutch colony) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Surinam_(Dutch_colony)"
+     },
+     "territory": "Suriname",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1804-05-05",
+      "note": "Taken by Britain in 1804; given back under the Anglo-Dutch Convention of 1814",
+      "source": {
+       "title": "Surinam (Dutch colony) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Surinam_(Dutch_colony)"
+      },
+      "occupied": true
      }
     }
    ]

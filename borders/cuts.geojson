@@ -45720,6 +45720,331 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "maastricht",
+    "from": "NLD-898",
+    "note": "Maastricht and its surroundings: held by the Dutch garrison through the Belgian Revolution; line estimated",
+    "source": {
+     "title": "Siege of Maastricht (1830–1833) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Maastricht_(1830–1833)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       5.6,
+       50.75
+      ],
+      [
+       5.78,
+       50.75
+      ],
+      [
+       5.78,
+       50.9
+      ],
+      [
+       5.6,
+       50.9
+      ],
+      [
+       5.6,
+       50.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "luxembourg-fortress",
+    "from": "LUX-908",
+    "note": "The fortress city of Luxembourg, held by the Prussian garrison of the German Confederation through the Belgian Revolution; line estimated",
+    "source": {
+     "title": "Luxembourg Fortress (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Luxembourg_Fortress"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.05,
+       49.56
+      ],
+      [
+       6.2,
+       49.56
+      ],
+      [
+       6.2,
+       49.66
+      ],
+      [
+       6.05,
+       49.66
+      ],
+      [
+       6.05,
+       49.56
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "padri-north",
+    "from": "IDN-539",
+    "note": "Agam, Lima Puluh Kota and Bonjol: the northern Minangkabau highlands, held by the Padri until 1837; line estimated",
+    "source": {
+     "title": "Padri War (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Padri_War"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       98.5,
+       1.2
+      ],
+      [
+       101.5,
+       1.2
+      ],
+      [
+       101.5,
+       -0.36
+      ],
+      [
+       100.9,
+       -0.36
+      ],
+      [
+       100.55,
+       -0.4
+      ],
+      [
+       100.3,
+       -0.4
+      ],
+      [
+       99.5,
+       -0.4
+      ],
+      [
+       98.5,
+       -0.4
+      ],
+      [
+       98.5,
+       1.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "east-sumatra",
+    "from": "IDN-381",
+    "note": "The east coast of Sumatra (Langkat, Deli, Serdang, Asahan, Labuhanbatu), under the sultans of Siak until 1858; line estimated",
+    "source": {
+     "title": "East Sumatra (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/East_Sumatra"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       97.9,
+       4.3
+      ],
+      [
+       98.3,
+       3.5
+      ],
+      [
+       98.45,
+       3.3
+      ],
+      [
+       98.8,
+       3.25
+      ],
+      [
+       99.2,
+       3.1
+      ],
+      [
+       99.35,
+       2.75
+      ],
+      [
+       99.4,
+       2.3
+      ],
+      [
+       99.7,
+       1.7
+      ],
+      [
+       100.4,
+       1.6
+      ],
+      [
+       100.5,
+       2.5
+      ],
+      [
+       99.5,
+       3.6
+      ],
+      [
+       98.4,
+       4.4
+      ],
+      [
+       97.9,
+       4.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "east-flores",
+    "from": "IDN-1235",
+    "note": "Eastern Flores (Larantuka, Sikka), Solor, Adonara and Lembata: Portuguese until the Treaty of Lisbon of 1859; line estimated",
+    "source": {
+     "title": "Treaty of Lisbon (1859) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Lisbon_(1859)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       122.0,
+       -8.0
+      ],
+      [
+       123.9,
+       -8.0
+      ],
+      [
+       123.9,
+       -8.9
+      ],
+      [
+       122.0,
+       -8.9
+      ],
+      [
+       122.0,
+       -8.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dutch-gold-coast",
+    "from": "GHA-2162",
+    "note": "The western Gold Coast (Axim, Butre, Sekondi, Shama): Dutch forts until 1872; line estimated",
+    "source": {
+     "title": "Dutch Gold Coast (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Dutch_Gold_Coast"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -2.6,
+       4.7
+      ],
+      [
+       -1.55,
+       4.7
+      ],
+      [
+       -1.55,
+       5.15
+      ],
+      [
+       -2.0,
+       5.15
+      ],
+      [
+       -2.6,
+       5.1
+      ],
+      [
+       -2.6,
+       4.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "elmina",
+    "from": "GHA-2160",
+    "note": "Elmina, the seat of the Dutch Gold Coast, until 1872; line estimated",
+    "source": {
+     "title": "Elmina Castle (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Elmina_Castle"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.6,
+       4.9
+      ],
+      [
+       -1.3,
+       4.9
+      ],
+      [
+       -1.3,
+       5.2
+      ],
+      [
+       -1.6,
+       5.2
+      ],
+      [
+       -1.6,
+       4.9
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
