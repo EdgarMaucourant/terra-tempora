@@ -200,8 +200,8 @@
     "pontremoli",
     "bobbio"
    ],
-   "from": 1859,
-   "why": "Italy and the Italian states, San Marino and the eastern Adriatic land Italy held, since 1859"
+   "from": 1815,
+   "why": "Italy and the Italian states, San Marino and the eastern Adriatic land Italy held, since 1815"
   }
  ],
  "changes": [
@@ -5070,6 +5070,292 @@
      "source": {
       "title": "Grand Duchy of Tuscany (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-08-24",
+   "what": "Venice surrenders to the Austrians after a long siege; the Republic of San Marco ends",
+   "source": {
+    "title": "Republic of San Marco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_San_Marco"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5461"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia",
+     "hatch": {
+      "by": "Republic of San Marco",
+      "since": "1848-03-22",
+      "note": "Held by the Republic of San Marco, proclaimed by Daniele Manin, until Venice surrendered after a long siege",
+      "source": {
+       "title": "Republic of San Marco (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_San_Marco"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-05-15",
+   "what": "Bourbon troops take Palermo; the Sicilian revolution is over",
+   "source": {
+    "title": "Sicilian revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5409",
+      "ITA-5410",
+      "ITA-5417",
+      "ITA-5416",
+      "ITA-5412",
+      "ITA-5415",
+      "ITA-5414",
+      "ITA-5413"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Sicilian revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+     },
+     "hatch": {
+      "by": "Sicily",
+      "since": "1848-01-12",
+      "note": "Held by the revolutionary Kingdom of Sicily, which rose against the Bourbons in Palermo in January 1848, until the Bourbon reconquest",
+      "source": {
+       "title": "Sicilian revolution of 1848 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-09-07",
+   "what": "Bourbon troops take Messina after a heavy bombardment",
+   "source": {
+    "title": "Sicilian revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5411"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Sicilian revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+     },
+     "hatch": {
+      "by": "Sicily",
+      "since": "1848-01-12",
+      "note": "Held by the revolutionary Kingdom of Sicily, which rose against the Bourbons in Palermo in January 1848, until the Bourbon reconquest",
+      "source": {
+       "title": "Sicilian revolution of 1848 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-08-06",
+   "what": "After Custoza, the Austrians retake Milan and the Sardinian army leaves Lombardy",
+   "source": {
+    "title": "First Italian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Italian_War_of_Independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5450",
+      "ITA-5454",
+      "ITA-5448",
+      "ITA-5447",
+      "ITA-5443",
+      "ITA-5445",
+      "ITA-5452",
+      "ITA-5453",
+      "ITA-5451",
+      "ITA-5444",
+      "pavia-lombard",
+      "mantua-west"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia",
+     "hatch": {
+      "by": "Italy",
+      "since": "1848-03-22",
+      "note": "Held by the provisional government of Milan after the Five Days, and by the Sardinian army, until the Austrian return in August 1848",
+      "source": {
+       "title": "Five Days of Milan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Five_Days_of_Milan"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-03-22",
+   "what": "The Austrians leave Milan after the Five Days, and Venice proclaims the Republic of San Marco; Sardinia declares war on Austria",
+   "source": {
+    "title": "Five Days of Milan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Five_Days_of_Milan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5461"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia"
+    },
+    {
+     "pieces": [
+      "ITA-5450",
+      "ITA-5454",
+      "ITA-5448",
+      "ITA-5447",
+      "ITA-5443",
+      "ITA-5445",
+      "ITA-5452",
+      "ITA-5453",
+      "ITA-5451",
+      "ITA-5444",
+      "pavia-lombard",
+      "mantua-west"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia"
+    }
+   ]
+  },
+  {
+   "date": "1848-01-12",
+   "what": "Palermo rises against the Bourbons; the revolutions of 1848 begin in Sicily",
+   "source": {
+    "title": "Sicilian revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sicilian_revolution_of_1848"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5409",
+      "ITA-5410",
+      "ITA-5417",
+      "ITA-5416",
+      "ITA-5412",
+      "ITA-5415",
+      "ITA-5414",
+      "ITA-5413"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5411"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-12-17",
+   "what": "On the death of Marie Louise, Parma passes to the Bourbons and gains northern Lunigiana from Tuscany",
+   "source": {
+    "title": "Duchy of Parma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duchy_of_Parma"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pontremoli"
+     ],
+     "owner": "Tuscany",
+     "source": {
+      "title": "Grand Duchy of Tuscany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-10-11",
+   "what": "Duke Charles Louis gives up Lucca, which joins Tuscany",
+   "source": {
+    "title": "Duchy of Lucca (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duchy_of_Lucca"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5383"
+     ],
+     "owner": "Lucca",
+     "source": {
+      "title": "Duchy of Lucca (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Lucca"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1829-11-14",
+   "what": "On the death of Duchess Maria Beatrice, Massa and Carrara pass to her son, the Duke of Modena",
+   "source": {
+    "title": "Duchy of Massa and Carrara (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duchy_of_Massa_and_Carrara"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5382"
+     ],
+     "owner": "Massa and Carrara",
+     "source": {
+      "title": "Duchy of Massa and Carrara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Massa_and_Carrara"
      }
     }
    ]

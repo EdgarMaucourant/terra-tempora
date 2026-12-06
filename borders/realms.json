@@ -7051,13 +7051,53 @@
   "wikipedia": "Papal States",
   "fr": "États pontificaux",
   "es": "Estados Pontificios",
-  "note": "The lands ruled by the pope, from Rome to the Romagna, until Italy took the last of them in 1870"
+  "note": "The lands ruled by the pope, from Rome to the Romagna, until Italy took the last of them in 1870",
+  "periods": [
+   {
+    "from": "1849-02-09",
+    "name": "Roman Republic",
+    "wikipedia": "Roman Republic (1849)",
+    "fr": "République romaine",
+    "es": "República Romana",
+    "label": "Roman Republic",
+    "labelFr": "République romaine",
+    "labelEs": "República Romana",
+    "note": "Proclaimed after Pope Pius IX fled Rome; overthrown by a French army in July 1849"
+   },
+   {
+    "from": "1849-07-03",
+    "name": "Papal States",
+    "wikipedia": "Papal States",
+    "fr": "États pontificaux",
+    "es": "Estados Pontificios"
+   }
+  ]
  },
  "Two Sicilies": {
   "wikipedia": "Kingdom of the Two Sicilies",
   "fr": "Deux-Siciles",
   "es": "Dos Sicilias",
-  "note": "The Bourbon kingdom of Naples and Sicily, from 1816 until Garibaldi's conquest in 1860-61"
+  "note": "The Bourbon kingdom of Naples and Sicily, from 1816 until Garibaldi's conquest in 1860-61",
+  "periods": [
+   {
+    "from": "1815-05-20",
+    "name": "Kingdoms of Naples and Sicily",
+    "wikipedia": "Kingdom of Naples",
+    "fr": "Royaumes de Naples et de Sicile",
+    "es": "Reinos de Nápoles y Sicilia",
+    "label": "Naples and Sicily",
+    "labelFr": "Naples et Sicile",
+    "labelEs": "Nápoles y Sicilia",
+    "note": "Two kingdoms under Ferdinand of Bourbon, merged as the Kingdom of the Two Sicilies in December 1816"
+   },
+   {
+    "from": "1816-12-08",
+    "name": "Kingdom of the Two Sicilies",
+    "wikipedia": "Kingdom of the Two Sicilies",
+    "fr": "Royaume des Deux-Siciles",
+    "es": "Reino de las Dos Sicilias"
+   }
+  ]
  },
  "Tuscany": {
   "wikipedia": "Grand Duchy of Tuscany",
@@ -7088,5 +7128,29 @@
   "fr": "Royaume lombard-vénitien",
   "es": "Reino lombardo-véneto",
   "note": "The Austrian crown land of Lombardy and Venetia, from 1815 until Lombardy was lost in 1859 and Venetia in 1866"
+ },
+ "Lucca": {
+  "wikipedia": "Duchy of Lucca",
+  "fr": "Lucques",
+  "es": "Lucca",
+  "note": "A duchy made at the Congress of Vienna for the Bourbons of Parma, until it joined Tuscany in 1847"
+ },
+ "Massa and Carrara": {
+  "wikipedia": "Duchy of Massa and Carrara",
+  "fr": "Massa et Carrare",
+  "es": "Massa y Carrara",
+  "note": "The small duchy of Maria Beatrice d'Este, which passed to Modena on her death in 1829"
+ },
+ "Sicily": {
+  "wikipedia": "Sicilian revolution of 1848",
+  "fr": "Sicile",
+  "es": "Sicilia",
+  "note": "The Kingdom of Sicily set up by the revolution of January 1848, independent of Naples until the Bourbon reconquest in May 1849"
+ },
+ "Republic of San Marco": {
+  "wikipedia": "Republic of San Marco",
+  "fr": "République de Saint-Marc",
+  "es": "República de San Marcos",
+  "note": "The republic proclaimed in Venice in March 1848, which held out against Austria until August 1849"
  }
 }
