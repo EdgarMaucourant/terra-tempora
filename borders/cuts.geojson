@@ -46432,6 +46432,50 @@
   {
    "type": "Feature",
    "properties": {
+    "id": "fiume-free-state",
+    "from": "HRV-1586",
+    "note": "The city of Fiume (Rijeka) west of the Rječina: the Free State of Fiume 1920-24; line estimated",
+    "source": {
+     "title": "Free State of Fiume (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Free_State_of_Fiume"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       14.365,
+       45.315
+      ],
+      [
+       14.43,
+       45.315
+      ],
+      [
+       14.445,
+       45.345
+      ],
+      [
+       14.42,
+       45.357
+      ],
+      [
+       14.365,
+       45.357
+      ],
+      [
+       14.365,
+       45.315
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
     "id": "fiume",
     "from": "HRV-1586",
     "note": "Fiume (Rijeka) west of the Rječina and the Liburnian coast to Učka, without Kastav: Italian 1924-47; line estimated",
@@ -47100,6 +47144,171 @@
       [
        16.62,
        42.66
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "val-canale",
+    "from": "ITA-5455",
+    "note": "The Val Canale (Tarvisio, Malborghetto, Pontafel): Austrian (Carinthia) until 1918; line estimated",
+    "source": {
+     "title": "Val Canale (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Val_Canale"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.28,
+       46.47
+      ],
+      [
+       13.33,
+       46.5
+      ],
+      [
+       13.45,
+       46.47
+      ],
+      [
+       13.55,
+       46.43
+      ],
+      [
+       13.66,
+       46.43
+      ],
+      [
+       13.73,
+       46.47
+      ],
+      [
+       13.72,
+       46.53
+      ],
+      [
+       13.55,
+       46.56
+      ],
+      [
+       13.35,
+       46.57
+      ],
+      [
+       13.28,
+       46.47
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cervignano",
+    "from": "ITA-5455",
+    "note": "Cervignano, Aquileia and the lower Friuli east of the old border: Austrian (Gorizia and Gradisca) until 1918; line estimated",
+    "source": {
+     "title": "Aquileia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Aquileia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.31,
+       45.74
+      ],
+      [
+       13.43,
+       45.74
+      ],
+      [
+       13.45,
+       45.8
+      ],
+      [
+       13.43,
+       45.87
+      ],
+      [
+       13.36,
+       45.88
+      ],
+      [
+       13.32,
+       45.84
+      ],
+      [
+       13.31,
+       45.74
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ampezzo",
+    "from": "ITA-5467",
+    "note": "Cortina d'Ampezzo, Livinallongo and Colle Santa Lucia: Austrian (Tyrol) until 1918; line estimated",
+    "source": {
+     "title": "Cortina d'Ampezzo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cortina_d'Ampezzo"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       11.8,
+       46.47
+      ],
+      [
+       11.95,
+       46.44
+      ],
+      [
+       12.03,
+       46.46
+      ],
+      [
+       12.1,
+       46.5
+      ],
+      [
+       12.2,
+       46.49
+      ],
+      [
+       12.27,
+       46.55
+      ],
+      [
+       12.25,
+       46.65
+      ],
+      [
+       12.05,
+       46.66
+      ],
+      [
+       11.85,
+       46.56
+      ],
+      [
+       11.8,
+       46.47
       ]
      ]
     ]
