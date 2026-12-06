@@ -184,10 +184,14 @@
     "MNE-1518",
     "MNE-1506",
     "SMR",
-    "VAT"
+    "VAT",
+    "val-canale",
+    "cervignano",
+    "ampezzo",
+    "fiume-free-state"
    ],
-   "from": 1940,
-   "why": "Italy, San Marino, Vatican City and the eastern Adriatic land Italy held, since 1940"
+   "from": 1915,
+   "why": "Italy, San Marino, Vatican City and the eastern Adriatic land Italy held, since 1915"
   }
  ],
  "changes": [
@@ -380,7 +384,8 @@
     },
     {
      "pieces": [
-      "fiume"
+      "fiume",
+      "fiume-free-state"
      ],
      "owner": "Italy",
      "source": {
@@ -754,7 +759,8 @@
    "before": [
     {
      "pieces": [
-      "fiume"
+      "fiume",
+      "fiume-free-state"
      ],
      "owner": "Italy",
      "source": {
@@ -807,7 +813,8 @@
      "pieces": [
       "ITA-5459",
       "ITA-5460",
-      "ITA-5467"
+      "ITA-5467",
+      "ampezzo"
      ],
      "owner": "Italy",
      "source": {
@@ -839,7 +846,9 @@
     {
      "pieces": [
       "ITA-5455",
-      "ITA-5456"
+      "ITA-5456",
+      "val-canale",
+      "cervignano"
      ],
      "owner": "Italy",
      "source": {
@@ -2525,7 +2534,8 @@
      "pieces": [
       "ITA-5459",
       "ITA-5460",
-      "ITA-5467"
+      "ITA-5467",
+      "ampezzo"
      ],
      "owner": "Italy",
      "source": {
@@ -2536,7 +2546,9 @@
     {
      "pieces": [
       "ITA-5455",
-      "ITA-5456"
+      "ITA-5456",
+      "val-canale",
+      "cervignano"
      ],
      "owner": "Italy",
      "source": {
@@ -2618,7 +2630,8 @@
     },
     {
      "pieces": [
-      "fiume"
+      "fiume",
+      "fiume-free-state"
      ],
      "owner": "Italy",
      "source": {
@@ -3051,6 +3064,967 @@
      "source": {
       "title": "Kingdom of Yugoslavia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1929-06-07",
+   "what": "The Lateran Treaty comes into force: Vatican City becomes an independent state, ending the Roman Question",
+   "source": {
+    "title": "Lateran Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lateran_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VAT"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Roman Question (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Roman_Question"
+     },
+     "note": "The pope kept the Vatican palaces under the Law of Guarantees, without recognising Italian rule, until the Lateran Treaty"
+    }
+   ]
+  },
+  {
+   "date": "1924-03-16",
+   "what": "Under the Treaty of Rome with Yugoslavia, Italy annexes Fiume",
+   "source": {
+    "title": "Treaty of Rome (1924) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Rome_(1924)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Free State of Fiume",
+     "source": {
+      "title": "Free State of Fiume (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_State_of_Fiume"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1922-03-03",
+      "note": "Held by Italian troops after the Fascist coup of March 1922, until Italy annexed the city in 1924",
+      "source": {
+       "title": "Free State of Fiume (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Free_State_of_Fiume"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-03-03",
+   "what": "Fascists overthrow the government of the Free State of Fiume; Italian troops take over the city",
+   "source": {
+    "title": "Free State of Fiume (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_State_of_Fiume"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Free State of Fiume",
+     "source": {
+      "title": "Free State of Fiume (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_State_of_Fiume"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-06-01",
+   "what": "The Italian army leaves northern Dalmatia and its islands, given to Yugoslavia at Rapallo",
+   "source": {
+    "title": "Allied occupation of the eastern Adriatic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_the_eastern_Adriatic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dalmatia-zadar",
+      "dalmatia-sibenik",
+      "korcula"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Italian occupation of Dalmatia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_occupation_of_Dalmatia"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-05",
+      "note": "Occupied by the Italian army after the war, as promised to Italy by the Treaty of London, until it withdrew in 1921 under the Treaty of Rapallo",
+      "source": {
+       "title": "Allied occupation of the eastern Adriatic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_the_eastern_Adriatic"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-12-29",
+   "what": "Bloody Christmas: the Italian navy drives D'Annunzio out of Fiume",
+   "source": {
+    "title": "Italian Regency of Carnaro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_Regency_of_Carnaro"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Free State of Fiume",
+     "source": {
+      "title": "Free State of Fiume (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_State_of_Fiume"
+     },
+     "hatch": {
+      "by": "Italian Regency of Carnaro",
+      "since": "1919-09-12",
+      "note": "Held by Gabriele D'Annunzio and his legionaries, who seized the city in September 1919 and proclaimed the Italian Regency of Carnaro, until the Italian navy drove them out in December 1920",
+      "source": {
+       "title": "Italian Regency of Carnaro (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_Regency_of_Carnaro"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-11-12",
+   "what": "By the Treaty of Rapallo, Italy and Yugoslavia share the eastern Adriatic: Italy keeps Trieste, Gorizia, Istria, Zara and some islands; Fiume becomes a free state",
+   "source": {
+    "title": "Treaty of Rapallo (1920) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5457"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Treaty of Rapallo (1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Rapallo (1920) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "SVN-1024",
+      "SVN-1029",
+      "SVN-1023",
+      "cervignano"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Treaty of Rapallo (1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Rapallo (1920) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5458",
+      "SVN-1018",
+      "SVN-1028",
+      "SVN-260",
+      "SVN-261",
+      "SVN-1032",
+      "SVN-1010",
+      "SVN-1012",
+      "SVN-1022",
+      "SVN-1035",
+      "SVN-1030",
+      "SVN-1034",
+      "SVN-1025",
+      "SVN-1026",
+      "SVN-978",
+      "SVN-977",
+      "SVN-954",
+      "SVN-1033",
+      "SVN-1027",
+      "SVN-1031",
+      "HRV-1592",
+      "pula",
+      "buje",
+      "fiume",
+      "cres-losinj",
+      "zara",
+      "lastovo"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Treaty of Rapallo (1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Rapallo (1920) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Italian Regency of Carnaro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Regency_of_Carnaro"
+     },
+     "hatch": {
+      "by": "Italian Regency of Carnaro",
+      "since": "1919-09-12",
+      "note": "Held by Gabriele D'Annunzio and his legionaries, who seized the city in September 1919 and proclaimed the Italian Regency of Carnaro, until the Italian navy drove them out in December 1920",
+      "source": {
+       "title": "Italian Regency of Carnaro (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_Regency_of_Carnaro"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-16",
+   "what": "The Treaty of Saint-Germain comes into force: Austria gives up South Tyrol, Trentino and the Val Canale to Italy",
+   "source": {
+    "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5459",
+      "ITA-5460",
+      "val-canale"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ampezzo"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-09-12",
+   "what": "Gabriele D'Annunzio and his legionaries seize Fiume",
+   "source": {
+    "title": "Impresa di Fiume (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Impresa_di_Fiume"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Impresa di Fiume (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Impresa_di_Fiume"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-17",
+      "note": "Held by an inter-allied force under Italian command after the war",
+      "source": {
+       "title": "Impresa di Fiume (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Impresa_di_Fiume"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The Kingdom of Serbs, Croats and Slovenes is proclaimed, uniting the South Slav lands of Austria-Hungary with Serbia and Montenegro",
+   "source": {
+    "title": "Kingdom of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "dalmatia-zadar",
+      "dalmatia-sibenik",
+      "korcula"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Allied occupation of the eastern Adriatic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_the_eastern_Adriatic"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-05",
+      "note": "Occupied by the Italian army after the war, as promised to Italy by the Treaty of London, until it withdrew in 1921 under the Treaty of Rapallo",
+      "source": {
+       "title": "Allied occupation of the eastern Adriatic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_the_eastern_Adriatic"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "SVN-962",
+      "SVN-940",
+      "SVN-204",
+      "SVN-250",
+      "SVN-1004",
+      "SVN-937",
+      "SVN-953",
+      "SVN-990",
+      "SVN-1000",
+      "SVN-253",
+      "SVN-950",
+      "SVN-955",
+      "SVN-964",
+      "SVN-943",
+      "SVN-209",
+      "SVN-254",
+      "SVN-212",
+      "SVN-987",
+      "SVN-969",
+      "SVN-945",
+      "SVN-984",
+      "SVN-207",
+      "SVN-245",
+      "SVN-965",
+      "SVN-218",
+      "SVN-248",
+      "SVN-249",
+      "SVN-238",
+      "SVN-242",
+      "SVN-999",
+      "SVN-989",
+      "dalmatia-split",
+      "fiume-1941",
+      "mljet",
+      "MNE-1507",
+      "MNE-1518",
+      "MNE-1506"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-17",
+   "what": "An inter-allied force under Italian command occupies Fiume",
+   "source": {
+    "title": "Impresa di Fiume (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Impresa_di_Fiume"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Rijeka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rijeka"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-12",
+   "what": "Austria-Hungary breaks up: German-Austria is proclaimed a republic, and Hungary breaks away",
+   "source": {
+    "title": "Dissolution of Austria-Hungary (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_Austria-Hungary"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5459",
+      "ITA-5460",
+      "val-canale"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ampezzo"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Saint-Germain-en-Laye (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5457"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Treaty of Rapallo (1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Rapallo (1920) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "SVN-1024",
+      "SVN-1029",
+      "SVN-1023",
+      "cervignano"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Treaty of Rapallo (1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Rapallo (1920) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5458",
+      "SVN-1018",
+      "SVN-1028",
+      "SVN-260",
+      "SVN-261",
+      "SVN-1032",
+      "SVN-1010",
+      "SVN-1012",
+      "SVN-1022",
+      "SVN-1035",
+      "SVN-1030",
+      "SVN-1034",
+      "SVN-1025",
+      "SVN-1026",
+      "SVN-978",
+      "SVN-977",
+      "SVN-954",
+      "SVN-1033",
+      "SVN-1027",
+      "SVN-1031",
+      "HRV-1592",
+      "pula",
+      "buje",
+      "fiume",
+      "cres-losinj",
+      "zara",
+      "lastovo"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Treaty of Rapallo (1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1918-11-04",
+      "note": "Occupied by the Italian army after the armistice of Villa Giusti, until the peace treaty gave it to Italy",
+      "source": {
+       "title": "Treaty of Rapallo (1920) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "fiume-free-state"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-05",
+   "what": "The Italian navy lands in northern Dalmatia and on the islands promised to Italy by the Treaty of London",
+   "source": {
+    "title": "Allied occupation of the eastern Adriatic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_the_eastern_Adriatic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dalmatia-zadar",
+      "dalmatia-sibenik",
+      "korcula"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-04",
+   "what": "The armistice of Villa Giusti: after Vittorio Veneto, Austria-Hungary stops fighting and the Italian army occupies Trentino, South Tyrol, Trieste and Istria",
+   "source": {
+    "title": "Armistice of Villa Giusti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_Villa_Giusti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5459",
+      "ITA-5460",
+      "val-canale"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "ampezzo"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5457"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "SVN-1024",
+      "SVN-1029",
+      "SVN-1023",
+      "cervignano"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5458",
+      "SVN-1018",
+      "SVN-1028",
+      "SVN-260",
+      "SVN-261",
+      "SVN-1032",
+      "SVN-1010",
+      "SVN-1012",
+      "SVN-1022",
+      "SVN-1035",
+      "SVN-1030",
+      "SVN-1034",
+      "SVN-1025",
+      "SVN-1026",
+      "SVN-978",
+      "SVN-977",
+      "SVN-954",
+      "SVN-1033",
+      "SVN-1027",
+      "SVN-1031",
+      "HRV-1592",
+      "pula",
+      "buje",
+      "fiume",
+      "cres-losinj",
+      "zara",
+      "lastovo"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5455"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Battle of Caporetto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+     },
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1917-10-28",
+      "note": "Occupied by Austria-Hungary after the breakthrough at Caporetto, until the Italian victory at Vittorio Veneto",
+      "source": {
+       "title": "Battle of Caporetto (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5456"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Battle of Caporetto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+     },
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1917-11-05",
+      "note": "Occupied by Austria-Hungary after the breakthrough at Caporetto, until the Italian victory at Vittorio Veneto",
+      "source": {
+       "title": "Battle of Caporetto (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5467"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Battle of Caporetto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+     },
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1917-11-10",
+      "note": "Occupied by Austria-Hungary after the breakthrough at Caporetto, until the Italian victory at Vittorio Veneto",
+      "source": {
+       "title": "Battle of Caporetto (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-11-10",
+   "what": "After Caporetto the Italian army stands on the Piave and Monte Grappa; Belluno is lost",
+   "source": {
+    "title": "Battle of Caporetto (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5467"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Kingdom of Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-11-05",
+   "what": "The Italian army falls back from the Tagliamento; Pordenone and Cadore are lost",
+   "source": {
+    "title": "Battle of Caporetto (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ampezzo"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Cortina d'Ampezzo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cortina_d'Ampezzo"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1915-05-29",
+      "note": "Taken by the Italian army in the first offensives of the war, until the retreat after Caporetto",
+      "source": {
+       "title": "Cortina d'Ampezzo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cortina_d'Ampezzo"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5456"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Kingdom of Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-10-28",
+   "what": "Caporetto: Austro-German forces break through, retake Gorizia and occupy Udine",
+   "source": {
+    "title": "Battle of Caporetto (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Caporetto"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5457"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Battles of the Isonzo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battles_of_the_Isonzo"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1915-06-09",
+      "note": "Taken by the Italian army in the first offensives of the war, until the retreat after Caporetto",
+      "source": {
+       "title": "Battles of the Isonzo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battles_of_the_Isonzo"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "SVN-1024",
+      "SVN-1029",
+      "SVN-1023",
+      "cervignano"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Battles of the Isonzo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battles_of_the_Isonzo"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1915-05-24",
+      "note": "Taken by the Italian army in the first offensives of the war, until the retreat after Caporetto",
+      "source": {
+       "title": "Battles of the Isonzo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battles_of_the_Isonzo"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5455"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Kingdom of Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-06-09",
+   "what": "The Italian army takes Monfalcone and reaches the Isonzo",
+   "source": {
+    "title": "First Battle of the Isonzo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Battle_of_the_Isonzo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5457"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-05-29",
+   "what": "The Italian army enters Cortina d'Ampezzo, left by the Austrians",
+   "source": {
+    "title": "White War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/White_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ampezzo"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-05-24",
+   "what": "Italy enters the First World War against Austria-Hungary and crosses the border into Friuli and the upper Isonzo valley",
+   "source": {
+    "title": "Italian front (World War I) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_front_(World_War_I)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SVN-1024",
+      "SVN-1029",
+      "SVN-1023",
+      "cervignano"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
      }
     }
    ]
