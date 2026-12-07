@@ -47313,6 +47313,526 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "latina-south",
+    "from": "ITA-5426",
+    "note": "Fondi, Gaeta, Formia and the Pontine islands: part of the Kingdom of the Two Sicilies until 1861; line estimated",
+    "source": {
+     "title": "Terra di Lavoro (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Terra_di_Lavoro"
+    }
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        13.29,
+        41.2
+       ],
+       [
+        13.3,
+        41.4
+       ],
+       [
+        13.4,
+        41.5
+       ],
+       [
+        13.6,
+        41.44
+       ],
+       [
+        13.95,
+        41.3
+       ],
+       [
+        13.95,
+        41.1
+       ],
+       [
+        13.5,
+        41.1
+       ],
+       [
+        13.29,
+        41.2
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        12.8,
+        40.7
+       ],
+       [
+        13.55,
+        40.7
+       ],
+       [
+        13.55,
+        41.0
+       ],
+       [
+        12.8,
+        41.0
+       ],
+       [
+        12.8,
+        40.7
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pontecorvo",
+    "from": "ITA-5425",
+    "note": "Pontecorvo: an enclave of the Papal States inside the Kingdom of the Two Sicilies until 1860; line estimated",
+    "source": {
+     "title": "Pontecorvo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Pontecorvo"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.6,
+       41.42
+      ],
+      [
+       13.72,
+       41.42
+      ],
+      [
+       13.74,
+       41.49
+      ],
+      [
+       13.66,
+       41.52
+      ],
+      [
+       13.6,
+       41.49
+      ],
+      [
+       13.6,
+       41.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "frosinone-south",
+    "from": "ITA-5425",
+    "note": "Sora, Arpino, Cassino and the upper Liri valley: part of the Kingdom of the Two Sicilies until 1861; line estimated",
+    "source": {
+     "title": "Terra di Lavoro (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Terra_di_Lavoro"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.48,
+       41.86
+      ],
+      [
+       13.58,
+       41.83
+      ],
+      [
+       13.72,
+       41.8
+      ],
+      [
+       14.1,
+       41.72
+      ],
+      [
+       14.1,
+       41.28
+      ],
+      [
+       13.55,
+       41.33
+      ],
+      [
+       13.535,
+       41.47
+      ],
+      [
+       13.56,
+       41.535
+      ],
+      [
+       13.55,
+       41.62
+      ],
+      [
+       13.5,
+       41.72
+      ],
+      [
+       13.48,
+       41.86
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rieti-east",
+    "from": "ITA-5424",
+    "note": "Cittaducale, Leonessa, Amatrice, Antrodoco and the Cicolano: part of the Kingdom of the Two Sicilies (Abruzzo) until 1860; line estimated",
+    "source": {
+     "title": "Abruzzo Ulteriore Secondo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Abruzzo_Ulteriore_Secondo"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       12.89,
+       42.75
+      ],
+      [
+       12.885,
+       42.52
+      ],
+      [
+       12.92,
+       42.44
+      ],
+      [
+       12.925,
+       42.37
+      ],
+      [
+       12.98,
+       42.3
+      ],
+      [
+       12.98,
+       42.15
+      ],
+      [
+       13.4,
+       42.15
+      ],
+      [
+       13.45,
+       42.8
+      ],
+      [
+       12.89,
+       42.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "benevento-enclave",
+    "from": "ITA-5398",
+    "note": "Benevento: an enclave of the Papal States inside the Kingdom of the Two Sicilies until 1860; line estimated",
+    "source": {
+     "title": "Benevento (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Benevento"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       14.68,
+       41.09
+      ],
+      [
+       14.84,
+       41.08
+      ],
+      [
+       14.86,
+       41.16
+      ],
+      [
+       14.78,
+       41.2
+      ],
+      [
+       14.68,
+       41.17
+      ],
+      [
+       14.68,
+       41.09
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mantua-west",
+    "from": "ITA-5446",
+    "note": "The Mantuan land west of the Mincio and north of the Po (Castiglione, Asola, Viadana, Bozzolo): given to Sardinia with Lombardy in 1859, the rest staying Austrian until 1866; line estimated",
+    "source": {
+     "title": "Treaty of Zürich (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Zürich"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       10.3,
+       45.5
+      ],
+      [
+       10.69,
+       45.5
+      ],
+      [
+       10.69,
+       45.07
+      ],
+      [
+       10.6,
+       45.0
+      ],
+      [
+       10.56,
+       44.9
+      ],
+      [
+       10.42,
+       44.88
+      ],
+      [
+       10.3,
+       45.1
+      ],
+      [
+       10.3,
+       45.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pavia-lombard",
+    "from": "ITA-5449",
+    "note": "Pavia and the land between the Ticino, the Po and the Lambro: Austrian Lombardy until 1859 (the Lomellina and the Oltrepò were Sardinian); line estimated",
+    "source": {
+     "title": "Province of Pavia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Province_of_Pavia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.98,
+       45.42
+      ],
+      [
+       9.02,
+       45.3
+      ],
+      [
+       9.1,
+       45.21
+      ],
+      [
+       9.15,
+       45.165
+      ],
+      [
+       9.3,
+       45.14
+      ],
+      [
+       9.45,
+       45.1
+      ],
+      [
+       9.6,
+       45.15
+      ],
+      [
+       9.4,
+       45.42
+      ],
+      [
+       8.98,
+       45.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "garfagnana",
+    "from": "ITA-5383",
+    "note": "The Garfagnana (Castelnuovo, upper Serchio valley): part of the Duchy of Modena until 1859; line estimated",
+    "source": {
+     "title": "Garfagnana (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Garfagnana"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       10.15,
+       44.05
+      ],
+      [
+       10.3,
+       43.98
+      ],
+      [
+       10.48,
+       44.02
+      ],
+      [
+       10.62,
+       44.12
+      ],
+      [
+       10.45,
+       44.3
+      ],
+      [
+       10.2,
+       44.28
+      ],
+      [
+       10.15,
+       44.05
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "pontremoli",
+    "from": "ITA-5382",
+    "note": "Northern Lunigiana (Pontremoli, Bagnone, Villafranca): Tuscan, then part of the Duchy of Parma from 1847/48 to 1859; line estimated",
+    "source": {
+     "title": "Lunigiana (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lunigiana"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       9.6,
+       44.27
+      ],
+      [
+       10.05,
+       44.27
+      ],
+      [
+       10.05,
+       44.5
+      ],
+      [
+       9.6,
+       44.5
+      ],
+      [
+       9.6,
+       44.27
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bobbio",
+    "from": "ITA-5361",
+    "note": "Bobbio and the upper Trebbia valley: Sardinian (Province of Bobbio) until 1859, when it went to Pavia; line estimated",
+    "source": {
+     "title": "Bobbio (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bobbio"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       9.18,
+       44.55
+      ],
+      [
+       9.3,
+       44.55
+      ],
+      [
+       9.45,
+       44.62
+      ],
+      [
+       9.48,
+       44.8
+      ],
+      [
+       9.36,
+       44.83
+      ],
+      [
+       9.22,
+       44.78
+      ],
+      [
+       9.18,
+       44.55
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

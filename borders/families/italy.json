@@ -188,10 +188,20 @@
     "val-canale",
     "cervignano",
     "ampezzo",
-    "fiume-free-state"
+    "fiume-free-state",
+    "latina-south",
+    "pontecorvo",
+    "frosinone-south",
+    "rieti-east",
+    "benevento-enclave",
+    "mantua-west",
+    "pavia-lombard",
+    "garfagnana",
+    "pontremoli",
+    "bobbio"
    ],
-   "from": 1915,
-   "why": "Italy, San Marino, Vatican City and the eastern Adriatic land Italy held, since 1915"
+   "from": 1859,
+   "why": "Italy and the Italian states, San Marino and the eastern Adriatic land Italy held, since 1859"
   }
  ],
  "changes": [
@@ -993,7 +1003,8 @@
       "ITA-5442",
       "ITA-5461",
       "ITA-5465",
-      "ITA-5466"
+      "ITA-5466",
+      "bobbio"
      ],
      "owner": "Italy",
      "source": {
@@ -1045,7 +1056,9 @@
       "ITA-5444",
       "ITA-5464",
       "ITA-5462",
-      "ITA-5463"
+      "ITA-5463",
+      "mantua-west",
+      "pavia-lombard"
      ],
      "owner": "Italy",
      "source": {
@@ -1139,7 +1152,8 @@
    "before": [
     {
      "pieces": [
-      "ITA-5382"
+      "ITA-5382",
+      "pontremoli"
      ],
      "owner": "Italy",
      "source": {
@@ -1463,7 +1477,8 @@
      "pieces": [
       "ITA-5383",
       "ITA-5385",
-      "ITA-5384"
+      "ITA-5384",
+      "garfagnana"
      ],
      "owner": "Italy",
      "source": {
@@ -1752,7 +1767,8 @@
       "ITA-5419",
       "ITA-5423",
       "ITA-5424",
-      "ITA-5433"
+      "ITA-5433",
+      "rieti-east"
      ],
      "owner": "Italy",
      "source": {
@@ -1814,7 +1830,9 @@
    "before": [
     {
      "pieces": [
-      "ITA-5425"
+      "ITA-5425",
+      "pontecorvo",
+      "frosinone-south"
      ],
      "owner": "Italy",
      "source": {
@@ -1845,7 +1863,8 @@
    "before": [
     {
      "pieces": [
-      "ITA-5426"
+      "ITA-5426",
+      "latina-south"
      ],
      "owner": "Italy",
      "source": {
@@ -2090,7 +2109,8 @@
    "before": [
     {
      "pieces": [
-      "ITA-5398"
+      "ITA-5398",
+      "benevento-enclave"
      ],
      "owner": "Italy",
      "source": {
@@ -2246,7 +2266,8 @@
     },
     {
      "pieces": [
-      "ITA-5398"
+      "ITA-5398",
+      "benevento-enclave"
      ],
      "owner": "Italy",
      "source": {
@@ -2286,7 +2307,8 @@
     },
     {
      "pieces": [
-      "ITA-5426"
+      "ITA-5426",
+      "latina-south"
      ],
      "owner": "Italy",
      "source": {
@@ -2296,7 +2318,9 @@
     },
     {
      "pieces": [
-      "ITA-5425"
+      "ITA-5425",
+      "pontecorvo",
+      "frosinone-south"
      ],
      "owner": "Italy",
      "source": {
@@ -2322,7 +2346,8 @@
       "ITA-5419",
       "ITA-5423",
       "ITA-5424",
-      "ITA-5433"
+      "ITA-5433",
+      "rieti-east"
      ],
      "owner": "Italy",
      "source": {
@@ -2418,7 +2443,8 @@
      "pieces": [
       "ITA-5383",
       "ITA-5385",
-      "ITA-5384"
+      "ITA-5384",
+      "garfagnana"
      ],
      "owner": "Italy",
      "source": {
@@ -2458,7 +2484,8 @@
     },
     {
      "pieces": [
-      "ITA-5382"
+      "ITA-5382",
+      "pontremoli"
      ],
      "owner": "Italy",
      "source": {
@@ -2500,7 +2527,9 @@
       "ITA-5444",
       "ITA-5464",
       "ITA-5462",
-      "ITA-5463"
+      "ITA-5463",
+      "mantua-west",
+      "pavia-lombard"
      ],
      "owner": "Italy",
      "source": {
@@ -2522,7 +2551,8 @@
       "ITA-5442",
       "ITA-5461",
       "ITA-5465",
-      "ITA-5466"
+      "ITA-5466",
+      "bobbio"
      ],
      "owner": "Italy",
      "source": {
@@ -4025,6 +4055,1021 @@
      "source": {
       "title": "Austria-Hungary (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-10-09",
+   "what": "After a plebiscite, Rome and Lazio are annexed to Italy; Rome becomes the capital in 1871",
+   "source": {
+    "title": "Capture of Rome (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5423",
+      "ITA-5425",
+      "ITA-5426"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1870-09-11",
+      "note": "Taken by the Italian army in September 1870, after the French garrison had left, until the annexation of Rome and Lazio",
+      "source": {
+       "title": "Capture of Rome (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5422",
+      "VAT"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1870-09-20",
+      "note": "Taken by the Italian army in September 1870, after the French garrison had left, until the annexation of Rome and Lazio",
+      "source": {
+       "title": "Capture of Rome (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-09-20",
+   "what": "Italian troops break through the Porta Pia and take Rome; the pope withdraws to the Vatican",
+   "source": {
+    "title": "Capture of Rome (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5422",
+      "VAT"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-09-11",
+   "what": "With the French garrison gone, the Italian army crosses into the last of the Papal States",
+   "source": {
+    "title": "Capture of Rome (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Rome"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5423",
+      "ITA-5425",
+      "ITA-5426"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Compromise with Hungary turns the Austrian Empire into Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5459",
+      "ITA-5460",
+      "val-canale",
+      "ampezzo",
+      "cervignano",
+      "ITA-5457",
+      "ITA-5458",
+      "SVN-1018",
+      "SVN-1028",
+      "SVN-260",
+      "SVN-261",
+      "SVN-1032",
+      "SVN-1010",
+      "SVN-1012",
+      "SVN-1022",
+      "SVN-1035",
+      "SVN-1030",
+      "SVN-1034",
+      "SVN-1025",
+      "SVN-1026",
+      "SVN-978",
+      "SVN-977",
+      "SVN-954",
+      "SVN-1033",
+      "SVN-1027",
+      "SVN-1031",
+      "SVN-1024",
+      "SVN-1029",
+      "SVN-1023",
+      "SVN-962",
+      "SVN-940",
+      "SVN-204",
+      "SVN-250",
+      "SVN-1004",
+      "SVN-937",
+      "SVN-953",
+      "SVN-990",
+      "SVN-1000",
+      "SVN-253",
+      "SVN-950",
+      "SVN-955",
+      "SVN-964",
+      "SVN-943",
+      "SVN-209",
+      "SVN-254",
+      "SVN-212",
+      "SVN-987",
+      "SVN-969",
+      "SVN-945",
+      "SVN-984",
+      "SVN-207",
+      "SVN-245",
+      "SVN-965",
+      "SVN-218",
+      "SVN-248",
+      "SVN-249",
+      "SVN-238",
+      "SVN-242",
+      "SVN-999",
+      "SVN-989",
+      "HRV-1592",
+      "pula",
+      "buje",
+      "fiume",
+      "fiume-free-state",
+      "cres-losinj",
+      "zara",
+      "lastovo",
+      "fiume-1941",
+      "dalmatia-zadar",
+      "dalmatia-sibenik",
+      "dalmatia-split",
+      "korcula",
+      "mljet",
+      "MNE-1507",
+      "MNE-1518",
+      "MNE-1506"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-10-19",
+   "what": "Austria hands Venetia over, through France, and it is annexed to Italy after a plebiscite",
+   "source": {
+    "title": "Treaty of Vienna (1866) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Vienna_(1866)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5461",
+      "ITA-5464",
+      "ITA-5446"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia"
+    },
+    {
+     "pieces": [
+      "ITA-5463",
+      "ITA-5465",
+      "ITA-5466",
+      "ITA-5462",
+      "ITA-5467"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia",
+     "hatch": {
+      "by": "Italy",
+      "since": "1866-07-14",
+      "note": "Held by the Italian army in the war of 1866, until Austria handed Venetia over in October",
+      "source": {
+       "title": "Third Italian War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Third_Italian_War_of_Independence"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5455",
+      "ITA-5456"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia",
+     "hatch": {
+      "by": "Italy",
+      "since": "1866-07-24",
+      "note": "Held by the Italian army in the war of 1866, until Austria handed Venetia over in October",
+      "source": {
+       "title": "Third Italian War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Third_Italian_War_of_Independence"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-07-24",
+   "what": "The Italian army reaches Udine and Friuli",
+   "source": {
+    "title": "Third Italian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Third_Italian_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5455",
+      "ITA-5456"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia"
+    }
+   ]
+  },
+  {
+   "date": "1866-07-14",
+   "what": "After the Prussian victory at Königgrätz the Austrians leave the Veneto; the Italian army takes Rovigo, Padua, Vicenza and Treviso",
+   "source": {
+    "title": "Third Italian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Third_Italian_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5463",
+      "ITA-5465",
+      "ITA-5466",
+      "ITA-5462",
+      "ITA-5467"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia"
+    }
+   ]
+  },
+  {
+   "date": "1860-12-17",
+   "what": "Royal decrees annex the Two Sicilies, the Marche and Umbria to the Kingdom of Sardinia after the plebiscites",
+   "source": {
+    "title": "Italian unification (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_unification"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5428",
+      "ITA-5427",
+      "ITA-5429",
+      "ITA-5430",
+      "ITA-5431",
+      "ITA-5432",
+      "ITA-5433",
+      "ITA-5424"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-09-11",
+      "note": "Taken by the Sardinian army after the battle of Castelfidardo, until the annexation",
+      "source": {
+       "title": "Sardinian campaign in central Italy (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sardinian_campaign_in_central_Italy"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5409",
+      "ITA-5410"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-06-06",
+      "note": "Taken by Garibaldi's Expedition of the Thousand and the risings it set off, ruled by Garibaldi as dictator in the name of Victor Emmanuel II, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5417",
+      "ITA-5416",
+      "ITA-5412",
+      "ITA-5415",
+      "ITA-5414",
+      "ITA-5413"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-07-20",
+      "note": "Taken by Garibaldi's Expedition of the Thousand and the risings it set off, ruled by Garibaldi as dictator in the name of Victor Emmanuel II, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5411"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-07-28",
+      "note": "Taken by Garibaldi's Expedition of the Thousand and the risings it set off, ruled by Garibaldi as dictator in the name of Victor Emmanuel II, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5395",
+      "ITA-5394",
+      "ITA-5393",
+      "ITA-5392",
+      "ITA-5391",
+      "ITA-5389",
+      "ITA-5390"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-08-30",
+      "note": "Taken by Garibaldi's Expedition of the Thousand and the risings it set off, ruled by Garibaldi as dictator in the name of Victor Emmanuel II, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5403",
+      "ITA-5405",
+      "ITA-5404",
+      "ITA-5408",
+      "ITA-5406",
+      "ITA-5407",
+      "ITA-5400",
+      "ITA-5397",
+      "ITA-5399",
+      "ITA-5398"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-09-07",
+      "note": "Taken by Garibaldi's Expedition of the Thousand and the risings it set off, ruled by Garibaldi as dictator in the name of Victor Emmanuel II, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "benevento-enclave",
+      "pontecorvo"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-09-07",
+      "note": "Taken by local risings in support of Garibaldi, until the annexation with the Kingdom of the Two Sicilies",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5401",
+      "ITA-5402",
+      "ITA-5421",
+      "ITA-5418",
+      "ITA-5419",
+      "ITA-5420",
+      "rieti-east"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-10-15",
+      "note": "Taken by the Sardinian army, which marched south to join Garibaldi, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5396",
+      "latina-south",
+      "frosinone-south"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1860-11-02",
+      "note": "Taken by the Sardinian army, which marched south to join Garibaldi, until the annexation",
+      "source": {
+       "title": "Expedition of the Thousand (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-11-02",
+   "what": "The Bourbon garrison of Capua surrenders; the Bourbon army falls back on Gaeta",
+   "source": {
+    "title": "Siege of Gaeta (1860–1861) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Gaeta_(1860–1861)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5396",
+      "latina-south",
+      "frosinone-south"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-10-15",
+   "what": "The Sardinian army enters the Abruzzo and Molise",
+   "source": {
+    "title": "Sardinian campaign in central Italy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sardinian_campaign_in_central_Italy"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5401",
+      "ITA-5402",
+      "ITA-5421",
+      "ITA-5418",
+      "ITA-5419",
+      "ITA-5420",
+      "rieti-east"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-09-11",
+   "what": "The Sardinian army invades the Marche and Umbria, and beats the papal army at Castelfidardo on 18 September",
+   "source": {
+    "title": "Battle of Castelfidardo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Castelfidardo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5428",
+      "ITA-5427",
+      "ITA-5429",
+      "ITA-5430",
+      "ITA-5431",
+      "ITA-5432",
+      "ITA-5433",
+      "ITA-5424"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-09-07",
+   "what": "Garibaldi enters Naples; King Francis II has left for Gaeta",
+   "source": {
+    "title": "Expedition of the Thousand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5403",
+      "ITA-5405",
+      "ITA-5404",
+      "ITA-5408",
+      "ITA-5406",
+      "ITA-5407",
+      "ITA-5400",
+      "ITA-5397",
+      "ITA-5399",
+      "ITA-5398"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    },
+    {
+     "pieces": [
+      "benevento-enclave",
+      "pontecorvo"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-08-30",
+   "what": "Garibaldi crosses to the mainland and takes Calabria; Basilicata rises",
+   "source": {
+    "title": "Expedition of the Thousand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5395",
+      "ITA-5394",
+      "ITA-5393",
+      "ITA-5392",
+      "ITA-5391",
+      "ITA-5389",
+      "ITA-5390"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-07-28",
+   "what": "The Bourbon troops leave Messina for its citadel",
+   "source": {
+    "title": "Expedition of the Thousand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5411"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-07-20",
+   "what": "Garibaldi wins at Milazzo and holds nearly all of Sicily",
+   "source": {
+    "title": "Battle of Milazzo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Milazzo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5417",
+      "ITA-5416",
+      "ITA-5412",
+      "ITA-5415",
+      "ITA-5414",
+      "ITA-5413"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-06-06",
+   "what": "The Bourbon garrison of Palermo capitulates to Garibaldi",
+   "source": {
+    "title": "Expedition of the Thousand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Expedition_of_the_Thousand"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5409",
+      "ITA-5410"
+     ],
+     "owner": "Two Sicilies",
+     "source": {
+      "title": "Kingdom of the Two Sicilies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-03-22",
+   "what": "Tuscany is annexed to the Kingdom of Sardinia after a plebiscite",
+   "source": {
+    "title": "United Provinces of Central Italy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Provinces_of_Central_Italy"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5386",
+      "ITA-5385",
+      "ITA-5384",
+      "ITA-5387",
+      "ITA-5388",
+      "ITA-5379",
+      "ITA-5380",
+      "ITA-5381",
+      "ITA-5383"
+     ],
+     "owner": "United Provinces of Central Italy",
+     "source": {
+      "title": "United Provinces of Central Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_Central_Italy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-03-18",
+   "what": "Emilia (Parma, Modena and the Romagna) is annexed to the Kingdom of Sardinia after a plebiscite",
+   "source": {
+    "title": "United Provinces of Central Italy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Provinces_of_Central_Italy"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5360",
+      "ITA-5361",
+      "pontremoli"
+     ],
+     "owner": "United Provinces of Central Italy",
+     "source": {
+      "title": "United Provinces of Central Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_Central_Italy"
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5358",
+      "ITA-5359",
+      "ITA-5382",
+      "garfagnana"
+     ],
+     "owner": "United Provinces of Central Italy",
+     "source": {
+      "title": "United Provinces of Central Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_Central_Italy"
+     }
+    },
+    {
+     "pieces": [
+      "ITA-5362",
+      "ITA-5363",
+      "ITA-5364",
+      "ITA-5365",
+      "ITA-5366"
+     ],
+     "owner": "United Provinces of Central Italy",
+     "source": {
+      "title": "United Provinces of Central Italy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_Central_Italy"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-11-10",
+   "what": "By the Treaty of Zurich, Austria gives up Lombardy, without Mantua, to France, which hands it to Sardinia",
+   "source": {
+    "title": "Treaty of Zürich (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Zürich"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5450",
+      "ITA-5454",
+      "ITA-5448",
+      "ITA-5447",
+      "ITA-5443",
+      "ITA-5445",
+      "ITA-5452",
+      "ITA-5453",
+      "ITA-5451",
+      "ITA-5444",
+      "pavia-lombard",
+      "mantua-west"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia",
+     "hatch": {
+      "by": "Italy",
+      "since": "1859-06-08",
+      "note": "Taken by the Sardinian and French armies after Magenta and Solferino; Austrian until the Treaty of Zurich",
+      "source": {
+       "title": "Second Italian War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Italian_War_of_Independence"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-06-12",
+   "what": "The Austrians leave Bologna and the Romagna rises against papal rule",
+   "source": {
+    "title": "Second Italian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Italian_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5362",
+      "ITA-5363",
+      "ITA-5364",
+      "ITA-5365",
+      "ITA-5366"
+     ],
+     "owner": "Papal States",
+     "source": {
+      "title": "Papal States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Papal_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-06-11",
+   "what": "Duke Francis V leaves Modena",
+   "source": {
+    "title": "Duchy of Modena and Reggio (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duchy_of_Modena_and_Reggio"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5358",
+      "ITA-5359",
+      "ITA-5382",
+      "garfagnana"
+     ],
+     "owner": "Modena",
+     "source": {
+      "title": "Duchy of Modena and Reggio (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Modena_and_Reggio"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-06-09",
+   "what": "Duchess Louise Marie leaves Parma",
+   "source": {
+    "title": "Duchy of Parma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duchy_of_Parma"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5360",
+      "ITA-5361",
+      "pontremoli"
+     ],
+     "owner": "Parma",
+     "source": {
+      "title": "Duchy of Parma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Parma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-06-08",
+   "what": "After Magenta, Victor Emmanuel II and Napoleon III enter Milan",
+   "source": {
+    "title": "Battle of Magenta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Magenta"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5450",
+      "ITA-5454",
+      "ITA-5448",
+      "ITA-5447",
+      "ITA-5443",
+      "ITA-5445",
+      "ITA-5452",
+      "ITA-5453",
+      "ITA-5451",
+      "ITA-5444",
+      "pavia-lombard",
+      "mantua-west"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Lombardy–Venetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy–Venetia"
+     },
+     "territory": "Lombardy–Venetia"
+    }
+   ]
+  },
+  {
+   "date": "1859-04-27",
+   "what": "A bloodless revolution in Florence: Grand Duke Leopold II leaves Tuscany",
+   "source": {
+    "title": "Grand Duchy of Tuscany (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ITA-5386",
+      "ITA-5385",
+      "ITA-5384",
+      "ITA-5387",
+      "ITA-5388",
+      "ITA-5379",
+      "ITA-5380",
+      "ITA-5381",
+      "ITA-5383"
+     ],
+     "owner": "Tuscany",
+     "source": {
+      "title": "Grand Duchy of Tuscany (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grand_Duchy_of_Tuscany"
      }
     }
    ]
