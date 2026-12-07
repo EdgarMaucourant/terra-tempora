@@ -1838,7 +1838,28 @@
   "wikipedia": "Iceland",
   "wikidata": "Q189",
   "fr": "Islande",
-  "es": "Islandia"
+  "es": "Islandia",
+  "periods": [
+   {
+    "from": "1918-12-01",
+    "name": "Kingdom of Iceland",
+    "wikipedia": "Kingdom of Iceland",
+    "fr": "Royaume d'Islande",
+    "es": "Reino de Islandia",
+    "label": "Kingdom of Iceland",
+    "labelFr": "Royaume d'Islande",
+    "labelEs": "Reino de Islandia",
+    "note": "A sovereign kingdom sharing its king with Denmark, which still ran its foreign affairs"
+   },
+   {
+    "from": "1944-06-17",
+    "name": "Iceland",
+    "wikipedia": "Iceland",
+    "fr": "Islande",
+    "es": "Islandia",
+    "note": "The republic proclaimed at Þingvellir"
+   }
+  ]
  },
  "Ifni": {
   "wikipedia": "Ifni",
@@ -7177,5 +7198,17 @@
   "es": "Clanes somalíes",
   "notACountry": true,
   "note": "Land held by Somali clans outside any state, until Italian rule reached it"
+ },
+ "Danish Gold Coast": {
+  "wikipedia": "Danish Gold Coast",
+  "fr": "Côte-de-l'Or danoise",
+  "es": "Costa de Oro Danesa",
+  "withOwner": false
+ },
+ "Danish India": {
+  "wikipedia": "Danish India",
+  "fr": "Inde danoise",
+  "es": "India Danesa",
+  "withOwner": false
  }
 }

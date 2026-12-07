@@ -47833,6 +47833,184 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "danish-gold-coast-accra",
+    "from": "GHA-2172",
+    "note": "The Danish Gold Coast west of the Volta: Christiansborg (Osu), Augustaborg (Teshie), Fredensborg (Ningo) and Kongensten (Ada) with the coast between them, until 1850; line estimated",
+    "source": {
+     "title": "Danish Gold Coast (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Danish_Gold_Coast"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -0.195,
+       5.45
+      ],
+      [
+       -0.195,
+       5.6
+      ],
+      [
+       -0.05,
+       5.67
+      ],
+      [
+       0.2,
+       5.78
+      ],
+      [
+       0.45,
+       5.84
+      ],
+      [
+       0.75,
+       5.9
+      ],
+      [
+       0.75,
+       5.5
+      ],
+      [
+       -0.195,
+       5.45
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "danish-gold-coast-keta",
+    "from": "GHA-2173",
+    "note": "The Danish Gold Coast east of the Volta: Fort Prinzenstein at Keta and the coast to Aflao, until 1850; line estimated",
+    "source": {
+     "title": "Danish Gold Coast (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Danish_Gold_Coast"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       0.55,
+       5.5
+      ],
+      [
+       0.55,
+       5.9
+      ],
+      [
+       0.8,
+       6.0
+      ],
+      [
+       1.0,
+       6.05
+      ],
+      [
+       1.22,
+       6.15
+      ],
+      [
+       1.22,
+       5.8
+      ],
+      [
+       0.55,
+       5.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tranquebar",
+    "from": "IND-3263",
+    "note": "Tranquebar (Tharangambadi) and its villages, Danish until 1845, about 50 km²; traced roughly around the town",
+    "source": {
+     "title": "Tharangambadi (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Tharangambadi"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       79.79,
+       10.99
+      ],
+      [
+       79.9,
+       10.99
+      ],
+      [
+       79.9,
+       11.07
+      ],
+      [
+       79.79,
+       11.07
+      ],
+      [
+       79.79,
+       10.99
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "serampore",
+    "from": "IND-3257",
+    "note": "Serampore (Frederiksnagore) on the Hooghly, Danish until 1845; traced roughly around the town",
+    "source": {
+     "title": "Serampore (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Serampore"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       88.31,
+       22.73
+      ],
+      [
+       88.356,
+       22.73
+      ],
+      [
+       88.356,
+       22.78
+      ],
+      [
+       88.31,
+       22.78
+      ],
+      [
+       88.31,
+       22.73
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
