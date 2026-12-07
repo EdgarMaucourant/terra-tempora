@@ -1,0 +1,348 @@
+{
+ "family": "Denmark",
+ "note": "Denmark with the land it held, walked back from 2026: the Faroe Islands, Iceland (Danish until 1918), Greenland, and the trading posts in India and on the Gold Coast. North Schleswig is in the Germany family, the Danish West Indies in the United States family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "DNK-3416",
+    "DNK-3417",
+    "DNK-3418",
+    "DNK-3419",
+    "DNK-3420",
+    "bornholm",
+    "FRO",
+    "ISL"
+   ],
+   "from": 1815,
+   "why": "Denmark, the Faroe Islands and Iceland since 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1947-04-08",
+   "what": "The last American troops leave Iceland",
+   "source": {
+    "title": "Allied occupation of Iceland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_Iceland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ISL"
+     ],
+     "owner": "Iceland",
+     "source": {
+      "title": "Allied occupation of Iceland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_Iceland"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1941-07-07",
+      "note": "Garrisoned by American forces under a defence agreement with Iceland, which took over from the British; the last troops left in April 1947",
+      "source": {
+       "title": "Allied occupation of Iceland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_Iceland"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-13",
+   "what": "The Faroe Islands are handed back to Danish rule after the British occupation",
+   "source": {
+    "title": "British occupation of the Faroe Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_occupation_of_the_Faroe_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "FRO"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "British occupation of the Faroe Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_occupation_of_the_Faroe_Islands"
+     },
+     "territory": "Faroe Islands",
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1940-04-12",
+      "note": "Occupied by British forces after Germany occupied Denmark, to keep the islands out of German hands; the Faroese Løgting ran the islands until the war ended",
+      "source": {
+       "title": "British occupation of the Faroe Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_occupation_of_the_Faroe_Islands"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-09",
+   "what": "The German garrison on Bornholm surrenders to Soviet forces",
+   "source": {
+    "title": "Soviet occupation of Bornholm (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_occupation_of_Bornholm"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "bornholm"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Occupation of Denmark (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_Denmark"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-04-09",
+      "note": "Occupied by Germany on 9 April 1940; the Danish government stayed in office under German control until August 1943, then the German authorities ruled directly",
+      "source": {
+       "title": "Occupation of Denmark (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Denmark"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-05",
+   "what": "The German forces in Denmark surrender and Denmark is free",
+   "source": {
+    "title": "Liberation of Denmark (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Denmark"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DNK-3416",
+      "DNK-3417",
+      "DNK-3418",
+      "DNK-3419",
+      "DNK-3420"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Occupation of Denmark (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_Denmark"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-04-09",
+      "note": "Occupied by Germany on 9 April 1940; the Danish government stayed in office under German control until August 1943, then the German authorities ruled directly",
+      "source": {
+       "title": "Occupation of Denmark (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Denmark"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-07-07",
+   "what": "American forces take over the defence of Iceland from the British",
+   "source": {
+    "title": "Allied occupation of Iceland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Allied_occupation_of_Iceland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISL"
+     ],
+     "owner": "Iceland",
+     "source": {
+      "title": "Invasion of Iceland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Invasion_of_Iceland"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1940-05-10",
+      "note": "Occupied by British forces on 10 May 1940 against the protest of the Icelandic government, to forestall a German landing",
+      "source": {
+       "title": "Invasion of Iceland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Invasion_of_Iceland"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-05-10",
+   "what": "British forces land in Reykjavík and occupy Iceland",
+   "source": {
+    "title": "Invasion of Iceland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Iceland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISL"
+     ],
+     "owner": "Iceland",
+     "source": {
+      "title": "Kingdom of Iceland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Iceland"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-04-12",
+   "what": "British forces occupy the Faroe Islands",
+   "source": {
+    "title": "British occupation of the Faroe Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_occupation_of_the_Faroe_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "FRO"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Faroe Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Faroe_Islands"
+     },
+     "territory": "Faroe Islands"
+    }
+   ]
+  },
+  {
+   "date": "1940-04-09",
+   "what": "Germany occupies Denmark",
+   "source": {
+    "title": "Operation Weserübung (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Weserübung"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "DNK-3416",
+      "DNK-3417",
+      "DNK-3418",
+      "DNK-3419",
+      "DNK-3420"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Denmark (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Denmark"
+     }
+    },
+    {
+     "pieces": [
+      "bornholm"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Denmark (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Denmark"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The Danish–Icelandic Act of Union makes Iceland a sovereign kingdom in personal union with Denmark",
+   "source": {
+    "title": "Danish–Icelandic Act of Union (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Danish–Icelandic_Act_of_Union"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISL"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Iceland under Danish rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iceland_under_Danish_rule"
+     },
+     "territory": "Iceland"
+    }
+   ]
+  },
+  {
+   "date": "1850-03-30",
+   "what": "Denmark hands its Gold Coast forts, from Christiansborg to Keta, over to Britain, which bought them",
+   "source": {
+    "title": "Danish Gold Coast (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Danish_Gold_Coast"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "danish-gold-coast-accra",
+      "danish-gold-coast-keta"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Danish Gold Coast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Danish_Gold_Coast"
+     },
+     "territory": "Danish Gold Coast"
+    }
+   ]
+  },
+  {
+   "date": "1845-11-07",
+   "what": "Denmark sells Tranquebar to the British East India Company",
+   "source": {
+    "title": "Tharangambadi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tharangambadi"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "tranquebar"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Danish India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Danish_India"
+     },
+     "territory": "Danish India"
+    }
+   ]
+  },
+  {
+   "date": "1845-10-11",
+   "what": "Denmark sells Serampore (Frederiksnagore) to the British East India Company",
+   "source": {
+    "title": "Serampore (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Serampore"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "serampore"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Danish India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Danish_India"
+     },
+     "territory": "Danish India"
+    }
+   ]
+  }
+ ]
+}
