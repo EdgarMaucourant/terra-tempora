@@ -4894,6 +4894,37 @@
    ]
   },
   {
+   "date": "1927-11-01",
+   "what": "Italy completes its conquest of the Majeerteen Sultanate, ending the campaign of the sultanates",
+   "source": {
+    "title": "Campaign of the Sultanates (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Campaign_of_the_Sultanates"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-1",
+      "SOM-2413"
+     ],
+     "owner": "Majeerteen Sultanate",
+     "source": {
+      "title": "Majeerteen Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1889-04-07",
+      "note": "An Italian protectorate by treaty, while the sultan kept ruling his own land, until Italy conquered the sultanates in 1925-27",
+      "source": {
+       "title": "Majeerteen Sultanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1926-06-30",
    "what": "Trans-Juba is joined to Italian Somaliland",
    "source": {
@@ -4914,6 +4945,37 @@
       "url": "https://en.wikipedia.org/wiki/Trans-Juba"
      },
      "territory": "Trans-Juba"
+    }
+   ]
+  },
+  {
+   "date": "1925-11-01",
+   "what": "Italian troops occupy Hobyo and depose its sultan",
+   "source": {
+    "title": "Campaign of the Sultanates (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Campaign_of_the_Sultanates"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2412",
+      "SOM-2408"
+     ],
+     "owner": "Sultanate of Hobyo",
+     "source": {
+      "title": "Sultanate of Hobyo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1888-12-23",
+      "note": "An Italian protectorate by treaty, while the sultan kept ruling his own land, until Italy conquered the sultanates in 1925-27",
+      "source": {
+       "title": "Sultanate of Hobyo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
+      }
+     }
     }
    ]
   },
@@ -6542,6 +6604,28 @@
    ]
   },
   {
+   "date": "1913-01-01",
+   "what": "Italian posts reach Baidoa and the Bay and Bakool country",
+   "source": {
+    "title": "Italian Somaliland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2313",
+      "SOM-2312"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
    "date": "1911-08-17",
    "what": "North-Western and North-Eastern Rhodesia are joined as Northern Rhodesia",
    "source": {
@@ -6634,6 +6718,27 @@
    ]
   },
   {
+   "date": "1910-01-01",
+   "what": "Italian posts reach the middle Shabelle at Beledweyne",
+   "source": {
+    "title": "Italian Somaliland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2409"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
    "date": "1909-07-09",
    "what": "By the Anglo-Siamese Treaty, Siam hands Kedah, Perlis, Kelantan and Terengganu to Britain",
    "source": {
@@ -6683,6 +6788,37 @@
       "url": "https://en.wikipedia.org/wiki/Lado_Enclave"
      },
      "territory": "Lado Enclave"
+    }
+   ]
+  },
+  {
+   "date": "1908-07-01",
+   "what": "After the fighting at Danane and Afgooye, Italy takes over the lower and middle Shabelle; the colony of Italian Somaliland is set up",
+   "source": {
+    "title": "Italian Somaliland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2316"
+     ],
+     "owner": "Geledi Sultanate",
+     "source": {
+      "title": "Geledi Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Geledi_Sultanate"
+     }
+    },
+    {
+     "pieces": [
+      "SOM-2410"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
     }
    ]
   },
@@ -6776,6 +6912,36 @@
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
      },
      "territory": "Lagos Colony"
+    }
+   ]
+  },
+  {
+   "date": "1905-01-13",
+   "what": "Italy buys the Benadir ports, Mogadishu among them, from the Sultan of Zanzibar",
+   "source": {
+    "title": "Benadir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Benadir"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2407"
+     ],
+     "owner": "Sultanate of Zanzibar",
+     "source": {
+      "title": "Benadir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Benadir"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1893-07-16",
+      "note": "The Benadir ports, leased by the Sultan of Zanzibar to Italy and run for it by chartered companies, until Italy bought them in 1905",
+      "source": {
+       "title": "Benadir (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Benadir"
+      }
+     }
     }
    ]
   },
@@ -7860,6 +8026,27 @@
    ]
   },
   {
+   "date": "1893-07-16",
+   "what": "The Sultan of Zanzibar's Benadir ports pass to Italian management under the lease of 1892",
+   "source": {
+    "title": "Benadir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Benadir"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2407"
+     ],
+     "owner": "Sultanate of Zanzibar",
+     "source": {
+      "title": "Benadir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Benadir"
+     }
+    }
+   ]
+  },
+  {
    "date": "1893-06-15",
    "what": "Britain declares a protectorate over the southern Solomon Islands",
    "source": {
@@ -8340,6 +8527,50 @@
      "source": {
       "title": "Equatoria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Equatoria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-04-07",
+   "what": "The Majeerteen Sultanate becomes an Italian protectorate by treaty",
+   "source": {
+    "title": "Majeerteen Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SOM-1",
+      "SOM-2413"
+     ],
+     "owner": "Majeerteen Sultanate",
+     "source": {
+      "title": "Majeerteen Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-12-23",
+   "what": "The Sultanate of Hobyo becomes an Italian protectorate by treaty",
+   "source": {
+    "title": "Sultanate of Hobyo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2412",
+      "SOM-2408"
+     ],
+     "owner": "Sultanate of Hobyo",
+     "source": {
+      "title": "Sultanate of Hobyo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
      }
     }
    ]
@@ -9101,6 +9332,28 @@
      "source": {
       "title": "Cyprus Convention (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cyprus_Convention"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-01-01",
+   "what": "Yusuf Ali Kenadid founds the Sultanate of Hobyo",
+   "source": {
+    "title": "Sultanate of Hobyo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SOM-2412",
+      "SOM-2408"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
      }
     }
    ]
