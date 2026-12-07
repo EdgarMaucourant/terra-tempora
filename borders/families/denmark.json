@@ -15,6 +15,27 @@
    ],
    "from": 1815,
    "why": "Denmark, the Faroe Islands and Iceland since 1815"
+  },
+  {
+   "pieces": [
+    "GRL-2740",
+    "GRL-2739",
+    "GRL-2741",
+    "GRL-2743",
+    "GRL-2742",
+    "GRL-2738",
+    "west-greenland-kujalleq",
+    "west-greenland-sermersooq",
+    "west-greenland-qeqqata",
+    "west-greenland-qaasuitsup",
+    "east-greenland-kujalleq",
+    "east-greenland-sermersooq",
+    "inughuit-land",
+    "erik-the-reds-land-sermersooq",
+    "erik-the-reds-land-np"
+   ],
+   "from": 1815,
+   "why": "Greenland since 1815"
   }
  ],
  "changes": [
@@ -256,6 +277,119 @@
    ]
   },
   {
+   "date": "1937-04-01",
+   "what": "The Danish state takes over the Thule trading station, and the Thule district comes under Danish administration",
+   "source": {
+    "title": "Thule Station (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Thule_Station"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "inughuit-land",
+      "GRL-2738"
+     ],
+     "owner": "Inughuit",
+     "source": {
+      "title": "Inughuit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inughuit"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-04-05",
+   "what": "The Permanent Court of International Justice rules that all of Greenland is Danish; Norway gives up Erik the Red's Land",
+   "source": {
+    "title": "Legal Status of Eastern Greenland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Legal_Status_of_Eastern_Greenland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "erik-the-reds-land-sermersooq",
+      "erik-the-reds-land-np"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "Erik the Red's Land (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Erik_the_Red's_Land"
+     },
+     "territory": "Greenland",
+     "hatch": {
+      "by": "Norway",
+      "since": "1931-07-10",
+      "note": "Occupied by Norway, whose trappers and weather stations were on this coast, and claimed as Erik the Red's Land, until the Permanent Court of International Justice ruled for Denmark in 1933",
+      "source": {
+       "title": "Erik the Red's Land (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Erik_the_Red's_Land"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-07-10",
+   "what": "Norway proclaims the occupation of Erik the Red's Land on the north-east coast of Greenland",
+   "source": {
+    "title": "Erik the Red's Land (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Erik_the_Red's_Land"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "erik-the-reds-land-sermersooq",
+      "erik-the-reds-land-np"
+     ],
+     "owner": "Denmark",
+     "source": {
+      "title": "History of Greenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Greenland"
+     },
+     "territory": "Greenland"
+    }
+   ]
+  },
+  {
+   "date": "1921-05-10",
+   "what": "Denmark declares its sovereignty over all of Greenland",
+   "source": {
+    "title": "History of Greenland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Greenland"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GRL-2740",
+      "GRL-2739",
+      "GRL-2741",
+      "GRL-2743",
+      "GRL-2742"
+     ],
+     "owner": null,
+     "source": {
+      "title": "History of Greenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Greenland"
+     }
+    },
+    {
+     "pieces": [
+      "erik-the-reds-land-sermersooq",
+      "erik-the-reds-land-np"
+     ],
+     "owner": null,
+     "source": {
+      "title": "History of Greenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Greenland"
+     }
+    }
+   ]
+  },
+  {
    "date": "1918-12-01",
    "what": "The Danish–Icelandic Act of Union makes Iceland a sovereign kingdom in personal union with Denmark",
    "source": {
@@ -274,6 +408,28 @@
       "url": "https://en.wikipedia.org/wiki/Iceland_under_Danish_rule"
      },
      "territory": "Iceland"
+    }
+   ]
+  },
+  {
+   "date": "1894-09-01",
+   "what": "Denmark founds the trading station and mission of Ammassalik (Tasiilaq) on the east coast",
+   "source": {
+    "title": "Tasiilaq (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tasiilaq"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "east-greenland-kujalleq",
+      "east-greenland-sermersooq"
+     ],
+     "owner": "Tunumiit",
+     "source": {
+      "title": "Tunumiit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tunumiit"
+     }
     }
    ]
   },
