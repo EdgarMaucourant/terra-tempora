@@ -1,0 +1,296 @@
+{
+ "family": "Norway",
+ "note": "Norway walked back from 2026, with Svalbard, Jan Mayen and Bouvet Island. In union with Sweden from 1814 to 1905 (group Sweden-Norway). Erik the Red's Land (1931-33) is in the Denmark family; the Antarctic claims are not drawn.",
+ "reviewed": [
+  {
+   "pieces": [
+    "NOR",
+    "BVT"
+   ],
+   "from": 1815,
+   "why": "Norway since 1815: the mainland border with Sweden dates from 1751, the one with Russia from 1826"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1945-09-25",
+   "what": "The last Soviet troops leave eastern Finnmark",
+   "source": {
+    "title": "Liberation of Finnmark (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Finnmark"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sor-varanger"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "Liberation of Finnmark (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Liberation_of_Finnmark"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-10-25",
+      "note": "Freed from German occupation by the Red Army, which took Kirkenes on 25 October 1944, and held by Soviet troops, alongside Norwegian forces from November, until they left on 25 September 1945",
+      "source": {
+       "title": "Liberation of Finnmark (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Liberation_of_Finnmark"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-08",
+   "what": "The German forces in Norway surrender and Norway is free",
+   "source": {
+    "title": "Liberation of Norway (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Norway"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NOR-924",
+      "NOR-917",
+      "NOR-921",
+      "NOR-919",
+      "NOR-920",
+      "NOR-918",
+      "NOR-923",
+      "NOR-922",
+      "NOR-912",
+      "NOR-916",
+      "NOR-914",
+      "NOR-913",
+      "NOR-915",
+      "NOR-910",
+      "NOR-911",
+      "NOR-925"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "German occupation of Norway (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_occupation_of_Norway"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-04-09",
+      "note": "Invaded by Germany on 9 April 1940; the last Norwegian forces in the south gave up in early May. Ruled by the Reichskommissar Josef Terboven, with Vidkun Quisling's puppet government from 1942, until the German surrender on 8 May 1945",
+      "source": {
+       "title": "German occupation of Norway (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Norway"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "NOR-75",
+      "NOR-900",
+      "NOR-1062"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "Norwegian campaign (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_campaign"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-06-10",
+      "note": "Held by Norwegian and Allied forces around Narvik until the Allies withdrew and the Norwegian army in the north surrendered on 10 June 1940; occupied by Germany until 8 May 1945 (the Germans burned and emptied Finnmark as they withdrew in the winter of 1944-45)",
+      "source": {
+       "title": "Norwegian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Norwegian_campaign"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-25",
+   "what": "The Red Army takes Kirkenes and frees eastern Finnmark",
+   "source": {
+    "title": "Liberation of Finnmark (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Finnmark"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "sor-varanger"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "Norwegian campaign (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norwegian_campaign"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1940-06-10",
+      "note": "Held by Norwegian and Allied forces around Narvik until the Allies withdrew and the Norwegian army in the north surrendered on 10 June 1940; occupied by Germany until 8 May 1945 (the Germans burned and emptied Finnmark as they withdrew in the winter of 1944-45)",
+      "source": {
+       "title": "Norwegian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Norwegian_campaign"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-06-10",
+   "what": "The Norwegian army in the north surrenders after the Allies leave Narvik",
+   "source": {
+    "title": "Norwegian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Norwegian_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NOR-75",
+      "NOR-900",
+      "NOR-1062"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "Norway (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norway"
+     }
+    },
+    {
+     "pieces": [
+      "sor-varanger"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "Norway (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norway"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-04-09",
+   "what": "Germany invades Norway",
+   "source": {
+    "title": "Operation Weserübung (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Weserübung"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NOR-924",
+      "NOR-917",
+      "NOR-921",
+      "NOR-919",
+      "NOR-920",
+      "NOR-918",
+      "NOR-923",
+      "NOR-922",
+      "NOR-912",
+      "NOR-916",
+      "NOR-914",
+      "NOR-913",
+      "NOR-915",
+      "NOR-910",
+      "NOR-911",
+      "NOR-925"
+     ],
+     "owner": "Norway",
+     "source": {
+      "title": "Norway (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norway"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1929-05-08",
+   "what": "A royal decree places Jan Mayen under Norwegian sovereignty, where Norwegian weather stations had worked since 1921",
+   "source": {
+    "title": "Jan Mayen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jan_Mayen"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "jan-mayen"
+     ],
+     "owner": null
+    }
+   ]
+  },
+  {
+   "date": "1927-12-01",
+   "what": "The Norvegia expedition lands on Bouvet Island and claims it for Norway",
+   "source": {
+    "title": "Bouvet Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bouvet_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BVT"
+     ],
+     "owner": null
+    }
+   ]
+  },
+  {
+   "date": "1925-08-14",
+   "what": "Norway takes over Svalbard under the Svalbard Treaty of 1920",
+   "source": {
+    "title": "Svalbard Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NOR-901"
+     ],
+     "owner": null
+    }
+   ]
+  },
+  {
+   "date": "1826-05-14",
+   "what": "The Treaty of Saint Petersburg divides the common district between Norway and Russia",
+   "source": {
+    "title": "Norway–Russia border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Norway–Russia_border"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sor-varanger"
+     ],
+     "owner": "Norwegian–Russian common district",
+     "source": {
+      "title": "Norway–Russia border (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Norway–Russia_border"
+     },
+     "hatch": {
+      "by": "Norway",
+      "since": "1815-01-01",
+      "note": "Shared by Norway and Russia since the Middle Ages: both taxed the Skolt and Sea Sami of Neiden, Pasvik and the Varanger coast, and no border line was drawn until the Treaty of Saint Petersburg of 1826",
+      "source": {
+       "title": "Norway–Russia border (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Norway–Russia_border"
+      },
+      "with": "Russia"
+     }
+    }
+   ]
+  }
+ ]
+}
