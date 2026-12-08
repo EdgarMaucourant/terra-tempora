@@ -49114,6 +49114,86 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "palanga",
+    "from": "LTU-935",
+    "note": "Palanga and Šventoji, part of the Governorate of Courland and held by Latvia until the 1921 arbitration gave them to Lithuania; roughly",
+    "source": {
+     "title": "Palanga (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Palanga"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       20.9,
+       55.87
+      ],
+      [
+       21.17,
+       55.87
+      ],
+      [
+       21.17,
+       56.075
+      ],
+      [
+       20.9,
+       56.075
+      ],
+      [
+       20.9,
+       55.87
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "valka",
+    "from": "LVA-1077",
+    "note": "Valka town and its surroundings, held by the Estonian army from February 1919 until the town was split between Estonia and Latvia in July 1920; roughly",
+    "source": {
+     "title": "Valka (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Valka"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       25.92,
+       57.72
+      ],
+      [
+       26.12,
+       57.72
+      ],
+      [
+       26.12,
+       57.84
+      ],
+      [
+       25.92,
+       57.84
+      ],
+      [
+       25.92,
+       57.72
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

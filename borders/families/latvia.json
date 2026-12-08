@@ -1,0 +1,308 @@
+{
+ "family": "Latvia",
+ "note": "Latvia walked back from 2026. Most of its history (the Russian Empire to 1918, German WWI occupation, independence, Abrene, the Soviet and German occupations of 1940-91) is in the Russia family; this family adds the Latvian Soviet republic of 1918-20, the Polish-held Ilūkste district, Estonian-held Valka, and the Lithuanian border settled in 1921 (Palanga, Aknīste).",
+ "reviewed": [
+  {
+   "pieces": [
+    "LVA",
+    "abrene",
+    "valka",
+    "palanga"
+   ],
+   "from": 1815,
+   "why": "Latvia since 1815: Russian governorates (Courland, Livonia, Vitebsk) until 1918, then independent, occupied 1940-91"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1921-03-31",
+   "what": "Under the arbitration of James Young Simpson, Latvia hands Palanga and Šventoji to Lithuania, which gives up Aknīste and the land north of it",
+   "source": {
+    "title": "Latvia–Lithuania border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Latvia–Lithuania_border"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "palanga"
+     ],
+     "owner": "Latvia",
+     "source": {
+      "title": "Palanga (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Palanga"
+     }
+    },
+    {
+     "pieces": [
+      "LVA-5734"
+     ],
+     "owner": "Lithuania",
+     "source": {
+      "title": "Aknīste (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aknīste"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-01",
+   "what": "Valka is split between Estonia and Latvia after British arbitration; the Estonian army leaves the Latvian side",
+   "source": {
+    "title": "Valka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Valka"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "valka"
+     ],
+     "owner": "Latvia",
+     "source": {
+      "title": "Valka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Valka"
+     },
+     "hatch": {
+      "by": "Estonia",
+      "since": "1919-02-01",
+      "note": "Held by the Estonian army, which drove the Red Army out of Valka on 1 February 1919, and claimed by both Estonia and Latvia until a British-led commission split the town on 1 July 1920",
+      "source": {
+       "title": "Valka (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Valka"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-15",
+   "what": "Polish troops leave the Ilūkste district, handed to Latvia",
+   "source": {
+    "title": "Polish–Latvian relations (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Polish–Latvian_relations"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LVA-5749"
+     ],
+     "owner": "Latvia",
+     "source": {
+      "title": "Ilūkste (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ilūkste"
+     },
+     "hatch": {
+      "by": "Poland",
+      "since": "1919-09-28",
+      "note": "Taken from the Red Army by the Polish army in September 1919 and held by Poland, which claimed part of it, until its troops left in the summer of 1920; dates rough",
+      "source": {
+       "title": "Battle of Daugavpils (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Daugavpils"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-09-28",
+   "what": "The Polish army drives the Red Army out of the Ilūkste district south of the Daugava",
+   "source": {
+    "title": "Battle of Daugavpils (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Daugavpils"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LVA-5749"
+     ],
+     "owner": "Latvia",
+     "source": {
+      "title": "Ilūkste (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ilūkste"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-07-06",
+   "what": "By early July 1919 Estonian troops and the North Latvian Brigade have driven the Red Army out of Vidzeme; the Latvian Soviet republic keeps only Latgale",
+   "source": {
+    "title": "Latvian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Latvian_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LVA-5796",
+      "LVA-5791",
+      "LVA-5792",
+      "LVA-5782",
+      "LVA-1077",
+      "LVA-1076",
+      "LVA-5798",
+      "LVA-5795",
+      "LVA-5783",
+      "LVA-5784",
+      "LVA-5788",
+      "LVA-5797",
+      "LVA-5799",
+      "LVA-5794",
+      "LVA-5793",
+      "LVA-1083",
+      "LVA-5787",
+      "LVA-1087",
+      "LVA-5790",
+      "LVA-5781",
+      "LVA-5786",
+      "LVA-5785",
+      "LVA-1093",
+      "LVA-1080",
+      "LVA-5789",
+      "LVA-5778",
+      "LVA-5768",
+      "LVA-5726",
+      "LVA-1085",
+      "LVA-5728",
+      "LVA-5729",
+      "valka"
+     ],
+     "owner": "Latvian Socialist Soviet Republic",
+     "source": {
+      "title": "Latvian Socialist Soviet Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Latvian_Socialist_Soviet_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-17",
+   "what": "The Latvian Socialist Soviet Republic is proclaimed as the Red Army invades Latvia; by the end of 1918 it holds Latgale and most of Vidzeme",
+   "source": {
+    "title": "Latvian Socialist Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Latvian_Socialist_Soviet_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LVA-1063",
+      "LVA-1064",
+      "LVA-1065",
+      "LVA-1066",
+      "LVA-1081",
+      "LVA-1089",
+      "LVA-4850",
+      "LVA-4851",
+      "LVA-5741",
+      "LVA-5742",
+      "LVA-5743",
+      "LVA-5744",
+      "LVA-5745",
+      "LVA-5746",
+      "LVA-5747",
+      "LVA-5748",
+      "LVA-5750",
+      "LVA-5751",
+      "LVA-5752",
+      "LVA-5753",
+      "LVA-5800",
+      "LVA-5796",
+      "LVA-5791",
+      "LVA-5792",
+      "LVA-5782",
+      "LVA-1077",
+      "LVA-1076",
+      "LVA-5798",
+      "LVA-5795",
+      "LVA-5783",
+      "LVA-5784",
+      "LVA-5788",
+      "LVA-5797",
+      "LVA-5799",
+      "LVA-5794",
+      "LVA-5793",
+      "LVA-1083",
+      "LVA-5787",
+      "LVA-1087",
+      "LVA-5790",
+      "LVA-5781",
+      "LVA-5786",
+      "LVA-5785",
+      "LVA-1093",
+      "LVA-1080",
+      "LVA-5789",
+      "LVA-5778",
+      "LVA-5768",
+      "LVA-5726",
+      "LVA-1085",
+      "LVA-5728",
+      "LVA-5729",
+      "valka"
+     ],
+     "owner": "Latvia",
+     "source": {
+      "title": "Latvia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Latvia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-18",
+   "what": "Latvia declares independence; Palanga, in the former Governorate of Courland, comes under Latvia",
+   "source": {
+    "title": "Palanga (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Palanga"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "palanga"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Courland Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Courland_Governorate"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1915-08-01",
+      "note": "Held by the German army from 1915",
+      "source": {
+       "title": "Ober Ost (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ober_Ost"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "LVA-5734"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Kovno Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kovno_Governorate"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1915-08-01",
+      "note": "Held by the German army from 1915",
+      "source": {
+       "title": "Ober Ost (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ober_Ost"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  }
+ ]
+}

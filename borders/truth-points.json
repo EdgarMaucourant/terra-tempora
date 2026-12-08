@@ -13189,8 +13189,8 @@
     1919,
     1919
    ],
-   "realm": "Russia",
-   "why": "Held by the Red Army until January 1920"
+   "realm": "Latvian Socialist Soviet Republic",
+   "why": "Held by the Latvian Soviet republic until January 1920"
   },
   {
    "place": "Tallinn (1917)",
@@ -27633,6 +27633,176 @@
       1920
      ],
      "by": "Finland"
+    }
+   ]
+  },
+  {
+   "place": "Rēzekne (1918)",
+   "lonLat": [
+    27.33,
+    56.51
+   ],
+   "years": [
+    1918,
+    1918
+   ],
+   "realm": "Latvian Socialist Soviet Republic",
+   "why": "Taken by the Red Army in December 1918"
+  },
+  {
+   "place": "Cēsis (1918)",
+   "lonLat": [
+    25.27,
+    57.31
+   ],
+   "years": [
+    1918,
+    1918
+   ],
+   "realm": "Latvian Socialist Soviet Republic",
+   "why": "Taken by the Red Army on 23 December 1918"
+  },
+  {
+   "place": "Cēsis (1919)",
+   "lonLat": [
+    25.27,
+    57.31
+   ],
+   "years": [
+    1919,
+    1939
+   ],
+   "realm": "Latvia",
+   "why": "Freed in June 1919"
+  },
+  {
+   "place": "Liepāja (1918)",
+   "lonLat": [
+    21.05,
+    56.52
+   ],
+   "years": [
+    1918,
+    1918
+   ],
+   "realm": "Latvia",
+   "why": "Seat of the Latvian government at the start of 1919"
+  },
+  {
+   "place": "Ilūkste (1919)",
+   "lonLat": [
+    26.3,
+    55.98
+   ],
+   "years": [
+    1919,
+    1919
+   ],
+   "realm": "Latvia",
+   "why": "Held by Poland from September 1919 to summer 1920",
+   "heldBy": [
+    {
+     "years": [
+      1919,
+      1919
+     ],
+     "by": "Poland"
+    }
+   ]
+  },
+  {
+   "place": "Palanga (Latvia)",
+   "lonLat": [
+    21.07,
+    55.92
+   ],
+   "years": [
+    1918,
+    1920
+   ],
+   "realm": "Latvia",
+   "why": "Latvian until March 1921"
+  },
+  {
+   "place": "Palanga (Lithuania)",
+   "lonLat": [
+    21.07,
+    55.92
+   ],
+   "years": [
+    1921,
+    1939
+   ],
+   "realm": "Lithuania",
+   "why": "Given to Lithuania by the 1921 arbitration"
+  },
+  {
+   "place": "Aknīste (Lithuania)",
+   "lonLat": [
+    25.75,
+    56.16
+   ],
+   "years": [
+    1918,
+    1920
+   ],
+   "realm": "Lithuania",
+   "why": "Lithuanian until March 1921"
+  },
+  {
+   "place": "Aknīste (Latvia)",
+   "lonLat": [
+    25.75,
+    56.16
+   ],
+   "years": [
+    1921,
+    1939
+   ],
+   "realm": "Latvia",
+   "why": "Latvian from March 1921"
+  },
+  {
+   "place": "Valka (Estonian-held)",
+   "lonLat": [
+    26.06,
+    57.75
+   ],
+   "years": [
+    1919,
+    1919
+   ],
+   "realm": "Latvia",
+   "why": "Held by Estonia until July 1920",
+   "heldBy": [
+    {
+     "years": [
+      1919,
+      1919
+     ],
+     "by": "Estonia"
+    }
+   ]
+  },
+  {
+   "place": "Pytalovo (occupied)",
+   "lonLat": [
+    27.92,
+    57.07
+   ],
+   "years": [
+    1941,
+    1943
+   ],
+   "realm": "Latvia",
+   "why": "Held by Germany 1941-44",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1943
+     ],
+     "by": "Germany"
     }
    ]
   }
