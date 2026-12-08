@@ -1724,7 +1724,19 @@
    "before": [
     {
      "pieces": [
-      "EST",
+      "EST-2350",
+      "EST-2346",
+      "EST-2349",
+      "EST-2351",
+      "EST-1655",
+      "EST-2347",
+      "EST-1659",
+      "EST-1657",
+      "EST-1661",
+      "EST-1654",
+      "EST-1658",
+      "EST-2348",
+      "EST-1656",
       "pechory",
       "ivangorod"
      ],
@@ -6406,7 +6418,6 @@
    "before": [
     {
      "pieces": [
-      "pechory",
       "ivangorod"
      ],
      "owner": "Russia",
@@ -6418,6 +6429,26 @@
       "by": "Estonia",
       "since": "1919-05-25",
       "note": "Russian land taken by Estonian forces in the War of Independence in 1919",
+      "source": {
+       "title": "Estonian War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "pechory"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Petseri County (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Petseri_County"
+     },
+     "hatch": {
+      "by": "Estonia",
+      "since": "1919-03-29",
+      "note": "Taken by the Estonian army on 29 March 1919 and held until the Treaty of Tartu gave it to Estonia",
       "source": {
        "title": "Estonian War of Independence (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
@@ -6657,7 +6688,7 @@
   },
   {
    "date": "1919-05-25",
-   "what": "Estonian forces take Pechory and the land east of Narva",
+   "what": "Estonian forces cross the Narva and take the land east of it, with Ivangorod",
    "source": {
     "title": "Estonian War of Independence (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
@@ -6666,7 +6697,6 @@
    "before": [
     {
      "pieces": [
-      "pechory",
       "ivangorod"
      ],
      "owner": "Russia",
@@ -7197,6 +7227,16 @@
      "source": {
       "title": "Governorate of Estonia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Governorate_of_Estonia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1918-02-25",
+      "note": "Held by the German army, which entered Tallinn on 25 February 1918, the day after Estonia declared independence, until the end of the First World War",
+      "source": {
+       "title": "German occupation of Estonia during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_occupation_of_Estonia_during_World_War_I"
+      },
+      "occupied": true
      }
     }
    ]
