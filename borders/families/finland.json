@@ -1,0 +1,267 @@
+{
+ "family": "Finland",
+ "note": "Finland walked back from 2026. Most of its history (the Grand Duchy under Russia to 1917, Petsamo 1920-44, the cessions of 1940 and 1944, Hanko, Porkkala, the land Finland held in 1941-44) is in the Russia family; this family adds Terijoki, the Winter War front at the end of 1939, Jäniskoski (1947), Repola and Porajärvi (1918-21) and the Lapland War. The Gulf of Finland islands (Suursaari, Lavansaari) are too small to draw.",
+ "reviewed": [
+  {
+   "pieces": [
+    "FIN",
+    "ALD",
+    "terijoki",
+    "isthmus-1939",
+    "ladoga-1939",
+    "janiskoski",
+    "repola",
+    "porajarvi",
+    "kasivarsi"
+   ],
+   "from": 1815,
+   "why": "Finland since 1815: a grand duchy of the Russian Empire until 1917, then independent, with the land it gained and lost with Soviet Russia"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1947-04-18",
+   "what": "Finland sells the Jäniskoski-Niskakoski area on the Paatsjoki, with its power station and dam, to the Soviet Union",
+   "source": {
+    "title": "Jäniskoski-Niskakoski territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jäniskoski-Niskakoski_territory"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "janiskoski"
+     ],
+     "owner": "Finland",
+     "source": {
+      "title": "Inari (municipality) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inari_(municipality)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-27",
+   "what": "The last German troops leave Finland at Kilpisjärvi, ending the Lapland War",
+   "source": {
+    "title": "Lapland War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lapland_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kasivarsi"
+     ],
+     "owner": "Finland",
+     "source": {
+      "title": "Lapland War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lapland_War"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-09-15",
+      "note": "Held by German troops in the Lapland War: Finland had to drive out the German army under the Moscow Armistice. By November 1944 the Germans had fallen back to the fortified Sturmbock line in the north-western \"arm\" of Lapland, which they held until 25-27 April 1945; front line drawn roughly",
+      "source": {
+       "title": "Lapland War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Lapland_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-09-15",
+   "what": "The Lapland War begins: Finland turns on the German troops in its north under the Moscow Armistice",
+   "source": {
+    "title": "Lapland War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lapland_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kasivarsi"
+     ],
+     "owner": "Finland",
+     "source": {
+      "title": "Lapland War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lapland_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-06-11",
+   "what": "The Red Army retakes Terijoki in the Vyborg-Petrozavodsk offensive",
+   "source": {
+    "title": "Vyborg–Petrozavodsk offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vyborg–Petrozavodsk_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "terijoki"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Zelenogorsk, Saint Petersburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zelenogorsk,_Saint_Petersburg"
+     },
+     "hatch": {
+      "by": "Finland",
+      "since": "1941-08-31",
+      "note": "Held by Finland from 31 August 1941, when its army reached the old border on the Sestra, until the Red Army took it back on 11 June 1944",
+      "source": {
+       "title": "Continuation War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Continuation_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-08-31",
+   "what": "Finnish troops retake Terijoki and reach the pre-1940 border on the Karelian Isthmus",
+   "source": {
+    "title": "Continuation War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Continuation_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "terijoki"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Zelenogorsk, Saint Petersburg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zelenogorsk,_Saint_Petersburg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-11-30",
+   "what": "The Soviet Union invades Finland: the Winter War begins",
+   "source": {
+    "title": "Winter War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Winter_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "isthmus-1939",
+      "ladoga-1939",
+      "salla",
+      "terijoki",
+      "petsamo",
+      "janiskoski"
+     ],
+     "owner": "Finland",
+     "source": {
+      "title": "Finland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Finland"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-02-14",
+   "what": "Finnish troops leave Repola and Porajärvi, left to Soviet Russia by the Treaty of Tartu in exchange for Petsamo",
+   "source": {
+    "title": "Treaty of Tartu (Finland–Russia) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Tartu_(Finland–Russia)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "repola"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Repola (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Repola"
+     },
+     "hatch": {
+      "by": "Finland",
+      "since": "1918-10-01",
+      "note": "Repola voted to join Finland in 1918 and was taken over by the Finnish army that autumn; never recognised by Soviet Russia and handed back under the Treaty of Tartu, the Finnish troops leaving by 14 February 1921",
+      "source": {
+       "title": "Repola (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Repola"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "porajarvi"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Aunus expedition (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aunus_expedition"
+     },
+     "hatch": {
+      "by": "Finland",
+      "since": "1919-06-06",
+      "note": "Porajärvi declared on 6 June 1919 that it wished to join Finland and was held by the Finnish army; never recognised by Soviet Russia and handed back under the Treaty of Tartu, the Finnish troops leaving by 14 February 1921",
+      "source": {
+       "title": "Aunus expedition (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Aunus_expedition"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-06-06",
+   "what": "Porajärvi in East Karelia declares it wishes to join Finland, and the Finnish army moves in",
+   "source": {
+    "title": "Aunus expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aunus_expedition"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "porajarvi"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Aunus expedition (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aunus_expedition"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-01",
+   "what": "The Finnish army takes over Repola in East Karelia, which had voted to join Finland",
+   "source": {
+    "title": "Repola (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Repola"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "repola"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Repola (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Repola"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -795,7 +795,10 @@
       "RUS-2353",
       "ladoga-karelia",
       "salla-kuusamo",
-      "east-karelia"
+      "east-karelia",
+      "ladoga-1939",
+      "repola",
+      "porajarvi"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -1530,7 +1533,8 @@
    "before": [
     {
      "pieces": [
-      "karelian-isthmus"
+      "karelian-isthmus",
+      "isthmus-1939"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -1752,7 +1756,8 @@
    "before": [
     {
      "pieces": [
-      "petsamo"
+      "petsamo",
+      "janiskoski"
      ],
      "owner": "Finland",
      "source": {
@@ -1784,7 +1789,8 @@
     {
      "pieces": [
       "ladoga-karelia",
-      "salla-kuusamo"
+      "salla-kuusamo",
+      "ladoga-1939"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -2302,7 +2308,9 @@
    "before": [
     {
      "pieces": [
-      "east-karelia"
+      "east-karelia",
+      "repola",
+      "porajarvi"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -2364,7 +2372,8 @@
    "before": [
     {
      "pieces": [
-      "karelian-isthmus"
+      "karelian-isthmus",
+      "isthmus-1939"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -4139,7 +4148,9 @@
    "before": [
     {
      "pieces": [
-      "east-karelia"
+      "east-karelia",
+      "repola",
+      "porajarvi"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -4245,7 +4256,8 @@
    "before": [
     {
      "pieces": [
-      "karelian-isthmus"
+      "karelian-isthmus",
+      "isthmus-1939"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -4454,7 +4466,8 @@
     {
      "pieces": [
       "ladoga-karelia",
-      "salla-kuusamo"
+      "salla-kuusamo",
+      "ladoga-1939"
      ],
      "owner": "Karelo-Finnish SSR",
      "source": {
@@ -5379,7 +5392,9 @@
     {
      "pieces": [
       "RUS-2353",
-      "east-karelia"
+      "east-karelia",
+      "repola",
+      "porajarvi"
      ],
      "owner": "Russia",
      "source": {
@@ -5412,7 +5427,7 @@
   },
   {
    "date": "1940-03-13",
-   "what": "Moscow Peace Treaty ends the Winter War: Finland gives up the Karelian Isthmus with Vyborg, Ladoga Karelia, and land at Salla and Kuusamo",
+   "what": "Moscow Peace Treaty ends the Winter War: Finland gives up the Karelian Isthmus with Vyborg, Ladoga Karelia, and land at Salla and Kuusamo, and gets back Petsamo",
    "source": {
     "title": "Moscow Peace Treaty (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Moscow_Peace_Treaty"
@@ -5423,13 +5438,37 @@
      "pieces": [
       "karelian-isthmus",
       "ladoga-karelia",
-      "salla-kuusamo",
-      "salla"
+      "salla-kuusamo"
      ],
      "owner": "Finland",
      "source": {
       "title": "Moscow Peace Treaty (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Moscow_Peace_Treaty"
+     }
+    },
+    {
+     "pieces": [
+      "isthmus-1939",
+      "ladoga-1939",
+      "salla",
+      "terijoki",
+      "petsamo",
+      "janiskoski"
+     ],
+     "owner": "Finland",
+     "source": {
+      "title": "Winter War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Winter_War"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1939-11-30",
+      "note": "Taken by the Red Army in the Winter War, which began on 30 November 1939 (Terijoki, taken on 1 December, was the seat of the Soviet puppet \"Finnish Democratic Republic\"); front lines drawn roughly as they stood at the end of 1939. Handed back or ceded under the Moscow Peace Treaty of March 1940",
+      "source": {
+       "title": "Winter War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Winter_War"
+      },
+      "occupied": true
      }
     }
    ]
@@ -6094,7 +6133,8 @@
    "before": [
     {
      "pieces": [
-      "petsamo"
+      "petsamo",
+      "janiskoski"
      ],
      "owner": "Russia",
      "source": {
@@ -6461,7 +6501,8 @@
     {
      "pieces": [
       "RUS-2333",
-      "petsamo"
+      "petsamo",
+      "janiskoski"
      ],
      "owner": "Russia",
      "source": {
@@ -7633,7 +7674,8 @@
     {
      "pieces": [
       "RUS-2333",
-      "petsamo"
+      "petsamo",
+      "janiskoski"
      ],
      "owner": "Russia",
      "source": {
@@ -7739,7 +7781,10 @@
       "ladoga-karelia",
       "salla-kuusamo",
       "salla",
-      "ALD"
+      "ALD",
+      "terijoki",
+      "isthmus-1939",
+      "ladoga-1939"
      ],
      "owner": "Russia",
      "source": {
