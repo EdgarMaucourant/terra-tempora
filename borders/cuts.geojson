@@ -48757,6 +48757,363 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "terijoki",
+    "from": "RUS-2337",
+    "note": "Terijoki (Zelenogorsk) and the coast north of the Sestra river, Finnish until 1940, now in the city of Saint Petersburg; roughly",
+    "source": {
+     "title": "Zelenogorsk, Saint Petersburg (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zelenogorsk,_Saint_Petersburg"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       30.179068,
+       60.147957
+      ],
+      [
+       30.0,
+       60.15
+      ],
+      [
+       29.955,
+       60.115
+      ],
+      [
+       29.9,
+       60.0
+      ],
+      [
+       29.3,
+       60.0
+      ],
+      [
+       29.3,
+       60.4
+      ],
+      [
+       30.179068,
+       60.4
+      ],
+      [
+       30.179068,
+       60.147957
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "isthmus-1939",
+    "from": "karelian-isthmus",
+    "note": "The Karelian Isthmus south of the Mannerheim Line, taken by the Red Army in December 1939; roughly",
+    "source": {
+     "title": "Mannerheim Line (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Mannerheim_Line"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       28.9,
+       60.2
+      ],
+      [
+       28.95,
+       60.33
+      ],
+      [
+       29.05,
+       60.5
+      ],
+      [
+       29.45,
+       60.52
+      ],
+      [
+       29.67,
+       60.57
+      ],
+      [
+       30.1,
+       60.56
+      ],
+      [
+       30.5,
+       60.55
+      ],
+      [
+       32.2,
+       60.55
+      ],
+      [
+       32.2,
+       59.9
+      ],
+      [
+       28.9,
+       59.9
+      ],
+      [
+       28.9,
+       60.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ladoga-1939",
+    "from": "ladoga-karelia",
+    "note": "Ladoga Karelia east of the Kitelä-Kollaa front, taken by the Red Army in December 1939; roughly",
+    "source": {
+     "title": "Battle of Kollaa (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Kollaa"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       31.2,
+       61.0
+      ],
+      [
+       31.2,
+       61.45
+      ],
+      [
+       31.25,
+       61.62
+      ],
+      [
+       31.45,
+       61.72
+      ],
+      [
+       31.85,
+       61.95
+      ],
+      [
+       32.15,
+       62.0
+      ],
+      [
+       32.3,
+       62.2
+      ],
+      [
+       32.5,
+       62.35
+      ],
+      [
+       32.8,
+       62.5
+      ],
+      [
+       33.5,
+       62.5
+      ],
+      [
+       33.5,
+       61.0
+      ],
+      [
+       31.2,
+       61.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "janiskoski",
+    "from": "petsamo",
+    "note": "The Jäniskoski-Niskakoski area on the Paatsjoki, sold by Finland to the Soviet Union in 1947; roughly",
+    "source": {
+     "title": "Jäniskoski-Niskakoski territory (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jäniskoski-Niskakoski_territory"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       28.3,
+       68.8
+      ],
+      [
+       28.3,
+       69.06
+      ],
+      [
+       28.97,
+       69.06
+      ],
+      [
+       28.97,
+       68.95
+      ],
+      [
+       28.75,
+       68.8
+      ],
+      [
+       28.3,
+       68.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "repola",
+    "from": "east-karelia",
+    "note": "Repola (Reboly) parish in East Karelia, held by Finland from 1918 to 1921; roughly",
+    "source": {
+     "title": "Repola (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Repola"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       29.5,
+       63.3
+      ],
+      [
+       31.2,
+       63.25
+      ],
+      [
+       31.8,
+       63.6
+      ],
+      [
+       31.8,
+       64.15
+      ],
+      [
+       30.8,
+       64.25
+      ],
+      [
+       29.5,
+       64.25
+      ],
+      [
+       29.5,
+       63.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "porajarvi",
+    "from": "east-karelia",
+    "note": "Porajärvi (Porosozero) parish in East Karelia, held by Finland from 1919 to 1921; roughly",
+    "source": {
+     "title": "Aunus expedition (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Aunus_expedition"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       31.3,
+       63.05
+      ],
+      [
+       32.2,
+       63.15
+      ],
+      [
+       33.2,
+       63.0
+      ],
+      [
+       33.2,
+       62.5
+      ],
+      [
+       32.6,
+       62.3
+      ],
+      [
+       32.0,
+       62.6
+      ],
+      [
+       31.3,
+       63.05
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kasivarsi",
+    "from": "FIN-3176",
+    "note": "The north-western tip of Finnish Lapland (the \"arm\") with Kilpisjärvi, held by German troops in the Lapland War until April 1945; roughly",
+    "source": {
+     "title": "Lapland War (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lapland_War"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       22.0,
+       68.3
+      ],
+      [
+       22.7,
+       68.72
+      ],
+      [
+       21.5,
+       69.6
+      ],
+      [
+       19.8,
+       69.2
+      ],
+      [
+       22.0,
+       68.3
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
