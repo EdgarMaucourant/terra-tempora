@@ -48674,6 +48674,89 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sor-varanger",
+    "from": "NOR-1062",
+    "note": "Sør-Varanger: Neiden, Pasvik and the south shore of the Varangerfjord, the Norwegian part of the common district divided in 1826; western line estimated",
+    "source": {
+     "title": "Sør-Varanger Municipality (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Sør-Varanger_Municipality"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       28.806,
+       69.73
+      ],
+      [
+       29.1,
+       70.4
+      ],
+      [
+       31.8,
+       70.4
+      ],
+      [
+       31.8,
+       68.8
+      ],
+      [
+       28.5,
+       68.8
+      ],
+      [
+       28.806,
+       69.73
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jan-mayen",
+    "from": "NOR-75",
+    "note": "Jan Mayen, the Arctic volcanic island that Natural Earth counts with Nordland",
+    "source": {
+     "title": "Jan Mayen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jan_Mayen"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -9.4,
+       70.6
+      ],
+      [
+       -7.6,
+       70.6
+      ],
+      [
+       -7.6,
+       71.3
+      ],
+      [
+       -9.4,
+       71.3
+      ],
+      [
+       -9.4,
+       70.6
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

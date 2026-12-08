@@ -2819,7 +2819,10 @@
   "wikipedia": "Norway",
   "wikidata": "Q20",
   "fr": "Norvège",
-  "es": "Noruega"
+  "es": "Noruega",
+  "group": "Sweden-Norway",
+  "groupFrom": "1814-11-04",
+  "groupUntil": "1905-10-26"
  },
  "Nosy Be": {
   "wikipedia": "Nosy Be",
@@ -7235,5 +7238,35 @@
   "es": "Suecia-Noruega",
   "notACountry": true,
   "note": "Two kingdoms under one king, with a common foreign policy, from 4 November 1814 until Sweden recognised the end of the union on 26 October 1905"
+ },
+ "Svalbard": {
+  "wikipedia": "Svalbard",
+  "wikidata": "Q25231",
+  "fr": "Svalbard",
+  "es": "Svalbard"
+ },
+ "Jan Mayen": {
+  "wikipedia": "Jan Mayen",
+  "wikidata": "Q14056",
+  "fr": "Jan Mayen",
+  "es": "Jan Mayen"
+ },
+ "Norwegian–Russian common district": {
+  "wikipedia": "Norway–Russia border",
+  "wikidata": "Q2462519",
+  "fr": "District commun norvégo-russe",
+  "es": "Distrito común noruego-ruso",
+  "notACountry": true,
+  "periods": [
+   {
+    "from": "1326-06-03",
+    "name": "Norwegian–Russian common district",
+    "detail": "Norway and Russia",
+    "detailFr": "Norvège et Russie",
+    "detailEs": "Noruega y Rusia",
+    "note": "Land shared by Norway and Russia, both taxing its Sami, until the 1826 border treaty",
+    "jointly": true
+   }
+  ]
  }
 }
