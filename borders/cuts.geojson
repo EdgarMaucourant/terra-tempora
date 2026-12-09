@@ -41762,124 +41762,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "vienna-us",
-    "from": "AUT-2331",
-    "note": "The American sector of Vienna 1945-55 (rough)",
-    "source": {
-     "title": "Allied-occupied Austria (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
-    }
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       16.15,
-       48.4
-      ],
-      [
-       16.2,
-       48.4
-      ],
-      [
-       16.33,
-       48.28
-      ],
-      [
-       16.355,
-       48.245
-      ],
-      [
-       16.368,
-       48.215
-      ],
-      [
-       16.345,
-       48.205
-      ],
-      [
-       16.3,
-       48.222
-      ],
-      [
-       16.24,
-       48.235
-      ],
-      [
-       16.15,
-       48.24
-      ],
-      [
-       16.15,
-       48.4
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "vienna-french",
-    "from": "AUT-2331",
-    "note": "The French sector of Vienna 1945-55 (rough)",
-    "source": {
-     "title": "Allied-occupied Austria (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
-    }
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       16.1,
-       48.24
-      ],
-      [
-       16.24,
-       48.235
-      ],
-      [
-       16.3,
-       48.222
-      ],
-      [
-       16.345,
-       48.205
-      ],
-      [
-       16.352,
-       48.196
-      ],
-      [
-       16.33,
-       48.185
-      ],
-      [
-       16.27,
-       48.192
-      ],
-      [
-       16.18,
-       48.19
-      ],
-      [
-       16.1,
-       48.19
-      ],
-      [
-       16.1,
-       48.24
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "rhine-belgian",
     "from": "DEU-1572",
     "note": "The left bank of the Rhine in North Rhine-Westphalia outside the Cologne zone: the Belgian zone of the occupied Rhineland (Aachen, Mönchengladbach, Krefeld, Kleve)",
@@ -50257,6 +50139,365 @@
       [
        20.72,
        50.24
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "innviertel",
+    "from": "AUT-2326",
+    "note": "The Innviertel and the western Hausruckviertel: Bavarian 1810-16; roughly",
+    "source": {
+     "title": "Innviertel (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Innviertel"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       12.9,
+       48.62
+      ],
+      [
+       13.45,
+       48.575
+      ],
+      [
+       13.72,
+       48.515
+      ],
+      [
+       13.79,
+       48.47
+      ],
+      [
+       13.85,
+       48.3
+      ],
+      [
+       13.8,
+       48.1
+      ],
+      [
+       13.72,
+       47.9
+      ],
+      [
+       13.6,
+       47.76
+      ],
+      [
+       12.9,
+       47.76
+      ],
+      [
+       12.9,
+       48.62
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vienna-liesing",
+    "from": "AUT-2331",
+    "note": "Liesing (then part of the 25th district): Soviet sector of Vienna 1945-55; roughly",
+    "source": {
+     "title": "Allied-occupied Austria (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.2,
+       48.08
+      ],
+      [
+       16.33,
+       48.08
+      ],
+      [
+       16.33,
+       48.1
+      ],
+      [
+       16.3407,
+       48.15
+      ],
+      [
+       16.3,
+       48.155
+      ],
+      [
+       16.26,
+       48.155
+      ],
+      [
+       16.2,
+       48.14
+      ],
+      [
+       16.2,
+       48.08
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vienna-us",
+    "from": "AUT-2331",
+    "note": "Neubau, Josefstadt, Alsergrund, Hernals, Währing and Döbling: American sector of Vienna 1945-55; roughly",
+    "source": {
+     "title": "Allied-occupied Austria (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.372,
+       48.222
+      ],
+      [
+       16.355,
+       48.245
+      ],
+      [
+       16.33,
+       48.28
+      ],
+      [
+       16.2,
+       48.4
+      ],
+      [
+       16.15,
+       48.4
+      ],
+      [
+       16.15,
+       48.245
+      ],
+      [
+       16.27,
+       48.228
+      ],
+      [
+       16.3,
+       48.219
+      ],
+      [
+       16.325,
+       48.2145
+      ],
+      [
+       16.338,
+       48.212
+      ],
+      [
+       16.339,
+       48.199
+      ],
+      [
+       16.358,
+       48.2015
+      ],
+      [
+       16.3605,
+       48.205
+      ],
+      [
+       16.359,
+       48.212
+      ],
+      [
+       16.362,
+       48.2165
+      ],
+      [
+       16.368,
+       48.2185
+      ],
+      [
+       16.371,
+       48.218
+      ],
+      [
+       16.372,
+       48.222
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "vienna-french",
+    "from": "AUT-2331",
+    "note": "Mariahilf, Rudolfsheim-Fünfhaus, Ottakring and Penzing: French sector of Vienna 1945-55; roughly",
+    "source": {
+     "title": "Allied-occupied Austria (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       16.15,
+       48.245
+      ],
+      [
+       16.27,
+       48.228
+      ],
+      [
+       16.3,
+       48.219
+      ],
+      [
+       16.325,
+       48.2145
+      ],
+      [
+       16.338,
+       48.212
+      ],
+      [
+       16.339,
+       48.199
+      ],
+      [
+       16.358,
+       48.2015
+      ],
+      [
+       16.362,
+       48.199
+      ],
+      [
+       16.352,
+       48.193
+      ],
+      [
+       16.338,
+       48.188
+      ],
+      [
+       16.31,
+       48.19
+      ],
+      [
+       16.28,
+       48.193
+      ],
+      [
+       16.25,
+       48.195
+      ],
+      [
+       16.21,
+       48.198
+      ],
+      [
+       16.15,
+       48.2
+      ],
+      [
+       16.15,
+       48.245
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "carinthia-zone-a",
+    "from": "AUT-2325",
+    "note": "Zone A of the Carinthian plebiscite (south of the Drava from Rosegg to Lavamünd, with Völkermarkt): held by Yugoslav forces 1918-20; roughly",
+    "source": {
+     "title": "Carinthian Plebiscite (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Carinthian_Plebiscite"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       13.95,
+       46.4
+      ],
+      [
+       13.95,
+       46.585
+      ],
+      [
+       14.05,
+       46.59
+      ],
+      [
+       14.2,
+       46.565
+      ],
+      [
+       14.35,
+       46.575
+      ],
+      [
+       14.45,
+       46.6
+      ],
+      [
+       14.52,
+       46.63
+      ],
+      [
+       14.55,
+       46.68
+      ],
+      [
+       14.65,
+       46.72
+      ],
+      [
+       14.8,
+       46.74
+      ],
+      [
+       14.95,
+       46.7
+      ],
+      [
+       15.1,
+       46.65
+      ],
+      [
+       15.1,
+       46.4
+      ],
+      [
+       13.95,
+       46.4
       ]
      ]
     ]

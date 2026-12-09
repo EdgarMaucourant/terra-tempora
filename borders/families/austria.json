@@ -1,0 +1,242 @@
+{
+ "family": "Austria",
+ "note": "Austria walked back from 2026. The Anschluss, the 1945 conquest and the four occupation zones are in the Germany family; this family adds the Austrian land of 1815-1938: Austria-Hungary, German-Austria and the First Republic, Burgenland (Hungarian until 1921), the Yugoslav-held part of Carinthia in 1918-20, and Salzburg and the Innviertel, Bavarian until 1816.",
+ "reviewed": [
+  {
+   "pieces": [
+    "AUT-2320",
+    "AUT-2329",
+    "AUT-2325",
+    "AUT-2327",
+    "AUT-2326",
+    "AUT-2323",
+    "AUT-2330",
+    "AUT-2331",
+    "vienna-us",
+    "vienna-french",
+    "vienna-liesing",
+    "vienna-soviet",
+    "vienna-soviet-south",
+    "muehlviertel",
+    "east-tyrol",
+    "innviertel",
+    "carinthia-zone-a",
+    "AUT-2322"
+   ],
+   "from": 1815,
+   "why": "Austria: the Austrian Empire, Austria-Hungary, then the republic"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1921-11-13",
+   "what": "Austrian troops take over Burgenland, assigned to Austria by the treaties of Saint-Germain and Trianon (completed on 29 November; Sopron stays Hungarian after the December plebiscite)",
+   "source": {
+    "title": "Burgenland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Burgenland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2322"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Burgenland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Burgenland"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-11-18",
+   "what": "After the Carinthian plebiscite of 10 October 1920 Austria takes over Zone A from the Yugoslav forces",
+   "source": {
+    "title": "Carinthian Plebiscite (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Carinthian_Plebiscite"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "carinthia-zone-a"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Carinthian Plebiscite (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Carinthian_Plebiscite"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-05",
+      "note": "Held by Slovene forces of the new South Slav state from November 1918, then by the Kingdom of Serbs, Croats and Slovenes until the 1920 plebiscite",
+      "source": {
+       "title": "Carinthian Plebiscite (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Carinthian_Plebiscite"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Hungary leaves Austria-Hungary and becomes a republic, with German West Hungary (Burgenland)",
+   "source": {
+    "title": "Hungarian Democratic Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Democratic_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2322"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-12",
+   "what": "Austria-Hungary breaks up: German-Austria is proclaimed a republic",
+   "source": {
+    "title": "Republic of German-Austria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_German-Austria"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2320",
+      "AUT-2329",
+      "AUT-2325",
+      "AUT-2327",
+      "AUT-2326",
+      "AUT-2323",
+      "AUT-2330",
+      "AUT-2331",
+      "vienna-us",
+      "vienna-french",
+      "vienna-liesing",
+      "vienna-soviet",
+      "vienna-soviet-south",
+      "muehlviertel",
+      "east-tyrol",
+      "innviertel"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "carinthia-zone-a"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-05",
+      "note": "Held by Slovene forces of the new South Slav state from November 1918, then by the Kingdom of Serbs, Croats and Slovenes until the 1920 plebiscite",
+      "source": {
+       "title": "Carinthian Plebiscite (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Carinthian_Plebiscite"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-05",
+   "what": "Slovene forces under Rudolf Maister's command move into southern Carinthia, up to the Drava",
+   "source": {
+    "title": "Carinthian Plebiscite (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Carinthian_Plebiscite"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "carinthia-zone-a"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Compromise with Hungary turns the Austrian Empire into Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2320",
+      "AUT-2329",
+      "AUT-2325",
+      "AUT-2327",
+      "AUT-2326",
+      "AUT-2323",
+      "AUT-2330",
+      "AUT-2331",
+      "vienna-us",
+      "vienna-french",
+      "vienna-liesing",
+      "vienna-soviet",
+      "vienna-soviet-south",
+      "muehlviertel",
+      "east-tyrol",
+      "innviertel",
+      "carinthia-zone-a",
+      "AUT-2322"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-05-01",
+   "what": "By the Treaty of Munich Bavaria hands Salzburg (without the Rupertiwinkel and Berchtesgaden), the Innviertel and the western Hausruckviertel back to Austria",
+   "source": {
+    "title": "Treaty of Munich (1816) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Munich_(1816)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AUT-2327",
+      "innviertel"
+     ],
+     "owner": "Bavaria",
+     "source": {
+      "title": "Salzburg (state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Salzburg_(state)"
+     }
+    }
+   ]
+  }
+ ]
+}

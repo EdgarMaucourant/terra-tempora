@@ -999,7 +999,7 @@
      "hatch": {
       "by": "United Kingdom",
       "since": "1945-09-01",
-      "note": "This part of Vienna was in the British sector of Vienna until the State Treaty of 1955",
+      "note": "Landstraße, Margareten, Simmering, Meidling and Hietzing were in the British sector of Vienna until the State Treaty of 1955 (the Innere Stadt was held by the four powers in turn)",
       "source": {
        "title": "Allied-occupied Austria (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
@@ -1141,6 +1141,26 @@
       "by": "United Kingdom",
       "since": "1945-07-24",
       "note": "Styria was in the British zone of occupied Austria until the State Treaty of 1955",
+      "source": {
+       "title": "Allied-occupied Austria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "vienna-liesing"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Allied-occupied Austria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-04-13",
+      "note": "Taken by the Red Army in April 1945; Liesing, then part of the 25th district, was in the Soviet sector of Vienna until the State Treaty of 1955",
       "source": {
        "title": "Allied-occupied Austria (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Allied-occupied_Austria"
@@ -1822,7 +1842,10 @@
     },
     {
      "pieces": [
-      "AUT-2331"
+      "AUT-2331",
+      "vienna-us",
+      "vienna-french",
+      "vienna-liesing"
      ],
      "owner": "Austria",
      "source": {
@@ -2655,7 +2678,8 @@
     },
     {
      "pieces": [
-      "AUT-2326"
+      "AUT-2326",
+      "innviertel"
      ],
      "owner": "Germany",
      "source": {
@@ -3042,7 +3066,10 @@
     },
     {
      "pieces": [
-      "AUT-2331"
+      "AUT-2331",
+      "vienna-us",
+      "vienna-french",
+      "vienna-liesing"
      ],
      "owner": "Germany",
      "source": {
@@ -4104,7 +4131,10 @@
     },
     {
      "pieces": [
-      "AUT-2331"
+      "AUT-2331",
+      "vienna-us",
+      "vienna-french",
+      "vienna-liesing"
      ],
      "owner": "Austria",
      "source": {
@@ -4124,7 +4154,8 @@
     },
     {
      "pieces": [
-      "AUT-2326"
+      "AUT-2326",
+      "innviertel"
      ],
      "owner": "Austria",
      "source": {
