@@ -1,0 +1,288 @@
+{
+ "family": "Lithuania",
+ "note": "Lithuania walked back from 2026. Most of its history (the Russian Empire to 1918, the German occupation of 1915-18, independence, the Vilnius region, the Memel Territory, the Soviet and German occupations of 1940-91) is in the Russia family; this family adds the Lithuanian Soviet republic of 1918-19, the interwar Polish land outside Vilnius county, the land handed over in November 1940, and the Red Army in Vilnius in 1920.",
+ "reviewed": [
+  {
+   "pieces": [
+    "LTU",
+    "vilnius-region",
+    "memel",
+    "palanga",
+    "ignalina",
+    "varena",
+    "druskininkai",
+    "svencionys",
+    "salcininkai",
+    "smalininkai"
+   ],
+   "from": 1815,
+   "why": "Lithuania since 1815: Russian governorates (Vilna, Kovno, Suwałki) and Prussian Memelland until 1918-20, then independent, occupied 1940-91"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1940-11-06",
+   "what": "The Soviet Union hands Švenčionys, Šalčininkai, Druskininkai and the land around them from the Byelorussian SSR to the Lithuanian SSR",
+   "source": {
+    "title": "Vilnius Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vilnius_Region"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "svencionys",
+      "salcininkai",
+      "druskininkai"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Vilnius Region (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vilnius_Region"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1939-09-19",
+      "note": "Taken by the Red Army in September 1939 and left to the Byelorussian SSR when Vilnius went to Lithuania; handed to the Lithuanian SSR in November 1940",
+      "source": {
+       "title": "Vilnius Region (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vilnius_Region"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-08-26",
+   "what": "The Red Army leaves Vilnius, handing it to Lithuania under the Soviet–Lithuanian Peace Treaty",
+   "source": {
+    "title": "Soviet–Lithuanian Peace Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet–Lithuanian_Peace_Treaty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "vilnius-region",
+      "svencionys",
+      "salcininkai",
+      "ignalina",
+      "varena",
+      "druskininkai"
+     ],
+     "owner": "Lithuania",
+     "source": {
+      "title": "Soviet–Lithuanian Peace Treaty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Soviet–Lithuanian_Peace_Treaty"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1920-07-14",
+      "note": "Taken by the Red Army from Poland on 14 July 1920; recognised as Lithuanian by the peace treaty of 12 July, but held by the Red Army until 26 August",
+      "source": {
+       "title": "Polish–Soviet War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Polish–Soviet_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-08-25",
+   "what": "The Lithuanian army takes Zarasai; the Red Army leaves Lithuania for good by the end of August 1919, and Poland holds Ignalina and Dūkštas",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1074",
+      "ignalina"
+     ],
+     "owner": "Lithuanian Soviet Socialist Republic",
+     "source": {
+      "title": "Lithuanian–Soviet War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-05-30",
+   "what": "Partisans free Rokiškis; the Red Army has left Panevėžys after fighting in May 1919",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1071"
+     ],
+     "owner": "Lithuanian Soviet Socialist Republic",
+     "source": {
+      "title": "Lithuanian–Soviet War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-05-03",
+   "what": "Lithuanian forces take Ukmergė and the land up to Širvintos",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1075"
+     ],
+     "owner": "Lithuanian Soviet Socialist Republic",
+     "source": {
+      "title": "Lithuanian–Soviet War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-03-15",
+   "what": "German volunteers and Lithuanian units drive the Red Army out of Šiauliai, Kuršėnai and Joniškis by mid-March 1919",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1072"
+     ],
+     "owner": "Lithuanian Soviet Socialist Republic",
+     "source": {
+      "title": "Lithuanian–Soviet War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-02-28",
+   "what": "The Red Army is driven out of Samogitia (Mažeikiai at the end of February, the Soviet Samogitian regiment beaten at Luokė on 27 February)",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LTU-936"
+     ],
+     "owner": "Lithuanian Soviet Socialist Republic",
+     "source": {
+      "title": "Lithuanian–Soviet War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-25",
+   "what": "The Red Army takes Telšiai; it now holds about two thirds of Lithuania",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LTU-936"
+     ],
+     "owner": "Lithuania",
+     "source": {
+      "title": "Lithuania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-15",
+   "what": "The Red Army takes Šiauliai",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1072"
+     ],
+     "owner": "Lithuania",
+     "source": {
+      "title": "Lithuania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-05",
+   "what": "The Red Army takes Vilnius and Rokiškis, then Ukmergė and Panevėžys on 9 January; the Lithuanian government has moved to Kaunas",
+   "source": {
+    "title": "Lithuanian–Soviet War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian–Soviet_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1075",
+      "LTU-1071",
+      "vilnius-region",
+      "salcininkai"
+     ],
+     "owner": "Lithuania",
+     "source": {
+      "title": "Lithuania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-22",
+   "what": "The Red Army takes Zarasai and Švenčionys, then Utena the next day; the Lithuanian Soviet Socialist Republic was proclaimed on 16 December",
+   "source": {
+    "title": "Lithuanian Soviet Socialist Republic (1918–1919) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lithuanian_Soviet_Socialist_Republic_(1918–1919)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LTU-1074",
+      "ignalina",
+      "svencionys"
+     ],
+     "owner": "Lithuania",
+     "source": {
+      "title": "Lithuania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuania"
+     }
+    }
+   ]
+  }
+ ]
+}

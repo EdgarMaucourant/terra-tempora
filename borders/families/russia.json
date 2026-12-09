@@ -1295,7 +1295,8 @@
    "before": [
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Germany",
      "source": {
@@ -1984,7 +1985,8 @@
     },
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Germany",
      "source": {
@@ -5133,7 +5135,8 @@
     },
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Germany",
      "source": {
@@ -5384,12 +5387,35 @@
     },
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Germany",
      "source": {
       "title": "Klaipėda Region (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Klaipėda_Region"
+     }
+    },
+    {
+     "pieces": [
+      "svencionys",
+      "salcininkai",
+      "druskininkai"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Vilnius Region (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vilnius_Region"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1939-09-19",
+      "note": "Taken by the Red Army in September 1939 and left to the Byelorussian SSR when Vilnius went to Lithuania; handed to the Lithuanian SSR in November 1940",
+      "source": {
+       "title": "Vilnius Region (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vilnius_Region"
+      },
+      "occupied": true
      }
     }
    ]
@@ -5498,7 +5524,12 @@
    "before": [
     {
      "pieces": [
-      "vilnius-region"
+      "vilnius-region",
+      "svencionys",
+      "salcininkai",
+      "ignalina",
+      "varena",
+      "druskininkai"
      ],
      "owner": "Poland",
      "source": {
@@ -5558,7 +5589,12 @@
    "before": [
     {
      "pieces": [
-      "vilnius-region"
+      "vilnius-region",
+      "svencionys",
+      "salcininkai",
+      "ignalina",
+      "varena",
+      "druskininkai"
      ],
      "owner": "Poland",
      "source": {
@@ -5630,7 +5666,8 @@
    "before": [
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Lithuania",
      "source": {
@@ -5894,7 +5931,8 @@
    "before": [
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "France",
      "source": {
@@ -5978,7 +6016,12 @@
    "before": [
     {
      "pieces": [
-      "vilnius-region"
+      "vilnius-region",
+      "svencionys",
+      "salcininkai",
+      "ignalina",
+      "varena",
+      "druskininkai"
      ],
      "owner": "Republic of Central Lithuania",
      "source": {
@@ -6169,7 +6212,12 @@
    "before": [
     {
      "pieces": [
-      "vilnius-region"
+      "vilnius-region",
+      "svencionys",
+      "salcininkai",
+      "ignalina",
+      "varena",
+      "druskininkai"
      ],
      "owner": "Lithuania",
      "source": {
@@ -6239,7 +6287,12 @@
    "before": [
     {
      "pieces": [
-      "vilnius-region"
+      "vilnius-region",
+      "svencionys",
+      "salcininkai",
+      "ignalina",
+      "varena",
+      "druskininkai"
      ],
      "owner": "Poland",
      "source": {
@@ -6397,7 +6450,8 @@
    "before": [
     {
      "pieces": [
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Germany",
      "source": {
@@ -6731,7 +6785,7 @@
   },
   {
    "date": "1919-04-21",
-   "what": "Polish forces take Vilnius",
+   "what": "Polish forces take Vilnius from the Red Army",
    "source": {
     "title": "Vilna offensive (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Vilna_offensive"
@@ -6740,12 +6794,25 @@
    "before": [
     {
      "pieces": [
-      "vilnius-region"
+      "vilnius-region",
+      "svencionys",
+      "salcininkai"
+     ],
+     "owner": "Lithuanian Soviet Socialist Republic",
+     "source": {
+      "title": "Lithuanian–Byelorussian Soviet Socialist Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian–Byelorussian_Soviet_Socialist_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "varena",
+      "druskininkai"
      ],
      "owner": "Lithuania",
      "source": {
-      "title": "Vilnius Region (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Vilnius_Region"
+      "title": "Varėna (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Varėna"
      }
     }
    ]
@@ -7263,7 +7330,12 @@
       "LTU-1073",
       "LTU-1069",
       "vilnius-region",
-      "palanga"
+      "palanga",
+      "ignalina",
+      "varena",
+      "druskininkai",
+      "svencionys",
+      "salcininkai"
      ],
      "owner": "Russia",
      "source": {
@@ -8101,7 +8173,12 @@
       "LTU-1073",
       "LTU-1069",
       "vilnius-region",
-      "palanga"
+      "palanga",
+      "ignalina",
+      "varena",
+      "druskininkai",
+      "svencionys",
+      "salcininkai"
      ],
      "owner": "Russia",
      "source": {
@@ -9104,7 +9181,8 @@
     {
      "pieces": [
       "RUS-2324",
-      "memel"
+      "memel",
+      "smalininkai"
      ],
      "owner": "Prussia",
      "source": {
