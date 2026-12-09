@@ -1,0 +1,383 @@
+{
+ "family": "Estonia",
+ "note": "Estonia walked back from 2026. Most of its history (the Russian Empire to 1918, Operation Albion, independence, Pechory and Ivangorod, the Soviet and German occupations of 1940-91) is in the Russia family; this family adds the German occupation of 1918, the Estonian Workers' Commune of 1918-19, Petseri taken in March 1919, and the West Estonian islands in 1941 and 1944.",
+ "reviewed": [
+  {
+   "pieces": [
+    "EST",
+    "pechory",
+    "ivangorod"
+   ],
+   "from": 1815,
+   "why": "Estonia since 1815: Russian governorates (Estonia, northern Livonia) until 1918, then independent, occupied 1940-91"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1944-11-24",
+   "what": "The Red Army takes the Sõrve peninsula, the last German-held part of Saaremaa",
+   "source": {
+    "title": "Moonsund landing operation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Moonsund_landing_operation"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-2352"
+     ],
+     "owner": "Estonia",
+     "source": {
+      "title": "Saaremaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saaremaa"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-10-05",
+      "note": "Held by Germany from October 1941; the Red Army landed in October 1944 and took the Sõrve peninsula last, on 24 November",
+      "source": {
+       "title": "Operation Beowulf (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Beowulf"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-03",
+   "what": "The Red Army takes Hiiumaa",
+   "source": {
+    "title": "Moonsund landing operation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Moonsund_landing_operation"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-1660"
+     ],
+     "owner": "Estonia",
+     "source": {
+      "title": "Hiiumaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hiiumaa"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-10-21",
+      "note": "Held by Germany from October 1941 to October 1944",
+      "source": {
+       "title": "Operation Siegfried (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Siegfried"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-10-21",
+   "what": "German forces take Hiiumaa, the last Soviet-held part of Estonia",
+   "source": {
+    "title": "Operation Siegfried (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Siegfried"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-1660"
+     ],
+     "owner": "Estonia",
+     "source": {
+      "title": "Hiiumaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hiiumaa"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1940-06-17",
+      "note": "Occupied by the Soviet Union from June 1940 and annexed in August 1940",
+      "source": {
+       "title": "Occupation of the Baltic states (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Baltic_states"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-10-05",
+   "what": "German forces take Saaremaa, ending with the Sõrve peninsula",
+   "source": {
+    "title": "Operation Beowulf (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Beowulf"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-2352"
+     ],
+     "owner": "Estonia",
+     "source": {
+      "title": "Saaremaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saaremaa"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1940-06-17",
+      "note": "Occupied by the Soviet Union from June 1940 and annexed in August 1940",
+      "source": {
+       "title": "Occupation of the Baltic states (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Baltic_states"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-03-29",
+   "what": "The Estonian army takes Petseri (Pechory) from the Red Army",
+   "source": {
+    "title": "Petseri County (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Petseri_County"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pechory"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Pskov Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pskov_Governorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-02-24",
+   "what": "The Estonian counter-offensive drives the Red Army out of the last of southern Estonia (Võru and Põlva)",
+   "source": {
+    "title": "Estonian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "EST-2351",
+      "EST-2347"
+     ],
+     "owner": "Estonian Workers' Commune",
+     "source": {
+      "title": "Estonian Workers' Commune (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-02-01",
+   "what": "Estonian forces drive the Red Latvian Riflemen out of Valga",
+   "source": {
+    "title": "Battle of Paju (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Paju"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-2349"
+     ],
+     "owner": "Estonian Workers' Commune",
+     "source": {
+      "title": "Estonian Workers' Commune (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-18",
+   "what": "Estonian forces retake Narva after a landing at Utria",
+   "source": {
+    "title": "Estonian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-1655"
+     ],
+     "owner": "Estonian Workers' Commune",
+     "source": {
+      "title": "Estonian Workers' Commune (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-14",
+   "what": "Estonian forces retake Tartu and Jõgeva",
+   "source": {
+    "title": "Estonian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-1659",
+      "EST-1657"
+     ],
+     "owner": "Estonian Workers' Commune",
+     "source": {
+      "title": "Estonian Workers' Commune (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-12",
+   "what": "Estonian forces retake Rakvere in their counter-offensive begun on 7 January",
+   "source": {
+    "title": "Estonian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-1658"
+     ],
+     "owner": "Estonian Workers' Commune",
+     "source": {
+      "title": "Estonian Workers' Commune (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-24",
+   "what": "The Red Army takes Tartu and Tapa; by the end of 1918 the commune holds the east and south of Estonia, coming within 34 km of Tallinn",
+   "source": {
+    "title": "Estonian Workers' Commune (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "EST-1658",
+      "EST-1659",
+      "EST-1657",
+      "EST-2349",
+      "EST-2351",
+      "EST-2347"
+     ],
+     "owner": "Estonia",
+     "source": {
+      "title": "Estonia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-29",
+   "what": "The Red Army takes Narva, where the Estonian Workers' Commune is proclaimed",
+   "source": {
+    "title": "Estonian Workers' Commune (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_Workers'_Commune"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-1655"
+     ],
+     "owner": "Estonia",
+     "source": {
+      "title": "Estonia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Estonia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-28",
+   "what": "The German army leaves Pskov and Narva; the Red Army moves in",
+   "source": {
+    "title": "Estonian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Estonian_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pechory",
+      "ivangorod"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Pskov Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pskov_Governorate"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1918-02-25",
+      "note": "Held by the German army from February 1918 until it left Narva and Pskov at the end of November 1918",
+      "source": {
+       "title": "Operation Faustschlag (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Faustschlag"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-02-25",
+   "what": "German troops enter Tallinn and occupy mainland Estonia, the day after the Estonian declaration of independence",
+   "source": {
+    "title": "German occupation of Estonia during World War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_occupation_of_Estonia_during_World_War_I"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "EST-2350",
+      "EST-2346",
+      "EST-2349",
+      "EST-2351",
+      "EST-1655",
+      "EST-2347",
+      "EST-1659",
+      "EST-1657",
+      "EST-1661",
+      "EST-1654",
+      "EST-1658",
+      "EST-2348",
+      "EST-1656",
+      "pechory",
+      "ivangorod"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Governorate of Estonia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Governorate_of_Estonia"
+     }
+    }
+   ]
+  }
+ ]
+}
