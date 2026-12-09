@@ -1,0 +1,475 @@
+{
+ "family": "Poland",
+ "note": "Poland walked back from 2026. Russian Poland, the interwar east and 1939-45 are in the Russia family, the former Prussian lands, Danzig, Upper Silesia and Cieszyn in the Germany family; this family adds the former Austrian partition (Lesser Poland, Subcarpathia), Upper Orava and Spisz, and the 1951 exchange with the Soviet Union.",
+ "reviewed": [
+  {
+   "pieces": [
+    "POL-3170",
+    "POL-3152",
+    "jaworzno",
+    "upper-orava",
+    "upper-spisz",
+    "jaslo-1944",
+    "san-east",
+    "ustrzyki",
+    "belz",
+    "lwow-1918"
+   ],
+   "from": 1918,
+   "why": "Southern Poland since the end of Austrian rule in 1918"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1951-06-05",
+   "what": "The 1951 Polish–Soviet territorial exchange comes into force: Poland gets Ustrzyki Dolne and gives up Bełz, Uhnów and Krystynopol",
+   "source": {
+    "title": "1951 Polish–Soviet territorial exchange (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1951_Polish–Soviet_territorial_exchange"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ustrzyki"
+     ],
+     "owner": "Ukraine",
+     "source": {
+      "title": "1951 Polish–Soviet territorial exchange (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1951_Polish–Soviet_territorial_exchange"
+     }
+    },
+    {
+     "pieces": [
+      "belz"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "1951 Polish–Soviet territorial exchange (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1951_Polish–Soviet_territorial_exchange"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-16",
+   "what": "The Polish–Soviet border agreement leaves the Ustrzyki Dolne land to the Ukrainian SSR",
+   "source": {
+    "title": "Polish–Soviet border agreement of August 1945 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Polish–Soviet_border_agreement_of_August_1945"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ustrzyki"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "1951 Polish–Soviet territorial exchange (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1951_Polish–Soviet_territorial_exchange"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-08-08",
+      "note": "Taken by the Red Army in August 1944 and kept by the Soviet Union",
+      "source": {
+       "title": "Ustrzyki Dolne (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ustrzyki_Dolne"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-29",
+   "what": "The Red Army frees Upper Orava and Spisz, held by Slovakia since 1939",
+   "source": {
+    "title": "Slovak invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak_invasion_of_Poland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "upper-orava",
+      "upper-spisz"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Slovak invasion of Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Slovak_invasion_of_Poland"
+     },
+     "hatch": {
+      "by": "Slovakia",
+      "since": "1939-09-01",
+      "note": "Taken by the Slovak army in September 1939 and annexed by Slovakia on 21 November 1939",
+      "source": {
+       "title": "Slovak invasion of Poland (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Slovak_invasion_of_Poland"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-18",
+   "what": "The Red Army frees Kraków and Lesser Poland",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3170"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Vistula–Oder offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-06",
+      "note": "Taken by Germany in the September 1939 campaign and ruled as part of the General Government",
+      "source": {
+       "title": "General Government (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/General_Government"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-16",
+   "what": "The Red Army takes Jasło and Gorlice",
+   "source": {
+    "title": "Vistula–Oder offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jaslo-1944"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Vistula–Oder offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vistula–Oder_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-10",
+      "note": "Taken by Germany in the September 1939 campaign and ruled as part of the General Government",
+      "source": {
+       "title": "General Government (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/General_Government"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-08-08",
+   "what": "The Red Army reaches the Bieszczady",
+   "source": {
+    "title": "Lvov–Sandomierz offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lvov–Sandomierz_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "san-east",
+      "ustrzyki"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Lvov–Sandomierz offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lvov–Sandomierz_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-06-22",
+      "note": "Taken by Germany when it invaded the Soviet Union",
+      "source": {
+       "title": "Operation Barbarossa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-08-02",
+   "what": "The Red Army frees Rzeszów; most of Subcarpathia is free by the end of September",
+   "source": {
+    "title": "Lvov–Sandomierz offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lvov–Sandomierz_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3152"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Lvov–Sandomierz offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lvov–Sandomierz_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1939-09-10",
+      "note": "Taken by Germany in the September 1939 campaign and ruled as part of the General Government",
+      "source": {
+       "title": "General Government (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/General_Government"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-06-22",
+   "what": "Germany invades the Soviet Union and takes the land east of the San",
+   "source": {
+    "title": "Operation Barbarossa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "san-east",
+      "ustrzyki"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Soviet invasion of Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Poland"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1939-09-28",
+      "note": "Held by the Soviet Union under the German–Soviet boundary treaty of 28 September 1939",
+      "source": {
+       "title": "German–Soviet Frontier Treaty (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German–Soviet_Frontier_Treaty"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-28",
+   "what": "The German–Soviet boundary treaty puts the land east of the San in the Soviet zone",
+   "source": {
+    "title": "German–Soviet Frontier Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German–Soviet_Frontier_Treaty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "san-east",
+      "ustrzyki"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Second Polish Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Polish_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-10",
+   "what": "German troops take Rzeszów and Subcarpathia",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3152",
+      "jaslo-1944"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Second Polish Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Polish_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-06",
+   "what": "German troops enter Kraków",
+   "source": {
+    "title": "Invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Poland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3170"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Second Polish Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Polish_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Slovak troops invade Poland alongside Germany and take Upper Orava and Spisz",
+   "source": {
+    "title": "Slovak invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak_invasion_of_Poland"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "upper-orava",
+      "upper-spisz"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Second Polish Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Polish_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-28",
+   "what": "The Conference of Ambassadors divides Spisz, Orava and Cieszyn Silesia: Upper Orava and Upper Spisz go to Poland",
+   "source": {
+    "title": "Polish–Czechoslovak border conflicts (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Polish–Czechoslovak_border_conflicts"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "upper-orava",
+      "upper-spisz"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Polish–Czechoslovak border conflicts (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish–Czechoslovak_border_conflicts"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-05-31",
+   "what": "Polish forces take the land east of the San and drive the West Ukrainian army back",
+   "source": {
+    "title": "Polish–Ukrainian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Polish–Ukrainian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "san-east",
+      "ustrzyki"
+     ],
+     "owner": "West Ukrainian People's Republic",
+     "source": {
+      "title": "Polish–Ukrainian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish–Ukrainian_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-22",
+   "what": "Polish forces take Lwów after three weeks of street fighting; they hold the city and the railway to Przemyśl",
+   "source": {
+    "title": "Battle of Lwów (1918) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lwów_(1918)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "lwow-1918"
+     ],
+     "owner": "West Ukrainian People's Republic",
+     "source": {
+      "title": "West Ukrainian People's Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/West_Ukrainian_People's_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-01",
+   "what": "The West Ukrainian People's Republic is proclaimed in Lwów; Czechoslovakia claims Orava and Spisz",
+   "source": {
+    "title": "West Ukrainian People's Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/West_Ukrainian_People's_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "san-east",
+      "ustrzyki",
+      "upper-orava",
+      "upper-spisz"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-31",
+   "what": "Austrian rule ends in western Galicia: the Polish Liquidation Commission takes over Kraków",
+   "source": {
+    "title": "Polish Liquidation Commission (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Polish_Liquidation_Commission"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3170",
+      "POL-3152",
+      "jaslo-1944",
+      "jaworzno"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  }
+ ]
+}
