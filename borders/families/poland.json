@@ -1,6 +1,6 @@
 {
  "family": "Poland",
- "note": "Poland walked back from 2026. Russian Poland, the interwar east and 1939-45 are in the Russia family, the former Prussian lands, Danzig, Upper Silesia and Cieszyn in the Germany family; this family adds the former Austrian partition (Lesser Poland, Subcarpathia), Upper Orava and Spisz, and the 1951 exchange with the Soviet Union.",
+ "note": "Poland walked back from 2026. Russian Poland, the interwar east and 1939-45 are in the Russia family, the former Prussian lands, Danzig, Upper Silesia and Cieszyn in the Germany family; this family adds the former Austrian partition (Galicia, the Free City of Kraków), Upper Orava and Spisz, the 1951 exchange with the Soviet Union, the November Uprising and the Regency Kingdom.",
  "reviewed": [
   {
    "pieces": [
@@ -13,10 +13,13 @@
     "san-east",
     "ustrzyki",
     "belz",
-    "lwow-1918"
+    "lwow-1918",
+    "krakow-fc",
+    "cp-vistula-3170",
+    "tarnow-1914"
    ],
-   "from": 1918,
-   "why": "Southern Poland since the end of Austrian rule in 1918"
+   "from": 1815,
+   "why": "Southern Poland: Austrian Galicia and the Free City of Kraków, then Poland"
   },
   {
    "pieces": [
@@ -132,7 +135,9 @@
    "before": [
     {
      "pieces": [
-      "POL-3170"
+      "POL-3170",
+      "tarnow-1914",
+      "krakow-fc"
      ],
      "owner": "Poland",
      "source": {
@@ -333,7 +338,9 @@
    "before": [
     {
      "pieces": [
-      "POL-3170"
+      "POL-3170",
+      "tarnow-1914",
+      "krakow-fc"
      ],
      "owner": "Poland",
      "source": {
@@ -466,6 +473,8 @@
     {
      "pieces": [
       "POL-3170",
+      "tarnow-1914",
+      "krakow-fc",
       "POL-3152",
       "jaslo-1944",
       "jaworzno"
@@ -475,6 +484,592 @@
       "title": "Austria-Hungary (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
      }
+    }
+   ]
+  },
+  {
+   "date": "1916-11-05",
+   "what": "The Act of 5th November: Germany and Austria-Hungary proclaim a Kingdom of Poland in the land they took from Russia",
+   "source": {
+    "title": "Act of 5th November (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Act_of_5th_November"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ru-cp-pol-3146"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-02",
+      "note": "Congress Poland, held by Germany in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ru-cp-pol-3170",
+      "cp-vistula-3170"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1914-12-17",
+      "note": "Congress Poland, held by Austria-Hungary in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ru-cp-pol-3152"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1915-07-30",
+      "note": "Congress Poland, held by Austria-Hungary in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3151"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1915-07-30",
+      "note": "Congress Poland, held by Austria-Hungary in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3148"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Germany",
+      "since": "1915-08-05",
+      "note": "Congress Poland, held by Germany in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3147"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-12-06",
+      "note": "Congress Poland, held by Germany in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ru-cp-pol-3145"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-11-15",
+      "note": "Congress Poland, held by Germany in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "ru-cp-pol-3144"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Germany",
+      "since": "1914-08-02",
+      "note": "Congress Poland, held by Germany in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "POL-3149"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1915-07-20",
+      "note": "Congress Poland, held by Austria-Hungary in the First World War; a Kingdom of Poland under German and Austrian control from November 1916",
+      "source": {
+       "title": "Kingdom of Poland (1917–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Poland_(1917–1918)"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-06-03",
+   "what": "Austro-German troops retake Przemyśl; Russia is driven out of western Galicia",
+   "source": {
+    "title": "Siege of Przemyśl (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Przemyśl"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3152",
+      "san-east",
+      "ustrzyki"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Gorlice–Tarnów offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1914-09-13",
+      "note": "Taken by the Russian army after the Battle of Galicia in September 1914; the fortress of Przemyśl held out until March 1915",
+      "source": {
+       "title": "Battle of Galicia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Galicia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-05-07",
+   "what": "The Gorlice–Tarnów breakthrough: Austro-German troops retake Jasło",
+   "source": {
+    "title": "Gorlice–Tarnów offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jaslo-1944"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Gorlice–Tarnów offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1914-09-13",
+      "note": "Taken by the Russian army after the Battle of Galicia in September 1914",
+      "source": {
+       "title": "Battle of Galicia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Galicia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-05-06",
+   "what": "The Gorlice–Tarnów breakthrough: Austro-German troops retake Tarnów",
+   "source": {
+    "title": "Gorlice–Tarnów offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tarnow-1914"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Gorlice–Tarnów offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1914-11-10",
+      "note": "Taken by the Russian army in its November 1914 advance on Kraków; the front then held on the Dunajec",
+      "source": {
+       "title": "Battle of Galicia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Galicia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-11-10",
+   "what": "The Russian army takes Tarnów and advances on Kraków",
+   "source": {
+    "title": "Siege of Kraków (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Kraków_(1914)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tarnow-1914"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-09-13",
+   "what": "After the Battle of Galicia the Russian army takes Rzeszów and the land up to the Wisłoka",
+   "source": {
+    "title": "Battle of Galicia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Galicia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "POL-3152",
+      "jaslo-1944",
+      "san-east",
+      "ustrzyki"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Austro-Hungarian Compromise: the Austrian Empire becomes Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "POL-3170",
+      "tarnow-1914",
+      "POL-3152",
+      "jaslo-1944",
+      "san-east",
+      "ustrzyki",
+      "upper-orava",
+      "upper-spisz",
+      "krakow-fc",
+      "jaworzno"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Galicia and Lodomeria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Galicia_and_Lodomeria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-11-16",
+   "what": "Austria annexes the Free City of Kraków as the Grand Duchy of Kraków",
+   "source": {
+    "title": "Free City of Cracow (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "krakow-fc",
+      "jaworzno"
+     ],
+     "owner": "Free City of Kraków",
+     "source": {
+      "title": "Free City of Cracow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+     },
+     "hatch": {
+      "by": "Austria",
+      "since": "1846-03-04",
+      "note": "Occupied by Austrian and Russian troops after the failed Kraków Uprising",
+      "source": {
+       "title": "Kraków uprising (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kraków_uprising"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-03-04",
+   "what": "Austrian and Russian troops put down the Kraków Uprising and occupy the city",
+   "source": {
+    "title": "Kraków uprising (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kraków_uprising"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "krakow-fc",
+      "jaworzno"
+     ],
+     "owner": "Free City of Kraków",
+     "source": {
+      "title": "Free City of Cracow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-02-01",
+   "what": "Austrian troops leave Kraków",
+   "source": {
+    "title": "Free City of Cracow (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "krakow-fc",
+      "jaworzno"
+     ],
+     "owner": "Free City of Kraków",
+     "source": {
+      "title": "Free City of Cracow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+     },
+     "hatch": {
+      "by": "Austria",
+      "since": "1836-02-17",
+      "note": "Occupied by Austrian troops, sent by the three protecting powers to hunt down exiles of the November Uprising",
+      "source": {
+       "title": "Free City of Cracow (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-02-17",
+   "what": "Austrian troops occupy the Free City of Kraków",
+   "source": {
+    "title": "Free City of Cracow (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "krakow-fc",
+      "jaworzno"
+     ],
+     "owner": "Free City of Kraków",
+     "source": {
+      "title": "Free City of Cracow (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-10-05",
+   "what": "The last insurgent army crosses into Prussia; Zamość holds out until 21 October",
+   "source": {
+    "title": "November Uprising (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/November_Uprising"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ru-cp-pol-3146",
+      "ru-cp-pol-3170",
+      "cp-vistula-3170",
+      "ru-cp-pol-3152",
+      "POL-3151",
+      "POL-3148",
+      "POL-3147",
+      "ru-cp-pol-3145",
+      "ru-cp-pol-3144",
+      "POL-3149",
+      "ru-cp-pol-3150",
+      "POL-3150"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "November Uprising (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/November_Uprising"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1831-09-08",
+      "note": "Retaken by the Russian army: Warsaw fell on 8 September 1831",
+      "source": {
+       "title": "Battle of Warsaw (1831) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Warsaw_(1831)"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-09-08",
+   "what": "The Russian army takes Warsaw",
+   "source": {
+    "title": "Battle of Warsaw (1831) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Warsaw_(1831)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ru-cp-pol-3146",
+      "ru-cp-pol-3170",
+      "cp-vistula-3170",
+      "ru-cp-pol-3152",
+      "POL-3151",
+      "POL-3148",
+      "POL-3147",
+      "ru-cp-pol-3145",
+      "ru-cp-pol-3144",
+      "POL-3149",
+      "ru-cp-pol-3150",
+      "POL-3150"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "November Uprising (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/November_Uprising"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-11-29",
+   "what": "The November Uprising breaks out in Warsaw; the Kingdom of Poland breaks with Russia and deposes the tsar in January 1831",
+   "source": {
+    "title": "November Uprising (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/November_Uprising"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ru-cp-pol-3146",
+      "ru-cp-pol-3170",
+      "cp-vistula-3170",
+      "ru-cp-pol-3152",
+      "POL-3151",
+      "POL-3148",
+      "POL-3147",
+      "ru-cp-pol-3145",
+      "ru-cp-pol-3144",
+      "POL-3149",
+      "ru-cp-pol-3150",
+      "POL-3150"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Congress Poland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+     },
+     "territory": "Congress Poland"
     }
    ]
   }

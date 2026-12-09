@@ -14248,28 +14248,6 @@
    "why": "Capital of Congress Poland, in the Russian Empire"
   },
   {
-   "place": "Warsaw (German-held, 1915)",
-   "lonLat": [
-    21.01,
-    52.23
-   ],
-   "years": [
-    1915,
-    1917
-   ],
-   "realm": "Russia",
-   "why": "Taken by Germany in August 1915",
-   "heldBy": [
-    {
-     "years": [
-      1915,
-      1917
-     ],
-     "by": "Germany"
-    }
-   ]
-  },
-  {
    "place": "Warsaw (Poland)",
    "lonLat": [
     21.01,
@@ -14323,28 +14301,6 @@
       1914
      ],
      "by": "Germany"
-    }
-   ]
-  },
-  {
-   "place": "Lublin (Austro-Hungarian-held)",
-   "lonLat": [
-    22.57,
-    51.25
-   ],
-   "years": [
-    1915,
-    1917
-   ],
-   "realm": "Russia",
-   "why": "Held by Austria-Hungary from July 1915",
-   "heldBy": [
-    {
-     "years": [
-      1915,
-      1917
-     ],
-     "by": "Austria-Hungary"
     }
    ]
   },
@@ -14415,28 +14371,6 @@
       1940
      ],
      "by": "Soviet Union"
-    }
-   ]
-  },
-  {
-   "place": "Kalisz (German-held, 1914)",
-   "lonLat": [
-    18.09,
-    51.76
-   ],
-   "years": [
-    1914,
-    1917
-   ],
-   "realm": "Russia",
-   "why": "Taken by Germany in August 1914",
-   "heldBy": [
-    {
-     "years": [
-      1914,
-      1917
-     ],
-     "by": "Germany"
     }
    ]
   },
@@ -15117,19 +15051,6 @@
    ],
    "realm": "Russia",
    "why": "Novo-Arkhangelsk"
-  },
-  {
-   "place": "Warsaw (Congress Poland)",
-   "lonLat": [
-    21.01,
-    52.23
-   ],
-   "years": [
-    1815,
-    1914
-   ],
-   "realm": "Russia",
-   "why": "Kingdom of Poland, ruled by the tsar"
   },
   {
    "place": "Helsinki (Grand Duchy)",
@@ -28231,6 +28152,312 @@
    ],
    "realm": "Poland",
    "why": "Held by Polish forces from 22 November 1918"
+  },
+  {
+   "place": "Warsaw (Congress Poland)",
+   "lonLat": [
+    21.01,
+    52.23
+   ],
+   "years": [
+    1815,
+    1829
+   ],
+   "realm": "Russia",
+   "why": "Kingdom of Poland, ruled by the tsar"
+  },
+  {
+   "place": "Warsaw (1830)",
+   "lonLat": [
+    21.01,
+    52.23
+   ],
+   "years": [
+    1830,
+    1830
+   ],
+   "realm": "Poland",
+   "why": "Held by the November Uprising"
+  },
+  {
+   "place": "Warsaw (Congress Poland, 1831)",
+   "lonLat": [
+    21.01,
+    52.23
+   ],
+   "years": [
+    1831,
+    1914
+   ],
+   "realm": "Russia",
+   "why": "Retaken by Russia in September 1831"
+  },
+  {
+   "place": "Warsaw (German-held, 1915)",
+   "lonLat": [
+    21.01,
+    52.23
+   ],
+   "years": [
+    1915,
+    1915
+   ],
+   "realm": "Russia",
+   "why": "Taken by Germany in August 1915",
+   "heldBy": [
+    {
+     "years": [
+      1915,
+      1915
+     ],
+     "by": "Germany"
+    }
+   ]
+  },
+  {
+   "place": "Warsaw (Regency Kingdom)",
+   "lonLat": [
+    21.01,
+    52.23
+   ],
+   "years": [
+    1916,
+    1917
+   ],
+   "realm": "Poland",
+   "why": "Kingdom of Poland under German occupation",
+   "heldBy": [
+    {
+     "years": [
+      1916,
+      1917
+     ],
+     "by": "Germany"
+    }
+   ]
+  },
+  {
+   "place": "Lublin (Austro-Hungarian-held)",
+   "lonLat": [
+    22.57,
+    51.25
+   ],
+   "years": [
+    1915,
+    1915
+   ],
+   "realm": "Russia",
+   "why": "Held by Austria-Hungary from July 1915",
+   "heldBy": [
+    {
+     "years": [
+      1915,
+      1915
+     ],
+     "by": "Austria-Hungary"
+    }
+   ]
+  },
+  {
+   "place": "Lublin (Regency Kingdom)",
+   "lonLat": [
+    22.57,
+    51.25
+   ],
+   "years": [
+    1916,
+    1917
+   ],
+   "realm": "Poland",
+   "why": "Kingdom of Poland under Austro-Hungarian occupation",
+   "heldBy": [
+    {
+     "years": [
+      1916,
+      1917
+     ],
+     "by": "Austria-Hungary"
+    }
+   ]
+  },
+  {
+   "place": "Kalisz (German-held, 1914)",
+   "lonLat": [
+    18.09,
+    51.76
+   ],
+   "years": [
+    1914,
+    1915
+   ],
+   "realm": "Russia",
+   "why": "Taken by Germany in August 1914",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1915
+     ],
+     "by": "Germany"
+    }
+   ]
+  },
+  {
+   "place": "Kalisz (Regency Kingdom)",
+   "lonLat": [
+    18.09,
+    51.76
+   ],
+   "years": [
+    1916,
+    1917
+   ],
+   "realm": "Poland",
+   "why": "Kingdom of Poland under German occupation",
+   "heldBy": [
+    {
+     "years": [
+      1916,
+      1917
+     ],
+     "by": "Germany"
+    }
+   ]
+  },
+  {
+   "place": "Kraków (Free City)",
+   "lonLat": [
+    19.94,
+    50.06
+   ],
+   "years": [
+    1815,
+    1835
+   ],
+   "realm": "Free City of Kraków",
+   "why": "Free City under Austria, Prussia and Russia"
+  },
+  {
+   "place": "Kraków (Austrian Empire)",
+   "lonLat": [
+    19.94,
+    50.06
+   ],
+   "years": [
+    1847,
+    1866
+   ],
+   "realm": "Austria",
+   "why": "Annexed by Austria in 1846"
+  },
+  {
+   "place": "Kraków (Austria-Hungary)",
+   "lonLat": [
+    19.94,
+    50.06
+   ],
+   "years": [
+    1867,
+    1917
+   ],
+   "realm": "Austria-Hungary",
+   "why": "Western Galicia"
+  },
+  {
+   "place": "Rzeszów (Austrian Empire)",
+   "lonLat": [
+    22.0,
+    50.04
+   ],
+   "years": [
+    1815,
+    1866
+   ],
+   "realm": "Austria",
+   "why": "Galicia"
+  },
+  {
+   "place": "Rzeszów (Russian-held, 1914)",
+   "lonLat": [
+    22.0,
+    50.04
+   ],
+   "years": [
+    1914,
+    1914
+   ],
+   "realm": "Austria-Hungary",
+   "why": "Held by Russia from September 1914 to May 1915",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1914
+     ],
+     "by": "Russia"
+    }
+   ]
+  },
+  {
+   "place": "Tarnów (Russian-held, 1914)",
+   "lonLat": [
+    20.99,
+    50.01
+   ],
+   "years": [
+    1914,
+    1914
+   ],
+   "realm": "Austria-Hungary",
+   "why": "Held by Russia from November 1914 to May 1915",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1914
+     ],
+     "by": "Russia"
+    }
+   ]
+  },
+  {
+   "place": "Nowy Sącz (Austria-Hungary)",
+   "lonLat": [
+    20.69,
+    49.62
+   ],
+   "years": [
+    1867,
+    1917
+   ],
+   "realm": "Austria-Hungary",
+   "why": "Western Galicia"
+  },
+  {
+   "place": "Jabłonka (Hungary)",
+   "lonLat": [
+    19.7,
+    49.48
+   ],
+   "years": [
+    1867,
+    1917
+   ],
+   "realm": "Austria-Hungary",
+   "why": "Hungarian Orava"
+  },
+  {
+   "place": "Igołomia (Congress Poland)",
+   "lonLat": [
+    20.25,
+    50.1
+   ],
+   "years": [
+    1832,
+    1913
+   ],
+   "realm": "Russia",
+   "why": "North of the Vistula, in Congress Poland"
   }
  ]
 }
