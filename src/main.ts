@@ -1121,6 +1121,8 @@ function hoverRealm(p: Polity | null | undefined, x: number, y: number) {
   const line = (textContent: string) => Object.assign(document.createElement("span"), { textContent });
   tooltip.replaceChildren(
     Object.assign(document.createElement("strong"), { textContent: p.partOf || p.display || p.kind ? shownName(under ?? p) : civ.name }),
+    // The regime of the time (Third Republic), kept out of the name itself.
+    ...((under ?? p).regime ? [line(placeName((under ?? p).regime!))] : []),
     ...groups.map((group) => line(t("tooltip.partOf", { group }))),
     ...(p.by
       ? [
