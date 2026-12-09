@@ -49194,6 +49194,348 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ignalina",
+    "from": "LTU-1074",
+    "note": "The part of Utena county (Ignalina, Dūkštas, Turmantas) held by Poland between the wars and given to Lithuania in October 1939; roughly",
+    "source": {
+     "title": "Ignalina (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Ignalina"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       25.62,
+       55.24
+      ],
+      [
+       25.78,
+       55.31
+      ],
+      [
+       25.92,
+       55.41
+      ],
+      [
+       26.1,
+       55.5
+      ],
+      [
+       26.2,
+       55.6
+      ],
+      [
+       26.3,
+       55.7
+      ],
+      [
+       26.36,
+       55.82
+      ],
+      [
+       27.2,
+       55.82
+      ],
+      [
+       27.2,
+       54.9
+      ],
+      [
+       25.62,
+       54.9
+      ],
+      [
+       25.62,
+       55.24
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "varena",
+    "from": "LTU-1067",
+    "note": "The part of Alytus county south of the Merkys and east of the Neman (Varėna, Marcinkonys, Druskininkai) held by Poland between the wars; roughly",
+    "source": {
+     "title": "Varėna (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Varėna"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       24.95,
+       54.42
+      ],
+      [
+       24.83,
+       54.355
+      ],
+      [
+       24.7,
+       54.29
+      ],
+      [
+       24.6,
+       54.245
+      ],
+      [
+       24.5,
+       54.215
+      ],
+      [
+       24.42,
+       54.19
+      ],
+      [
+       24.3,
+       54.17
+      ],
+      [
+       24.19,
+       54.155
+      ],
+      [
+       24.1,
+       54.13
+      ],
+      [
+       24.0,
+       54.09
+      ],
+      [
+       23.945,
+       54.04
+      ],
+      [
+       23.92,
+       53.95
+      ],
+      [
+       23.9,
+       53.8
+      ],
+      [
+       25.2,
+       53.8
+      ],
+      [
+       25.2,
+       54.42
+      ],
+      [
+       24.95,
+       54.42
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "druskininkai",
+    "from": "varena",
+    "note": "Druskininkai and its surroundings, left to the Byelorussian SSR in 1939 and handed to the Lithuanian SSR in November 1940; roughly",
+    "source": {
+     "title": "Druskininkai (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Druskininkai"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       23.8,
+       53.8
+      ],
+      [
+       24.13,
+       53.8
+      ],
+      [
+       24.13,
+       54.14
+      ],
+      [
+       23.8,
+       54.14
+      ],
+      [
+       23.8,
+       53.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "svencionys",
+    "from": "vilnius-region",
+    "note": "Švenčionys and Adutiškis, left to the Byelorussian SSR in 1939 and handed to the Lithuanian SSR in November 1940; roughly",
+    "source": {
+     "title": "Švenčionys (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Švenčionys"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       25.92,
+       55.45
+      ],
+      [
+       26.0,
+       55.2
+      ],
+      [
+       26.02,
+       55.05
+      ],
+      [
+       25.92,
+       54.9
+      ],
+      [
+       27.2,
+       54.9
+      ],
+      [
+       27.2,
+       55.45
+      ],
+      [
+       25.92,
+       55.45
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "salcininkai",
+    "from": "vilnius-region",
+    "note": "Šalčininkai, Eišiškės and Dieveniškės, left to the Byelorussian SSR in 1939 and handed to the Lithuanian SSR in November 1940; roughly",
+    "source": {
+     "title": "Šalčininkai (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Šalčininkai"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       24.88,
+       53.8
+      ],
+      [
+       24.92,
+       54.2
+      ],
+      [
+       24.98,
+       54.33
+      ],
+      [
+       25.2,
+       54.43
+      ],
+      [
+       25.5,
+       54.47
+      ],
+      [
+       26.0,
+       54.47
+      ],
+      [
+       26.0,
+       53.8
+      ],
+      [
+       24.88,
+       53.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "smalininkai",
+    "from": "LTU-1073",
+    "note": "The part of Tauragė county north of the Neman east of Pagėgiai (Smalininkai, Viešvilė), part of East Prussia and of the Memel Territory; roughly",
+    "source": {
+     "title": "Klaipėda Region (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Klaipėda_Region"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       21.85,
+       55.0
+      ],
+      [
+       21.85,
+       55.33
+      ],
+      [
+       22.0,
+       55.31
+      ],
+      [
+       22.12,
+       55.27
+      ],
+      [
+       22.27,
+       55.222
+      ],
+      [
+       22.4,
+       55.17
+      ],
+      [
+       22.55,
+       55.115
+      ],
+      [
+       22.67,
+       55.085
+      ],
+      [
+       22.69,
+       55.0
+      ],
+      [
+       21.85,
+       55.0
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
