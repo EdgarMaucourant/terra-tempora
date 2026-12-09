@@ -50056,6 +50056,211 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "krakow-fc",
+    "from": "POL-3170",
+    "note": "The Free City of Kraków (Kraków, Chrzanów, Krzeszowice, Trzebinia), 1815-1846; roughly",
+    "source": {
+     "title": "Free City of Cracow (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Free_City_of_Cracow"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       19.17,
+       50.25
+      ],
+      [
+       19.4,
+       50.27
+      ],
+      [
+       19.6,
+       50.25
+      ],
+      [
+       19.9,
+       50.2
+      ],
+      [
+       20.1,
+       50.15
+      ],
+      [
+       20.1,
+       50.065
+      ],
+      [
+       20.0,
+       50.05
+      ],
+      [
+       19.94,
+       50.045
+      ],
+      [
+       19.85,
+       50.035
+      ],
+      [
+       19.75,
+       50.02
+      ],
+      [
+       19.6,
+       50.0
+      ],
+      [
+       19.47,
+       50.0
+      ],
+      [
+       19.35,
+       50.02
+      ],
+      [
+       19.25,
+       50.04
+      ],
+      [
+       19.19,
+       50.05
+      ],
+      [
+       19.18,
+       50.15
+      ],
+      [
+       19.17,
+       50.25
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cp-vistula-3170",
+    "from": "POL-3170",
+    "note": "The strip north of the Vistula east of Kraków (Igołomia, Nowe Brzesko): part of Congress Poland, not Galicia; roughly",
+    "source": {
+     "title": "Congress Poland (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Congress_Poland"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       20.1,
+       50.15
+      ],
+      [
+       20.1,
+       50.065
+      ],
+      [
+       20.2,
+       50.068
+      ],
+      [
+       20.3,
+       50.085
+      ],
+      [
+       20.4,
+       50.105
+      ],
+      [
+       20.5,
+       50.135
+      ],
+      [
+       20.6,
+       50.165
+      ],
+      [
+       20.6,
+       50.25
+      ],
+      [
+       20.1,
+       50.25
+      ],
+      [
+       20.1,
+       50.15
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tarnow-1914",
+    "from": "POL-3170",
+    "note": "Tarnów and Gorlice, east of the Dunajec: held by Russia from November 1914 until the Gorlice–Tarnów offensive of May 1915; roughly",
+    "source": {
+     "title": "Gorlice–Tarnów offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gorlice–Tarnów_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       20.72,
+       50.24
+      ],
+      [
+       20.8,
+       50.1
+      ],
+      [
+       20.84,
+       49.96
+      ],
+      [
+       20.78,
+       49.85
+      ],
+      [
+       20.75,
+       49.75
+      ],
+      [
+       21.0,
+       49.7
+      ],
+      [
+       21.0,
+       49.38
+      ],
+      [
+       21.6,
+       49.38
+      ],
+      [
+       21.6,
+       50.35
+      ],
+      [
+       20.72,
+       50.24
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
