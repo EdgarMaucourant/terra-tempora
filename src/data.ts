@@ -26,6 +26,8 @@ export interface Polity {
   partOf?: string;
   /** The realm's name in these years, when a period of it goes by another (Estado Novo for Portugal). */
   display?: string;
+  /** The country's regime in these years (Third Republic), shown on hover rather than in its name. */
+  regime?: string;
   /**
    * Not a realm's land: "hatch" is land held by another state than its owner
    * (`name`), drawn hatched over it; "unreviewed" is land whose borders for

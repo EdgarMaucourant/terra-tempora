@@ -105,6 +105,8 @@ for (const f of provinces) {
   const p = f.properties;
   pieces.set(p.adm1_code, { id: p.adm1_code, unit: p.adm0_a3, ground: p.gu_a3, name: p.name, geometry: f.geometry });
 }
+// The Natural Earth province each cut piece comes from, through cuts of cuts.
+const rootOf = new Map();
 for (const cut of cuts.features) {
   const from = pieces.get(cut.properties.from);
   if (!from) throw new Error(`cuts.geojson: no piece ${cut.properties.from}`);
@@ -112,6 +114,7 @@ for (const cut of cuts.features) {
   const lost = provincePoints(cut.properties.from);
   const inside = orient(withLostPoints(polygonClipping.intersection(polygonsOf(from.geometry), outline), lost));
   const outside = orient(withLostPoints(polygonClipping.difference(polygonsOf(from.geometry), outline), lost));
+  rootOf.set(cut.properties.id, rootOf.get(cut.properties.from) ?? cut.properties.from);
   pieces.set(cut.properties.id, { ...from, id: cut.properties.id, name: cut.properties.note, keep: !!cut.properties.keep, geometry: { type: "MultiPolygon", coordinates: inside } });
   from.geometry = { type: "MultiPolygon", coordinates: outside };
   for (const side of [inside, outside]) {
@@ -119,6 +122,24 @@ for (const cut of cuts.features) {
     const areas = side.map((poly) => sphereArea(poly[0]));
     const largest = Math.max(...areas);
     side.forEach((poly, i) => areas[i] < SLIVER_AREA && areas[i] < largest && sliverPoints.push(polylabel(poly, 0.001)));
+  }
+}
+// A later cut can drop from one piece a point of an earlier cut's line that
+// the piece on the other side keeps (where the line crosses the province's
+// edge again, as the Koblenz zone's does at the Rhine). The two pieces then no
+// longer share that edge point for point, and drawn as one they leave a slit.
+// So each piece of a cut province gets back the points of its siblings' edges.
+{
+  const families = new Map();
+  for (const [id, root] of rootOf) (families.get(root) ?? families.set(root, [root]).get(root)).push(id);
+  for (const ids of families.values()) {
+    const grid = new Map();
+    for (const id of ids)
+      for (const [key, pts] of indexPoints(pieces.get(id).geometry)) (grid.get(key) ?? grid.set(key, []).get(key)).push(...pts);
+    for (const id of ids) {
+      const piece = pieces.get(id);
+      piece.geometry = { type: "MultiPolygon", coordinates: withLostPoints(polygonsOf(piece.geometry), grid) };
+    }
   }
 }
 
@@ -162,7 +183,12 @@ function withLostPoints(polygons, grid) {
           const off = Math.abs((p[0] - a[0]) * dy - (p[1] - a[1]) * dx) / Math.sqrt(len2);
           if (off < 1e-6) found.push([t, p]);
         }
-    return found.sort((u, v) => u[0] - v[0]).map(([, p]) => p);
+    // A point can be listed more than once (by a piece and by its sibling): keep it once.
+    const seen = new Set();
+    return found
+      .sort((u, v) => u[0] - v[0])
+      .map(([, p]) => p)
+      .filter((p) => !seen.has(`${p[0]},${p[1]}`) && seen.add(`${p[0]},${p[1]}`));
   };
   return polygons.map((poly) =>
     poly.map((ring) => ring.flatMap((pt, i) => (i === ring.length - 1 ? [pt] : [pt, ...along(pt, ring[i + 1])]))),
@@ -328,19 +354,27 @@ function periodName(name, year) {
 
 /**
  * A country's name in a year when it differs from its realm's: its common
- * name then (Siam, Upper Volta) and the period in brackets, "France (Third
- * Republic)", in English, French and Spanish.
+ * name then (Siam, Upper Volta), in English, French and Spanish. The regime
+ * (Third Republic) is not part of the name: the hover says it (regimeOf).
+ * Only the rulers of a land held jointly go in brackets, "New Hebrides
+ * (France and United Kingdom)".
  */
 function countryName(name, year) {
   const p = periodOf(name, year);
-  if (!p || (!p.label && !p.detail)) return undefined;
+  if (!p || (!p.label && !(p.detail && p.jointly))) return undefined;
   const r = realms[name] ?? {};
-  const one = (label, detail) => (detail ? `${label} (${detail})` : label);
+  const one = (label, detail) => (detail && p.jointly ? `${label} (${detail})` : label);
   return {
     en: one(p.label ?? name, p.detail),
     fr: one(p.labelFr ?? p.label ?? r.fr ?? name, p.detailFr ?? p.detail),
     es: one(p.labelEs ?? p.label ?? r.es ?? name, p.detailEs ?? p.detail),
   };
+}
+
+/** A country's regime in a year, shown on hover: Third Republic (not for a land held jointly). */
+function regimeOf(name, year) {
+  const p = periodOf(name, year);
+  return p?.detail && !p.jointly ? p.detail : undefined;
 }
 
 /** A holder's plain name for a year, when a period labels it otherwise: "held by the Ottoman Empire". */
@@ -465,10 +499,11 @@ for (let year = TODAY; year >= firstReviewed; year--) {
     const period = periodName(g.meta.name, year);
     const withOwner = (period && periodOf(g.meta.name, year).withOwner) ?? realms[g.meta.name]?.withOwner;
     const owner = g.meta.partOf && withOwner !== false ? g.meta.partOf : null;
-    // A country goes by its common name with the period in brackets,
-    // "France (Third Republic)"; elsewhere (held by, part of) it is just France.
+    // A country goes by its common name of the time (Siam); its regime
+    // (Third Republic) is shown on hover, not in the name.
     const display = g.meta.partOf ? (owner ? `${period ?? g.meta.name} (${owner})` : period) : countryName(g.meta.name, year)?.en;
-    g.meta = { ...g.meta, ...(display && { display }), source: sourceOf(changeFor(g.ids, year), year, g.ids) };
+    const regime = g.meta.partOf ? undefined : regimeOf(g.meta.name, year);
+    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year), year, g.ids) };
     groups.set(key, g);
   }
   addYear(year, groups);
@@ -630,6 +665,7 @@ for (const [key, list] of runs) {
       ...(m.partOf && { partOf: m.partOf }),
       ...(m.groups && { groups: m.groups }),
       ...(m.display && { display: m.display }),
+      ...(m.regime && { regime: m.regime }),
       ...(m.kind && { kind: m.kind }),
       ...(m.land && { land: m.land }),
       ...(m.by && { by: m.by, since: m.since, note: m.note }),
