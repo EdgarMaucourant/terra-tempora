@@ -1,0 +1,257 @@
+{
+ "family": "Czech Republic",
+ "note": "The Czech Republic walked back from 2026. Munich, Zaolzie 1938-39, the Protectorate, the 1945 liberation and the 1993 split are in the Germany family (so is Hlučín, Prussian until 1920); this family adds Slovakia as part of Czechoslovakia from 1945 (earlier years are left to the Slovakia rebuild), Valticko and Vitorazsko (Lower Austrian until 1920), the Polish-run Zaolzie of 1918-19, and the Czech lands under the Austrian Empire and Austria-Hungary.",
+ "reviewed": [
+  {
+   "pieces": [
+    "CZE-1595",
+    "CZE-1596",
+    "CZE-10368",
+    "CZE-1597",
+    "CZE-10369",
+    "CZE-1593",
+    "CZE-1598",
+    "CZE-10373",
+    "CZE-1594",
+    "CZE-10372",
+    "CZE-1612",
+    "CZE-10370",
+    "CZE-10371",
+    "CZE-1590",
+    "sudeten-cze-10368",
+    "sudeten-cze-1597",
+    "sudeten-cze-10369",
+    "sudeten-cze-1593",
+    "sudeten-cze-1598",
+    "sudeten-cze-10373",
+    "sudeten-cze-10372",
+    "sudeten-cze-1612",
+    "sudeten-cze-10370",
+    "valtice",
+    "vitorazsko",
+    "zaolzie"
+   ],
+   "from": 1815,
+   "why": "The Czech lands (Bohemia, Moravia and Austrian Silesia): Austrian Empire, Austria-Hungary, Czechoslovakia, the Czech Republic"
+  },
+  {
+   "pieces": [
+    "SVK-1051",
+    "SVK-1052",
+    "SVK-1053",
+    "SVK-1054",
+    "SVK-1055",
+    "SVK-1056",
+    "SVK-1057",
+    "SVK-1058"
+   ],
+   "from": 1945,
+   "why": "Slovakia as part of Czechoslovakia from 1945; earlier years are left to the Slovakia rebuild"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1993-01-01",
+   "what": "Czechoslovakia splits peacefully: Slovakia becomes independent",
+   "source": {
+    "title": "Dissolution of Czechoslovakia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dissolution_of_Czechoslovakia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "SVK-1052",
+      "SVK-1053",
+      "SVK-1054",
+      "SVK-1055",
+      "SVK-1056",
+      "SVK-1057",
+      "SVK-1058"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Czechoslovakia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Czechoslovakia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-31",
+   "what": "Under the Treaty of Saint-Germain Austria hands Valticko and part of Vitorazsko to Czechoslovakia",
+   "source": {
+    "title": "Treaty of Saint-Germain-en-Laye (1919) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint-Germain-en-Laye_(1919)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "valtice",
+      "vitorazsko"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Valtice (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Valtice"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-30",
+   "what": "After a week of fighting with Poland, Czechoslovak troops hold the Czech side of Cieszyn Silesia when the ceasefire is signed",
+   "source": {
+    "title": "Polish–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Polish–Czechoslovak_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "zaolzie"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "Polish–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Polish–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-12",
+   "what": "Austria-Hungary breaks up: German-Austria is proclaimed a republic, with Lower Austria",
+   "source": {
+    "title": "Republic of German-Austria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_German-Austria"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "valtice",
+      "vitorazsko"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-05",
+   "what": "Polish and Czech local councils split Cieszyn Silesia: Poles take over Karviná, Třinec and Jablunkov",
+   "source": {
+    "title": "Cieszyn Silesia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cieszyn_Silesia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "zaolzie"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-28",
+   "what": "Czechoslovakia is proclaimed in Prague as Austria-Hungary breaks up",
+   "source": {
+    "title": "Czechoslovak declaration of independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Czechoslovak_declaration_of_independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CZE-1595",
+      "CZE-1596",
+      "CZE-10368",
+      "CZE-1597",
+      "CZE-10369",
+      "CZE-1593",
+      "CZE-1598",
+      "CZE-10373",
+      "CZE-1594",
+      "CZE-10372",
+      "CZE-1612",
+      "CZE-10370",
+      "CZE-10371",
+      "CZE-1590",
+      "sudeten-cze-10368",
+      "sudeten-cze-1597",
+      "sudeten-cze-10369",
+      "sudeten-cze-1593",
+      "sudeten-cze-1598",
+      "sudeten-cze-10373",
+      "sudeten-cze-10372",
+      "sudeten-cze-1612",
+      "sudeten-cze-10370"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Compromise with Hungary turns the Austrian Empire into Austria-Hungary; Bohemia, Moravia and Silesia are in its Austrian half",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CZE-1595",
+      "CZE-1596",
+      "CZE-10368",
+      "CZE-1597",
+      "CZE-10369",
+      "CZE-1593",
+      "CZE-1598",
+      "CZE-10373",
+      "CZE-1594",
+      "CZE-10372",
+      "CZE-1612",
+      "CZE-10370",
+      "CZE-10371",
+      "CZE-1590",
+      "sudeten-cze-10368",
+      "sudeten-cze-1597",
+      "sudeten-cze-10369",
+      "sudeten-cze-1593",
+      "sudeten-cze-1598",
+      "sudeten-cze-10373",
+      "sudeten-cze-10372",
+      "sudeten-cze-1612",
+      "sudeten-cze-10370",
+      "valtice",
+      "vitorazsko",
+      "zaolzie"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  }
+ ]
+}
