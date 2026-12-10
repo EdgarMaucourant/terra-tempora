@@ -1,0 +1,716 @@
+{
+ "family": "Slovakia",
+ "note": "Slovakia walked back from 1945 (1945-92 as part of Czechoslovakia is in the Czech Republic family): the Slovak State of 1939-45, the land taken by Hungary (First Vienna Award 1938, Little War 1939), Germany (Petržalka 1938) and Poland (1938), the Czechoslovak takeover of 1918-19, and Upper Hungary in Austria-Hungary and the Austrian Empire. Carpathian Ruthenia is left to the Ukraine rebuild.",
+ "reviewed": [
+  {
+   "pieces": [
+    "SVK-1051",
+    "SVK-1056",
+    "SVK-1054",
+    "SVK-1052",
+    "SVK-1057",
+    "SVK-1058",
+    "SVK-1053",
+    "SVK-1055",
+    "petrzalka",
+    "bridgehead",
+    "va-ba",
+    "va-tt",
+    "va-nr",
+    "va-bb",
+    "va-ke",
+    "lw-ke",
+    "lw-po",
+    "pl38-kysuce",
+    "pl38-orava",
+    "pl38-javorina"
+   ],
+   "from": 1815,
+   "why": "Slovakia (Upper Hungary): Austrian Empire, Austria-Hungary, Czechoslovakia, the Slovak State, Slovakia"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1947-10-15",
+   "what": "Under the Paris Peace Treaty Hungary hands Jarovce, Rusovce and Čunovo to Czechoslovakia, widening the Bratislava bridgehead",
+   "source": {
+    "title": "Bratislava bridgehead (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bratislava_bridgehead"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bridgehead"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Bratislava bridgehead (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bratislava_bridgehead"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-04",
+   "what": "The Red Army takes Bratislava; Slovakia returns to a restored Czechoslovakia under the Košice government",
+   "source": {
+    "title": "Slovak Republic (1939–1945) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939–1945)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "SVK-1056",
+      "SVK-1054",
+      "SVK-1052",
+      "SVK-1057",
+      "SVK-1058",
+      "SVK-1053",
+      "SVK-1055",
+      "pl38-kysuce",
+      "pl38-orava",
+      "pl38-javorina"
+     ],
+     "owner": "Slovakia",
+     "source": {
+      "title": "Slovak Republic (1939–1945) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939–1945)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-08-29",
+      "occupied": true,
+      "source": {
+       "title": "Slovak National Uprising (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Slovak_National_Uprising"
+      },
+      "note": "German troops occupied Slovakia from 29 August 1944 to crush the Slovak National Uprising, and held it until the Red Army and Czechoslovak units drove them out in spring 1945"
+     }
+    },
+    {
+     "pieces": [
+      "petrzalka"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Petržalka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Petržalka"
+     }
+    },
+    {
+     "pieces": [
+      "bridgehead"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Bratislava bridgehead (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bratislava_bridgehead"
+     }
+    },
+    {
+     "pieces": [
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke",
+      "lw-ke",
+      "lw-po"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-20",
+   "what": "In its armistice Hungary gives up the land it took in 1938 and 1939; the Red Army takes southern Slovakia from December 1944",
+   "source": {
+    "title": "First Vienna Award (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke",
+      "lw-ke",
+      "lw-po"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-08-29",
+   "what": "Germany occupies Slovakia as the Slovak National Uprising breaks out",
+   "source": {
+    "title": "Slovak National Uprising (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak_National_Uprising"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "SVK-1056",
+      "SVK-1054",
+      "SVK-1052",
+      "SVK-1057",
+      "SVK-1058",
+      "SVK-1053",
+      "SVK-1055",
+      "pl38-kysuce",
+      "pl38-orava",
+      "pl38-javorina"
+     ],
+     "owner": "Slovakia",
+     "source": {
+      "title": "Slovak Republic (1939–1945) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939–1945)"
+     }
+    },
+    {
+     "pieces": [
+      "petrzalka"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Petržalka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Petržalka"
+     }
+    },
+    {
+     "pieces": [
+      "bridgehead"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Bratislava bridgehead (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bratislava_bridgehead"
+     }
+    },
+    {
+     "pieces": [
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke",
+      "lw-ke",
+      "lw-po"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-09-01",
+   "what": "Slovak troops join the German invasion of Poland and take back the villages Poland annexed in 1938",
+   "source": {
+    "title": "Slovak invasion of Poland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak_invasion_of_Poland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pl38-kysuce",
+      "pl38-orava",
+      "pl38-javorina"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-03-23",
+   "what": "Hungary attacks Slovakia in the Little War and takes a strip of the east, confirmed on 4 April",
+   "source": {
+    "title": "Slovak–Hungarian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak–Hungarian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lw-ke",
+      "lw-po"
+     ],
+     "owner": "Slovakia",
+     "source": {
+      "title": "Slovak Republic (1939–1945) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939–1945)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-03-14",
+   "what": "Under pressure from Hitler the Slovak diet declares an independent Slovak State",
+   "source": {
+    "title": "Slovak Republic (1939–1945) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Slovak_Republic_(1939–1945)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "SVK-1056",
+      "SVK-1054",
+      "SVK-1052",
+      "SVK-1057",
+      "SVK-1058",
+      "SVK-1053",
+      "SVK-1055",
+      "lw-ke",
+      "lw-po"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Second Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "pl38-kysuce",
+      "pl38-orava",
+      "pl38-javorina"
+     ],
+     "owner": "Poland",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    },
+    {
+     "pieces": [
+      "petrzalka"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "Petržalka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Petržalka"
+     }
+    },
+    {
+     "pieces": [
+      "bridgehead"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Bratislava bridgehead (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bratislava_bridgehead"
+     }
+    },
+    {
+     "pieces": [
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-12-01",
+   "what": "Poland annexes villages in Kysuce, Orava and Spiš (Javorina)",
+   "source": {
+    "title": "First Vienna Award (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pl38-kysuce",
+      "pl38-orava",
+      "pl38-javorina"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Second Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-11-02",
+   "what": "The First Vienna Award gives southern Slovakia to Hungary; Hungarian troops move in from 5 November",
+   "source": {
+    "title": "First Vienna Award (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Second Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-10-10",
+   "what": "After the Munich Agreement Germany annexes Petržalka (Engerau), across the Danube from Bratislava",
+   "source": {
+    "title": "Petržalka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Petržalka"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "petrzalka"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "First Czechoslovak Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Czechoslovak_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-08-14",
+   "what": "Czechoslovak troops take Petržalka, which the peace conference then gives to Czechoslovakia",
+   "source": {
+    "title": "Petržalka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Petržalka"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "petrzalka"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Petržalka (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Petržalka"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-10",
+   "what": "The Czechoslovak army takes Nové Zámky (9 January), Komárno (10 January) and Žitný ostrov",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "va-nr",
+      "va-tt"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-03",
+   "what": "The Czechoslovak army takes Lučenec and the south of central Slovakia",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "va-bb"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-01",
+   "what": "The Czechoslovak army enters Bratislava (Pozsony), which becomes the Slovak capital",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "va-ba",
+      "petrzalka",
+      "bridgehead"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-29",
+   "what": "The Czechoslovak army takes Košice",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1057",
+      "va-ke",
+      "lw-ke"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-28",
+   "what": "The Czechoslovak army takes Prešov, after Poprad and Spišská Nová Ves",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1058",
+      "lw-po",
+      "pl38-javorina"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-23",
+   "what": "The Czechoslovak army takes Banská Bystrica and Banská Štiavnica",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1052",
+      "va-bb"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-11",
+   "what": "The Czechoslovak army takes Nitra and western Slovakia",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1054",
+      "SVK-1056",
+      "va-nr",
+      "va-tt"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Czechoslovak War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Austria-Hungary breaks up: Hungary becomes a republic and still holds most of Slovakia",
+   "source": {
+    "title": "Hungarian People's Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_People's_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "SVK-1056",
+      "SVK-1054",
+      "SVK-1052",
+      "SVK-1057",
+      "SVK-1058",
+      "petrzalka",
+      "bridgehead",
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke",
+      "lw-ke",
+      "lw-po",
+      "pl38-javorina"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-12",
+   "what": "Czechoslovak troops take Žilina",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1053",
+      "pl38-kysuce",
+      "pl38-orava"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-10",
+   "what": "Czechoslovak troops take Trenčín",
+   "source": {
+    "title": "Hungarian–Czechoslovak War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Czechoslovak_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1055"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Compromise of 1867 makes the Kingdom of Hungary, with Upper Hungary (Slovakia), one half of Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SVK-1051",
+      "SVK-1056",
+      "SVK-1054",
+      "SVK-1052",
+      "SVK-1057",
+      "SVK-1058",
+      "SVK-1053",
+      "SVK-1055",
+      "petrzalka",
+      "bridgehead",
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke",
+      "lw-ke",
+      "lw-po",
+      "pl38-kysuce",
+      "pl38-orava",
+      "pl38-javorina"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  }
+ ]
+}
