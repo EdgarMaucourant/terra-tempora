@@ -1,0 +1,1897 @@
+{
+ "family": "Hungary",
+ "note": "Hungary walked back from 2026: the Austrian Empire and Austria-Hungary, the 1848-49 revolution, the Serbian and Romanian occupations of 1918-21, the German occupation and the Red Army in 1944-45, and the land Hungary held in 1938-45 outside today's borders: Uzhhorod and Mukachevo (Carpathian Ruthenia itself is in the Russia family, southern Slovakia in the Slovakia family), Northern Transylvania (1940-44) and Bačka, Međimurje and Prekmurje (1941-45). The Baranja triangle is left for the Croatia rebuild.",
+ "reviewed": [
+  {
+   "pieces": [
+    "HUN-3169",
+    "HUN-4923",
+    "HUN-3173",
+    "HUN-4924",
+    "HUN-3171",
+    "HUN-4919",
+    "HUN-3172",
+    "HUN-4916",
+    "HUN-4917",
+    "tiszantul-cs",
+    "HUN-3156",
+    "HUN-4904",
+    "HUN-4905",
+    "HUN-3138",
+    "HUN-4903",
+    "HUN-3161",
+    "HUN-4915",
+    "baja-1918",
+    "HUN-3159",
+    "HUN-4910",
+    "HUN-4911",
+    "HUN-3157",
+    "HUN-4912",
+    "HUN-3155",
+    "HUN-4913",
+    "HUN-3168",
+    "HUN-4922",
+    "HUN-3166",
+    "HUN-4921",
+    "HUN-3163",
+    "HUN-4906",
+    "HUN-3164",
+    "HUN-4907",
+    "HUN-3175",
+    "HUN-4918",
+    "tiszantul-jn",
+    "HUN-3162",
+    "HUN-4908",
+    "HUN-4925",
+    "HUN-3158",
+    "HUN-4909",
+    "HUN-3165",
+    "HUN-4914",
+    "HUN-3160",
+    "HUN-3174",
+    "HUN-4920"
+   ],
+   "from": 1815,
+   "why": "Hungary: the Austrian Empire, Austria-Hungary, then independent Hungary"
+  },
+  {
+   "pieces": [
+    "ROU-301",
+    "ROU-298",
+    "ROU-300",
+    "ROU-295",
+    "ROU-307",
+    "ROU-306",
+    "nt-bihor",
+    "nt-cluj",
+    "nt-mures"
+   ],
+   "from": 1940,
+   "why": "Northern Transylvania: Hungarian 1940-44, Romanian since"
+  },
+  {
+   "pieces": [
+    "SRB-274",
+    "backa-275",
+    "SRB-273",
+    "backa-1059",
+    "HRV-1609",
+    "SVN-1039",
+    "SVN-926",
+    "SVN-271",
+    "SVN-928",
+    "SVN-202",
+    "SVN-201",
+    "SVN-1043",
+    "SVN-197",
+    "SVN-264",
+    "SVN-1044",
+    "SVN-1045",
+    "SVN-1046",
+    "SVN-929",
+    "SVN-931",
+    "SVN-1049",
+    "SVN-270",
+    "SVN-263",
+    "SVN-196"
+   ],
+   "from": 1941,
+   "why": "Bačka, Međimurje and Prekmurje: Yugoslav land held by Hungary 1941-45"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1945-11-29",
+   "what": "The Federal People's Republic of Yugoslavia is proclaimed, a federation of six republics",
+   "source": {
+    "title": "Socialist Federal Republic of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SRB-274",
+      "backa-275",
+      "SRB-273",
+      "backa-1059",
+      "HRV-1609",
+      "SVN-1039",
+      "SVN-926",
+      "SVN-271",
+      "SVN-928",
+      "SVN-202",
+      "SVN-201",
+      "SVN-1043",
+      "SVN-197",
+      "SVN-264",
+      "SVN-1044",
+      "SVN-1045",
+      "SVN-1046",
+      "SVN-929",
+      "SVN-931",
+      "SVN-1049",
+      "SVN-270",
+      "SVN-263",
+      "SVN-196"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Democratic Federal Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Federal_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-04",
+   "what": "The Red Army drives the last German troops out of western Hungary",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903",
+      "HUN-3159",
+      "HUN-4910",
+      "HUN-4911",
+      "HUN-3158",
+      "HUN-4909",
+      "HUN-3163",
+      "HUN-4906",
+      "HUN-3160"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3164",
+      "HUN-4907"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-12-26",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3166",
+      "HUN-4921"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-12-24",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-12-22",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3168",
+      "HUN-4922"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-12-03",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3157",
+      "HUN-4912"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-12-02",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-11-30",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3155",
+      "HUN-4913",
+      "HUN-3165",
+      "HUN-4914"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-11-29",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-11-04",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3161",
+      "HUN-4915",
+      "baja-1918"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-11-01",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-10-31",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3173",
+      "HUN-4924"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-10-20",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-10-11",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3171",
+      "HUN-4919"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Budapest offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-10-06",
+      "occupied": true,
+      "note": "Taken by the Red Army in the autumn and winter of 1944; a provisional Hungarian government was set up at Debrecen under Soviet control in December 1944, while the Germans and the Arrow Cross held the west until April 1945",
+      "source": {
+       "title": "Budapest offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-04-03",
+   "what": "The Red Army and the Bulgarian army take Prekmurje and Međimurje, which return to Yugoslavia",
+   "source": {
+    "title": "Prekmurje (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Prekmurje"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SVN-1039",
+      "SVN-926",
+      "SVN-271",
+      "SVN-928",
+      "SVN-202",
+      "SVN-201",
+      "SVN-1043",
+      "SVN-197",
+      "SVN-264",
+      "SVN-1044",
+      "SVN-1045",
+      "SVN-1046",
+      "SVN-929",
+      "SVN-931",
+      "SVN-1049",
+      "SVN-270",
+      "SVN-263",
+      "SVN-196",
+      "HRV-1609"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-16",
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-03-13",
+   "what": "Romanian administration returns to Northern Transylvania",
+   "source": {
+    "title": "Northern Transylvania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Northern_Transylvania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ROU-301",
+      "ROU-298",
+      "ROU-300",
+      "ROU-295",
+      "ROU-307",
+      "ROU-306",
+      "nt-bihor",
+      "nt-cluj",
+      "nt-mures"
+     ],
+     "owner": "Romania",
+     "source": {
+      "title": "Northern Transylvania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Transylvania"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1944-10-25",
+      "occupied": true,
+      "note": "Taken by the Red Army and the Romanian army in autumn 1944; the Soviets ran it under their own military administration from November 1944 until March 1945",
+      "source": {
+       "title": "Northern Transylvania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Northern_Transylvania"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-26",
+   "what": "The Red Army takes Pest county; Budapest is encircled",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3164",
+      "HUN-4907"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-24",
+   "what": "The Red Army takes Salgótarján",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3166",
+      "HUN-4921"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-22",
+   "what": "The Red Army takes Székesfehérvár",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-03",
+   "what": "The Red Army takes Miskolc",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3168",
+      "HUN-4922"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-02",
+   "what": "The Red Army takes Kaposvár",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3157",
+      "HUN-4912"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-30",
+   "what": "The Red Army takes Eger",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-29",
+   "what": "The Red Army takes Pécs and Szekszárd",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3155",
+      "HUN-4913",
+      "HUN-3165",
+      "HUN-4914"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-04",
+   "what": "The Red Army takes Szolnok",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-01",
+   "what": "The Red Army takes Kecskemét",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3161",
+      "HUN-4915",
+      "baja-1918"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-31",
+   "what": "The Red Army takes Nyíregyháza",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-25",
+   "what": "The Red Army and the Romanian army drive the Hungarians out of Northern Transylvania (Cluj on 11 October, Satu Mare on 25 October)",
+   "source": {
+    "title": "Battle of Debrecen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Debrecen"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-301",
+      "ROU-298",
+      "ROU-300",
+      "ROU-295",
+      "ROU-307",
+      "ROU-306",
+      "nt-bihor",
+      "nt-cluj",
+      "nt-mures"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Northern Transylvania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Transylvania"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-23",
+   "what": "The Red Army and Yugoslav Partisans take Novi Sad",
+   "source": {
+    "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "backa-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-11",
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-21",
+   "what": "The Red Army and Yugoslav Partisans take Sombor",
+   "source": {
+    "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-273"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-11",
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-20",
+   "what": "The Red Army takes Debrecen",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3173",
+      "HUN-4924"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-12",
+   "what": "The Red Army takes Subotica and northern Bačka",
+   "source": {
+    "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-274",
+      "backa-275"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-11",
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-11",
+   "what": "The Red Army takes Szeged",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-06",
+   "what": "The Red Army takes Békéscsaba",
+   "source": {
+    "title": "Budapest offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Budapest_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3171",
+      "HUN-4919"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "German invasion of Hungary (1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1944-03-19",
+      "occupied": true,
+      "note": "Germany occupied Hungary on 19 March 1944 to keep it in the war, and held it until the Red Army drove the last German troops out in April 1945; Hungary kept its own government, from October 1944 the Arrow Cross regime",
+      "source": {
+       "title": "German invasion of Hungary (1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-03-19",
+   "what": "Germany occupies Hungary (Operation Margarethe)",
+   "source": {
+    "title": "German invasion of Hungary (1944) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_invasion_of_Hungary_(1944)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923",
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3171",
+      "HUN-4919",
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs",
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903",
+      "HUN-3161",
+      "HUN-4915",
+      "baja-1918",
+      "HUN-3159",
+      "HUN-4910",
+      "HUN-4911",
+      "HUN-3157",
+      "HUN-4912",
+      "HUN-3155",
+      "HUN-4913",
+      "HUN-3168",
+      "HUN-4922",
+      "HUN-3166",
+      "HUN-4921",
+      "HUN-3163",
+      "HUN-4906",
+      "HUN-3164",
+      "HUN-4907",
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn",
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925",
+      "HUN-3158",
+      "HUN-4909",
+      "HUN-3165",
+      "HUN-4914",
+      "HUN-3160",
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (1920–1946) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary_(1920–1946)"
+     }
+    },
+    {
+     "pieces": [
+      "ROU-301",
+      "ROU-298",
+      "ROU-300",
+      "ROU-295",
+      "ROU-307",
+      "ROU-306",
+      "nt-bihor",
+      "nt-cluj",
+      "nt-mures"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Northern Transylvania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Transylvania"
+     }
+    },
+    {
+     "pieces": [
+      "UKR-293",
+      "va-zak"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Carpathian Ruthenia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Carpathian_Ruthenia"
+     }
+    },
+    {
+     "pieces": [
+      "va-ba",
+      "va-tt",
+      "va-nr",
+      "va-bb",
+      "va-ke",
+      "lw-ke",
+      "lw-po",
+      "bridgehead"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Vienna Award (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-16",
+   "what": "Hungarian troops occupy Prekmurje and Međimurje",
+   "source": {
+    "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SVN-1039",
+      "SVN-926",
+      "SVN-271",
+      "SVN-928",
+      "SVN-202",
+      "SVN-201",
+      "SVN-1043",
+      "SVN-197",
+      "SVN-264",
+      "SVN-1044",
+      "SVN-1045",
+      "SVN-1046",
+      "SVN-929",
+      "SVN-931",
+      "SVN-1049",
+      "SVN-270",
+      "SVN-263",
+      "SVN-196",
+      "HRV-1609"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-11",
+   "what": "Hungary joins the invasion of Yugoslavia and occupies Bačka",
+   "source": {
+    "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SRB-274",
+      "backa-275",
+      "SRB-273",
+      "backa-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1940-08-30",
+   "what": "The Second Vienna Award gives Northern Transylvania to Hungary; Hungarian troops move in from 5 September",
+   "source": {
+    "title": "Second Vienna Award (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Vienna_Award"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-301",
+      "ROU-298",
+      "ROU-300",
+      "ROU-295",
+      "ROU-307",
+      "ROU-306",
+      "nt-bihor",
+      "nt-cluj",
+      "nt-mures"
+     ],
+     "owner": "Romania",
+     "source": {
+      "title": "Greater Romania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Greater_Romania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-11-02",
+   "what": "The First Vienna Award gives Uzhhorod, Mukachevo and Berehove to Hungary",
+   "source": {
+    "title": "First Vienna Award (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Vienna_Award"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "va-zak"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Carpathian Ruthenia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Carpathian_Ruthenia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-08-21",
+   "what": "The Yugoslav army leaves Pécs and Baja, ending the Baranya-Baja Republic; Hungarian troops move in by 25 August",
+   "source": {
+    "title": "Serbian–Hungarian Baranya–Baja Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Serbian–Hungarian_Baranya–Baja_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3155",
+      "HUN-4913",
+      "baja-1918"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (1920–1946) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary_(1920–1946)"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-14",
+      "occupied": true,
+      "note": "Held by the Serbian (from December 1918 Yugoslav) army under the armistice of Belgrade, from November 1918 until it left in August 1921",
+      "source": {
+       "title": "Serbian–Hungarian Baranya–Baja Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Serbian–Hungarian_Baranya–Baja_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-03-28",
+   "what": "The last Romanian troops leave the land east of the Tisza",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tiszantul-jn",
+      "tiszantul-cs",
+      "HUN-4917"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Romanian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-05-01",
+      "occupied": true,
+      "note": "Held by the Romanian army in the Hungarian–Romanian War, from April 1919 until it left in March 1920",
+      "source": {
+       "title": "Hungarian–Romanian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3171",
+      "HUN-4919"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Romanian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-04-26",
+      "occupied": true,
+      "note": "Held by the Romanian army in the Hungarian–Romanian War, from April 1919 until it left in March 1920",
+      "source": {
+       "title": "Hungarian–Romanian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3169",
+      "HUN-4923"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Romanian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-04-23",
+      "occupied": true,
+      "note": "Held by the Romanian army in the Hungarian–Romanian War, from April 1919 until it left in March 1920",
+      "source": {
+       "title": "Hungarian–Romanian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-05-01",
+   "what": "The Romanian army reaches the Tisza at Szolnok and takes the land east of the river",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tiszantul-jn",
+      "tiszantul-cs",
+      "HUN-4917"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-04-26",
+   "what": "The Romanian army takes Békéscsaba",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3171",
+      "HUN-4919"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-04-23",
+   "what": "The Romanian army takes Debrecen and Nyíregyháza",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3169",
+      "HUN-4923"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The Kingdom of Serbs, Croats and Slovenes is proclaimed",
+   "source": {
+    "title": "Kingdom of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3155",
+      "HUN-4913",
+      "baja-1918"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-14",
+      "occupied": true,
+      "note": "Held by the Serbian (from December 1918 Yugoslav) army under the armistice of Belgrade, from November 1918 until it left in August 1921",
+      "source": {
+       "title": "Serbian–Hungarian Baranya–Baja Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Serbian–Hungarian_Baranya–Baja_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Austria-Hungary breaks up: Hungary becomes a republic",
+   "source": {
+    "title": "First Hungarian Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923",
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3171",
+      "HUN-4919",
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs",
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903",
+      "HUN-3161",
+      "HUN-4915",
+      "HUN-3159",
+      "HUN-4910",
+      "HUN-4911",
+      "HUN-3157",
+      "HUN-4912",
+      "HUN-3168",
+      "HUN-4922",
+      "HUN-3166",
+      "HUN-4921",
+      "HUN-3163",
+      "HUN-4906",
+      "HUN-3164",
+      "HUN-4907",
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn",
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925",
+      "HUN-3158",
+      "HUN-4909",
+      "HUN-3165",
+      "HUN-4914",
+      "HUN-3160",
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3155",
+      "HUN-4913",
+      "baja-1918"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-14",
+      "occupied": true,
+      "note": "Held by the Serbian (from December 1918 Yugoslav) army under the armistice of Belgrade, from November 1918 until it left in August 1921",
+      "source": {
+       "title": "Serbian–Hungarian Baranya–Baja Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Serbian–Hungarian_Baranya–Baja_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-14",
+   "what": "Under the armistice of Belgrade the Serbian army takes Pécs, Baranya and Baja",
+   "source": {
+    "title": "Armistice of Belgrade (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_Belgrade"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3155",
+      "HUN-4913",
+      "baja-1918"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Compromise of 1867 makes the Kingdom of Hungary one half of Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923",
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3171",
+      "HUN-4919",
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs",
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903",
+      "HUN-3161",
+      "HUN-4915",
+      "baja-1918",
+      "HUN-3159",
+      "HUN-4910",
+      "HUN-4911",
+      "HUN-3157",
+      "HUN-4912",
+      "HUN-3155",
+      "HUN-4913",
+      "HUN-3168",
+      "HUN-4922",
+      "HUN-3166",
+      "HUN-4921",
+      "HUN-3163",
+      "HUN-4906",
+      "HUN-3164",
+      "HUN-4907",
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn",
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925",
+      "HUN-3158",
+      "HUN-4909",
+      "HUN-3165",
+      "HUN-4914",
+      "HUN-3160",
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-08-13",
+   "what": "The Hungarian army surrenders to the Russians at Világos; Austria takes Hungary back",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923",
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3171",
+      "HUN-4919",
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs",
+      "HUN-3161",
+      "HUN-4915",
+      "baja-1918",
+      "HUN-3159",
+      "HUN-4910",
+      "HUN-4911",
+      "HUN-3157",
+      "HUN-4912",
+      "HUN-3155",
+      "HUN-4913",
+      "HUN-3168",
+      "HUN-4922",
+      "HUN-3166",
+      "HUN-4921",
+      "HUN-3163",
+      "HUN-4906",
+      "HUN-3164",
+      "HUN-4907",
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn",
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925",
+      "HUN-3158",
+      "HUN-4909",
+      "HUN-3165",
+      "HUN-4914",
+      "HUN-3160",
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian State (1849) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_State_(1849)"
+     }
+    },
+    {
+     "pieces": [
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian State (1849) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_State_(1849)"
+     },
+     "hatch": {
+      "by": "Austria",
+      "since": "1848-12-27",
+      "occupied": true,
+      "note": "Taken by the Austrian army of Windischgrätz in December 1848 (Győr on 27 December); the whole country was lost to Austria and Russia by August 1849",
+      "source": {
+       "title": "Hungarian Revolution of 1848 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-12-27",
+   "what": "The Austrian army of Windischgrätz takes Győr on its way to Pest",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian Revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-10-08",
+   "what": "Kossuth's Committee of National Defence takes over as Hungary breaks with Vienna",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HUN-3169",
+      "HUN-4923",
+      "HUN-3173",
+      "HUN-4924",
+      "HUN-3171",
+      "HUN-4919",
+      "HUN-3172",
+      "HUN-4916",
+      "HUN-4917",
+      "tiszantul-cs",
+      "HUN-3156",
+      "HUN-4904",
+      "HUN-4905",
+      "HUN-3138",
+      "HUN-4903",
+      "HUN-3161",
+      "HUN-4915",
+      "baja-1918",
+      "HUN-3159",
+      "HUN-4910",
+      "HUN-4911",
+      "HUN-3157",
+      "HUN-4912",
+      "HUN-3155",
+      "HUN-4913",
+      "HUN-3168",
+      "HUN-4922",
+      "HUN-3166",
+      "HUN-4921",
+      "HUN-3163",
+      "HUN-4906",
+      "HUN-3164",
+      "HUN-4907",
+      "HUN-3175",
+      "HUN-4918",
+      "tiszantul-jn",
+      "HUN-3162",
+      "HUN-4908",
+      "HUN-4925",
+      "HUN-3158",
+      "HUN-4909",
+      "HUN-3165",
+      "HUN-4914",
+      "HUN-3160",
+      "HUN-3174",
+      "HUN-4920"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Kingdom of Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary"
+     }
+    }
+   ]
+  }
+ ]
+}
