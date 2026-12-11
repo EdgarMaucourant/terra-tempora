@@ -3975,7 +3975,31 @@
   "wikipedia": "Switzerland",
   "wikidata": "Q39",
   "fr": "Suisse",
-  "es": "Suiza"
+  "es": "Suiza",
+  "periods": [
+   {
+    "from": "1815-08-07",
+    "name": "Restoration and Regeneration in Switzerland",
+    "wikipedia": "Restoration and Regeneration in Switzerland",
+    "fr": "Restauration et Régénération en Suisse",
+    "es": "Restauración y Regeneración en Suiza",
+    "detail": "Confederation of cantons",
+    "detailFr": "Confédération de cantons",
+    "detailEs": "Confederación de cantones",
+    "note": "A loose league of 22 sovereign cantons under the Federal Treaty of 1815, with a Diet but no central government"
+   },
+   {
+    "from": "1848-09-12",
+    "name": "Switzerland",
+    "wikipedia": "Switzerland",
+    "fr": "Suisse",
+    "es": "Suiza",
+    "detail": "Federal state",
+    "detailFr": "État fédéral",
+    "detailEs": "Estado federal",
+    "note": "The federal constitution of 12 September 1848 made the Confederation a federal state, with a parliament and the Federal Council"
+   }
+  ]
  },
  "Syria": {
   "wikipedia": "Syria",
@@ -7608,5 +7632,22 @@
   "wikidata": "Q501303",
   "fr": "Ville libre de Cracovie",
   "es": "Ciudad Libre de Cracovia"
+ },
+ "Principality of Neuchâtel": {
+  "wikipedia": "Principality of Neuchâtel",
+  "fr": "Principauté de Neuchâtel",
+  "es": "Principado de Neuchâtel",
+  "notACountry": true,
+  "periods": [
+   {
+    "from": "1814-09-12",
+    "name": "Principality of Neuchâtel",
+    "detail": "Prussia and Switzerland",
+    "detailFr": "Prusse et Suisse",
+    "detailEs": "Prusia y Suiza",
+    "note": "A principality of the King of Prussia and, from 1814, a canton of the Swiss Confederation",
+    "jointly": true
+   }
+  ]
  }
 }
