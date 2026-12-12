@@ -555,7 +555,7 @@ const keptPoint = new Map(
     .map((p) => ({ p, polys: polygonsOf(p.geometry).sort((a, b) => sphereArea(b[0]) - sphereArea(a[0])) }))
     // A piece made of small islands only (the Scattered Islands) keeps them all.
     .map(({ p, polys }) => ({ p, polys, tiny: polys.length > 1 && polys.every((poly) => sphereArea(poly[0]) < MIN_PART_AREA) }))
-    .filter(({ p, tiny }) => tiny || p.keep || (today.units[p.unit]?.territory && unitSize.get(p.unit) === 1))
+    .filter(({ p, tiny }) => tiny || p.keep || (today.units[p.unit] && unitSize.get(p.unit) === 1))
     .map(({ p, polys, tiny }) => [p.id, (tiny ? polys : polys.slice(0, 1)).map((poly) => polylabel(poly, 0.001))]),
 );
 
