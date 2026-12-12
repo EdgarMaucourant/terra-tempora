@@ -1,0 +1,180 @@
+{
+ "family": "Monaco",
+ "note": "Monaco walked back from 2026. The principality has kept the same land at map scale since 1861; before that it also held Menton and Roquebrune (which broke away in 1848 and were sold to France in 1861, see the France family). Sardinian protectorate 1815-60 and the occupations of 1942-44 are hatched.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MCO"
+   ],
+   "from": 1815,
+   "why": "Monaco: the principality throughout"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1944-09-03",
+   "what": "Monaco is liberated by American troops and the French Resistance",
+   "source": {
+    "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MCO"
+     ],
+     "owner": "Monaco",
+     "source": {
+      "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1943-09-08",
+      "note": "Occupied by Germany after Italy's armistice of September 1943, until the liberation of 3 September 1944",
+      "source": {
+       "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-09-08",
+   "what": "Italy's armistice: German troops take over Monaco from the Italians",
+   "source": {
+    "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MCO"
+     ],
+     "owner": "Monaco",
+     "source": {
+      "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1942-11-11",
+      "note": "Occupied by the Italian army from 11 November 1942 until Italy's armistice of September 1943",
+      "source": {
+       "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-11-11",
+   "what": "The Italian army occupies Monaco",
+   "source": {
+    "title": "Invasion and occupation of Monaco during World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_and_occupation_of_Monaco_during_World_War_II"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MCO"
+     ],
+     "owner": "Monaco",
+     "source": {
+      "title": "Monaco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Monaco"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-06-14",
+   "what": "Sardinia hands the County of Nice to France and its protectorate over Monaco ends",
+   "source": {
+    "title": "History of Monaco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MCO"
+     ],
+     "owner": "Monaco",
+     "source": {
+      "title": "History of Monaco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1815-11-20",
+      "note": "A protectorate of the Kingdom of Sardinia, which kept a garrison in Monaco, from the Treaty of Paris of 1815 (confirmed at Stupinigi in 1817) until Sardinia gave the County of Nice to France in 1860",
+      "source": {
+       "title": "History of Monaco (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-03-21",
+   "what": "Menton and Roquebrune break away from Monaco",
+   "source": {
+    "title": "Free Cities of Menton and Roquebrune (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_Cities_of_Menton_and_Roquebrune"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "menton-roquebrune"
+     ],
+     "owner": "Monaco",
+     "source": {
+      "title": "History of Monaco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1815-11-20",
+      "note": "A protectorate of the Kingdom of Sardinia, which kept a garrison in Monaco, from the Treaty of Paris of 1815 (confirmed at Stupinigi in 1817) until Sardinia gave the County of Nice to France in 1860",
+      "source": {
+       "title": "History of Monaco (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1815-11-20",
+   "what": "The Treaty of Paris places Monaco under Sardinian protection",
+   "source": {
+    "title": "History of Monaco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MCO",
+      "menton-roquebrune"
+     ],
+     "owner": "Monaco",
+     "source": {
+      "title": "History of Monaco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Monaco"
+     }
+    }
+   ]
+  }
+ ]
+}
