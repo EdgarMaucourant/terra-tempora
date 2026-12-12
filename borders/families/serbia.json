@@ -1,0 +1,606 @@
+{
+ "family": "Serbia",
+ "note": "Serbia walked back from 2026: Vojvodina (Bačka, the western Banat and Serbian Syrmia) and Zemun, Austrian or Hungarian until 1918. Central Serbia and Kosovo are in turkey.json; hungary.json has Bačka 1941-44.",
+ "reviewed": [
+  {
+   "pieces": [
+    "SRB-1060",
+    "SRB-1061",
+    "SRB-275",
+    "SRB-281",
+    "SRB-1059",
+    "belgrade-north",
+    "backa-275",
+    "backa-1059",
+    "SRB-274",
+    "SRB-273"
+   ],
+   "from": 1815,
+   "why": "Vojvodina and Zemun: Austrian Empire, Austria-Hungary, Hungary 1918-21, Yugoslavia, Serbia"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1945-11-29",
+   "what": "The Federal People's Republic of Yugoslavia is proclaimed; Vojvodina becomes an autonomous province of Serbia",
+   "source": {
+    "title": "Autonomous Province of Vojvodina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Autonomous_Province_of_Vojvodina"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275",
+      "SRB-281",
+      "SRB-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Democratic Federal Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Federal_Yugoslavia"
+     }
+    },
+    {
+     "pieces": [
+      "backa-275",
+      "backa-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Democratic Federal Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Federal_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-03",
+   "what": "The Partisans and the Red Army take Syrmia as far as the Syrmian Front (Ruma and Sremska Mitrovica on 1 November)",
+   "source": {
+    "title": "Syrmian Front (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syrmian_Front"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-281",
+      "SRB-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Independent State of Croatia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+     },
+     "hatch": {
+      "by": "Independent State of Croatia",
+      "since": "1941-04-17",
+      "note": "Part of the Independent State of Croatia, a puppet state of Germany and Italy, until the Partisans and the Red Army took it in late 1944 (the Syrmian Front)",
+      "source": {
+       "title": "Syrmian Front (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrmian_Front"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "backa-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-10-06",
+   "what": "The Red Army and the Partisans take the Banat (Vršac 1 October, Zrenjanin 2 October, Pančevo 5 October, Kikinda 6 October)",
+   "source": {
+    "title": "Banat (1941–1944) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banat_(1941–1944)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Banat (1941–1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat_(1941–1944)"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-04-17",
+      "occupied": true,
+      "note": "Under the German military administration in Serbia, run as a separate district by the local Germans (Danube Swabians), until the Red Army and the Partisans took it in October 1944",
+      "source": {
+       "title": "Banat (1941–1944) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat_(1941–1944)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "backa-275"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-11",
+      "occupied": true,
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-17",
+   "what": "Yugoslavia surrenders: the Banat goes under the German military administration in Serbia, Syrmia to the Independent State of Croatia",
+   "source": {
+    "title": "Invasion of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275",
+      "SRB-281",
+      "SRB-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    },
+    {
+     "pieces": [
+      "backa-275",
+      "backa-1059"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-11",
+      "occupied": true,
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-07-26",
+   "what": "The Treaty of Trianon comes into force: Bačka and the western Banat pass from Hungary to Yugoslavia",
+   "source": {
+    "title": "Treaty of Trianon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Trianon"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat, Bačka and Baranja (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-15",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (the Banat, by 15 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "backa-1059"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat, Bačka and Baranja (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-09",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Novi Sad, 9 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "SRB-274",
+      "SRB-273",
+      "backa-275"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat, Bačka and Baranja (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-13",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Subotica, 13 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The Kingdom of Serbs, Croats and Slovenes is proclaimed, uniting Serbia (with Banat, Bačka and Baranja) and the South Slav lands of Austria-Hungary, Syrmia among them",
+   "source": {
+    "title": "Kingdom of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat, Bačka and Baranja (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-15",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (the Banat, by 15 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "SRB-274",
+      "SRB-273",
+      "backa-275"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat, Bačka and Baranja (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-13",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Subotica, 13 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "SRB-281",
+      "SRB-1059"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Syrmia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Syrmia"
+     }
+    },
+    {
+     "pieces": [
+      "backa-1059"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat, Bačka and Baranja (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-09",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Novi Sad, 9 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Hungary becomes a republic, separate from Austria",
+   "source": {
+    "title": "First Hungarian Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-15",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (the Banat, by 15 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "backa-1059"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-09",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Novi Sad, 9 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "SRB-274",
+      "SRB-273",
+      "backa-275"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-13",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Subotica, 13 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-15",
+   "what": "The Serbian army ends the Banat Republic and holds the Banat",
+   "source": {
+    "title": "Banat Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "backa-275"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-13",
+      "occupied": true,
+      "note": "Taken by the Serbian army in November 1918 (Subotica, 13 November) under the armistice of Belgrade; the Great National Assembly in Novi Sad voted on 25 November to join Serbia, and the Treaty of Trianon gave it to Yugoslavia",
+      "source": {
+       "title": "Banat, Bačka and Baranja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-13",
+   "what": "Under the armistice of Belgrade the Serbian army takes Subotica and northern Bačka",
+   "source": {
+    "title": "Armistice of Belgrade (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_Belgrade"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-274",
+      "SRB-273",
+      "backa-275"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-09",
+   "what": "The Serbian army enters Novi Sad",
+   "source": {
+    "title": "Banat, Bačka and Baranja (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banat,_Bačka_and_Baranja"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "backa-1059"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Austro-Hungarian Compromise: the Austrian Empire becomes Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SRB-1060",
+      "SRB-1061",
+      "SRB-275",
+      "SRB-281",
+      "SRB-1059",
+      "belgrade-north"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    },
+    {
+     "pieces": [
+      "backa-1059",
+      "SRB-274",
+      "SRB-273",
+      "backa-275"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-08-13",
+   "what": "Hungary's army surrenders at Világos to the Russians, ending the revolution",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-274",
+      "SRB-273"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian Revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-10-08",
+   "what": "Kossuth's Committee of National Defence takes over as Hungary breaks with Vienna; the Serbs of southern Hungary fight it for the Habsburgs",
+   "source": {
+    "title": "Serbian Vojvodina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Serbian_Vojvodina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SRB-274",
+      "SRB-273"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  }
+ ]
+}
