@@ -1,0 +1,93 @@
+{
+ "family": "Switzerland",
+ "note": "Switzerland walked back from 2026. Its outer border has barely moved since the Congress of Vienna: Neuchâtel was also a principality of the King of Prussia until 1848, and Geneva took 24 Savoyard communes in 1816. The Dappes valley swap with France (1862) is too small to draw.",
+ "reviewed": [
+  {
+   "pieces": [
+    "CHE-165",
+    "CHE-168",
+    "CHE-170",
+    "CHE-171",
+    "CHE-174",
+    "CHE-176",
+    "CHE-162",
+    "CHE-3425",
+    "CHE-3423",
+    "CHE-167",
+    "CHE-3426",
+    "CHE-160",
+    "CHE-159",
+    "CHE-3422",
+    "CHE-161",
+    "CHE-3424",
+    "CHE-163",
+    "CHE-177",
+    "CHE-175",
+    "CHE-173",
+    "CHE-169",
+    "CHE-164",
+    "CHE-3421",
+    "CHE-3427",
+    "CHE-166",
+    "CHE-3473",
+    "geneva-sardinian"
+   ],
+   "from": 1815,
+   "why": "Switzerland: the Restored Confederation, then the federal state of 1848"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1848-03-01",
+   "what": "Republicans in Neuchâtel overthrow the Prussian king's rule and proclaim the Republic and Canton of Neuchâtel; Prussia gives up its claim by the Treaty of Paris of 26 May 1857",
+   "source": {
+    "title": "Neuchâtel Crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Neuchâtel_Crisis"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHE-161"
+     ],
+     "owner": "Principality of Neuchâtel",
+     "source": {
+      "title": "Principality of Neuchâtel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Neuchâtel"
+     },
+     "hatch": {
+      "by": "Prussia",
+      "with": "Switzerland",
+      "since": "1814-09-12",
+      "note": "A principality of the King of Prussia that was also a canton of the Swiss Confederation, admitted in September 1814 and confirmed by the Congress of Vienna",
+      "source": {
+       "title": "Principality of Neuchâtel (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Principality_of_Neuchâtel"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-03-16",
+   "what": "By the Treaty of Turin Sardinia gives Geneva 24 communes of Savoy on the south shore of the lake and around Carouge, joining Geneva to the rest of Switzerland",
+   "source": {
+    "title": "Treaty of Turin (1816) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Turin_(1816)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "geneva-sardinian"
+     ],
+     "owner": "Italy",
+     "source": {
+      "title": "Treaty of Turin (1816) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Turin_(1816)"
+     }
+    }
+   ]
+  }
+ ]
+}
