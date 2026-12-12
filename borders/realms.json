@@ -1763,14 +1763,25 @@
   "periods": [
    {
     "from": "1822-01-13",
-    "name": "First Hellenic Republic",
-    "wikipedia": "First Hellenic Republic",
-    "fr": "Première République hellénique",
-    "es": "Primera República Helénica",
-    "label": "First Hellenic Republic",
-    "labelFr": "Première République hellénique",
-    "labelEs": "Primera República Helénica",
-    "note": "The provisional government of the War of Independence, under Kapodistrias from 1828"
+    "name": "Provisional Administration of Greece",
+    "wikipedia": "Provisional Administration of Greece",
+    "fr": "Administration provisoire de la Grèce",
+    "es": "Administración Provisional de Grecia",
+    "detail": "Provisional government",
+    "detailFr": "Gouvernement provisoire",
+    "detailEs": "Gobierno provisional",
+    "note": "The provisional government of the War of Independence, set up by the First National Assembly at Epidaurus in January 1822"
+   },
+   {
+    "from": "1828-01-24",
+    "name": "Hellenic State (1828–1832)",
+    "wikipedia": "Hellenic State (1828–1832)",
+    "fr": "État hellénique (1828-1832)",
+    "es": "Estado Heleno (1828-1832)",
+    "detail": "Hellenic State, under Governor Kapodistrias",
+    "detailFr": "État hellénique, sous le gouverneur Capodistria",
+    "detailEs": "Estado Heleno, bajo el gobernador Kapodistrias",
+    "note": "Governed by Ioannis Kapodistrias from January 1828 until his murder in October 1831, then by a regency council until the king arrived"
    },
    {
     "from": "1832-05-07",
@@ -1778,10 +1789,21 @@
     "wikipedia": "Kingdom of Greece",
     "fr": "Royaume de Grèce",
     "es": "Reino de Grecia",
-    "label": "Kingdom of Greece",
-    "labelFr": "Royaume de Grèce",
-    "labelEs": "Reino de Grecia",
-    "note": "Kingdom under Otto of Bavaria from 1832, then George I and his heirs"
+    "detail": "Absolute monarchy, King Otto",
+    "detailFr": "Monarchie absolue, roi Othon",
+    "detailEs": "Monarquía absoluta, rey Otón",
+    "note": "Otto of Bavaria, chosen by the Great Powers in 1832, rules first through a Bavarian regency, then alone"
+   },
+   {
+    "from": "1844-03-30",
+    "name": "Kingdom of Greece",
+    "wikipedia": "Kingdom of Greece",
+    "fr": "Royaume de Grèce",
+    "es": "Reino de Grecia",
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "After the 3 September 1843 Revolution Otto grants a constitution; he is deposed in 1862 and George I reigns from 1863"
    },
    {
     "from": "1924-03-25",
@@ -1789,10 +1811,32 @@
     "wikipedia": "Second Hellenic Republic",
     "fr": "Deuxième République hellénique",
     "es": "Segunda República Helénica",
-    "label": "Second Hellenic Republic",
-    "labelFr": "Deuxième République hellénique",
-    "labelEs": "Segunda República Helénica",
-    "note": "Republic from 25 March 1924 until the monarchy was restored in 1935"
+    "detail": "Republic",
+    "detailFr": "République",
+    "detailEs": "República",
+    "note": "Republic from 25 March 1924"
+   },
+   {
+    "from": "1925-06-25",
+    "name": "Theodoros Pangalos",
+    "wikipedia": "Theodoros Pangalos (general)",
+    "fr": "Dictature de Pangalos",
+    "es": "Dictadura de Pangalos",
+    "detail": "Republic, Pangalos dictatorship",
+    "detailFr": "République, dictature de Pangalos",
+    "detailEs": "República, dictadura de Pangalos",
+    "note": "General Theodoros Pangalos seizes power on 25 June 1925 and rules as dictator until overthrown on 22 August 1926"
+   },
+   {
+    "from": "1926-08-22",
+    "name": "Second Hellenic Republic",
+    "wikipedia": "Second Hellenic Republic",
+    "fr": "Deuxième République hellénique",
+    "es": "Segunda República Helénica",
+    "detail": "Republic",
+    "detailFr": "République",
+    "detailEs": "República",
+    "note": "The republic is restored after the fall of Pangalos, until the monarchy returns in 1935"
    },
    {
     "from": "1935-11-03",
@@ -1800,18 +1844,76 @@
     "wikipedia": "Kingdom of Greece",
     "fr": "Royaume de Grèce",
     "es": "Reino de Grecia",
-    "label": "Kingdom of Greece",
-    "labelFr": "Royaume de Grèce",
-    "labelEs": "Reino de Grecia",
-    "note": "The monarchy was restored in 1935 and abolished in 1973"
+    "detail": "Kingdom",
+    "detailFr": "Royaume",
+    "detailEs": "Reino",
+    "note": "The monarchy is restored by a plebiscite on 3 November 1935 and George II returns"
+   },
+   {
+    "from": "1936-08-04",
+    "name": "4th of August Regime",
+    "wikipedia": "4th of August Regime",
+    "fr": "Régime du 4-Août",
+    "es": "Régimen del 4 de Agosto",
+    "detail": "Kingdom, Metaxas dictatorship",
+    "detailFr": "Royaume, dictature de Metaxas",
+    "detailEs": "Reino, dictadura de Metaxas",
+    "note": "Ioannis Metaxas rules as dictator with the king's backing from 4 August 1936 until his death in January 1941"
+   },
+   {
+    "from": "1941-04-30",
+    "name": "Hellenic State (1941–1944)",
+    "wikipedia": "Hellenic State (1941–1944)",
+    "fr": "État hellénique (1941-1944)",
+    "es": "Estado Heleno (1941-1944)",
+    "detail": "Under Axis occupation, king and government in exile",
+    "detailFr": "Sous occupation de l'Axe, roi et gouvernement en exil",
+    "detailEs": "Bajo ocupación del Eje, rey y gobierno en el exilio",
+    "note": "A collaborationist government sits in Athens under the occupiers; King George II and the lawful government are in exile in Egypt and London"
+   },
+   {
+    "from": "1944-10-18",
+    "name": "Kingdom of Greece",
+    "wikipedia": "Kingdom of Greece",
+    "fr": "Royaume de Grèce",
+    "es": "Reino de Grecia",
+    "detail": "Kingdom",
+    "detailFr": "Royaume",
+    "detailEs": "Reino",
+    "note": "The government returns to Athens on 18 October 1944; the king comes back after the 1946 plebiscite"
+   },
+   {
+    "from": "1967-04-21",
+    "name": "Greek junta",
+    "wikipedia": "Greek junta",
+    "fr": "Dictature des colonels",
+    "es": "Dictadura de los coroneles",
+    "detail": "Kingdom, military junta",
+    "detailFr": "Royaume, junte militaire",
+    "detailEs": "Reino, junta militar",
+    "note": "The colonels seize power on 21 April 1967; King Constantine II goes into exile after his failed counter-coup in December 1967"
    },
    {
     "from": "1973-06-01",
-    "name": "Greece",
-    "wikipedia": "Greece",
-    "fr": "Grèce",
-    "es": "Grecia",
-    "note": "A republic since 1973, a parliamentary one since the fall of the junta in 1974"
+    "name": "Greek junta",
+    "wikipedia": "Greek junta",
+    "fr": "Dictature des colonels",
+    "es": "Dictadura de los coroneles",
+    "detail": "Republic, military junta",
+    "detailFr": "République, junte militaire",
+    "detailEs": "República, junta militar",
+    "note": "The junta abolishes the monarchy on 1 June 1973"
+   },
+   {
+    "from": "1974-07-24",
+    "name": "Third Hellenic Republic",
+    "wikipedia": "Third Hellenic Republic",
+    "fr": "Troisième République hellénique",
+    "es": "Tercera República Helénica",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Democracy returns after the fall of the junta on 24 July 1974; the referendum of December 1974 confirms the republic"
    }
   ]
  },
