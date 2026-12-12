@@ -1,0 +1,832 @@
+{
+ "family": "Croatia",
+ "note": "Croatia walked back from 2026: the Croatian counties from 1815 (Istria and the Adriatic land Italy held are in italy.json), Međimurje before 1941 (hungary.json has 1941-45), Baranja, and the Serb-held and Yugoslav-held land of 1991-98.",
+ "reviewed": [
+  {
+   "pieces": [
+    "HRV-1606",
+    "HRV-1608",
+    "HRV-1603",
+    "HRV-1490",
+    "HRV-1587",
+    "HRV-1602",
+    "HRV-1583",
+    "HRV-1493",
+    "HRV-1605",
+    "HRV-1492",
+    "HRV-1610",
+    "HRV-1582",
+    "HRV-1588",
+    "HRV-1586",
+    "HRV-1491",
+    "HRV-1584",
+    "HRV-1607",
+    "HRV-1589",
+    "HRV-1604",
+    "baranja",
+    "rsk-sisak",
+    "rsk-karlovac",
+    "rsk-zadar",
+    "rsk-split",
+    "rsk-sibenik",
+    "rsk-lika",
+    "wsl-sisak",
+    "wsl-brod",
+    "wsl-pozega",
+    "rsk-osijek",
+    "rsk-vukovar",
+    "konavle"
+   ],
+   "from": 1815,
+   "why": "Croatian lands of the Austrian Empire, Austria-Hungary and Yugoslavia, and of Croatia since 1991"
+  },
+  {
+   "pieces": [
+    "HRV-1609"
+   ],
+   "from": 1815,
+   "why": "Međimurje: Hungarian until 1918, Yugoslav since"
+  },
+  {
+   "pieces": [
+    "rsk-dalmatia-zadar"
+   ],
+   "from": 1991,
+   "why": "Northern Dalmatia held by the Republic of Serbian Krajina 1991-95"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1998-01-15",
+   "what": "The UN hands Eastern Slavonia, Baranja and Western Syrmia back to Croatia",
+   "source": {
+    "title": "United Nations Transitional Administration for Eastern Slavonia, Baranja and Western Sirmium (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_Transitional_Administration_for_Eastern_Slavonia,_Baranja_and_Western_Sirmium"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "rsk-osijek",
+      "rsk-vukovar",
+      "baranja"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Eastern Slavonia, Baranja and Western Syrmia (1995–1998) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Slavonia,_Baranja_and_Western_Syrmia_(1995–1998)"
+     },
+     "hatch": {
+      "by": "United Nations",
+      "since": "1996-01-15",
+      "note": "Run by the United Nations Transitional Administration for Eastern Slavonia, Baranja and Western Sirmium (UNTAES) under the Erdut Agreement, until its peaceful return to Croatia on 15 January 1998",
+      "source": {
+       "title": "United Nations Transitional Administration for Eastern Slavonia, Baranja and Western Sirmium (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Nations_Transitional_Administration_for_Eastern_Slavonia,_Baranja_and_Western_Sirmium"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1996-01-15",
+   "what": "Under the Erdut Agreement the UN takes over Eastern Slavonia, Baranja and Western Syrmia (UNTAES)",
+   "source": {
+    "title": "Erdut Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Erdut_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "rsk-osijek",
+      "rsk-vukovar",
+      "baranja"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Eastern Slavonia, Baranja and Western Syrmia (1995–1998) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eastern_Slavonia,_Baranja_and_Western_Syrmia_(1995–1998)"
+     },
+     "hatch": {
+      "by": "Republic of Serbian Krajina",
+      "since": "1991-12-19",
+      "occupied": true,
+      "note": "Held by Croatian Serb forces and the Yugoslav army from 1991 (Vukovar fell in November 1991) as part of the Republic of Serbian Krajina, recognised by no country; the Erdut Agreement of November 1995 handed it to the United Nations",
+      "source": {
+       "title": "Eastern Slavonia, Baranja and Western Syrmia (1995–1998) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eastern_Slavonia,_Baranja_and_Western_Syrmia_(1995–1998)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1995-08-07",
+   "what": "Operation Storm: the Croatian army retakes Krajina, Kordun, Banovina and northern Dalmatia",
+   "source": {
+    "title": "Operation Storm (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Storm"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik",
+      "rsk-lika"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Republic of Serbian Krajina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Serbian_Krajina"
+     },
+     "hatch": {
+      "by": "Republic of Serbian Krajina",
+      "since": "1991-12-19",
+      "occupied": true,
+      "note": "Held by Croatian Serb rebels backed by the Yugoslav army, who proclaimed the Republic of Serbian Krajina in December 1991 (recognised by no country), until the Croatian army retook it in 1995",
+      "source": {
+       "title": "Republic of Serbian Krajina (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Serbian_Krajina"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "rsk-dalmatia-zadar"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Republic of Serbian Krajina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Serbian_Krajina"
+     },
+     "hatch": {
+      "by": "Republic of Serbian Krajina",
+      "since": "1991-12-19",
+      "occupied": true,
+      "note": "Held by Croatian Serb rebels backed by the Yugoslav army, who proclaimed the Republic of Serbian Krajina in December 1991 (recognised by no country), until the Croatian army retook it in 1995",
+      "source": {
+       "title": "Republic of Serbian Krajina (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Serbian_Krajina"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1995-05-03",
+   "what": "Operation Flash: the Croatian army retakes Western Slavonia around Okučani",
+   "source": {
+    "title": "Operation Flash (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Flash"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Operation Flash (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operation_Flash"
+     },
+     "hatch": {
+      "by": "Republic of Serbian Krajina",
+      "since": "1991-12-19",
+      "occupied": true,
+      "note": "Held by Croatian Serb rebels backed by the Yugoslav army, who proclaimed the Republic of Serbian Krajina in December 1991 (recognised by no country), until the Croatian army retook it in 1995",
+      "source": {
+       "title": "Republic of Serbian Krajina (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Serbian_Krajina"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-10-20",
+   "what": "The Yugoslav army leaves Konavle, ending the siege of Dubrovnik",
+   "source": {
+    "title": "Siege of Dubrovnik (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Dubrovnik"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "konavle"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Siege of Dubrovnik (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Dubrovnik"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1991-10-01",
+      "occupied": true,
+      "note": "Taken by the Yugoslav army and Montenegrin forces in the siege of Dubrovnik, from October 1991 until they withdrew in October 1992",
+      "source": {
+       "title": "Siege of Dubrovnik (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Dubrovnik"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-12-19",
+   "what": "The Croatian Serb rebels proclaim the Republic of Serbian Krajina on the land they and the Yugoslav army hold",
+   "source": {
+    "title": "Republic of Serbian Krajina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Serbian_Krajina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik",
+      "rsk-lika",
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega",
+      "rsk-osijek",
+      "rsk-vukovar",
+      "baranja"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Croatian War of Independence (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Croatian_War_of_Independence"
+     }
+    },
+    {
+     "pieces": [
+      "rsk-dalmatia-zadar"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Croatian War of Independence (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Croatian_War_of_Independence"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-10-01",
+   "what": "The Yugoslav army and Montenegrin forces attack Dubrovnik",
+   "source": {
+    "title": "Siege of Dubrovnik (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Dubrovnik"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "konavle"
+     ],
+     "owner": "Croatia",
+     "source": {
+      "title": "Siege of Dubrovnik (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Dubrovnik"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-11-29",
+   "what": "The Federal People's Republic of Yugoslavia is proclaimed; Croatia becomes one of its six republics",
+   "source": {
+    "title": "Socialist Republic of Croatia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Socialist_Republic_of_Croatia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1606",
+      "HRV-1608",
+      "HRV-1603",
+      "HRV-1490",
+      "HRV-1587",
+      "HRV-1602",
+      "HRV-1583",
+      "HRV-1493",
+      "HRV-1605",
+      "HRV-1492",
+      "HRV-1610",
+      "HRV-1582",
+      "HRV-1588",
+      "HRV-1586",
+      "HRV-1491",
+      "HRV-1584",
+      "HRV-1607",
+      "HRV-1589",
+      "HRV-1604",
+      "baranja",
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik",
+      "rsk-lika",
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega",
+      "rsk-osijek",
+      "rsk-vukovar",
+      "konavle"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Democratic Federal Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Federal_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-08",
+   "what": "The Independent State of Croatia collapses; the Yugoslav Partisans take Zagreb",
+   "source": {
+    "title": "Independent State of Croatia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1606",
+      "HRV-1608",
+      "HRV-1603",
+      "HRV-1587",
+      "HRV-1602",
+      "HRV-1583",
+      "HRV-1605",
+      "HRV-1610",
+      "HRV-1582",
+      "HRV-1588",
+      "HRV-1586",
+      "HRV-1584",
+      "HRV-1607",
+      "HRV-1589",
+      "HRV-1604",
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-lika",
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega",
+      "rsk-osijek",
+      "rsk-vukovar"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Independent State of Croatia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+     },
+     "hatch": {
+      "by": "Independent State of Croatia",
+      "since": "1941-04-17",
+      "note": "Part of the Independent State of Croatia, a puppet state of Germany and Italy, until May 1945",
+      "source": {
+       "title": "Independent State of Croatia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-04",
+   "what": "The Yugoslav Partisans take Knin, completing the liberation of Dalmatia (Dubrovnik 18 October, Split 26 October 1944)",
+   "source": {
+    "title": "Yugoslav Partisans (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yugoslav_Partisans"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1490",
+      "HRV-1492",
+      "HRV-1491",
+      "HRV-1493",
+      "konavle",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Independent State of Croatia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+     },
+     "hatch": {
+      "by": "Independent State of Croatia",
+      "since": "1941-04-17",
+      "note": "Part of the Independent State of Croatia, a puppet state of Germany and Italy, until May 1945",
+      "source": {
+       "title": "Independent State of Croatia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-29",
+   "what": "The Red Army and the Yugoslav Partisans take Baranja after the Battle of Batina",
+   "source": {
+    "title": "Battle of Batina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Batina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+     },
+     "hatch": {
+      "by": "Hungary",
+      "since": "1941-04-11",
+      "occupied": true,
+      "note": "Yugoslav land occupied by Hungary in April 1941 and annexed on 14 December 1941, not recognised by the Allies",
+      "source": {
+       "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-17",
+   "what": "Yugoslavia surrenders; the Independent State of Croatia, proclaimed in Zagreb on 10 April, takes Croatia less the land Italy and Hungary annex",
+   "source": {
+    "title": "Independent State of Croatia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Independent_State_of_Croatia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1606",
+      "HRV-1608",
+      "HRV-1603",
+      "HRV-1490",
+      "HRV-1587",
+      "HRV-1602",
+      "HRV-1583",
+      "HRV-1493",
+      "HRV-1605",
+      "HRV-1492",
+      "HRV-1610",
+      "HRV-1582",
+      "HRV-1588",
+      "HRV-1586",
+      "HRV-1491",
+      "HRV-1584",
+      "HRV-1607",
+      "HRV-1589",
+      "HRV-1604",
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik",
+      "rsk-lika",
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega",
+      "rsk-osijek",
+      "rsk-vukovar",
+      "konavle"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-11",
+   "what": "Hungary joins the invasion of Yugoslavia and occupies Baranja",
+   "source": {
+    "title": "Hungarian occupation of Yugoslav territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_occupation_of_Yugoslav_territories"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-07-26",
+   "what": "The Treaty of Trianon comes into force: Baranja and Međimurje pass from Hungary to Yugoslavia",
+   "source": {
+    "title": "Treaty of Trianon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Trianon"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Baranja (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baranja_(region)"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-11-14",
+      "occupied": true,
+      "note": "Held by the Serbian (from December 1918 Yugoslav) army under the armistice of Belgrade, and given to Yugoslavia by the Treaty of Trianon",
+      "source": {
+       "title": "Baranja (region) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Baranja_(region)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-24",
+   "what": "Croatian troops of the new Kingdom of Serbs, Croats and Slovenes take Međimurje from Hungary",
+   "source": {
+    "title": "Međimurje County (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Međimurje_County"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1609"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Međimurje County (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Međimurje_County"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The Kingdom of Serbs, Croats and Slovenes is proclaimed, uniting the South Slav lands of Austria-Hungary with Serbia and Montenegro",
+   "source": {
+    "title": "Kingdom of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1606",
+      "HRV-1608",
+      "HRV-1603",
+      "HRV-1490",
+      "HRV-1587",
+      "HRV-1602",
+      "HRV-1583",
+      "HRV-1493",
+      "HRV-1605",
+      "HRV-1492",
+      "HRV-1610",
+      "HRV-1582",
+      "HRV-1588",
+      "HRV-1586",
+      "HRV-1491",
+      "HRV-1584",
+      "HRV-1607",
+      "HRV-1589",
+      "HRV-1604",
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik",
+      "rsk-lika",
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega",
+      "rsk-osijek",
+      "rsk-vukovar",
+      "konavle"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Baranja (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baranja_(region)"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-14",
+      "occupied": true,
+      "note": "Held by the Serbian (from December 1918 Yugoslav) army under the armistice of Belgrade, and given to Yugoslavia by the Treaty of Trianon",
+      "source": {
+       "title": "Baranja (region) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Baranja_(region)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Hungary becomes a republic, separate from Austria",
+   "source": {
+    "title": "First Hungarian Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1609"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    },
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-14",
+      "occupied": true,
+      "note": "Held by the Serbian (from December 1918 Yugoslav) army under the armistice of Belgrade, and given to Yugoslavia by the Treaty of Trianon",
+      "source": {
+       "title": "Baranja (region) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Baranja_(region)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-14",
+   "what": "Under the armistice of Belgrade the Serbian army takes Baranja",
+   "source": {
+    "title": "Armistice of Belgrade (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_Belgrade"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Austro-Hungarian Compromise: the Austrian Empire becomes Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HRV-1606",
+      "HRV-1608",
+      "HRV-1603",
+      "HRV-1490",
+      "HRV-1587",
+      "HRV-1602",
+      "HRV-1583",
+      "HRV-1493",
+      "HRV-1605",
+      "HRV-1492",
+      "HRV-1610",
+      "HRV-1582",
+      "HRV-1588",
+      "HRV-1586",
+      "HRV-1491",
+      "HRV-1584",
+      "HRV-1607",
+      "HRV-1589",
+      "HRV-1604",
+      "rsk-sisak",
+      "rsk-karlovac",
+      "rsk-zadar",
+      "rsk-split",
+      "rsk-sibenik",
+      "rsk-lika",
+      "wsl-sisak",
+      "wsl-brod",
+      "wsl-pozega",
+      "rsk-osijek",
+      "rsk-vukovar",
+      "konavle",
+      "HRV-1609",
+      "baranja"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-08-13",
+   "what": "Hungary's army surrenders at Világos to the Russians, ending the revolution",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian Revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-10-08",
+   "what": "Kossuth's Committee of National Defence takes over as Hungary breaks with Vienna",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "baranja"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  }
+ ]
+}
