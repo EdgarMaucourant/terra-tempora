@@ -1,0 +1,390 @@
+{
+ "family": "Montenegro",
+ "note": "Montenegro walked back from 2026: Old Montenegro and the Hills (Cetinje, Danilovgrad and rough cuts on the provinces that turkey.json draws Ottoman until 1878), the 1858 border, Spuž, Budva, Spič and Sutorina. The rest of Montenegro is in turkey.json (Ottoman land) and italy.json (Bay of Kotor).",
+ "reviewed": [
+  {
+   "pieces": [
+    "MNE-1500",
+    "MNE-1511",
+    "spuz",
+    "MNE-1499",
+    "crmnica",
+    "spic",
+    "lijesanj",
+    "piperi",
+    "kuci",
+    "pjesivci",
+    "grahovo",
+    "zupa",
+    "moraca",
+    "jezera",
+    "sutorina"
+   ],
+   "from": 1815,
+   "why": "Old Montenegro and the Hills, the 1858 border, Spuž, Budva, Spič and Sutorina"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1945-11-29",
+   "what": "The Federal People's Republic of Yugoslavia is proclaimed, a federation of six republics",
+   "source": {
+    "title": "Socialist Federal Republic of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Democratic Federal Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Federal_Yugoslavia"
+     }
+    },
+    {
+     "pieces": [
+      "MNE-1499"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Democratic Federal Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Federal_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-15",
+   "what": "The last German troops leave Montenegro",
+   "source": {
+    "title": "Yugoslav Front (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yugoslav_Front"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Italian governorate of Montenegro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_governorate_of_Montenegro"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1943-09-08",
+      "note": "Under German occupation from the Italian surrender until December 1944",
+      "source": {
+       "title": "Italian governorate of Montenegro (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_governorate_of_Montenegro"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-11-21",
+   "what": "The Yugoslav Partisans free Kotor and the Bay of Kotor",
+   "source": {
+    "title": "Yugoslav Partisans (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yugoslav_Partisans"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1499"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Governorate of Dalmatia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1943-09-09",
+      "note": "Taken over by Germany after the Italian armistice of September 1943, until it was freed by the Yugoslav Partisans",
+      "source": {
+       "title": "Governorate of Dalmatia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-09-09",
+   "what": "After the armistice with the Allies, Germany occupies northern and central Italy and Italy's zones in Yugoslavia",
+   "source": {
+    "title": "Operation Achse (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Achse"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1499"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Governorate of Dalmatia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1941-04-17",
+      "note": "Annexed by Italy as the Province of Cattaro, part of its Governorate of Dalmatia, after the invasion of Yugoslavia; the annexation was not recognised",
+      "source": {
+       "title": "Governorate of Dalmatia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Governorate_of_Dalmatia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-09-08",
+   "what": "Italy surrenders, and Germany takes over its zones in Albania, Montenegro, Kosovo and western Macedonia",
+   "source": {
+    "title": "Armistice of Cassibile (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_Cassibile"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Italian governorate of Montenegro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_governorate_of_Montenegro"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1941-04-17",
+      "note": "The Italian Governorate of Montenegro, until the Italian surrender in September 1943",
+      "source": {
+       "title": "Italian governorate of Montenegro (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_governorate_of_Montenegro"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-17",
+   "what": "Yugoslavia surrenders to the Axis and is carved up between Germany, Italy, Bulgaria and the Independent State of Croatia",
+   "source": {
+    "title": "Invasion of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    },
+    {
+     "pieces": [
+      "MNE-1499"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The Kingdom of Serbs, Croats and Slovenes is proclaimed, uniting Serbia, Montenegro and the South Slav lands of Austria-Hungary",
+   "source": {
+    "title": "Creation of Yugoslavia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Creation_of_Yugoslavia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Montenegro",
+     "source": {
+      "title": "Kingdom of Montenegro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Montenegro"
+     }
+    },
+    {
+     "pieces": [
+      "MNE-1499"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-04",
+   "what": "The Austro-Hungarian army leaves Montenegro",
+   "source": {
+    "title": "Montenegrin campaign of World War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Montenegrin_campaign_of_World_War_I"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Montenegro",
+     "source": {
+      "title": "Military Governorate of Montenegro (1916–1918) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Military_Governorate_of_Montenegro_(1916–1918)"
+     },
+     "hatch": {
+      "by": "Austria-Hungary",
+      "since": "1916-01-25",
+      "note": "Under the Austro-Hungarian military government of Montenegro in the First World War, until 1918",
+      "source": {
+       "title": "Military Governorate of Montenegro (1916–1918) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Military_Governorate_of_Montenegro_(1916–1918)"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-01-25",
+   "what": "Montenegro surrenders to Austria-Hungary",
+   "source": {
+    "title": "Montenegrin campaign of World War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Montenegrin_campaign_of_World_War_I"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1500",
+      "MNE-1511",
+      "spuz"
+     ],
+     "owner": "Montenegro",
+     "source": {
+      "title": "Kingdom of Montenegro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Montenegro"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-07-13",
+   "what": "The Treaty of Berlin recognises Montenegro's independence and doubles its land (Nikšić, Podgorica, Spuž, Kolašin, Bar); Spič goes to Austria-Hungary with Dalmatia, and Austria-Hungary takes Sutorina with its occupation of Herzegovina",
+   "source": {
+    "title": "Treaty of Berlin (1878) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Berlin_(1878)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "spuz"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Spuž (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spuž"
+     }
+    },
+    {
+     "pieces": [
+      "sutorina"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Sutorina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sutorina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Compromise with Hungary turns the Austrian Empire into Austria-Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNE-1499"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-11-08",
+   "what": "After Montenegro's victory at Grahovac (May 1858), the Great Powers and the Porte fix its border (procès-verbal of Constantinople, 8 November 1858): Montenegro gains Grahovo, Rudine, Nikšić's Župa, more than half of Drobnjaci, Tušina, Uskoci, Lipovo, Upper Vasojevići and part of Kuči",
+   "source": {
+    "title": "Battle of Grahovac (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Grahovac"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kuci",
+      "grahovo",
+      "zupa",
+      "jezera",
+      "MNE-1519",
+      "MNE-1508"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Principality of Montenegro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Montenegro"
+     }
+    }
+   ]
+  }
+ ]
+}
