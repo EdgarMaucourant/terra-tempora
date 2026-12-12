@@ -1,6 +1,6 @@
 {
  "family": "Ukraine",
- "note": "Ukraine, whose borders have not changed since 1991, with the land Russia has held since 2014 hatched as it stood on 31 December of each year.",
+ "note": "Ukraine, whose borders have not changed since 1991, with the land Russia has held since 2014 hatched as it stood on 31 December of each year. Its earlier history is in russia.json; this family adds the Khotyn and Hertsa areas of Chernivtsi oblast and the Romanian occupation of eastern Zakarpattia in 1919-20.",
  "reviewed": [
   {
    "pieces": [
@@ -10,6 +10,15 @@
    ],
    "from": 2014,
    "why": "Ukraine within its 1991 borders, with Crimea, which Russia annexed in 2014, and the land held by Russia or its proxies in the east and south hatched"
+  },
+  {
+   "pieces": [
+    "khotyn",
+    "hertsa",
+    "maramures-north"
+   ],
+   "from": 1815,
+   "why": "Northern Bessarabia (Russia, then Romania from 1918), the Hertsa region (Moldavia, then Romania), and eastern Zakarpattia, held by Romania in 1919-20"
   }
  ],
  "changes": [
@@ -257,6 +266,58 @@
      "source": {
       "title": "Annexation of Crimea by the Russian Federation (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-15",
+   "what": "The Romanian army leaves eastern Subcarpathian Ruthenia to Czechoslovakia",
+   "source": {
+    "title": "Carpathian Ruthenia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Carpathian_Ruthenia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "maramures-north"
+     ],
+     "owner": "Czechoslovakia",
+     "source": {
+      "title": "Carpathian Ruthenia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Carpathian_Ruthenia"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-04-16",
+      "occupied": true,
+      "note": "Held by the Romanian army from its April 1919 offensive against the Hungarian Soviet Republic until July 1920, when it handed the land over to Czechoslovakia; the Treaty of Saint-Germain (1919) had given Subcarpathian Ruthenia to Czechoslovakia",
+      "source": {
+       "title": "Carpathian Ruthenia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Carpathian_Ruthenia"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-04-16",
+   "what": "The Romanian army advances into Máramaros north of the Tisza",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "maramures-north"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Romanian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
      }
     }
    ]
