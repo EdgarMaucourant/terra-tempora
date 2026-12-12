@@ -68046,6 +68046,132 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "bukovina-south",
+    "from": "ROU-311",
+    "note": "Southern Bukovina (Suceava, Rădăuți, Câmpulung, Vatra Dornei): Austrian from 1775 to 1918; the old border with Moldavia roughly",
+    "source": {
+     "title": "Bukovina (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bukovina"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       24.0,
+       48.6
+      ],
+      [
+       26.6,
+       48.6
+      ],
+      [
+       26.6,
+       48.0
+      ],
+      [
+       26.18,
+       48.0
+      ],
+      [
+       26.22,
+       47.85
+      ],
+      [
+       26.25,
+       47.7
+      ],
+      [
+       26.15,
+       47.62
+      ],
+      [
+       26.0,
+       47.56
+      ],
+      [
+       25.88,
+       47.5
+      ],
+      [
+       25.75,
+       47.45
+      ],
+      [
+       25.55,
+       47.35
+      ],
+      [
+       25.4,
+       47.25
+      ],
+      [
+       25.2,
+       47.15
+      ],
+      [
+       24.0,
+       47.0
+      ],
+      [
+       24.0,
+       48.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "orsova",
+    "from": "ROU-124",
+    "note": "Orșova and the Danube gorge west of the old Wallachian border: part of the Banat (Austrian, then Hungarian) until 1918; roughly",
+    "source": {
+     "title": "Orșova (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Orșova"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       21.9,
+       44.3
+      ],
+      [
+       22.56,
+       44.55
+      ],
+      [
+       22.56,
+       44.75
+      ],
+      [
+       22.62,
+       44.95
+      ],
+      [
+       22.7,
+       45.3
+      ],
+      [
+       21.9,
+       45.3
+      ],
+      [
+       21.9,
+       44.3
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

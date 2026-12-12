@@ -1,0 +1,735 @@
+{
+ "family": "Romania",
+ "note": "Romania beyond the Old Kingdom (turkey.json) and Bessarabia (russia.json): Transylvania, Crișana, Maramureș, the Romanian Banat, southern Bukovina and Orșova, from 1815. Northern Transylvania 1940-45 is in hungary.json.",
+ "reviewed": [
+  {
+   "pieces": [
+    "ROU-294",
+    "ROU-303",
+    "ROU-305",
+    "ROU-306",
+    "ROU-307",
+    "ROU-299",
+    "nt-mures",
+    "ROU-295",
+    "ROU-297",
+    "ROU-296",
+    "nt-cluj",
+    "ROU-298",
+    "ROU-300",
+    "ROU-301",
+    "ROU-277",
+    "nt-bihor",
+    "ROU-276",
+    "ROU-280",
+    "ROU-278",
+    "orsova",
+    "bukovina-south",
+    "ROU-311"
+   ],
+   "from": 1815,
+   "why": "Transylvania, Crișana, Maramureș, the Banat and Bukovina: Austrian Empire, Austria-Hungary, Hungary 1918-21, Romania; the rest of Suceava county: Moldavia, Romania"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1921-07-26",
+   "what": "The Treaty of Trianon comes into force: Transylvania, Crișana, Maramureș and the eastern Banat pass from Hungary to Romania",
+   "source": {
+    "title": "Treaty of Trianon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Trianon"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ROU-294",
+      "ROU-303",
+      "ROU-305",
+      "ROU-306",
+      "ROU-307",
+      "ROU-299",
+      "nt-mures",
+      "ROU-295",
+      "ROU-297"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Union of Transylvania with Romania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1918-12-01",
+      "occupied": true,
+      "note": "Held by the Romanian army, which crossed the Carpathians in November 1918 and reached the Mureș by early December, when the assembly at Alba Iulia (1 December) voted for union with Romania; the Treaty of Trianon gave it to Romania",
+      "source": {
+       "title": "Union of Transylvania with Romania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ROU-296",
+      "nt-cluj"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Union of Transylvania with Romania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1918-12-24",
+      "occupied": true,
+      "note": "Held by the Romanian army from 24 December 1918 (Cluj); the Romanian Directing Council ran Transylvania from Sibiu; the Treaty of Trianon gave it to Romania",
+      "source": {
+       "title": "Union of Transylvania with Romania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ROU-298",
+      "ROU-300"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Romanian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-01-20",
+      "occupied": true,
+      "note": "Held by the Romanian army from January 1919, when it advanced to the line set by the Allies (Sighet, Baia Mare, Zalău); the Treaty of Trianon gave it to Romania",
+      "source": {
+       "title": "Union of Transylvania with Romania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ROU-301",
+      "ROU-277",
+      "nt-bihor",
+      "ROU-276"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian–Romanian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-04-20",
+      "occupied": true,
+      "note": "Held by the Romanian army from its April 1919 offensive against the Hungarian Soviet Republic (Satu Mare 19 April, Oradea 20 April); the Treaty of Trianon gave it to Romania",
+      "source": {
+       "title": "Union of Transylvania with Romania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ROU-280",
+      "ROU-278",
+      "orsova"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat (Romania) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat_(Romania)"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1919-08-03",
+      "occupied": true,
+      "note": "Held by the Romanian army, which took over Timișoara on 3 August 1919 when the Serbian army left the part of the Banat the Allies had given to Romania; the Treaty of Trianon confirmed it",
+      "source": {
+       "title": "Banat (Romania) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat_(Romania)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-08-03",
+   "what": "The Romanian army takes over Timișoara and the eastern Banat as the Serbian army leaves",
+   "source": {
+    "title": "Banat (Romania) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banat_(Romania)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-280",
+      "ROU-278",
+      "orsova"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1919-01-27",
+      "occupied": true,
+      "note": "Held by French troops of the Army of the Orient, put between the Serbian and Romanian armies; Serbian troops stayed in Timișoara",
+      "source": {
+       "title": "Banat Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-04-20",
+   "what": "The Romanian army attacks the Hungarian Soviet Republic and takes Satu Mare, Oradea and Arad county",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-301",
+      "ROU-277",
+      "nt-bihor",
+      "ROU-276"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-27",
+   "what": "French troops take charge of the eastern Banat between the Serbian and Romanian armies",
+   "source": {
+    "title": "Banat Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-280",
+      "ROU-278",
+      "orsova"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+     },
+     "hatch": {
+      "by": "Yugoslavia",
+      "since": "1918-12-01",
+      "occupied": true,
+      "note": "Held by the army of the new Kingdom of Serbs, Croats and Slovenes, beside French troops in Timișoara from 3 December",
+      "source": {
+       "title": "Banat Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-20",
+   "what": "The Romanian army advances to the line set by the Allies: Maramureș and Sălaj",
+   "source": {
+    "title": "Hungarian–Romanian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian–Romanian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-298",
+      "ROU-300"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-24",
+   "what": "The Romanian army enters Cluj",
+   "source": {
+    "title": "Union of Transylvania with Romania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ROU-296",
+      "nt-cluj"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-01",
+   "what": "The assembly at Alba Iulia votes for the union of Transylvania with Romania; the Romanian army stands on the Mureș, and the Serbian army in the Banat becomes the army of the Kingdom of Serbs, Croats and Slovenes",
+   "source": {
+    "title": "Union of Transylvania with Romania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Union_of_Transylvania_with_Romania"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-294",
+      "ROU-303",
+      "ROU-305",
+      "ROU-306",
+      "ROU-307",
+      "ROU-299",
+      "nt-mures",
+      "ROU-295",
+      "ROU-297"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    },
+    {
+     "pieces": [
+      "ROU-280",
+      "ROU-278",
+      "orsova"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Banat Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1918-11-17",
+      "occupied": true,
+      "note": "Held by the Serbian army, which reached Timișoara on 17 November 1918 and stopped at Caransebeș and Orșova",
+      "source": {
+       "title": "Banat Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-28",
+   "what": "The General Congress of Bukovina votes for union with Romania",
+   "source": {
+    "title": "Bukovina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bukovina"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "bukovina-south"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Duchy of Bukovina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-17",
+   "what": "The Serbian army reaches Timișoara and holds the Banat up to Caransebeș and Orșova",
+   "source": {
+    "title": "Banat Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banat_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ROU-280",
+      "ROU-278",
+      "orsova"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "First Hungarian Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Hungary becomes a republic, separate from Austria",
+   "source": {
+    "title": "First Hungarian Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Hungarian_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ROU-294",
+      "ROU-303",
+      "ROU-305",
+      "ROU-306",
+      "ROU-307",
+      "ROU-299",
+      "nt-mures",
+      "ROU-295",
+      "ROU-297",
+      "ROU-296",
+      "nt-cluj",
+      "ROU-298",
+      "ROU-300",
+      "ROU-301",
+      "ROU-277",
+      "nt-bihor",
+      "ROU-276",
+      "ROU-280",
+      "ROU-278",
+      "orsova"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-08-03",
+   "what": "The Central Powers retake Bukovina from the Russian army",
+   "source": {
+    "title": "Bukovina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bukovina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bukovina-south"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Duchy of Bukovina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1916-06-23",
+      "occupied": true,
+      "note": "Most of Bukovina was held by the Russian army after the Brusilov offensive, up to the Carpathian front at Cârlibaba, until the summer of 1917",
+      "source": {
+       "title": "Brusilov offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Brusilov_offensive"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-06-23",
+   "what": "The Russian army overruns most of Bukovina in the Brusilov offensive",
+   "source": {
+    "title": "Brusilov offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Brusilov_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bukovina-south"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Duchy of Bukovina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-10-10",
+   "what": "The Central Powers drive the Romanian army out of south-eastern Transylvania (Brașov retaken on 9 October)",
+   "source": {
+    "title": "Romanian campaign (1916) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Romanian_campaign_(1916)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-305",
+      "ROU-306",
+      "ROU-307"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Romanian campaign (1916) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Romanian_campaign_(1916)"
+     },
+     "hatch": {
+      "by": "Romania",
+      "since": "1916-08-28",
+      "occupied": true,
+      "note": "Held by the Romanian army, which invaded Transylvania on 27 August 1916, until the Central Powers drove it back in October",
+      "source": {
+       "title": "Battle of Transylvania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Transylvania"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-08-28",
+   "what": "Romania enters the First World War and its army invades Transylvania",
+   "source": {
+    "title": "Battle of Transylvania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Transylvania"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-305",
+      "ROU-306",
+      "ROU-307"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Austria-Hungary (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austria-Hungary"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-02-17",
+   "what": "The Austro-Hungarian army retakes Bukovina from the Russians",
+   "source": {
+    "title": "Bukovina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bukovina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bukovina-south"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Duchy of Bukovina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1914-11-20",
+      "occupied": true,
+      "note": "Most of Bukovina was held by the Russian army in the winter of 1914-15, until the Austro-Hungarian counter-offensive of early 1915",
+      "source": {
+       "title": "Bukovina (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bukovina"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-11-20",
+   "what": "The Russian army overruns most of Bukovina",
+   "source": {
+    "title": "Bukovina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bukovina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bukovina-south"
+     ],
+     "owner": "Austria-Hungary",
+     "source": {
+      "title": "Duchy of Bukovina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-03-30",
+   "what": "The Austro-Hungarian Compromise: the Austrian Empire becomes Austria-Hungary, and Transylvania is joined to Hungary",
+   "source": {
+    "title": "Austro-Hungarian Compromise of 1867 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ROU-294",
+      "ROU-303",
+      "ROU-305",
+      "ROU-306",
+      "ROU-307",
+      "ROU-299",
+      "nt-mures",
+      "ROU-295",
+      "ROU-297",
+      "ROU-296",
+      "nt-cluj",
+      "ROU-298",
+      "ROU-300",
+      "ROU-301",
+      "ROU-277",
+      "nt-bihor",
+      "ROU-276",
+      "ROU-280",
+      "ROU-278",
+      "orsova",
+      "bukovina-south"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-08-13",
+   "what": "Hungary's army surrenders at Világos to the Russians, ending the revolution",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-298",
+      "ROU-300",
+      "ROU-301",
+      "ROU-277",
+      "nt-bihor",
+      "ROU-276"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian Revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+     }
+    },
+    {
+     "pieces": [
+      "ROU-294",
+      "ROU-303",
+      "ROU-305",
+      "ROU-306",
+      "ROU-307",
+      "ROU-299",
+      "nt-mures",
+      "ROU-295",
+      "ROU-297",
+      "ROU-296",
+      "nt-cluj"
+     ],
+     "owner": "Hungary",
+     "source": {
+      "title": "Hungarian Revolution of 1848 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-03-20",
+   "what": "General Bem's Hungarian army drives the Austrians and Russians out of Transylvania (Sibiu 11 March, Brașov 20 March)",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-294",
+      "ROU-303",
+      "ROU-305",
+      "ROU-306",
+      "ROU-307",
+      "ROU-299",
+      "nt-mures",
+      "ROU-295",
+      "ROU-297",
+      "ROU-296",
+      "nt-cluj"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-10-08",
+   "what": "Kossuth's Committee of National Defence takes over as Hungary breaks with Vienna",
+   "source": {
+    "title": "Hungarian Revolution of 1848 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ROU-298",
+      "ROU-300",
+      "ROU-301",
+      "ROU-277",
+      "nt-bihor",
+      "ROU-276"
+     ],
+     "owner": "Austria",
+     "source": {
+      "title": "Austrian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Austrian_Empire"
+     }
+    }
+   ]
+  }
+ ]
+}
