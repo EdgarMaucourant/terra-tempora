@@ -904,7 +904,7 @@ export class PolityLayer {
       label = this.labels.add({
         id: p,
         position: Cartesian3.fromDegrees(p.label[0], p.label[1], GROUP_HEIGHT + 2000),
-        text: wrapLabel(this.nameOf(p.name).toUpperCase()),
+        text: wrapLabel(this.nameOf(p.display ?? p.name).toUpperCase()),
         font: "italic 600 12px 'Instrument Sans Variable', sans-serif",
         fill: GROUP_COLOR,
         outline: LABEL_OUTLINE,

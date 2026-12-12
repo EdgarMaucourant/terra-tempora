@@ -492,6 +492,13 @@ for (let year = TODAY; year >= firstReviewed; year--) {
     seen.set(name, span ? [year, span[1]] : [year, year]);
   }
   for (const [key, g] of groups) {
+    // A group goes by its name of the time too (Serbia and Montenegro, the Yugoslav group in 2003-06).
+    if (g.meta.kind === "group") {
+      const display = countryName(g.meta.name, year)?.en;
+      const regime = regimeOf(g.meta.name, year);
+      g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }) };
+      continue;
+    }
     if (g.meta.kind) continue;
     // A territory carries its state's name on the map, "Azores (Portugal)",
     // unless its own name already says it (Portuguese Angola: withOwner false).
