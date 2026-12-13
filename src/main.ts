@@ -1709,10 +1709,12 @@ function globeCentre(): { lon: number; lat: number; area: number } {
   return { lon: CesiumMath.toDegrees(at.longitude), lat: CesiumMath.toDegrees(at.latitude), area: side * side };
 }
 
-// The globe and the map take the keyboard when focused: arrow keys turn the
-// globe (move the map), Shift for bigger steps, + and - zoom the globe.
+// The globe and the map take the keyboard when reached with the keyboard:
+// arrow keys turn the globe (move the map), Shift for bigger steps, + and -
+// zoom the globe. After a click on them the arrow keys change the year instead.
 function globeKey(e: KeyboardEvent) {
   if (e.ctrlKey || e.metaKey || e.altKey || travel?.active) return;
+  if (e.key.startsWith("Arrow") && !(e.currentTarget as HTMLElement).matches(":focus-visible")) return;
   const turns: Record<string, [number, number]> = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] };
   const zooms: Record<string, number> = { "+": 0.7, "=": 0.7, "-": 1 / 0.7 };
   const turn = turns[e.key];
@@ -1742,6 +1744,23 @@ function globeKey(e: KeyboardEvent) {
   });
   scene.requestRender();
 }
+/** Arrow keys anywhere else: left and right go one year, up and down ten. */
+const YEAR_KEYS: Record<string, number> = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: 10, ArrowDown: -10 };
+function yearKey(e: KeyboardEvent, step: (delta: number) => void) {
+  const delta = YEAR_KEYS[e.key];
+  // Controls that use the arrow keys themselves (the year slider, timeline
+  // bars, side panel and timeline grips, the tour) have already taken them.
+  if (!delta || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+  const target = e.target as HTMLElement;
+  // Text fields, lists and pop-ups keep their arrow keys.
+  if (["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName) || target.isContentEditable) return;
+  if (target.closest('[role="listbox"], [role="menu"], [role="slider"], [role="radiogroup"], [role="tablist"], [role="dialog"], [aria-modal="true"]'))
+    return;
+  if (!landingEl.hidden || !$("feedback").hidden || !aboutEl.hidden || document.documentElement.classList.contains("touring")) return;
+  e.preventDefault();
+  step(delta);
+}
+
 $("globe").tabIndex = 0;
 mapCanvas.tabIndex = 0;
 $("globe").addEventListener("keydown", globeKey);
@@ -3183,6 +3202,7 @@ Promise.all([
     $("zoom-out").addEventListener("click", () => line.zoom(2));
     attachYearStep(yearPrevEl, -1, (delta) => line.step(delta));
     attachYearStep(yearNextEl, 1, (delta) => line.step(delta));
+    document.addEventListener("keydown", (e) => yearKey(e, (delta) => line.step(delta)));
     if (stored(MAP_KEY) === "map") setMapMode(true, false);
     route();
   })
