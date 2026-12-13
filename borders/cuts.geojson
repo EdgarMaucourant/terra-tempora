@@ -68769,6 +68769,147 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "strandzha",
+    "from": "BGR-2254",
+    "note": "Southern Strandzha (Malko Tarnovo, Tsarevo, Ahtopol), Ottoman until the Balkan Wars (rough)",
+    "source": {
+     "title": "Strandzha (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Strandzha"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.9,
+       41.85
+      ],
+      [
+       28.1,
+       41.85
+      ],
+      [
+       28.1,
+       42.24
+      ],
+      [
+       27.8,
+       42.24
+      ],
+      [
+       27.55,
+       42.17
+      ],
+      [
+       27.3,
+       42.12
+      ],
+      [
+       26.9,
+       42.05
+      ],
+      [
+       26.9,
+       41.85
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mustafa-pasha",
+    "from": "BGR-2232",
+    "note": "Svilengrad (Mustafa Pasha) and the Arda valley, Ottoman until the Balkan Wars (rough)",
+    "source": {
+     "title": "Svilengrad (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Svilengrad"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       25.7,
+       41.5
+      ],
+      [
+       26.65,
+       41.5
+      ],
+      [
+       26.65,
+       41.97
+      ],
+      [
+       26.35,
+       41.97
+      ],
+      [
+       26.15,
+       41.82
+      ],
+      [
+       25.95,
+       41.72
+      ],
+      [
+       25.7,
+       41.7
+      ],
+      [
+       25.7,
+       41.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dimotika",
+    "from": "evros",
+    "note": "Didymoteicho and Orestiada, west of the Maritsa: Ottoman 1913-15, Bulgarian 1915-19 (rough)",
+    "source": {
+     "title": "Didymoteicho (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Didymoteicho"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.2,
+       41.27
+      ],
+      [
+       26.8,
+       41.27
+      ],
+      [
+       26.8,
+       41.8
+      ],
+      [
+       26.2,
+       41.8
+      ],
+      [
+       26.2,
+       41.27
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
