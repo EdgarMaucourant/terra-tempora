@@ -143,7 +143,15 @@
     "western-thrace",
     "GRC-2988",
     "samos",
-    "GRC-2990"
+    "GRC-2990",
+    "elassona",
+    "northern-sporades",
+    "arta",
+    "preveza",
+    "chania",
+    "lasithi",
+    "evros",
+    "east-strymon"
    ],
    "from": 1815,
    "why": "Greece without the Ionian Islands and Kythira (United Kingdom family): Ottoman land, Greek from 1830 to 1947"
@@ -884,6 +892,37 @@
    ]
   },
   {
+   "date": "1945-05-09",
+   "what": "The German garrison round Chania surrenders",
+   "source": {
+    "title": "Battle of Crete (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Crete"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "chania"
+     ],
+     "owner": "Greece",
+     "source": {
+      "title": "Axis occupation of Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-06-01",
+      "note": "Taken by German paratroopers in the battle of Crete; after the Germans left the rest of the island in autumn 1944, their garrison held out round Chania until May 1945",
+      "source": {
+       "title": "Battle of Crete (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Crete"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-05-08",
    "what": "The German garrison of the Dodecanese surrenders to the British",
    "source": {
@@ -1332,7 +1371,11 @@
       "GRC-2885",
       "GRC-2886",
       "GRC-3013",
-      "samos"
+      "samos",
+      "elassona",
+      "northern-sporades",
+      "arta",
+      "preveza"
      ],
      "owner": "Greece",
      "source": {
@@ -1343,6 +1386,26 @@
       "by": "Germany",
       "since": "1943-09-08",
       "note": "Italian occupation zone, taken over by the Germans when Italy left the war, until October 1944",
+      "source": {
+       "title": "Axis occupation of Greece (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "lasithi"
+     ],
+     "owner": "Greece",
+     "source": {
+      "title": "Axis occupation of Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1943-09-08",
+      "note": "Italian zone of occupation, taken over by the Germans after the Italian armistice, until they withdrew to Chania in October 1944",
       "source": {
        "title": "Axis occupation of Greece (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
@@ -1364,7 +1427,8 @@
     {
      "pieces": [
       "GRC-3001",
-      "western-thrace"
+      "western-thrace",
+      "east-strymon"
      ],
      "owner": "Greece",
      "source": {
@@ -1375,6 +1439,26 @@
       "by": "Bulgaria",
       "since": "1941-04-20",
       "note": "Bulgarian occupation zone, annexed in all but name, until Bulgaria changed sides in September 1944",
+      "source": {
+       "title": "Axis occupation of Greece (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "evros"
+     ],
+     "owner": "Greece",
+     "source": {
+      "title": "Axis occupation of Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-04-20",
+      "note": "The German zone along the Turkish border, kept out of the Bulgarian zone, until the Germans left in autumn 1944",
       "source": {
        "title": "Axis occupation of Greece (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
@@ -1590,7 +1674,11 @@
       "GRC-2885",
       "GRC-2886",
       "GRC-3013",
-      "samos"
+      "samos",
+      "elassona",
+      "northern-sporades",
+      "arta",
+      "preveza"
      ],
      "owner": "Greece",
      "source": {
@@ -1604,6 +1692,26 @@
       "source": {
        "title": "Axis occupation of Greece (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "lasithi"
+     ],
+     "owner": "Greece",
+     "source": {
+      "title": "Axis occupation of Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1941-06-01",
+      "note": "The Italian zone of occupation in Crete, from the battle of Crete to the Italian armistice of September 1943",
+      "source": {
+       "title": "Italian occupation of Crete (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_occupation_of_Crete"
       },
       "occupied": true
      }
@@ -1808,7 +1916,9 @@
    "before": [
     {
      "pieces": [
-      "GRC-2990"
+      "GRC-2990",
+      "chania",
+      "lasithi"
      ],
      "owner": "Greece",
      "source": {
@@ -1840,7 +1950,11 @@
       "GRC-2885",
       "GRC-2886",
       "GRC-3013",
-      "samos"
+      "samos",
+      "elassona",
+      "northern-sporades",
+      "arta",
+      "preveza"
      ],
      "owner": "Greece",
      "source": {
@@ -1913,7 +2027,9 @@
     {
      "pieces": [
       "GRC-3001",
-      "western-thrace"
+      "western-thrace",
+      "evros",
+      "east-strymon"
      ],
      "owner": "Greece",
      "source": {
@@ -3232,7 +3348,8 @@
    "before": [
     {
      "pieces": [
-      "western-thrace"
+      "western-thrace",
+      "evros"
      ],
      "owner": "France",
      "source": {
@@ -3377,7 +3494,8 @@
    "before": [
     {
      "pieces": [
-      "western-thrace"
+      "western-thrace",
+      "evros"
      ],
      "owner": "Bulgaria",
      "source": {
@@ -3488,7 +3606,8 @@
    "before": [
     {
      "pieces": [
-      "western-thrace"
+      "western-thrace",
+      "evros"
      ],
      "owner": "Bulgaria",
      "source": {
@@ -4621,7 +4740,8 @@
    "before": [
     {
      "pieces": [
-      "GRC-3001"
+      "GRC-3001",
+      "east-strymon"
      ],
      "owner": "Greece",
      "source": {
@@ -5106,7 +5226,8 @@
    "before": [
     {
      "pieces": [
-      "GRC-3001"
+      "GRC-3001",
+      "east-strymon"
      ],
      "owner": "Greece",
      "source": {
@@ -5727,7 +5848,9 @@
    "before": [
     {
      "pieces": [
-      "GRC-2990"
+      "GRC-2990",
+      "chania",
+      "lasithi"
      ],
      "owner": "Cretan State",
      "source": {
@@ -5822,7 +5945,8 @@
    "before": [
     {
      "pieces": [
-      "GRC-3001"
+      "GRC-3001",
+      "east-strymon"
      ],
      "owner": "Turkey",
      "source": {
@@ -5917,7 +6041,9 @@
     },
     {
      "pieces": [
-      "western-thrace"
+      "western-thrace",
+      "evros",
+      "east-strymon"
      ],
      "owner": "Turkey",
      "source": {
@@ -5931,6 +6057,46 @@
       "source": {
        "title": "First Balkan War (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "elassona"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+     },
+     "hatch": {
+      "by": "Greece",
+      "since": "1912-10-19",
+      "note": "Taken by the Greek army at the start of the First Balkan War (Elassona fell on 19 October, Sarantaporo on 22 October 1912)",
+      "source": {
+       "title": "Battle of Sarantaporo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "preveza"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+     },
+     "hatch": {
+      "by": "Greece",
+      "since": "1912-11-03",
+      "note": "Taken by the Greek army on 3 November 1912 (21 October Old Style), four months before Ioannina",
+      "source": {
+       "title": "Epirus front of the First Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Epirus_front_of_the_First_Balkan_War"
       },
       "occupied": true
      }
@@ -6497,6 +6663,26 @@
       "title": "Ottoman Greece (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
      }
+    },
+    {
+     "pieces": [
+      "preveza"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+     },
+     "hatch": {
+      "by": "Greece",
+      "since": "1912-11-03",
+      "note": "Taken by the Greek army on 3 November 1912 (21 October Old Style), four months before Ioannina",
+      "source": {
+       "title": "Epirus front of the First Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Epirus_front_of_the_First_Balkan_War"
+      },
+      "occupied": true
+     }
     }
    ]
   },
@@ -6651,7 +6837,30 @@
     {
      "pieces": [
       "GRC-3001",
-      "western-thrace"
+      "western-thrace",
+      "evros",
+      "east-strymon"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-11-03",
+   "what": "The Greek army takes Preveza",
+   "source": {
+    "title": "Epirus front of the First Balkan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Epirus_front_of_the_First_Balkan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "preveza"
      ],
      "owner": "Turkey",
      "source": {
@@ -6724,7 +6933,8 @@
      "pieces": [
       "GRC-2991",
       "GRC-2892",
-      "GRC-2992"
+      "GRC-2992",
+      "east-strymon"
      ],
      "owner": "Turkey",
      "source": {
@@ -6972,6 +7182,27 @@
      "source": {
       "title": "Ottoman Bulgaria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Bulgaria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-10-19",
+   "what": "The Greek army crosses the border and takes Elassona",
+   "source": {
+    "title": "Battle of Sarantaporo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sarantaporo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "elassona"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Convention of Constantinople (1881) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Convention_of_Constantinople_(1881)"
      }
     }
    ]
@@ -7335,7 +7566,9 @@
    "before": [
     {
      "pieces": [
-      "GRC-2990"
+      "GRC-2990",
+      "chania",
+      "lasithi"
      ],
      "owner": "Turkey",
      "source": {
@@ -7436,6 +7669,16 @@
     {
      "pieces": [
       "GRC-2900"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Greece (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+     }
+    },
+    {
+     "pieces": [
+      "arta"
      ],
      "owner": "Turkey",
      "source": {
@@ -8835,7 +9078,9 @@
    "before": [
     {
      "pieces": [
-      "GRC-2990"
+      "GRC-2990",
+      "chania",
+      "lasithi"
      ],
      "owner": "Turkey",
      "source": {
@@ -9214,7 +9459,8 @@
     },
     {
      "pieces": [
-      "GRC-3013"
+      "GRC-3013",
+      "northern-sporades"
      ],
      "owner": "Turkey",
      "source": {
@@ -9265,7 +9511,9 @@
    "before": [
     {
      "pieces": [
-      "GRC-2990"
+      "GRC-2990",
+      "chania",
+      "lasithi"
      ],
      "owner": "Turkey",
      "source": {
@@ -9541,7 +9789,8 @@
       "GRC-2886",
       "GRC-2989",
       "GRC-2884",
-      "GRC-3013"
+      "GRC-3013",
+      "northern-sporades"
      ],
      "owner": "Turkey",
      "source": {
