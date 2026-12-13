@@ -151,7 +151,8 @@
     "chania",
     "lasithi",
     "evros",
-    "east-strymon"
+    "east-strymon",
+    "dimotika"
    ],
    "from": 1815,
    "why": "Greece without the Ionian Islands and Kythira (United Kingdom family): Ottoman land, Greek from 1830 to 1947"
@@ -211,7 +212,9 @@
     "BGR-2254",
     "BGR-2236",
     "BGR-2237",
-    "BGR-3002"
+    "BGR-3002",
+    "strandzha",
+    "mustafa-pasha"
    ],
    "from": 1815,
    "why": "Bulgaria, Dobruja, Wallachia and Moldavia west of the Prut (not Bukovina or Transylvania)"
@@ -1448,7 +1451,8 @@
     },
     {
      "pieces": [
-      "evros"
+      "evros",
+      "dimotika"
      ],
      "owner": "Greece",
      "source": {
@@ -2029,7 +2033,8 @@
       "GRC-3001",
       "western-thrace",
       "evros",
-      "east-strymon"
+      "east-strymon",
+      "dimotika"
      ],
      "owner": "Greece",
      "source": {
@@ -3349,7 +3354,8 @@
     {
      "pieces": [
       "western-thrace",
-      "evros"
+      "evros",
+      "dimotika"
      ],
      "owner": "France",
      "source": {
@@ -3495,7 +3501,8 @@
     {
      "pieces": [
       "western-thrace",
-      "evros"
+      "evros",
+      "dimotika"
      ],
      "owner": "Bulgaria",
      "source": {
@@ -3607,7 +3614,8 @@
     {
      "pieces": [
       "western-thrace",
-      "evros"
+      "evros",
+      "dimotika"
      ],
      "owner": "Bulgaria",
      "source": {
@@ -5723,6 +5731,27 @@
    ]
   },
   {
+   "date": "1915-09-06",
+   "what": "Bulgarian-Ottoman convention: the Ottomans cede the Maritsa valley round Didymoteicho to Bulgaria",
+   "source": {
+    "title": "Bulgarian–Ottoman convention (1915) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bulgarian–Ottoman_convention_(1915)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dimotika"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Treaty of Constantinople (1913) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1913)"
+     }
+    }
+   ]
+  },
+  {
    "date": "1915-06-27",
    "what": "Montenegro takes Shkodër",
    "source": {
@@ -5935,6 +5964,40 @@
    ]
   },
   {
+   "date": "1913-09-29",
+   "what": "Treaty of Constantinople: Edirne, Kirklareli and Didymoteicho stay Ottoman, Svilengrad returns to Bulgaria",
+   "source": {
+    "title": "Treaty of Constantinople (1913) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Constantinople_(1913)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUR-2240",
+      "TUR-2241",
+      "dimotika",
+      "mustafa-pasha"
+     ],
+     "owner": "Bulgaria",
+     "source": {
+      "title": "Treaty of London (1913) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1913)"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1913-07-21",
+      "note": "Retaken by the Ottoman army in the Second Balkan War (Edirne on 23 July 1913), until the Treaty of Constantinople",
+      "source": {
+       "title": "Second Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1913-08-10",
    "what": "By the Treaty of Bucharest eastern Macedonia, with Kavala and Drama, goes to Greece",
    "source": {
@@ -6043,7 +6106,8 @@
      "pieces": [
       "western-thrace",
       "evros",
-      "east-strymon"
+      "east-strymon",
+      "dimotika"
      ],
      "owner": "Turkey",
      "source": {
@@ -6097,6 +6161,68 @@
       "source": {
        "title": "Epirus front of the First Balkan War (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Epirus_front_of_the_First_Balkan_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "TUR-2241",
+      "strandzha",
+      "mustafa-pasha"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1912-10-18",
+      "note": "Taken by the Bulgarian army in the First Balkan War (Svilengrad on 18 October, Kirk Kilisse on 24 October 1912)",
+      "source": {
+       "title": "First Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "TUR-2240"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1912-11-03",
+      "note": "Held by the Bulgarian army in the First Balkan War; the besieged city of Adrianople held out until 26 March 1913",
+      "source": {
+       "title": "Siege of Adrianople (1912–1913) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Adrianople_(1912–1913)"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "TUR-2242"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1912-11-03",
+      "note": "Held by the Bulgarian army after the battle of Lule Burgas, up to the Chataldzha line (rough)",
+      "source": {
+       "title": "First Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
       },
       "occupied": true
      }
@@ -6839,7 +6965,8 @@
       "GRC-3001",
       "western-thrace",
       "evros",
-      "east-strymon"
+      "east-strymon",
+      "dimotika"
      ],
      "owner": "Turkey",
      "source": {
@@ -6866,6 +6993,17 @@
      "source": {
       "title": "Ottoman Greece (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Greece"
+     }
+    },
+    {
+     "pieces": [
+      "TUR-2240",
+      "TUR-2242"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
      }
     }
    ]
@@ -7219,6 +7357,18 @@
     {
      "pieces": [
       "imbros-tenedos"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+     }
+    },
+    {
+     "pieces": [
+      "TUR-2241",
+      "strandzha",
+      "mustafa-pasha"
      ],
      "owner": "Turkey",
      "source": {
@@ -7631,6 +7781,58 @@
    ]
   },
   {
+   "date": "1886-03-03",
+   "what": "Treaty of Bucharest ends the Serbo-Bulgarian War; Bulgarian troops leave Pirot",
+   "source": {
+    "title": "Serbo-Bulgarian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Serbo-Bulgarian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SRB-121"
+     ],
+     "owner": "Serbia",
+     "source": {
+      "title": "Serbo-Bulgarian War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Serbo-Bulgarian_War"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1885-11-27",
+      "note": "Taken by the Bulgarian army after the battle of Slivnitsa, held until the peace of Bucharest (3 March 1886)",
+      "source": {
+       "title": "Serbo-Bulgarian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Serbo-Bulgarian_War"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-11-27",
+   "what": "The Bulgarian army takes Pirot",
+   "source": {
+    "title": "Serbo-Bulgarian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Serbo-Bulgarian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SRB-121"
+     ],
+     "owner": "Serbia",
+     "source": {
+      "title": "Treaty of Berlin (1878) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Berlin_(1878)"
+     }
+    }
+   ]
+  },
+  {
    "date": "1885-09-18",
    "what": "Eastern Rumelia unites with Bulgaria after a bloodless coup in Plovdiv",
    "source": {
@@ -7828,7 +8030,9 @@
      "pieces": [
       "TUR-2240",
       "TUR-2241",
-      "TUR-2242"
+      "TUR-2242",
+      "strandzha",
+      "mustafa-pasha"
      ],
      "owner": "Turkey",
      "source": {
@@ -8277,7 +8481,9 @@
      "pieces": [
       "TUR-2240",
       "TUR-2241",
-      "TUR-2242"
+      "TUR-2242",
+      "strandzha",
+      "mustafa-pasha"
      ],
      "owner": "Turkey",
      "source": {
