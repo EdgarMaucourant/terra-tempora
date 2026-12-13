@@ -1161,7 +1161,12 @@
       "BLR-2344",
       "west-minsk",
       "west-vitebsk",
-      "lwow-1918"
+      "lwow-1918",
+      "ww1-east-brest",
+      "ww1-smorgon",
+      "cp-sopockinie",
+      "ww1-vidzy",
+      "ww1-naroch"
      ],
      "owner": "Poland",
      "source": {
@@ -2025,7 +2030,8 @@
     {
      "pieces": [
       "BLR-2338",
-      "UKR-318"
+      "UKR-318",
+      "ww1-east-brest"
      ],
      "owner": "Poland",
      "source": {
@@ -2216,7 +2222,9 @@
    "before": [
     {
      "pieces": [
-      "BLR-2344"
+      "BLR-2344",
+      "ww1-smorgon",
+      "cp-sopockinie"
      ],
      "owner": "Poland",
      "source": {
@@ -2248,7 +2256,9 @@
     {
      "pieces": [
       "west-minsk",
-      "west-vitebsk"
+      "west-vitebsk",
+      "ww1-vidzy",
+      "ww1-naroch"
      ],
      "owner": "Poland",
      "source": {
@@ -2294,6 +2304,38 @@
       "source": {
        "title": "Minsk offensive (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Minsk_offensive"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-06-29",
+   "what": "Operation Bagration: the Red Army takes Zhlobin, Bobruisk and the Polesie front; Mozyr and Kalinkovichi had fallen in January",
+   "source": {
+    "title": "Bobruisk offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bobruisk_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zhlobin-1944",
+      "mozyr-1944"
+     ],
+     "owner": "Belarus",
+     "source": {
+      "title": "Kalinkovichi–Mozyr offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kalinkovichi–Mozyr_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-08-19",
+      "note": "Held by Germany from 1941; front lines drawn roughly, by region, as they stood at the end of each year",
+      "source": {
+       "title": "Gomel–Rechitsa offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gomel–Rechitsa_offensive"
       },
       "occupied": true
      }
@@ -2976,6 +3018,37 @@
    ]
   },
   {
+   "date": "1943-12-24",
+   "what": "The Red Army takes Gorodok, north of Vitebsk",
+   "source": {
+    "title": "Gorodok offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gorodok_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gorodok-1943"
+     ],
+     "owner": "Belarus",
+     "source": {
+      "title": "Gorodok offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gorodok_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-07-11",
+      "note": "Held by Germany from 1941; front lines drawn roughly, by region, as they stood at the end of each year",
+      "source": {
+       "title": "Vitebsk–Orsha offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vitebsk–Orsha_offensive"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1943-11-26",
    "what": "The Gomel region: taken back by the Red Army",
    "source": {
@@ -2987,7 +3060,9 @@
     {
      "pieces": [
       "BLR-2339",
-      "east-gomel"
+      "east-gomel",
+      "zhlobin-1944",
+      "mozyr-1944"
      ],
      "owner": "Belarus",
      "source": {
@@ -3097,6 +3172,37 @@
       "source": {
        "title": "Battle of the Dnieper (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Dnieper"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-10-01",
+   "what": "The Red Army reaches the Pronya and Sozh rivers, taking Krichev, Klimovichi and Mstislavl",
+   "source": {
+    "title": "Smolensk operation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Smolensk_operation"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mogilev-east-1943"
+     ],
+     "owner": "Belarus",
+     "source": {
+      "title": "Smolensk operation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Smolensk_operation"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1941-07-26",
+      "note": "Held by Germany from 1941; front lines drawn roughly, by region, as they stood at the end of each year",
+      "source": {
+       "title": "Mogilev offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mogilev_offensive"
       },
       "occupied": true
      }
@@ -4438,7 +4544,9 @@
     {
      "pieces": [
       "BLR-2339",
-      "east-gomel"
+      "east-gomel",
+      "zhlobin-1944",
+      "mozyr-1944"
      ],
      "owner": "Belarus",
      "source": {
@@ -4547,7 +4655,8 @@
     {
      "pieces": [
       "BLR-2340",
-      "bobruisk"
+      "bobruisk",
+      "mogilev-east-1943"
      ],
      "owner": "Belarus",
      "source": {
@@ -4689,7 +4798,8 @@
    "before": [
     {
      "pieces": [
-      "BLR-2341"
+      "BLR-2341",
+      "gorodok-1943"
      ],
      "owner": "Belarus",
      "source": {
@@ -5112,7 +5222,9 @@
     {
      "pieces": [
       "west-minsk",
-      "west-vitebsk"
+      "west-vitebsk",
+      "ww1-vidzy",
+      "ww1-naroch"
      ],
      "owner": "Poland",
      "source": {
@@ -5183,7 +5295,9 @@
    "before": [
     {
      "pieces": [
-      "BLR-2344"
+      "BLR-2344",
+      "ww1-smorgon",
+      "cp-sopockinie"
      ],
      "owner": "Poland",
      "source": {
@@ -5214,7 +5328,8 @@
     {
      "pieces": [
       "BLR-2338",
-      "UKR-318"
+      "UKR-318",
+      "ww1-east-brest"
      ],
      "owner": "Poland",
      "source": {
@@ -5655,7 +5770,12 @@
       "west-minsk",
       "west-vitebsk",
       "belz",
-      "lwow-1918"
+      "lwow-1918",
+      "ww1-east-brest",
+      "ww1-smorgon",
+      "cp-sopockinie",
+      "ww1-vidzy",
+      "ww1-naroch"
      ],
      "owner": "Poland",
      "source": {
@@ -5817,7 +5937,8 @@
    "before": [
     {
      "pieces": [
-      "east-gomel"
+      "east-gomel",
+      "zhlobin-1944"
      ],
      "owner": "Russia",
      "source": {
@@ -5954,7 +6075,9 @@
     {
      "pieces": [
       "BLR-2341",
-      "BLR-2340"
+      "BLR-2340",
+      "mogilev-east-1943",
+      "gorodok-1943"
      ],
      "owner": "Russia",
      "source": {
@@ -6991,12 +7114,109 @@
     {
      "pieces": [
       "west-minsk",
-      "west-vitebsk"
+      "west-vitebsk",
+      "ww1-vidzy",
+      "ww1-naroch"
      ],
      "owner": "Russia",
      "source": {
       "title": "Minsk Governorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Minsk_Governorate"
+     }
+    },
+    {
+     "pieces": [
+      "ww1-east-brest",
+      "ww1-smorgon"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Operation Faustschlag (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operation_Faustschlag"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1918-02-21",
+      "note": "Russian land held by Germany from its offensive of February 1918 until the end of the First World War",
+      "source": {
+       "title": "Operation Faustschlag (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Faustschlag"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "cp-sopockinie"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Augustów Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Augustów_Governorate"
+     },
+     "territory": "Congress Poland",
+     "hatch": {
+      "by": "Germany",
+      "since": "1915-08-26",
+      "note": "Russian land held by Germany from the Great Retreat of 1915 until the end of the First World War",
+      "source": {
+       "title": "Ober Ost (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ober_Ost"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-14",
+   "what": "The Red Army takes Gomel from the Ukrainian People's Republic",
+   "source": {
+    "title": "Gomel (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gomel"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "east-gomel"
+     ],
+     "owner": "Ukraine",
+     "source": {
+      "title": "Gomel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gomel"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-05",
+   "what": "The Germans leave the front line east of Vilnius",
+   "source": {
+    "title": "Soviet westward offensive of 1918–1919 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_westward_offensive_of_1918–1919"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ww1-vidzy",
+      "ww1-naroch"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Lake Naroch offensive (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lake_Naroch_offensive"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1915-09-20",
+      "note": "Russian land held by Germany from the Great Retreat of 1915 until the end of the First World War",
+      "source": {
+       "title": "Sventiany offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sventiany_offensive"
+      },
+      "occupied": true
      }
     }
    ]
@@ -7015,7 +7235,8 @@
       "BLR-2345",
       "BLR-4825",
       "bobruisk",
-      "BLR-2339"
+      "BLR-2339",
+      "mozyr-1944"
      ],
      "owner": "Russia",
      "source": {
@@ -7866,6 +8087,49 @@
    ]
   },
   {
+   "date": "1918-03-01",
+   "what": "Germany occupies Gomel, which the Ukrainian State then governs",
+   "source": {
+    "title": "Gomel (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gomel"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "east-gomel"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Mogilev Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mogilev_Governorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-02-21",
+   "what": "Operation Faustschlag: Germany advances across Belarus and takes Minsk",
+   "source": {
+    "title": "Operation Faustschlag (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Faustschlag"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ww1-east-brest",
+      "ww1-smorgon"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Minsk Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Minsk_Governorate"
+     }
+    }
+   ]
+  },
+  {
    "date": "1918-01-22",
    "what": "The Central Rada declares the Ukrainian People's Republic independent",
    "source": {
@@ -8216,6 +8480,28 @@
    ]
   },
   {
+   "date": "1915-09-20",
+   "what": "The Sventiany offensive: Germany reaches the line of Postavy and Lake Naroch",
+   "source": {
+    "title": "Sventiany offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sventiany_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ww1-vidzy",
+      "ww1-naroch"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Vilna Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Vilna_Governorate"
+     }
+    }
+   ]
+  },
+  {
    "date": "1915-09-19",
    "what": "Germany takes Vilnius; all of Lithuania is now German-held",
    "source": {
@@ -8285,13 +8571,26 @@
     {
      "pieces": [
       "BLR-2338",
-      "BLR-2344"
+      "BLR-2344",
+      "ww1-east-brest",
+      "ww1-smorgon"
      ],
      "owner": "Russia",
      "source": {
       "title": "Grodno Governorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Grodno_Governorate"
      }
+    },
+    {
+     "pieces": [
+      "cp-sopockinie"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Augustów Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Augustów_Governorate"
+     },
+     "territory": "Congress Poland"
     }
    ]
   },

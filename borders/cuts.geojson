@@ -69547,6 +69547,401 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ww1-east-brest",
+    "from": "BLR-2338",
+    "note": "Eastern Brest region (Luninets, Hantsavichy, Lyakhavichy): held by Russia behind the 1915-18 front line, roughly",
+    "source": {
+     "title": "Baranovichi offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Baranovichi_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.22,
+       51.3
+      ],
+      [
+       27.8,
+       51.3
+      ],
+      [
+       27.8,
+       53.5
+      ],
+      [
+       26.4,
+       53.5
+      ],
+      [
+       26.3,
+       53.2
+      ],
+      [
+       26.22,
+       52.9
+      ],
+      [
+       26.22,
+       51.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ww1-smorgon",
+    "from": "BLR-2344",
+    "note": "Smorgon and Krevo: held by Russia on the 1915-18 front line, roughly",
+    "source": {
+     "title": "Battle of Smorgon (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Smorgon"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.32,
+       54.25
+      ],
+      [
+       26.75,
+       54.25
+      ],
+      [
+       26.75,
+       54.8
+      ],
+      [
+       26.32,
+       54.8
+      ],
+      [
+       26.32,
+       54.25
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cp-sopockinie",
+    "from": "BLR-2344",
+    "note": "Grodno region west of the Neman (Sapotskin): part of Congress Poland (Augustów governorate) until 1915, roughly",
+    "source": {
+     "title": "Augustów Governorate (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Augustów_Governorate"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       23.4,
+       53.72
+      ],
+      [
+       23.8,
+       53.72
+      ],
+      [
+       23.88,
+       53.82
+      ],
+      [
+       23.95,
+       53.95
+      ],
+      [
+       24.0,
+       54.1
+      ],
+      [
+       23.4,
+       54.1
+      ],
+      [
+       23.4,
+       53.72
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ww1-vidzy",
+    "from": "west-vitebsk",
+    "note": "Vidzy and Lyntupy: held by Germany west of the 1915-18 front line, roughly",
+    "source": {
+     "title": "Lake Naroch offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lake_Naroch_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.0,
+       54.95
+      ],
+      [
+       26.75,
+       54.95
+      ],
+      [
+       26.75,
+       55.62
+      ],
+      [
+       26.0,
+       55.62
+      ],
+      [
+       26.0,
+       54.95
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ww1-naroch",
+    "from": "west-minsk",
+    "note": "Svir and the west shore of Lake Naroch: held by Germany west of the 1915-18 front line, roughly",
+    "source": {
+     "title": "Lake Naroch offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Lake_Naroch_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       26.0,
+       54.55
+      ],
+      [
+       26.72,
+       54.55
+      ],
+      [
+       26.72,
+       54.95
+      ],
+      [
+       26.0,
+       54.95
+      ],
+      [
+       26.0,
+       54.55
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zhlobin-1944",
+    "from": "east-gomel",
+    "note": "Zhlobin and Rogachev: held by Germany until the summer of 1944, roughly",
+    "source": {
+     "title": "Bobruisk offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Bobruisk_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       29.7,
+       52.45
+      ],
+      [
+       30.25,
+       52.45
+      ],
+      [
+       30.25,
+       53.4
+      ],
+      [
+       29.7,
+       53.4
+      ],
+      [
+       29.7,
+       52.45
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mozyr-1944",
+    "from": "BLR-2339",
+    "note": "Mozyr, Kalinkovichi, Petrikov and Svetlogorsk: held by Germany into 1944, roughly",
+    "source": {
+     "title": "Kalinkovichi–Mozyr offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kalinkovichi–Mozyr_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       27.2,
+       51.2
+      ],
+      [
+       28.75,
+       51.2
+      ],
+      [
+       28.75,
+       51.95
+      ],
+      [
+       29.4,
+       51.95
+      ],
+      [
+       29.45,
+       52.3
+      ],
+      [
+       29.85,
+       52.6
+      ],
+      [
+       29.85,
+       53.4
+      ],
+      [
+       27.2,
+       53.4
+      ],
+      [
+       27.2,
+       51.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mogilev-east-1943",
+    "from": "BLR-2340",
+    "note": "Eastern Mogilev region (Mstislavl, Krichev, Klimovichi, Cherikov, Slavgorod): retaken by the Red Army in the autumn of 1943, roughly",
+    "source": {
+     "title": "Smolensk operation (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Smolensk_operation"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       31.05,
+       54.6
+      ],
+      [
+       31.05,
+       53.95
+      ],
+      [
+       30.9,
+       53.5
+      ],
+      [
+       30.55,
+       53.25
+      ],
+      [
+       30.45,
+       52.6
+      ],
+      [
+       33.0,
+       52.6
+      ],
+      [
+       33.0,
+       54.6
+      ],
+      [
+       31.05,
+       54.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gorodok-1943",
+    "from": "BLR-2341",
+    "note": "Gorodok and Surazh: retaken by the Red Army in December 1943, roughly",
+    "source": {
+     "title": "Gorodok offensive (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gorodok_offensive"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       29.6,
+       55.3
+      ],
+      [
+       31.4,
+       55.3
+      ],
+      [
+       31.4,
+       56.3
+      ],
+      [
+       29.6,
+       56.3
+      ],
+      [
+       29.6,
+       55.3
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
