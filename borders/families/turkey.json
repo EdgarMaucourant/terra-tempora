@@ -6090,6 +6090,76 @@
    ]
   },
   {
+   "date": "1913-08-10",
+   "what": "Treaty of Bucharest: Štip, Kočani and Radoviš go to Serbia",
+   "source": {
+    "title": "Treaty of Bucharest (1913) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1913)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MKD-2911",
+      "MKD-2934",
+      "MKD-2925",
+      "MKD-2939",
+      "MKD-2924",
+      "MKD-2905",
+      "MKD-2932",
+      "MKD-3006",
+      "MKD-3003",
+      "MKD-3005",
+      "MKD-3004",
+      "MKD-3007"
+     ],
+     "owner": "Bulgaria",
+     "source": {
+      "title": "Treaty of Bucharest (1913) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Bucharest_(1913)"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1913-07-07",
+      "occupied": true,
+      "note": "Taken by the Serbian army in the Second Balkan War (rough date)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-07-07",
+   "what": "Second Balkan War: the Bulgarian army leaves Kočani and Štip as the Serbian army advances",
+   "source": {
+    "title": "Second Balkan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MKD-2911",
+      "MKD-2934",
+      "MKD-2925",
+      "MKD-2939",
+      "MKD-2924",
+      "MKD-2905",
+      "MKD-2932",
+      "MKD-3006",
+      "MKD-3003",
+      "MKD-3005",
+      "MKD-3004",
+      "MKD-3007"
+     ],
+     "owner": "Bulgaria",
+     "source": {
+      "title": "Second Balkan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"
+     }
+    }
+   ]
+  },
+  {
    "date": "1913-05-30",
    "what": "By the Treaty of London the Ottoman Empire gives up its land west of the Enos-Midia line",
    "source": {
@@ -6419,27 +6489,18 @@
     },
     {
      "pieces": [
-      "MKD-2894",
-      "MKD-2895",
-      "MKD-2897",
-      "MKD-2898",
-      "MKD-2899",
       "MKD-2901",
-      "MKD-2902",
       "MKD-2903",
       "MKD-2904",
-      "MKD-2905",
       "MKD-2906",
       "MKD-2907",
       "MKD-2908",
       "MKD-2909",
       "MKD-2910",
-      "MKD-2911",
       "MKD-2912",
       "MKD-2913",
       "MKD-2914",
       "MKD-2915",
-      "MKD-2916",
       "MKD-2917",
       "MKD-2918",
       "MKD-2919",
@@ -6447,37 +6508,25 @@
       "MKD-2921",
       "MKD-2922",
       "MKD-2923",
-      "MKD-2924",
-      "MKD-2925",
       "MKD-2926",
       "MKD-2927",
       "MKD-2928",
       "MKD-2929",
       "MKD-2930",
       "MKD-2931",
-      "MKD-2932",
       "MKD-2933",
-      "MKD-2934",
       "MKD-2935",
       "MKD-2936",
       "MKD-2937",
       "MKD-2938",
-      "MKD-2939",
       "MKD-2940",
       "MKD-2941",
       "MKD-2942",
       "MKD-2943",
       "MKD-2944",
-      "MKD-2945",
       "MKD-2946",
       "MKD-2948",
-      "MKD-2950",
-      "MKD-2951",
-      "MKD-2952",
-      "MKD-2953",
-      "MKD-2954",
       "MKD-2955",
-      "MKD-2956",
       "MKD-2957",
       "MKD-2958",
       "MKD-2959",
@@ -6489,12 +6538,6 @@
       "MKD-2996",
       "MKD-2998",
       "MKD-3000",
-      "MKD-3003",
-      "MKD-3004",
-      "MKD-3005",
-      "MKD-3006",
-      "MKD-3007",
-      "MKD-4845",
       "MKD-4846",
       "MKD-5883"
      ],
@@ -6516,6 +6559,71 @@
     },
     {
      "pieces": [
+      "MKD-2894",
+      "MKD-2895",
+      "MKD-2897",
+      "MKD-2898",
+      "MKD-2899",
+      "MKD-2902",
+      "MKD-2916",
+      "MKD-2945",
+      "MKD-2950",
+      "MKD-2951",
+      "MKD-2952",
+      "MKD-2953",
+      "MKD-2954",
+      "MKD-2956",
+      "MKD-4845"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "First Balkan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
+     },
+     "hatch": {
+      "by": "Serbia",
+      "since": "1912-11-19",
+      "note": "Taken by the Serbian army in the First Balkan War; Ottoman until the Treaty of London (May 1913)",
+      "source": {
+       "title": "First Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "MKD-2905",
+      "MKD-2911",
+      "MKD-2924",
+      "MKD-2925",
+      "MKD-2932",
+      "MKD-2934",
+      "MKD-2939",
+      "MKD-3003",
+      "MKD-3004",
+      "MKD-3005",
+      "MKD-3006",
+      "MKD-3007"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "First Balkan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1912-10-26",
+      "note": "Taken by Bulgarian troops and local bands in October 1912 and run by a Bulgarian military administration (rough area)",
+      "source": {
+       "title": "Second Balkan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Balkan_War"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
       "MKD-2896",
       "MKD-2947"
      ],
@@ -6526,7 +6634,7 @@
      },
      "hatch": {
       "by": "Serbia",
-      "since": "1912-10-26",
+      "since": "1912-11-19",
       "note": "Taken by the Serbian army in the First Balkan War; Ottoman until the Treaty of London (May 1913)",
       "source": {
        "title": "First Balkan War (Wikipedia)",
@@ -6985,6 +7093,43 @@
      "source": {
       "title": "Principality of Samos (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Principality_of_Samos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-11-19",
+   "what": "Battle of Monastir: the Serbian army takes Bitola, then Ohrid and Debar",
+   "source": {
+    "title": "Battle of Monastir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Monastir"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MKD-2896",
+      "MKD-2947",
+      "MKD-2945",
+      "MKD-2894",
+      "MKD-2898",
+      "MKD-4845",
+      "MKD-2895",
+      "MKD-2899",
+      "MKD-2897",
+      "MKD-2952",
+      "MKD-2951",
+      "MKD-2954",
+      "MKD-2953",
+      "MKD-2956",
+      "MKD-2950",
+      "MKD-2916",
+      "MKD-2902"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "First Balkan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Balkan_War"
      }
     }
    ]
