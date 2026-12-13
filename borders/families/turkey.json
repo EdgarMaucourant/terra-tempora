@@ -399,7 +399,8 @@
     "grahovo",
     "zupa",
     "moraca",
-    "jezera"
+    "jezera",
+    "karadak"
    ],
    "from": 1815,
    "why": "Serbia (not Vojvodina), Kosovo, Bosnia, North Macedonia and Montenegro (not Old Montenegro or the Bay of Kotor): Ottoman land in 1815"
@@ -471,7 +472,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Serbia",
      "source": {
@@ -530,7 +532,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Serbia",
      "source": {
@@ -884,7 +887,8 @@
       "grahovo",
       "zupa",
       "moraca",
-      "jezera"
+      "jezera",
+      "karadak"
      ],
      "owner": "Yugoslavia",
      "source": {
@@ -1169,7 +1173,6 @@
       "KOS-5902",
       "KOS-5903",
       "KOS-5904",
-      "KOS-5905",
       "KOS-5906",
       "KOS-5907",
       "KOS-5908",
@@ -1178,8 +1181,7 @@
       "KOS-5911",
       "KOS-5912",
       "KOS-5913",
-      "KOS-5914",
-      "KOS-5915"
+      "KOS-5914"
      ],
      "owner": "Yugoslavia",
      "source": {
@@ -1195,6 +1197,18 @@
       },
       "note": "Taken by the Italian army in April 1941 and joined to Albania (decrees of 29 June and 12 August 1941); still run by Albania under German occupation from September 1943, until the German withdrawal in 1944",
       "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "KOS-5905",
+      "KOS-5915",
+      "karadak"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kosovo in World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kosovo_in_World_War_II"
      }
     }
    ]
@@ -1541,6 +1555,39 @@
    ]
   },
   {
+   "date": "1944-09-09",
+   "what": "Bulgaria changes sides and its army leaves the Kosovo lands it annexed in 1941",
+   "source": {
+    "title": "Bulgaria during World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bulgaria_during_World_War_II"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KOS-5915",
+      "KOS-5905",
+      "karadak"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Bulgaria during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bulgaria_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1941-04-19",
+      "occupied": true,
+      "source": {
+       "title": "Bulgaria during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bulgaria_during_World_War_II"
+      },
+      "note": "Annexed by Bulgaria in April 1941 with the neighbouring Macedonian lands, until September 1944 (rough area: about 900 km2 of south-eastern Kosovo)"
+     }
+    }
+   ]
+  },
+  {
    "date": "1944-09-08",
    "what": "Bulgaria changes sides and its troops leave Serbia; the Germans hold on in Macedonia",
    "source": {
@@ -1828,7 +1875,6 @@
       "KOS-5902",
       "KOS-5903",
       "KOS-5904",
-      "KOS-5905",
       "KOS-5906",
       "KOS-5907",
       "KOS-5908",
@@ -1837,8 +1883,7 @@
       "KOS-5911",
       "KOS-5912",
       "KOS-5913",
-      "KOS-5914",
-      "KOS-5915"
+      "KOS-5914"
      ],
      "owner": "Yugoslavia",
      "source": {
@@ -1854,6 +1899,28 @@
       },
       "note": "Taken by the Italian army in April 1941 and joined to Albania (decrees of 29 June and 12 August 1941); still run by Albania under German occupation from September 1943, until the German withdrawal in 1944",
       "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "KOS-5905",
+      "KOS-5915",
+      "karadak"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Bulgaria during World War II (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bulgaria_during_World_War_II"
+     },
+     "hatch": {
+      "by": "Bulgaria",
+      "since": "1941-04-19",
+      "occupied": true,
+      "source": {
+       "title": "Bulgaria during World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bulgaria_during_World_War_II"
+      },
+      "note": "Annexed by Bulgaria in April 1941 with the neighbouring Macedonian lands, until September 1944 (rough area: about 900 km2 of south-eastern Kosovo)"
      }
     },
     {
@@ -2083,6 +2150,29 @@
    ]
   },
   {
+   "date": "1941-04-19",
+   "what": "The Bulgarian army moves into Kačanik, Vitina and the south-east of Gnjilane",
+   "source": {
+    "title": "Bulgaria during World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bulgaria_during_World_War_II"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KOS-5915",
+      "KOS-5905",
+      "karadak"
+     ],
+     "owner": "Yugoslavia",
+     "source": {
+      "title": "Kingdom of Yugoslavia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia"
+     }
+    }
+   ]
+  },
+  {
    "date": "1941-04-17",
    "what": "Yugoslavia surrenders to the Axis and is carved up between Germany, Italy, Bulgaria and the Independent State of Croatia",
    "source": {
@@ -2272,7 +2362,8 @@
       "grahovo",
       "zupa",
       "moraca",
-      "jezera"
+      "jezera",
+      "karadak"
      ],
      "owner": "Yugoslavia",
      "source": {
@@ -3897,7 +3988,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Serbia",
      "source": {
@@ -4640,7 +4732,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Serbia",
      "source": {
@@ -5591,7 +5684,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Serbia",
      "source": {
@@ -6445,7 +6539,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Turkey",
      "source": {
@@ -7453,7 +7548,8 @@
       "KOS-5912",
       "KOS-5913",
       "KOS-5914",
-      "KOS-5915"
+      "KOS-5915",
+      "karadak"
      ],
      "owner": "Turkey",
      "source": {
