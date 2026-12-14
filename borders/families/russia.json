@@ -248,7 +248,11 @@
     "az-2021-vardenis",
     "az-2022-jermuk",
     "az-2022-sotk",
-    "az-2022-syunik"
+    "az-2022-syunik",
+    "artsvashen",
+    "karki",
+    "yukhari-askipara",
+    "barkhudarly"
    ],
    "from": 1815,
    "why": "The Caucasus (Georgia, Armenia, Azerbaijan, the North Caucasus, and Kars, Ardahan, Artvin and Igdir in Turkey), from the end of the Napoleonic wars"
@@ -299,7 +303,26 @@
      "pieces": [
       "AZE-4838",
       "AZE-1739",
-      "AZE-1734",
+      "AZE-1734"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1992-01-06",
+      "note": "Held by the Armenian forces of the self-declared Republic of Artsakh (Nagorno-Karabakh Republic) since the war of 1988-1994; recognised by no UN member, not even Armenia",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
       "tartar-west"
      ],
      "owner": "Azerbaijan",
@@ -309,13 +332,13 @@
      },
      "hatch": {
       "by": "Republic of Artsakh",
-      "since": "1992-05-18",
-      "note": "Held by the Armenian forces of the self-declared Republic of Artsakh (Nagorno-Karabakh Republic) since the war of 1988-1994, with Shusha and Lachin taken in May 1992; recognised by no UN member, not even Armenia",
+      "since": "1993-06-27",
+      "note": "Held by the Armenian forces of the self-declared Republic of Artsakh (Nagorno-Karabakh Republic) since the war of 1988-1994; recognised by no UN member, not even Armenia. Azerbaijan held most of the Martakert area from July 1992 to June 1993",
       "source": {
        "title": "Republic of Artsakh (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
       },
-      "rough": true
+      "occupied": true
      }
     }
    ]
@@ -366,19 +389,16 @@
    ]
   },
   {
-   "date": "2020-11-10",
-   "what": "The 2020 war: Azerbaijan retakes Shusha, Hadrut and the districts in the south, and the ceasefire of 10 November hands back Agdam, Kalbajar and Lachin by 1 December",
+   "date": "2020-12-01",
+   "what": "The Lachin district goes back to Azerbaijan under the ceasefire of 10 November 2020; a corridor through it stays under Russian peacekeepers until 2022",
    "source": {
-    "title": "2020 Nagorno-Karabakh ceasefire agreement (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/2020_Nagorno-Karabakh_ceasefire_agreement"
+    "title": "Lachin corridor (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lachin_corridor"
    },
-   "confidence": "rough",
+   "confidence": "close",
    "before": [
     {
      "pieces": [
-      "AZE-1737",
-      "AZE-5565",
-      "hadrut",
       "AZE-1735"
      ],
      "owner": "Azerbaijan",
@@ -389,37 +409,261 @@
      "hatch": {
       "by": "Republic of Artsakh",
       "since": "1992-05-18",
-      "note": "Held by the Armenian forces of the self-declared Republic of Artsakh (Nagorno-Karabakh Republic) since the war of 1988-1994, with Shusha and Lachin taken in May 1992; recognised by no UN member, not even Armenia",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in May 1992 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
       "source": {
        "title": "Republic of Artsakh (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
       },
-      "rough": true
+      "occupied": true
      }
-    },
+    }
+   ]
+  },
+  {
+   "date": "2020-11-25",
+   "what": "The Kalbajar district goes back to Azerbaijan under the ceasefire of 10 November 2020",
+   "source": {
+    "title": "Second Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
     {
      "pieces": [
-      "AZE-1682",
-      "AZE-1736",
-      "AZE-1740",
-      "AZE-1699",
-      "agdam-west",
-      "fuzuli-west"
+      "AZE-1682"
      ],
      "owner": "Azerbaijan",
      "source": {
-      "title": "First Nagorno-Karabakh War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1993-04-03",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in April 1993 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-11-20",
+   "what": "The Agdam district goes back to Azerbaijan under the ceasefire of 10 November 2020",
+   "source": {
+    "title": "Second Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "agdam-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1993-07-23",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in July 1993 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-11-08",
+   "what": "Azerbaijani forces take Shusha; Armenia agrees to a ceasefire two days later",
+   "source": {
+    "title": "Battle of Shusha (2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shusha_(2020)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1737",
+      "AZE-5565"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1992-05-08",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in May 1992 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-10-25",
+   "what": "The 2020 war: Azerbaijani forces take Qubadli",
+   "source": {
+    "title": "Second Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1736"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1993-08-31",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in August 1993 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-10-20",
+   "what": "The 2020 war: Azerbaijani forces take Zangilan",
+   "source": {
+    "title": "Second Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1740"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
      },
      "hatch": {
       "by": "Republic of Artsakh",
       "since": "1993-10-30",
-      "note": "Districts of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in 1993 (Kalbajar in April, Agdam in July, Fuzuli, Jabrayil and Qubadli in August, Zangilan in October), held until 2020 (UN Security Council resolutions 822, 853, 874 and 884)",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in October 1993 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
       "source": {
-       "title": "First Nagorno-Karabakh War (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
       },
-      "rough": true
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-10-17",
+   "what": "The 2020 war: Azerbaijani forces take Fuzuli",
+   "source": {
+    "title": "Second Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fuzuli-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1993-08-23",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in August 1993 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-10-14",
+   "what": "The 2020 war: Azerbaijani forces take Hadrut, in the south of Nagorno-Karabakh",
+   "source": {
+    "title": "Hadrut offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hadrut_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hadrut"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1992-01-06",
+      "note": "Held by the Armenian forces of the self-declared Republic of Artsakh (Nagorno-Karabakh Republic) since the war of 1988-1994; recognised by no UN member, not even Armenia",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-10-09",
+   "what": "The 2020 war: Azerbaijani forces take Jabrayil",
+   "source": {
+    "title": "Second Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1699"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1993-08-23",
+      "note": "A district of Azerbaijan around Nagorno-Karabakh taken by Armenian forces in August 1993 and held until 2020 (UN Security Council resolutions 822, 853, 874 and 884 called for their withdrawal)",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
      }
     }
    ]
@@ -607,26 +851,21 @@
   },
   {
    "date": "1993-10-30",
-   "what": "Armenian forces take the districts of Azerbaijan around Nagorno-Karabakh during 1993: Kalbajar, Agdam, Fuzuli, Jabrayil, Qubadli and Zangilan",
+   "what": "Armenian forces take Zangilan, the last district they take around Nagorno-Karabakh",
    "source": {
     "title": "First Nagorno-Karabakh War (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
    },
-   "confidence": "rough",
+   "confidence": "close",
    "before": [
     {
      "pieces": [
-      "AZE-1682",
-      "AZE-1736",
-      "AZE-1740",
-      "AZE-1699",
-      "agdam-west",
-      "fuzuli-west"
+      "AZE-1740"
      ],
      "owner": "Azerbaijan",
      "source": {
-      "title": "Azerbaijan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Azerbaijan"
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
      }
     }
    ]
@@ -654,6 +893,168 @@
    ]
   },
   {
+   "date": "1993-08-31",
+   "what": "Armenian forces take Qubadli",
+   "source": {
+    "title": "First Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1736"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-08-23",
+   "what": "Armenian forces take Fuzuli and Jabrayil",
+   "source": {
+    "title": "First Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1699",
+      "fuzuli-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-08-23",
+   "what": "The Talysh-Mughan Autonomous Republic collapses and Baku takes back Lankaran",
+   "source": {
+    "title": "Talysh-Mughan Autonomous Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Talysh-Mughan_Autonomous_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1707",
+      "AZE-5562",
+      "AZE-1695",
+      "AZE-1709",
+      "AZE-1720",
+      "AZE-1708",
+      "AZE-1700",
+      "AZE-1698"
+     ],
+     "owner": "Talysh-Mughan Autonomous Republic",
+     "source": {
+      "title": "Talysh-Mughan Autonomous Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talysh-Mughan_Autonomous_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-07-23",
+   "what": "Armenian forces take Agdam",
+   "source": {
+    "title": "First Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "agdam-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-06-27",
+   "what": "Armenian forces retake Martakert, lost in July 1992",
+   "source": {
+    "title": "First Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tartar-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-06-21",
+   "what": "Alikram Hummatov proclaims the Talysh-Mughan Autonomous Republic in Lankaran, during the June 1993 crisis",
+   "source": {
+    "title": "Talysh-Mughan Autonomous Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Talysh-Mughan_Autonomous_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1707",
+      "AZE-5562",
+      "AZE-1695",
+      "AZE-1709",
+      "AZE-1720",
+      "AZE-1708",
+      "AZE-1700",
+      "AZE-1698"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Talysh-Mughan Autonomous Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talysh-Mughan_Autonomous_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-04-03",
+   "what": "Armenian forces take Kalbajar, between Nagorno-Karabakh and Armenia",
+   "source": {
+    "title": "First Nagorno-Karabakh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1682"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
    "date": "1992-10-06",
    "what": "War in Abkhazia: Abkhaz forces retake Gagra and hold the land west of the Gumista, with Gudauta as their base",
    "source": {
@@ -670,6 +1071,79 @@
      "source": {
       "title": "Georgia (country) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Georgia_(country)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-08-08",
+   "what": "Azerbaijani forces take Artsvashen, an Armenian exclave inside Azerbaijan",
+   "source": {
+    "title": "Artsvashen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Artsvashen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "artsvashen"
+     ],
+     "owner": "Armenia",
+     "source": {
+      "title": "Artsvashen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Artsvashen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-07-04",
+   "what": "Operation Goranboy: Azerbaijani forces take Martakert and most of the north of Nagorno-Karabakh",
+   "source": {
+    "title": "Operation Goranboy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Goranboy"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tartar-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Artsakh (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+     },
+     "hatch": {
+      "by": "Republic of Artsakh",
+      "since": "1992-01-06",
+      "note": "Held by the Armenian forces of the self-declared Republic of Artsakh (Nagorno-Karabakh Republic) since the war of 1988-1994; recognised by no UN member, not even Armenia",
+      "source": {
+       "title": "Republic of Artsakh (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-07-01",
+   "what": "Armenian forces take Yukhari Askipara, an Azerbaijani exclave inside Armenia",
+   "source": {
+    "title": "Yuxarı Əskipara (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yuxarı_Əskipara"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yukhari-askipara"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Yuxarı Əskipara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yuxarı_Əskipara"
      }
     }
    ]
@@ -697,10 +1171,74 @@
   },
   {
    "date": "1992-05-18",
-   "what": "Armenian forces take Shusha and Lachin, linking Nagorno-Karabakh with Armenia",
+   "what": "Armenian forces take Lachin, linking Nagorno-Karabakh with Armenia",
    "source": {
-    "title": "First Nagorno-Karabakh War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+    "title": "Capture of Lachin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Lachin"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1735"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-05-08",
+   "what": "Armenian forces take Shusha",
+   "source": {
+    "title": "Capture of Shusha (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Shusha"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1737",
+      "AZE-5565"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-04-27",
+   "what": "Armenian forces take Barkhudarly, an Azerbaijani exclave inside Armenia",
+   "source": {
+    "title": "Barxudarlı (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barxudarlı"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "barkhudarly"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Barxudarlı (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barxudarlı"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-01-06",
+   "what": "Nagorno-Karabakh declares its independence; its Armenian forces hold most of it, while Azerbaijan holds Shusha, Khojaly (until February) and some villages",
+   "source": {
+    "title": "Republic of Artsakh (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
    },
    "confidence": "rough",
    "before": [
@@ -708,17 +1246,14 @@
      "pieces": [
       "AZE-4838",
       "AZE-1739",
-      "AZE-1737",
-      "AZE-5565",
       "AZE-1734",
       "hadrut",
-      "tartar-west",
-      "AZE-1735"
+      "tartar-west"
      ],
      "owner": "Azerbaijan",
      "source": {
-      "title": "Nagorno-Karabakh Autonomous Oblast (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nagorno-Karabakh_Autonomous_Oblast"
+      "title": "First Nagorno-Karabakh War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Nagorno-Karabakh_War"
      }
     }
    ]
@@ -919,6 +1454,27 @@
      "source": {
       "title": "South Ossetian Autonomous Oblast (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/South_Ossetian_Autonomous_Oblast"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-01-19",
+   "what": "Armenian forces take Karki, an exclave of Nakhchivan inside Armenia",
+   "source": {
+    "title": "Karki, Azerbaijan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karki,_Azerbaijan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "karki"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Karki, Azerbaijan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karki,_Azerbaijan"
      }
     }
    ]
@@ -6400,6 +6956,27 @@
    ]
   },
   {
+   "date": "1921-10-13",
+   "what": "The Treaty of Kars sets the borders of Nakhchivan; the village of Karki is left to it as an exclave",
+   "source": {
+    "title": "Treaty of Kars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Kars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "karki"
+     ],
+     "owner": "Armenia",
+     "source": {
+      "title": "Karki, Azerbaijan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karki,_Azerbaijan"
+     }
+    }
+   ]
+  },
+  {
    "date": "1921-08-14",
    "what": "The Tuvan People's Republic is proclaimed in the former Uryankhay Krai, a Russian protectorate since 1914",
    "source": {
@@ -7151,6 +7728,31 @@
    ]
   },
   {
+   "date": "1919-08-22",
+   "what": "The Karabakh Council accepts Azerbaijani rule until the Paris Peace Conference decides",
+   "source": {
+    "title": "Karabakh Council (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karabakh_Council"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-4838",
+      "AZE-1739",
+      "AZE-1734",
+      "hadrut",
+      "tartar-west"
+     ],
+     "owner": "Karabakh Council",
+     "source": {
+      "title": "Karabakh Council (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karabakh_Council"
+     }
+    }
+   ]
+  },
+  {
    "date": "1919-08-08",
    "what": "Polish forces take Minsk and push the front to the Berezina",
    "source": {
@@ -7169,6 +7771,33 @@
      "source": {
       "title": "Polish–Soviet War (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Polish–Soviet_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-07-25",
+   "what": "Azerbaijani and Ottoman-led forces drive the Armenian army out of Nakhchivan",
+   "source": {
+    "title": "Armenian–Azerbaijani war (1918–1920) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armenian–Azerbaijani_war_(1918–1920)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-2419",
+      "AZE-2415",
+      "AZE-5567",
+      "AZE-2420",
+      "AZE-2423",
+      "AZE-2421",
+      "AZE-2422"
+     ],
+     "owner": "Armenia",
+     "source": {
+      "title": "Armenian–Azerbaijani war (1918–1920) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Armenian–Azerbaijani_war_(1918–1920)"
      }
     }
    ]
@@ -7193,6 +7822,71 @@
      "source": {
       "title": "West Ukrainian People's Republic (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/West_Ukrainian_People's_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-06-15",
+   "what": "The army of the Azerbaijan Democratic Republic takes Lankaran and ends the Mughan Soviet Republic",
+   "source": {
+    "title": "Mughan Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mughan_Soviet_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1707",
+      "AZE-5562",
+      "AZE-1695",
+      "AZE-1709",
+      "AZE-1720",
+      "AZE-1708",
+      "AZE-1700",
+      "AZE-1698"
+     ],
+     "owner": "Mughan",
+     "source": {
+      "title": "Mughan Soviet Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mughan_Soviet_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-06-13",
+   "what": "Armenian troops take Nakhchivan and Sharur",
+   "source": {
+    "title": "Armenian–Azerbaijani war (1918–1920) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armenian–Azerbaijani_war_(1918–1920)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-2419",
+      "AZE-2415",
+      "AZE-5567",
+      "AZE-2420",
+      "AZE-2423",
+      "AZE-2421",
+      "AZE-2422"
+     ],
+     "owner": "Republic of Aras",
+     "source": {
+      "title": "Republic of Aras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Aras"
+     }
+    },
+    {
+     "pieces": [
+      "AZE-2418"
+     ],
+     "owner": "Republic of Aras",
+     "source": {
+      "title": "Republic of Aras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Aras"
      }
     }
    ]
@@ -7647,6 +8341,44 @@
      "source": {
       "title": "Duchy of Bukovina (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Duchy_of_Bukovina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-25",
+   "what": "The Ottoman army leaves Nakhchivan after the Armistice of Mudros; local Muslim leaders set up the Republic of Aras",
+   "source": {
+    "title": "Republic of Aras (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Aras"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-2419",
+      "AZE-2415",
+      "AZE-5567",
+      "AZE-2420",
+      "AZE-2423",
+      "AZE-2421",
+      "AZE-2418",
+      "AZE-2422"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Aras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Aras"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1918-07-18",
+      "note": "Held by the Ottoman army, July to November 1918; the Treaty of Batum of June 1918 had given most of Nakhchivan to the Ottoman Empire",
+      "source": {
+       "title": "Treaty of Batum (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treaty_of_Batum"
+      },
+      "occupied": true
      }
     }
    ]
@@ -8205,7 +8937,7 @@
   },
   {
    "date": "1918-09-15",
-   "what": "The Ottoman Army of Islam takes Baku for the Azerbaijan Democratic Republic",
+   "what": "The Ottoman Army of Islam takes Baku from the Centrocaspian Dictatorship for the Azerbaijan Democratic Republic",
    "source": {
     "title": "Battle of Baku (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Baku"
@@ -8218,7 +8950,7 @@
       "AZE-1690",
       "AZE-1717"
      ],
-     "owner": "Russia",
+     "owner": "Centrocaspian Dictatorship",
      "source": {
       "title": "Centrocaspian Dictatorship (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Centrocaspian_Dictatorship"
@@ -8264,6 +8996,110 @@
      "source": {
       "title": "Arkhangelsk Governorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Arkhangelsk_Governorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-08-01",
+   "what": "Russian officers set up the Provisional Military Dictatorship of Mughan in Lankaran, refusing Azerbaijani rule",
+   "source": {
+    "title": "Mughan Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mughan_Soviet_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1707",
+      "AZE-5562",
+      "AZE-1695",
+      "AZE-1709",
+      "AZE-1720",
+      "AZE-1708",
+      "AZE-1700",
+      "AZE-1698"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Mughan Soviet Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mughan_Soviet_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-08-01",
+   "what": "The Baku Commune falls; the Centrocaspian Dictatorship takes over Baku and calls in British troops",
+   "source": {
+    "title": "Centrocaspian Dictatorship (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Centrocaspian_Dictatorship"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1689",
+      "AZE-1690",
+      "AZE-1717"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Baku Commune (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baku_Commune"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-07-22",
+   "what": "The Armenians of Mountainous Karabakh set up their own government, later the Karabakh Council",
+   "source": {
+    "title": "Karabakh Council (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karabakh_Council"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-4838",
+      "AZE-1739",
+      "AZE-1734",
+      "hadrut",
+      "tartar-west"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Karabakh Council (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karabakh_Council"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-07-18",
+   "what": "The Ottoman army takes Nakhchivan",
+   "source": {
+    "title": "Treaty of Batum (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Batum"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-2419",
+      "AZE-2415",
+      "AZE-5567",
+      "AZE-2420",
+      "AZE-2423",
+      "AZE-2421",
+      "AZE-2418",
+      "AZE-2422"
+     ],
+     "owner": "Azerbaijan",
+     "source": {
+      "title": "Republic of Aras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Aras"
      }
     }
    ]
@@ -10788,6 +11624,36 @@
    ]
   },
   {
+   "date": "1844-06-01",
+   "what": "Russia storms Elisu and abolishes the sultanate after Sultan Daniyal goes over to Imam Shamil",
+   "source": {
+    "title": "Elisu Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Elisu_Sultanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1726"
+     ],
+     "owner": "Elisu Sultanate",
+     "source": {
+      "title": "Elisu Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Elisu_Sultanate"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1803-04-01",
+      "note": "Under Russian protection since 1803",
+      "source": {
+       "title": "Elisu Sultanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Elisu_Sultanate"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1840-03-01",
    "what": "Chechnya rises against Russia and joins Shamil's Imamate",
    "source": {
@@ -10826,6 +11692,37 @@
      "source": {
       "title": "Principality of Svaneti (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-04-01",
+   "what": "After a revolt, Russia ends the self-rule of the Jar-Balakan communities and makes them the Jar oblast",
+   "source": {
+    "title": "Jar-Balakan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jar-Balakan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1731",
+      "AZE-1723"
+     ],
+     "owner": "Jar-Balakan",
+     "source": {
+      "title": "Jar-Balakan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jar-Balakan"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1803-04-01",
+      "note": "Paying tribute to Russia since 1803",
+      "source": {
+       "title": "Jar-Balakan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Jar-Balakan"
+      }
      }
     }
    ]
@@ -11017,7 +11914,8 @@
       "TUR-4840",
       "az-2021-vardenis",
       "az-2022-sotk",
-      "az-2022-jermuk"
+      "az-2022-jermuk",
+      "karki"
      ],
      "owner": "Iran",
      "source": {
@@ -11062,6 +11960,32 @@
       },
       "occupied": true
      }
+    },
+    {
+     "pieces": [
+      "AZE-1707",
+      "AZE-5562",
+      "AZE-1695",
+      "AZE-1709",
+      "AZE-1720",
+      "AZE-1708",
+      "AZE-1700",
+      "AZE-1698"
+     ],
+     "owner": "Talysh Khanate",
+     "source": {
+      "title": "Talysh Khanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talysh_Khanate"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1826-07-28",
+      "note": "Khan Mir Hasan threw out the Russians in 1826 and held the khanate for the shah until the Treaty of Turkmenchay",
+      "source": {
+       "title": "Talysh Khanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Talysh_Khanate"
+      }
+     }
     }
    ]
   },
@@ -11086,7 +12010,8 @@
       "TUR-4840",
       "az-2021-vardenis",
       "az-2022-sotk",
-      "az-2022-jermuk"
+      "az-2022-jermuk",
+      "karki"
      ],
      "owner": "Iran",
      "source": {
@@ -11126,6 +12051,172 @@
    ]
   },
   {
+   "date": "1826-09-25",
+   "what": "Battle of Ganja: Russia defeats Abbas Mirza and takes back the land Persia recovered in the summer",
+   "source": {
+    "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1679",
+      "AZE-1680",
+      "AZE-1685",
+      "AZE-1677",
+      "AZE-1681",
+      "AZE-5561",
+      "AZE-1686",
+      "AZE-1678",
+      "AZE-1727",
+      "AZE-5564",
+      "AZE-1725",
+      "AZE-1724",
+      "AZE-1692",
+      "AZE-1688",
+      "AZE-5566",
+      "AZE-1683",
+      "AZE-1716",
+      "AZE-1705",
+      "AZE-1693",
+      "AZE-1703",
+      "AZE-1706",
+      "AZE-1718",
+      "AZE-1721",
+      "AZE-1711",
+      "AZE-1694",
+      "AZE-5563",
+      "AZE-1682",
+      "AZE-1735",
+      "AZE-1736",
+      "AZE-1740",
+      "AZE-1699",
+      "AZE-1702",
+      "fuzuli-west",
+      "AZE-1697",
+      "AZE-4838",
+      "AZE-1739",
+      "AZE-1734",
+      "hadrut",
+      "tartar-west",
+      "AZE-1691",
+      "agdam-west",
+      "AZE-1738",
+      "AZE-1696",
+      "AZE-1722",
+      "AZE-1704"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1826-07-28",
+      "note": "Taken back by Persia in its offensive of summer 1826; Shusha held out",
+      "source": {
+       "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-07-28",
+   "what": "Persia invades: Abbas Mirza retakes Ganja, Karabakh (but not Shusha), Shirvan and Shaki, and Talysh goes over to him",
+   "source": {
+    "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1679",
+      "AZE-1680",
+      "AZE-1685",
+      "AZE-1677",
+      "AZE-1681",
+      "AZE-5561",
+      "AZE-1686",
+      "AZE-1678",
+      "AZE-1727",
+      "AZE-5564",
+      "AZE-1725",
+      "AZE-1724",
+      "AZE-1692",
+      "AZE-1688",
+      "AZE-5566",
+      "AZE-1683",
+      "AZE-1716",
+      "AZE-1705",
+      "AZE-1693",
+      "AZE-1703",
+      "AZE-1706",
+      "AZE-1718",
+      "AZE-1721",
+      "AZE-1711",
+      "AZE-1694",
+      "AZE-5563",
+      "AZE-1682",
+      "AZE-1735",
+      "AZE-1736",
+      "AZE-1740",
+      "AZE-1699",
+      "AZE-1702",
+      "fuzuli-west",
+      "AZE-1697",
+      "AZE-4838",
+      "AZE-1739",
+      "AZE-1734",
+      "hadrut",
+      "tartar-west",
+      "AZE-1691",
+      "agdam-west",
+      "AZE-1738",
+      "AZE-1696",
+      "AZE-1722",
+      "AZE-1704"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+     }
+    },
+    {
+     "pieces": [
+      "AZE-1707",
+      "AZE-5562",
+      "AZE-1695",
+      "AZE-1709",
+      "AZE-1720",
+      "AZE-1708",
+      "AZE-1700",
+      "AZE-1698"
+     ],
+     "owner": "Talysh Khanate",
+     "source": {
+      "title": "Talysh Khanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talysh_Khanate"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1802-01-01",
+      "note": "Under Russian protection since 1802, confirmed by the Treaty of Gulistan in 1813",
+      "source": {
+       "title": "Talysh Khanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Talysh_Khanate"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1824-01-01",
    "what": "Russia abolishes the khanship of the Junior juz and rules its Kazakhs from Orenburg",
    "source": {
@@ -11153,6 +12244,59 @@
       "source": {
        "title": "Junior jüz (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Junior_jüz"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1822-11-21",
+   "what": "The khan of Karabakh, Mehdi Qoli Khan, flees to Persia; Russia abolishes the khanate",
+   "source": {
+    "title": "Karabakh Khanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karabakh_Khanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1682",
+      "AZE-1735",
+      "AZE-1736",
+      "AZE-1740",
+      "AZE-1699",
+      "AZE-1702",
+      "fuzuli-west",
+      "AZE-1697",
+      "AZE-1737",
+      "AZE-5565",
+      "AZE-4838",
+      "AZE-1739",
+      "AZE-1734",
+      "hadrut",
+      "tartar-west",
+      "AZE-1691",
+      "agdam-west",
+      "AZE-1738",
+      "AZE-1696",
+      "AZE-1722",
+      "AZE-1704",
+      "ARM-1732",
+      "az-2021-sev",
+      "az-2022-syunik"
+     ],
+     "owner": "Karabakh Khanate",
+     "source": {
+      "title": "Karabakh Khanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karabakh_Khanate"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1805-05-14",
+      "note": "Under Russian protection since the Treaty of Kurekchay (1805)",
+      "source": {
+       "title": "Karabakh Khanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Karabakh_Khanate"
       }
      }
     }
@@ -11189,6 +12333,82 @@
       "source": {
        "title": "Middle jüz (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Middle_jüz"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-08-01",
+   "what": "Mostafa Khan of Shirvan flees to Persia; Russia abolishes the khanate",
+   "source": {
+    "title": "Shirvan Khanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shirvan_Khanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1716",
+      "AZE-1705",
+      "AZE-1693",
+      "AZE-1703",
+      "AZE-1706",
+      "AZE-1718",
+      "AZE-1721",
+      "AZE-1711",
+      "AZE-1694",
+      "AZE-5563"
+     ],
+     "owner": "Shirvan Khanate",
+     "source": {
+      "title": "Shirvan Khanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shirvan_Khanate"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1806-01-06",
+      "note": "Under Russian protection since 1806",
+      "source": {
+       "title": "Shirvan Khanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Shirvan_Khanate"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-08-01",
+   "what": "Ismail Khan of Shaki dies without an heir and Russia abolishes the khanate",
+   "source": {
+    "title": "Shaki Khanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shaki_Khanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "AZE-1727",
+      "AZE-5564",
+      "AZE-1725",
+      "AZE-1724",
+      "AZE-1692",
+      "AZE-1688",
+      "AZE-5566",
+      "AZE-1683"
+     ],
+     "owner": "Shaki Khanate",
+     "source": {
+      "title": "Shaki Khanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shaki_Khanate"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1805-05-21",
+      "note": "Under Russian protection since the treaty of 1805",
+      "source": {
+       "title": "Shaki Khanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Shaki_Khanate"
       }
      }
     }
