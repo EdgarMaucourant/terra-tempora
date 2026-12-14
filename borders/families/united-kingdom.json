@@ -88,6 +88,7 @@
     "KWT",
     "CYP",
     "CYN",
+    "nicosia-enclave",
     "SOL",
     "SOM",
     "JAM",
@@ -999,6 +1000,36 @@
    ]
   },
   {
+   "date": "1975-02-13",
+   "what": "The Turkish Cypriot leadership proclaims the Turkish Federated State of Cyprus in the north held by the Turkish army",
+   "source": {
+    "title": "Turkish Federated State of Cyprus (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkish_Federated_State_of_Cyprus"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CYN"
+     ],
+     "owner": "Cyprus",
+     "source": {
+      "title": "Turkish invasion of Cyprus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1974-08-16",
+      "note": "Taken by the Turkish army in July and August 1974, after the Greek junta-backed coup against President Makarios",
+      "source": {
+       "title": "Turkish invasion of Cyprus (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1974-08-16",
    "what": "Turkish forces end their second offensive holding the north of Cyprus",
    "source": {
@@ -1015,6 +1046,25 @@
      "source": {
       "title": "Cyprus (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cyprus"
+     }
+    },
+    {
+     "pieces": [
+      "nicosia-enclave"
+     ],
+     "owner": "Cyprus",
+     "source": {
+      "title": "Turkish Cypriot enclaves (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Turkish_Cypriot_enclaves"
+     },
+     "hatch": {
+      "by": "Turkish Cypriots",
+      "since": "1963-12-30",
+      "note": "After the fighting of Christmas 1963, Turkish Cypriots held north Nicosia and the road to the Kyrenia range behind the Green Line, run from 1967 by the Turkish Cypriot Provisional Administration; drawn roughly. Smaller enclaves (Kokkina, Lefka, Louroujina and others) are too small to draw",
+      "source": {
+       "title": "Turkish Cypriot enclaves (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Turkish_Cypriot_enclaves"
+      }
      }
     }
    ]
@@ -1812,6 +1862,27 @@
       "url": "https://en.wikipedia.org/wiki/Federation_of_Rhodesia_and_Nyasaland"
      },
      "territory": "Federation of Rhodesia and Nyasaland"
+    }
+   ]
+  },
+  {
+   "date": "1963-12-30",
+   "what": "The Green Line divides Nicosia after the Christmas 1963 fighting; Turkish Cypriots hold their enclaves",
+   "source": {
+    "title": "Cypriot intercommunal violence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cypriot_intercommunal_violence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "nicosia-enclave"
+     ],
+     "owner": "Cyprus",
+     "source": {
+      "title": "Cyprus (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cyprus"
+     }
     }
    ]
   },
