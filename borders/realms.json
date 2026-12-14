@@ -442,7 +442,10 @@
     "label": "Azerbaijan Democratic Republic",
     "labelFr": "République démocratique d'Azerbaïdjan",
     "labelEs": "República Democrática de Azerbaiyán",
-    "note": "Independent from May 1918 until the Red Army invasion of April 1920"
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Independent from May 1918 until the Red Army invasion of April 1920; ruled by the National Council, then from December 1918 by a parliament"
    },
    {
     "from": "1920-04-28",
@@ -453,15 +456,21 @@
     "label": "Azerbaijan SSR",
     "labelFr": "RSS d'Azerbaïdjan",
     "labelEs": "RSS de Azerbaiyán",
+    "detail": "Communist republic",
+    "detailFr": "République communiste",
+    "detailEs": "República comunista",
     "note": "A republic of the Soviet Union from 1922, within the Transcaucasian SFSR until 1936"
    },
    {
-    "from": "1991-12-26",
-    "name": "Azerbaijan",
+    "from": "1991-10-18",
+    "name": "Republic of Azerbaijan",
     "wikipedia": "Azerbaijan",
-    "fr": "Azerbaïdjan",
-    "es": "Azerbaiyán",
-    "note": "Independent since the end of the Soviet Union"
+    "fr": "République d'Azerbaïdjan",
+    "es": "República de Azerbaiyán",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Independence restored by the Constitutional Act of 18 October 1991; the constitution of 1995 gives the president wide powers"
    }
   ],
   "group": "Soviet Union",
@@ -8566,5 +8575,101 @@
   "fr": "Khanat d'Erevan",
   "es": "Kanato de Ereván",
   "note": "A province of Qajar Persia ruled by a khan (sardar) appointed by the shah; taken by Russia in 1827 and ceded at Turkmenchay in 1828"
+ },
+ "Karabakh Khanate": {
+  "wikipedia": "Karabakh Khanate",
+  "fr": "Khanat du Karabagh",
+  "es": "Kanato de Karabaj",
+  "note": "Ruled from Shusha by the Javanshir khans; under Russian protection from 1805, abolished in 1822"
+ },
+ "Shaki Khanate": {
+  "wikipedia": "Shaki Khanate",
+  "fr": "Khanat de Shaki",
+  "es": "Kanato de Shaki",
+  "note": "Under Russian protection from 1805, abolished in 1819"
+ },
+ "Shirvan Khanate": {
+  "wikipedia": "Shirvan Khanate",
+  "fr": "Khanat de Chirvan",
+  "es": "Kanato de Shirván",
+  "note": "Ruled from Shamakhi; under Russian protection from 1806, abolished in 1820"
+ },
+ "Talysh Khanate": {
+  "wikipedia": "Talysh Khanate",
+  "fr": "Khanat de Talych",
+  "es": "Kanato de Talish",
+  "note": "Ruled from Lankaran; under Russian protection from 1802, it went over to Persia in 1826 and was ceded to Russia in 1828"
+ },
+ "Elisu Sultanate": {
+  "wikipedia": "Elisu Sultanate",
+  "fr": "Sultanat d'Elisu",
+  "es": "Sultanato de Elisu",
+  "note": "A small sultanate in the hills of Qakh, under Russian protection from 1803, abolished in 1844"
+ },
+ "Jar-Balakan": {
+  "wikipedia": "Jar-Balakan",
+  "fr": "Djaro-Belokani",
+  "es": "Yar-Balakán",
+  "note": "Self-governing Avar and Tsakhur communities of Jar and Balakan, paying tribute to Russia from 1803 until their self-rule ended in 1830"
+ },
+ "Centrocaspian Dictatorship": {
+  "wikipedia": "Centrocaspian Dictatorship",
+  "fr": "Dictature centrocaspienne",
+  "es": "Dictadura del Caspio Central",
+  "note": "Baku's government after the fall of the Baku Commune, August to September 1918, defended with British help against the Ottoman-Azerbaijani army"
+ },
+ "Mughan": {
+  "wikipedia": "Mughan Soviet Republic",
+  "fr": "Moughan",
+  "es": "Mugán",
+  "note": "Lankaran and the Mughan steppe, held against the Azerbaijan Democratic Republic by Russian settlers and officers from August 1918, then by a Soviet republic from April 1919, until June 1919",
+  "periods": [
+   {
+    "from": "1918-08-01",
+    "name": "Provisional Military Dictatorship of Mughan",
+    "wikipedia": "Mughan Soviet Republic",
+    "fr": "Dictature militaire provisoire de Moughan",
+    "es": "Dictadura militar provisional de Mugán",
+    "label": "Mughan",
+    "labelFr": "Moughan",
+    "labelEs": "Mugán",
+    "detail": "Military government",
+    "detailFr": "Gouvernement militaire",
+    "detailEs": "Gobierno militar",
+    "note": "Russian officers who wanted Mughan to stay part of Russia; renamed the Mughan Territorial Administration in December 1918"
+   },
+   {
+    "from": "1919-04-25",
+    "name": "Mughan Soviet Republic",
+    "wikipedia": "Mughan Soviet Republic",
+    "fr": "République soviétique de Moughan",
+    "es": "República Soviética de Mugán",
+    "label": "Mughan Soviet Republic",
+    "labelFr": "République soviétique de Moughan",
+    "labelEs": "República Soviética de Mugán",
+    "detail": "Soviet republic",
+    "detailFr": "République soviétique",
+    "detailEs": "República soviética",
+    "note": "Pro-Bolshevik councils took over in April 1919 and proclaimed the republic in May"
+   }
+  ]
+ },
+ "Republic of Aras": {
+  "wikipedia": "Republic of Aras",
+  "fr": "République de l'Araxe",
+  "es": "República de Aras",
+  "note": "A short-lived republic set up by Muslim leaders in Nakhchivan after the Ottoman withdrawal of November 1918"
+ },
+ "Karabakh Council": {
+  "wikipedia": "Karabakh Council",
+  "fr": "Conseil du Karabagh",
+  "es": "Consejo de Karabaj",
+  "note": "The government of the Armenians of Mountainous Karabakh from July 1918, which accepted Azerbaijani rule in August 1919"
+ },
+ "Talysh-Mughan Autonomous Republic": {
+  "wikipedia": "Talysh-Mughan Autonomous Republic",
+  "fr": "République autonome talych-moughan",
+  "es": "República Autónoma de Talysh-Mugán",
+  "note": "Proclaimed in Lankaran by Colonel Alikram Hummatov in June 1993, during the crisis that brought Heydar Aliyev to power; it collapsed in August 1993"
  }
 }
