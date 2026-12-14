@@ -243,7 +243,12 @@
     "imamate-dagestan",
     "sochi-okrug",
     "tuapse-coast",
-    "lori-neutral-zone"
+    "lori-neutral-zone",
+    "az-2021-sev",
+    "az-2021-vardenis",
+    "az-2022-jermuk",
+    "az-2022-sotk",
+    "az-2022-syunik"
    ],
    "from": 1815,
    "why": "The Caucasus (Georgia, Armenia, Azerbaijan, the North Caucasus, and Kars, Ardahan, Artvin and Igdir in Turkey), from the end of the Napoleonic wars"
@@ -311,6 +316,51 @@
        "url": "https://en.wikipedia.org/wiki/Republic_of_Artsakh"
       },
       "rough": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "2022-09-13",
+   "what": "Azerbaijani forces attack along the border and take heights inside Armenia near Jermuk, Sotk, Ishkhanasar and Nerkin Hand",
+   "source": {
+    "title": "September 2022 Armenia–Azerbaijan clashes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/September_2022_Armenia–Azerbaijan_clashes"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "az-2022-jermuk",
+      "az-2022-sotk",
+      "az-2022-syunik"
+     ],
+     "owner": "Armenia",
+     "source": {
+      "title": "Armenia–Azerbaijan border crisis (2021–present) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Armenia–Azerbaijan_border_crisis_(2021–present)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2021-05-12",
+   "what": "Azerbaijani troops cross several kilometres into Armenia around Lake Sev (Syunik) and near Vardenis (Gegharkunik)",
+   "source": {
+    "title": "Armenia–Azerbaijan border crisis (2021–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armenia–Azerbaijan_border_crisis_(2021–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "az-2021-sev",
+      "az-2021-vardenis"
+     ],
+     "owner": "Armenia",
+     "source": {
+      "title": "Armenia–Azerbaijan border crisis (2021–present) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Armenia–Azerbaijan_border_crisis_(2021–present)"
      }
     }
    ]
@@ -6381,7 +6431,9 @@
    "before": [
     {
      "pieces": [
-      "ARM-1732"
+      "ARM-1732",
+      "az-2021-sev",
+      "az-2022-syunik"
      ],
      "owner": "Republic of Mountainous Armenia",
      "source": {
@@ -6486,7 +6538,9 @@
    "before": [
     {
      "pieces": [
-      "ARM-1732"
+      "ARM-1732",
+      "az-2021-sev",
+      "az-2022-syunik"
      ],
      "owner": "Armenia",
      "source": {
@@ -10960,7 +11014,10 @@
       "ARM-1733",
       "ARM-1554",
       "ARM-1553",
-      "TUR-4840"
+      "TUR-4840",
+      "az-2021-vardenis",
+      "az-2022-sotk",
+      "az-2022-jermuk"
      ],
      "owner": "Iran",
      "source": {
@@ -11026,7 +11083,10 @@
       "ARM-1733",
       "ARM-1554",
       "ARM-1553",
-      "TUR-4840"
+      "TUR-4840",
+      "az-2021-vardenis",
+      "az-2022-sotk",
+      "az-2022-jermuk"
      ],
      "owner": "Iran",
      "source": {
