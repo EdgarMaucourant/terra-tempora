@@ -93,7 +93,23 @@
     "RUS-3200",
     "RUS-3468",
     "RUS-5482",
-    "ALD"
+    "ALD",
+    "irtysh-pavlodar",
+    "irtysh-east",
+    "gorkaya-line",
+    "bukey-west",
+    "ural-right-bank",
+    "bukey-atyrau",
+    "ural-right-atyrau",
+    "trans-ili",
+    "zharkent",
+    "kenesary-qostanay",
+    "kenesary-aqtobe",
+    "kenesary-karaganda",
+    "alash-aqtobe",
+    "yany-kurgan",
+    "hungry-steppe",
+    "bostanliq"
    ],
    "from": 1815,
    "why": "Russia and the other fourteen republics of the former Soviet Union, with the land held by breakaway states (Chechnya, Transnistria, Abkhazia, South Ossetia, Nagorno-Karabakh) hatched"
@@ -1480,6 +1496,48 @@
    ]
   },
   {
+   "date": "1971-06-28",
+   "what": "The Maktaaral and Kirov districts of the Hungry Steppe go back from the Uzbek SSR to the Kazakh SSR",
+   "source": {
+    "title": "Maktaaral District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Maktaaral_District"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hungry-steppe"
+     ],
+     "owner": "Uzbekistan",
+     "source": {
+      "title": "Maktaaral District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maktaaral_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1963-01-26",
+   "what": "Moscow transfers the cotton districts of the Hungry Steppe (Maktaaral, Kirov) from the Kazakh SSR to the Uzbek SSR",
+   "source": {
+    "title": "Maktaaral District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Maktaaral_District"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hungry-steppe"
+     ],
+     "owner": "Kazakhstan",
+     "source": {
+      "title": "Maktaaral District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maktaaral_District"
+     }
+    }
+   ]
+  },
+  {
    "date": "1957-01-09",
    "what": "The Karachay and Chechen peoples, deported in 1943-44, are allowed home: their highlands go back from the Georgian SSR to the Russian SFSR",
    "source": {
@@ -1533,6 +1591,27 @@
      "source": {
       "title": "Karelo-Finnish Soviet Socialist Republic (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Karelo-Finnish_Soviet_Socialist_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1956-02-13",
+   "what": "A decree of the Presidium of the Supreme Soviet transfers Bostanliq district and part of the Hungry Steppe from the Kazakh SSR to the Uzbek SSR",
+   "source": {
+    "title": "Boʻstonliq District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Boʻstonliq_District"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bostanliq"
+     ],
+     "owner": "Kazakhstan",
+     "source": {
+      "title": "Boʻstonliq District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Boʻstonliq_District"
      }
     }
    ]
@@ -6638,6 +6717,16 @@
       "title": "Karakalpak Autonomous Soviet Socialist Republic (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Karakalpak_Autonomous_Soviet_Socialist_Republic"
      }
+    },
+    {
+     "pieces": [
+      "bostanliq"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Boʻstonliq District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Boʻstonliq_District"
+     }
     }
    ]
   },
@@ -6739,7 +6828,8 @@
       "TJK-366",
       "TKM-352",
       "TKM-351",
-      "TKM-360"
+      "TKM-360",
+      "bostanliq"
      ],
      "owner": "Russia",
      "source": {
@@ -7584,6 +7674,28 @@
      "source": {
       "title": "Latvian Socialist Soviet Republic (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Latvian_Socialist_Soviet_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-12-10",
+   "what": "At Kyzyl-Kuga the West Alash Orda accepts Soviet rule and turns on the Whites; Soviet committees take over its land",
+   "source": {
+    "title": "Alash Autonomy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Alash_Autonomy"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KAZ-3201",
+      "alash-aqtobe"
+     ],
+     "owner": "Alash Autonomy",
+     "source": {
+      "title": "Alash Autonomy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alash_Autonomy"
      }
     }
    ]
@@ -9178,6 +9290,28 @@
    ]
   },
   {
+   "date": "1918-05-01",
+   "what": "The Kazakhs of the Ural steppe set up the Uil vilayat, from September 1918 the West Alash Orda at Zhympity, the western government of the Alash Autonomy",
+   "source": {
+    "title": "Alash Autonomy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Alash_Autonomy"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KAZ-3201",
+      "alash-aqtobe"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Alash Autonomy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alash_Autonomy"
+     }
+    }
+   ]
+  },
+  {
    "date": "1918-04-25",
    "what": "Ottoman forces take Kars, Ardahan and Batumi, ceded at Brest-Litovsk, and Surmalu in May",
    "source": {
@@ -10514,6 +10648,37 @@
    ]
   },
   {
+   "date": "1881-02-24",
+   "what": "Treaty of Saint Petersburg: Russia gives most of the Ili valley back to China but keeps its western end around Zharkent",
+   "source": {
+    "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zharkent"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1871-07-04",
+      "note": "Held by Russia since it occupied the Ili valley in 1871, during the Dungan revolt",
+      "source": {
+       "title": "Ili crisis (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ili_crisis"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1881-01-24",
    "what": "Russia storms the Turkmen fortress of Geok Tepe and annexes the Akhal oasis; Ashgabat is founded the same year",
    "source": {
@@ -10740,6 +10905,27 @@
      "source": {
       "title": "Khivan campaign of 1873 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Khivan_campaign_of_1873"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-07-04",
+   "what": "Russia occupies the Ili valley and Kulja, cut off from China by the Dungan revolt",
+   "source": {
+    "title": "Ili crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ili_crisis"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zharkent"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Treaty of Saint Petersburg (1881) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Saint_Petersburg_(1881)"
      }
     }
    ]
@@ -11036,7 +11222,8 @@
      "pieces": [
       "UZB-4828",
       "UZB-372",
-      "UZB-371"
+      "UZB-371",
+      "bostanliq"
      ],
      "owner": "Khanate of Kokand",
      "source": {
@@ -11110,7 +11297,8 @@
    "before": [
     {
      "pieces": [
-      "KAZ-3251"
+      "KAZ-3251",
+      "hungry-steppe"
      ],
      "owner": "Khanate of Kokand",
      "source": {
@@ -11162,6 +11350,27 @@
      "source": {
       "title": "Circassia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Circassia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-09-23",
+   "what": "Russia takes the Kokand forts of Yany-Kurgan and Julek on the Syr Darya",
+   "source": {
+    "title": "Capture of Yany-Kurgan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Yany-Kurgan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "yany-kurgan"
+     ],
+     "owner": "Khanate of Kokand",
+     "source": {
+      "title": "Capture of Yany-Kurgan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Capture_of_Yany-Kurgan"
      }
     }
    ]
@@ -11516,6 +11725,28 @@
    ]
   },
   {
+   "date": "1854-02-16",
+   "what": "Russia founds the fort of Verny (Almaty) south of the Ili; the Trans-Ili land becomes Russian",
+   "source": {
+    "title": "Almaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Almaty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "trans-ili",
+      "KAZ-4829"
+     ],
+     "owner": "Senior jüz",
+     "source": {
+      "title": "Senior jüz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senior_jüz"
+     }
+    }
+   ]
+  },
+  {
    "date": "1853-09-22",
    "what": "Nevelskoy's expedition founds the first Russian posts on Sakhalin",
    "source": {
@@ -11549,7 +11780,8 @@
     {
      "pieces": [
       "kokand-syr-darya",
-      "KAB"
+      "KAB",
+      "yany-kurgan"
      ],
      "owner": "Khanate of Kokand",
      "source": {
@@ -11603,7 +11835,7 @@
   },
   {
    "date": "1847-01-01",
-   "what": "The Kazakhs of the Senior juz come under Russian rule; the fort of Kopal is built in 1847 and Verny (Almaty) in 1854",
+   "what": "The sultans of the Senior juz accept Russian rule (1846) and Russia builds the fort of Kopal (1847) north of the Ili",
    "source": {
     "title": "Senior jüz (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Senior_jüz"
@@ -11613,12 +11845,67 @@
     {
      "pieces": [
       "KAZ-3207",
-      "KAZ-4829"
+      "KAZ-4829",
+      "trans-ili"
      ],
-     "owner": null,
+     "owner": "Senior jüz",
      "source": {
       "title": "Senior jüz (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Senior_jüz"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-03-01",
+   "what": "Russia's new forts on the Turgay and the Irgiz push Kenesary Khan south to the Senior juz, where he is killed in 1847",
+   "source": {
+    "title": "Kenesary Qasymuly (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kenesary_Qasymuly"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kenesary-qostanay",
+      "kenesary-aqtobe",
+      "kenesary-karaganda"
+     ],
+     "owner": "Kazakh Khanate",
+     "source": {
+      "title": "Kenesary Qasymuly (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kenesary_Qasymuly"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1845-10-01",
+   "what": "After the death of Jangir Khan, Russia abolishes the khanship of the Bukey Horde and rules it through a provisional council",
+   "source": {
+    "title": "Bukey Horde (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bukey_Horde"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bukey-west",
+      "bukey-atyrau"
+     ],
+     "owner": "Bukey Horde",
+     "source": {
+      "title": "Bukey Horde (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bukey_Horde"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1801-03-23",
+      "note": "Under Russian protection: Paul I let Sultan Bukey settle between the Ural and the Volga in 1801",
+      "source": {
+       "title": "Bukey Horde (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bukey_Horde"
+      }
      }
     }
    ]
@@ -11649,6 +11936,29 @@
        "title": "Elisu Sultanate (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Elisu_Sultanate"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-09-01",
+   "what": "Kenesary Kasymov, in revolt since 1837, is proclaimed khan of all the Kazakhs and rules the Turgay steppe",
+   "source": {
+    "title": "Kenesary Qasymuly (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kenesary_Qasymuly"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kenesary-qostanay",
+      "kenesary-aqtobe",
+      "kenesary-karaganda"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Kenesary Qasymuly (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kenesary_Qasymuly"
      }
     }
    ]
@@ -12230,7 +12540,10 @@
       "KAZ-3201",
       "KAZ-3198",
       "KAZ-3195",
-      "KAZ-3236"
+      "KAZ-3236",
+      "kenesary-aqtobe",
+      "alash-aqtobe",
+      "KAZ-3197"
      ],
      "owner": "Junior jüz",
      "source": {
@@ -12319,7 +12632,9 @@
       "KAZ-3205",
       "KAZ-3203",
       "KAZ-3196",
-      "KAZ-3206"
+      "KAZ-3206",
+      "kenesary-qostanay",
+      "kenesary-karaganda"
      ],
      "owner": "Middle jüz",
      "source": {
