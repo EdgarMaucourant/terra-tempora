@@ -1844,7 +1844,10 @@
     "label": "Democratic Republic of Georgia",
     "labelFr": "République démocratique de Géorgie",
     "labelEs": "República Democrática de Georgia",
-    "note": "Independent from May 1918 until the Red Army invasion of February 1921"
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Independent from May 1918 until the Red Army invasion of February 1921; a government responsible to the Constituent Assembly"
    },
    {
     "from": "1921-02-25",
@@ -1855,15 +1858,65 @@
     "label": "Georgian SSR",
     "labelFr": "RSS de Géorgie",
     "labelEs": "RSS de Georgia",
+    "detail": "Communist republic",
+    "detailFr": "République communiste",
+    "detailEs": "República comunista",
     "note": "A republic of the Soviet Union from 1922, within the Transcaucasian SFSR until 1936"
    },
    {
-    "from": "1991-12-26",
+    "from": "1991-04-09",
+    "name": "Republic of Georgia",
+    "wikipedia": "Georgia (country)",
+    "fr": "République de Géorgie",
+    "es": "República de Georgia",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Independence declared on 9 April 1991; Zviad Gamsakhurdia elected president in May 1991"
+   },
+   {
+    "from": "1992-01-06",
+    "name": "Republic of Georgia",
+    "wikipedia": "Georgia (country)",
+    "fr": "République de Géorgie",
+    "es": "República de Georgia",
+    "detail": "Military council, then State Council",
+    "detailFr": "Conseil militaire, puis Conseil d'État",
+    "detailEs": "Consejo Militar, luego Consejo de Estado",
+    "note": "The coup of December 1991 to January 1992 drove out President Gamsakhurdia; a Military Council, then a State Council led by Eduard Shevardnadze, ruled"
+   },
+   {
+    "from": "1995-08-24",
     "name": "Georgia",
     "wikipedia": "Georgia (country)",
     "fr": "Géorgie",
     "es": "Georgia",
-    "note": "Independent since the end of the Soviet Union"
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "The constitution of August 1995 named the country Georgia and created a strong president"
+   },
+   {
+    "from": "2004-02-06",
+    "name": "Georgia",
+    "wikipedia": "Georgia (country)",
+    "fr": "Géorgie",
+    "es": "Georgia",
+    "detail": "Semi-presidential republic",
+    "detailFr": "République semi-présidentielle",
+    "detailEs": "República semipresidencialista",
+    "note": "Constitutional amendments after the Rose Revolution created a prime minister answerable to parliament"
+   },
+   {
+    "from": "2013-11-17",
+    "name": "Georgia",
+    "wikipedia": "Georgia (country)",
+    "fr": "Géorgie",
+    "es": "Georgia",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "The 2010 amendments, in force from November 2013, moved most powers to the prime minister; the 2017 constitution made the president elected by an assembly from 2024"
    }
   ],
   "group": "Soviet Union",
@@ -8452,5 +8505,17 @@
   "fr": "Chypriotes turcs",
   "es": "Turcochipriotas",
   "hatchOnly": true
+ },
+ "Free Svanetia": {
+  "wikipedia": "Free Svanetia",
+  "fr": "Svanétie libre",
+  "es": "Svanetia Libre",
+  "note": "Self-ruling village communities of eastern Upper Svaneti, without princes; they accepted Russian rule in 1853, and their last self-rule ended in 1876"
+ },
+ "Principality of Svaneti": {
+  "wikipedia": "Principality of Svaneti",
+  "fr": "Principauté de Svanétie",
+  "es": "Principado de Svanetia",
+  "note": "Ruled by the Dadeshkeliani princes; a Russian protectorate from 1833, abolished in 1858"
  }
 }
