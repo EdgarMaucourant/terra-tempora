@@ -70175,6 +70175,288 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "sochi-okrug",
+    "from": "circassia-krasnodar",
+    "note": "The Sochi district on the Black Sea coast, from the Psou to Shepsi, roughly",
+    "source": {
+     "title": "Sochi conflict (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Sochi_conflict"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       39.05,
+       43.98
+      ],
+      [
+       39.3,
+       44.25
+      ],
+      [
+       40.5,
+       43.95
+      ],
+      [
+       40.9,
+       43.6
+      ],
+      [
+       40.9,
+       43.2
+      ],
+      [
+       39.9,
+       43.2
+      ],
+      [
+       39.05,
+       43.98
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "tuapse-coast",
+    "from": "circassia-krasnodar",
+    "note": "The Black Sea coast from Novorossiysk to Tuapse, south of the main Caucasus ridge, roughly",
+    "source": {
+     "title": "Battle of the Caucasus (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_the_Caucasus"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       37.85,
+       44.62
+      ],
+      [
+       38.1,
+       44.75
+      ],
+      [
+       38.6,
+       44.58
+      ],
+      [
+       39.32,
+       44.33
+      ],
+      [
+       39.3,
+       44.25
+      ],
+      [
+       39.05,
+       43.98
+      ],
+      [
+       38.6,
+       44.22
+      ],
+      [
+       37.8,
+       44.5
+      ],
+      [
+       37.85,
+       44.62
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "abkhaz-west",
+    "from": "GEO-3015",
+    "note": "The Gudauta and Gagra districts of Abkhazia, west of the Gumista, roughly",
+    "source": {
+     "title": "War in Abkhazia (1992–1993) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/War_in_Abkhazia_(1992–1993)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       39.95,
+       43.65
+      ],
+      [
+       41.0,
+       43.65
+      ],
+      [
+       41.0,
+       43.03
+      ],
+      [
+       40.96,
+       43.0
+      ],
+      [
+       40.8,
+       42.9
+      ],
+      [
+       39.9,
+       43.2
+      ],
+      [
+       39.95,
+       43.65
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "upper-kodori",
+    "from": "GEO-3015",
+    "note": "The upper Kodori valley above Lata (Upper Abkhazia), roughly",
+    "source": {
+     "title": "Upper Abkhazia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Upper_Abkhazia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       41.37,
+       42.98
+      ],
+      [
+       41.37,
+       43.5
+      ],
+      [
+       42.25,
+       43.5
+      ],
+      [
+       42.25,
+       42.85
+      ],
+      [
+       41.75,
+       42.93
+      ],
+      [
+       41.55,
+       42.93
+      ],
+      [
+       41.37,
+       42.98
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "princely-svaneti",
+    "from": "GEO-3029",
+    "note": "Western Upper Svaneti (Becho, Etseri, Khaishi), the land of the Dadeshkeliani princes, roughly",
+    "source": {
+     "title": "Principality of Svaneti (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       42.05,
+       42.88
+      ],
+      [
+       42.05,
+       43.3
+      ],
+      [
+       42.6,
+       43.3
+      ],
+      [
+       42.6,
+       42.98
+      ],
+      [
+       42.4,
+       42.9
+      ],
+      [
+       42.05,
+       42.88
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "free-svaneti",
+    "from": "GEO-3029",
+    "note": "Eastern Upper Svaneti (Mestia to Ushguli), the communities of Free Svanetia, roughly",
+    "source": {
+     "title": "Free Svanetia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Free_Svanetia"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       42.6,
+       42.95
+      ],
+      [
+       42.6,
+       43.3
+      ],
+      [
+       43.3,
+       43.3
+      ],
+      [
+       43.3,
+       42.85
+      ],
+      [
+       42.9,
+       42.85
+      ],
+      [
+       42.6,
+       42.95
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

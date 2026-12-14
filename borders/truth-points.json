@@ -11714,7 +11714,7 @@
     42.226
    ],
    "years": [
-    1992,
+    1991,
     2026
    ],
    "realm": "Georgia",
@@ -11722,7 +11722,7 @@
    "heldBy": [
     {
      "years": [
-      1992,
+      1991,
       2026
      ],
      "by": "South Ossetia"
@@ -14845,11 +14845,25 @@
     1863
    ],
    "realm": "Principality of Abkhazia",
-   "why": "Principality of Abkhazia, under Russian protection",
+   "why": "Principality of Abkhazia, under Russian protection; held by the Ottoman army in 1855-56",
    "heldBy": [
     {
      "years": [
       1815,
+      1854
+     ],
+     "by": "Russia"
+    },
+    {
+     "years": [
+      1855,
+      1855
+     ],
+     "by": "Turkey"
+    },
+    {
+     "years": [
+      1856,
       1863
      ],
      "by": "Russia"
@@ -31819,6 +31833,133 @@
    ],
    "realm": "North Macedonia",
    "why": "Republic of Yugoslavia"
+  },
+  {
+   "place": "Chkhalta (Upper Kodori, Georgian)",
+   "lonLat": [
+    41.67,
+    43.1
+   ],
+   "years": [
+    1994,
+    2007
+   ],
+   "realm": "Georgia",
+   "why": "The upper Kodori valley stayed under Georgian control until August 2008"
+  },
+  {
+   "place": "Chkhalta (Abkhaz-held since 2008)",
+   "lonLat": [
+    41.67,
+    43.1
+   ],
+   "years": [
+    2008,
+    2026
+   ],
+   "realm": "Georgia",
+   "why": "Taken by Abkhaz and Russian forces in August 2008",
+   "heldBy": [
+    {
+     "years": [
+      2008,
+      2026
+     ],
+     "by": "Abkhazia"
+    }
+   ]
+  },
+  {
+   "place": "Gudauta (1992)",
+   "lonLat": [
+    40.63,
+    43.1
+   ],
+   "years": [
+    1992,
+    1992
+   ],
+   "realm": "Georgia",
+   "why": "Held by Abkhaz forces from the start of the 1992-1993 war",
+   "heldBy": [
+    {
+     "years": [
+      1992,
+      1992
+     ],
+     "by": "Abkhazia"
+    }
+   ]
+  },
+  {
+   "place": "Sochi (Georgian-held, 1918)",
+   "lonLat": [
+    39.72,
+    43.58
+   ],
+   "years": [
+    1918,
+    1918
+   ],
+   "realm": "Russia",
+   "why": "Held by the Georgian army from July 1918 to February 1919",
+   "heldBy": [
+    {
+     "years": [
+      1918,
+      1918
+     ],
+     "by": "Georgia"
+    }
+   ]
+  },
+  {
+   "place": "Sochi (not German-held, 1942)",
+   "lonLat": [
+    39.72,
+    43.58
+   ],
+   "years": [
+    1942,
+    1942
+   ],
+   "realm": "Russia",
+   "why": "The German advance of 1942 never reached the Black Sea coast south of Novorossiysk"
+  },
+  {
+   "place": "Mestia (Free Svanetia)",
+   "lonLat": [
+    42.8,
+    43.0
+   ],
+   "years": [
+    1815,
+    1852
+   ],
+   "realm": "Free Svanetia",
+   "why": "Self-ruling Svan communities until they accepted Russian rule in 1853"
+  },
+  {
+   "place": "Becho (Principality of Svaneti)",
+   "lonLat": [
+    42.4,
+    43.05
+   ],
+   "years": [
+    1833,
+    1857
+   ],
+   "realm": "Principality of Svaneti",
+   "why": "Dadeshkeliani principality under Russian protection from 1833 until 1858",
+   "heldBy": [
+    {
+     "years": [
+      1833,
+      1857
+     ],
+     "by": "Russia"
+    }
+   ]
   }
  ]
 }

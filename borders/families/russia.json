@@ -240,7 +240,9 @@
     "TUR-4840",
     "circassia-krasnodar",
     "imamate-chechnya",
-    "imamate-dagestan"
+    "imamate-dagestan",
+    "sochi-okrug",
+    "tuapse-coast"
    ],
    "from": 1815,
    "why": "The Caucasus (Georgia, Armenia, Azerbaijan, the North Caucasus, and Kars, Ardahan, Artvin and Igdir in Turkey), from the end of the Napoleonic wars"
@@ -388,6 +390,27 @@
      "source": {
       "title": "Akhalgori Municipality (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Akhalgori_Municipality"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2008-08-12",
+   "what": "Battle of the Kodori Valley: Abkhaz and Russian forces take the upper Kodori valley, the last part of Abkhazia held by Georgia",
+   "source": {
+    "title": "Battle of the Kodori Valley (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kodori_Valley"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "upper-kodori"
+     ],
+     "owner": "Georgia",
+     "source": {
+      "title": "Upper Abkhazia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Abkhazia"
      }
     }
    ]
@@ -568,7 +591,8 @@
    "before": [
     {
      "pieces": [
-      "GEO-3015"
+      "GEO-3015",
+      "upper-kodori"
      ],
      "owner": "Georgia",
      "source": {
@@ -579,23 +603,22 @@
    ]
   },
   {
-   "date": "1992-06-24",
-   "what": "The Sochi agreement ends the South Ossetia war, leaving most of South Ossetia outside Georgia's control",
+   "date": "1992-10-06",
+   "what": "War in Abkhazia: Abkhaz forces retake Gagra and hold the land west of the Gumista, with Gudauta as their base",
    "source": {
-    "title": "1991–1992 South Ossetia War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/1991–1992_South_Ossetia_War"
+    "title": "War in Abkhazia (1992–1993) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Abkhazia_(1992–1993)"
    },
-   "map": "https://commons.wikimedia.org/wiki/File:South_Ossetia_map.svg",
    "confidence": "rough",
    "before": [
     {
      "pieces": [
-      "south-ossetia"
+      "abkhaz-west"
      ],
      "owner": "Georgia",
      "source": {
-      "title": "South Ossetian Autonomous Oblast (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Ossetian_Autonomous_Oblast"
+      "title": "Georgia (country) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Georgia_(country)"
      }
     }
    ]
@@ -823,6 +846,28 @@
        "title": "Pytalovsky District (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Pytalovsky_District"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-01-30",
+   "what": "South Ossetia war: Georgian police and National Guard units withdraw from Tskhinvali, leaving most of South Ossetia outside Georgian control",
+   "source": {
+    "title": "1991–1992 South Ossetia war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1991–1992_South_Ossetia_war"
+   },
+   "map": "https://commons.wikimedia.org/wiki/File:South_Ossetia_map.svg",
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "south-ossetia"
+     ],
+     "owner": "Georgia",
+     "source": {
+      "title": "South Ossetian Autonomous Oblast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Ossetian_Autonomous_Oblast"
      }
     }
    ]
@@ -3947,7 +3992,9 @@
      "pieces": [
       "RUS-2371",
       "RUS-2279",
-      "circassia-krasnodar"
+      "circassia-krasnodar",
+      "sochi-okrug",
+      "tuapse-coast"
      ],
      "owner": "Russia",
      "source": {
@@ -7251,6 +7298,37 @@
    ]
   },
   {
+   "date": "1919-02-06",
+   "what": "The Volunteer Army takes Sochi and Gagra from Georgia; the border is later set on the Psou",
+   "source": {
+    "title": "Sochi conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sochi_conflict"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sochi-okrug"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Sochi conflict (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sochi_conflict"
+     },
+     "hatch": {
+      "by": "Georgia",
+      "since": "1918-07-06",
+      "occupied": true,
+      "note": "Held by the Georgian army from July 1918; the Sochi council voted to join Georgia in September 1918",
+      "source": {
+       "title": "Sochi conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sochi_conflict"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1919-01-14",
    "what": "The Red Army takes Gomel from the Ukrainian People's Republic",
    "source": {
@@ -8005,6 +8083,27 @@
      "source": {
       "title": "Arkhangelsk Governorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Arkhangelsk_Governorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-07-06",
+   "what": "The Georgian army under Giorgi Mazniashvili takes the Sochi district from the Bolsheviks",
+   "source": {
+    "title": "Sochi conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sochi_conflict"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sochi-okrug"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Sochi conflict (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sochi_conflict"
      }
     }
    ]
@@ -9962,7 +10061,9 @@
    "before": [
     {
      "pieces": [
-      "GEO-3015"
+      "GEO-3015",
+      "abkhaz-west",
+      "upper-kodori"
      ],
      "owner": "Principality of Abkhazia",
      "source": {
@@ -10036,7 +10137,9 @@
     {
      "pieces": [
       "circassia-krasnodar",
-      "RUS-2279"
+      "RUS-2279",
+      "sochi-okrug",
+      "tuapse-coast"
      ],
      "owner": null,
      "source": {
@@ -10202,6 +10305,36 @@
    ]
   },
   {
+   "date": "1858-01-01",
+   "what": "Russia abolishes the Principality of Svaneti after Prince Constantine Dadeshkeliani kills the governor of Kutaisi",
+   "source": {
+    "title": "Principality of Svaneti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "princely-svaneti"
+     ],
+     "owner": "Principality of Svaneti",
+     "source": {
+      "title": "Principality of Svaneti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1833-01-01",
+      "note": "A Russian protectorate",
+      "source": {
+       "title": "Principality of Svaneti (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1856-03-30",
    "what": "The Treaty of Paris ends the Crimean War; Russia gives Kars back to the Ottoman Empire",
    "source": {
@@ -10259,6 +10392,39 @@
    ]
   },
   {
+   "date": "1856-03-30",
+   "what": "Treaty of Paris: the Ottoman army leaves Abkhazia, which it had held since the autumn of 1855",
+   "source": {
+    "title": "Crimean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GEO-3015",
+      "abkhaz-west",
+      "upper-kodori"
+     ],
+     "owner": "Principality of Abkhazia",
+     "source": {
+      "title": "Principality of Abkhazia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abkhazia"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1855-10-01",
+      "occupied": true,
+      "note": "Held by Omar Pasha's Ottoman army during the Crimean War, from its landing at Sukhum in autumn 1855",
+      "source": {
+       "title": "Crimean War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Crimean_War"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1855-11-28",
    "what": "The Ottoman garrison of Kars surrenders to Russian troops after a five-month siege",
    "source": {
@@ -10275,6 +10441,38 @@
      "source": {
       "title": "Siege of Kars (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Siege_of_Kars"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-10-01",
+   "what": "Crimean War: Omar Pasha's Ottoman army lands at Sukhum and holds Abkhazia; in November it crosses the Inguri into Mingrelia",
+   "source": {
+    "title": "Crimean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GEO-3015",
+      "abkhaz-west",
+      "upper-kodori"
+     ],
+     "owner": "Principality of Abkhazia",
+     "source": {
+      "title": "Principality of Abkhazia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abkhazia"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1810-02-17",
+      "note": "A Russian protectorate",
+      "source": {
+       "title": "Principality of Abkhazia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Principality_of_Abkhazia"
+      }
      }
     }
    ]
@@ -10345,6 +10543,27 @@
    ]
   },
   {
+   "date": "1853-01-01",
+   "what": "The communities of Free Svanetia accept Russian rule",
+   "source": {
+    "title": "Free Svanetia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_Svanetia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "free-svaneti"
+     ],
+     "owner": "Free Svanetia",
+     "source": {
+      "title": "Free Svanetia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_Svanetia"
+     }
+    }
+   ]
+  },
+  {
    "date": "1850-08-13",
    "what": "Gennady Nevelskoy raises the Russian flag at the mouth of the Amur and founds Nikolayevsk",
    "source": {
@@ -10405,6 +10624,27 @@
      "source": {
       "title": "Chechnya (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Chechnya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1833-01-01",
+   "what": "The Dadeshkeliani princes of Svaneti accept Russian protection",
+   "source": {
+    "title": "Principality of Svaneti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "princely-svaneti"
+     ],
+     "owner": "Principality of Svaneti",
+     "source": {
+      "title": "Principality of Svaneti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Svaneti"
      }
     }
    ]
