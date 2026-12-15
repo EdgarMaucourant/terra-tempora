@@ -1,0 +1,2163 @@
+{
+ "family": "Mexico",
+ "note": "Mexico walked back from 2026 to 1815: New Spain and the Captaincy General of Guatemala (Chiapas) under Spain; independence in 1821; free Chiapas 1823-24 and the neutral Soconusco 1824-42; the Republic of Yucatán 1840-43 and 1846-48; the land the United States held in 1846-48; the Maya state of Chan Santa Cruz 1847-1901, the Yaqui nation under Cajeme 1875-86 and the Apache Sierra Madre 1831-86; the land held by the French and the Second Mexican Empire 1862-67, state by state; Pershing's Punitive Expedition 1916-17. Texas and the land ceded in 1848 and 1854 are in the United States family; Central America's years in the Mexican Empire (1822-23) are left to its own rebuilds.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MEX-2712",
+    "MEX-2706",
+    "MEX-2709",
+    "MEX-2708",
+    "MEX-2716",
+    "MEX-2714",
+    "MEX-2736",
+    "MEX-2722",
+    "MEX-2725",
+    "MEX-2735",
+    "MEX-2718",
+    "MEX-2721",
+    "MEX-2707",
+    "MEX-2711",
+    "MEX-2737",
+    "MEX-2734",
+    "MEX-2719",
+    "MEX-2720",
+    "MEX-2729",
+    "MEX-2723",
+    "MEX-2731",
+    "MEX-2724",
+    "MEX-2732",
+    "MEX-2733",
+    "MEX-2730",
+    "MEX-2728",
+    "MEX-2715",
+    "MEX-2713",
+    "MEX-2717",
+    "MEX-2710",
+    "MEX-2726",
+    "MEX-2727",
+    "MEX+99?",
+    "soconusco",
+    "chan-santa-cruz",
+    "yaqui-river",
+    "apacheria-sonora",
+    "apacheria-chihuahua",
+    "punitive-expedition",
+    "mapimi-chihuahua",
+    "mapimi-coahuila",
+    "seri-lands",
+    "cucapa-lands",
+    "icaiche-campeche",
+    "lacandon-forest"
+   ],
+   "from": 1815,
+   "why": "Mexico: today's states, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1917-02-05",
+   "what": "The last troops of the Punitive Expedition leave Mexico",
+   "source": {
+    "title": "Pancho Villa Expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pancho_Villa_Expedition"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "punitive-expedition"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by Pershing's Punitive Expedition, sent after Pancho Villa's raid on Columbus, New Mexico, in March 1916",
+      "occupied": true,
+      "since": "1916-03-15",
+      "source": {
+       "title": "Pancho Villa Expedition (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Pancho_Villa_Expedition"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-03-15",
+   "what": "Pershing's Punitive Expedition crosses into Chihuahua after Villa's raid on Columbus",
+   "source": {
+    "title": "Pancho Villa Expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pancho_Villa_Expedition"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "punitive-expedition"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-01-01",
+   "what": "Governor Izábal’s campaign against the Seri lands on Tiburón Island; Mexican ranchers and fishermen take over their coast",
+   "source": {
+    "title": "Seri people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Seri_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-03-14",
+   "what": "Mexicali is founded and the Colorado River Land Company takes over the Cucapá delta",
+   "source": {
+    "title": "Mexicali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexicali"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cucapa-lands"
+     ],
+     "owner": "Cucapá",
+     "source": {
+      "title": "Cocopah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocopah"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-05-05",
+   "what": "General Ignacio Bravo occupies Chan Santa Cruz; the southern Maya groups submit",
+   "source": {
+    "title": "Caste War of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucatán"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "chan-santa-cruz"
+     ],
+     "owner": "Chan Santa Cruz",
+     "source": {
+      "title": "Chan Santa Cruz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    },
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Icaiché Maya",
+     "source": {
+      "title": "Icaiché Maya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Icaiché_Maya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-09-04",
+   "what": "Geronimo's surrender ends the Apache wars in the Sierra Madre",
+   "source": {
+    "title": "Apache Wars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Apache_Wars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "apacheria-sonora",
+      "apacheria-chihuahua"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-05-12",
+   "what": "The Mexican army storms the Yaqui fortress of El Añil and occupies the river towns",
+   "source": {
+    "title": "Yaqui Wars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yaqui_Wars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yaqui-river"
+     ],
+     "owner": "Yaqui",
+     "source": {
+      "title": "Yaqui Wars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yaqui_Wars"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-09-27",
+   "what": "The border treaty with Guatemala opens the Lacandón forest to Mexican logging concessions",
+   "source": {
+    "title": "Lacandon Jungle (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-10-15",
+   "what": "Victorio's Apaches are destroyed at Tres Castillos; Mexican troops clear the Apache refuges of the Bolsón de Mapimí",
+   "source": {
+    "title": "Battle of Tres Castillos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tres_Castillos"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mapimi-chihuahua",
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-11-01",
+   "what": "Cajeme leads the Yaqui river towns in revolt and rules them as a nation of their own",
+   "source": {
+    "title": "Cajemé (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cajemé"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yaqui-river"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-06-27",
+   "what": "Veracruz, the last imperial stronghold, surrenders",
+   "source": {
+    "title": "Second Mexican Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2734"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since the Assembly of Notables chose monarchy in July 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-07-10",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-06-21",
+   "what": "Mexico City surrenders to Porfirio Díaz",
+   "source": {
+    "title": "Second Mexican Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2731",
+      "MEX-2732",
+      "MEX-2730",
+      "MEX-2726",
+      "MEX-2727"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since the Assembly of Notables chose monarchy in July 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-07-10",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-06-15",
+   "what": "Mérida surrenders: the peninsula returns to the republic",
+   "source": {
+    "title": "Second Mexican Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2737",
+      "MEX+99?"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Campeche surrendered in January 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-01-22",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "chan-santa-cruz"
+     ],
+     "owner": "Chan Santa Cruz",
+     "source": {
+      "title": "Chan Santa Cruz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    },
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Icaiché Maya",
+     "source": {
+      "title": "Icaiché Maya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Icaiché_Maya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-05-15",
+   "what": "Querétaro falls and Maximilian is taken prisoner",
+   "source": {
+    "title": "Siege of Querétaro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Querétaro"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2733"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since November 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-11-17",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-04-02",
+   "what": "Porfirio Díaz takes Puebla",
+   "source": {
+    "title": "Second Battle of Puebla (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Puebla"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2724"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since the Assembly of Notables chose monarchy in July 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-07-10",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-02-13",
+   "what": "The imperial troops leave Morelia",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2720"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Morelia fell in November 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-11-30",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-12-26",
+   "what": "The republicans take Guanajuato",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2728"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since December 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-12-09",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-12-25",
+   "what": "The French leave San Luis Potosí",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2715"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since December 1863, while the republic of Benito Juárez fought on",
+      "since": "1863-12-25",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-12-12",
+   "what": "As the French pull back, the republicans take Guadalajara, Colima, Zacatecas and Aguascalientes",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2718"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since November 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-11-10",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2721",
+      "MEX-2719"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Guadalajara fell in January 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-01-06",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2713",
+      "MEX-2717"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since February 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-02-06",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-11-13",
+   "what": "The French leave Mazatlán",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2711"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Mazatlán fell in November 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-11-13",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-10-31",
+   "what": "Porfirio Díaz retakes Oaxaca",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2723"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Oaxaca fell in February 1865, while the republic of Benito Juárez fought on",
+      "since": "1865-02-09",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-09-26",
+   "what": "The republicans retake Durango",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2710"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since July 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-07-04",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-09-14",
+   "what": "The imperial troops leave Guaymas and Sonora",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2712",
+      "yaqui-river"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Guaymas fell in March 1865, while the republic of Benito Juárez fought on",
+      "since": "1865-03-29",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "apacheria-sonora"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    },
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-08-07",
+   "what": "Tampico falls to the republicans",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2716"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Matamoros went over to the Empire in September 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-09-26",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-07-26",
+   "what": "The imperial garrisons leave Monterrey and Saltillo",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2708",
+      "MEX-2714"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Monterrey fell in August 1864, while the republic of Benito Juárez fought on",
+      "since": "1864-08-26",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-03-25",
+   "what": "The republicans retake Chihuahua",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2709",
+      "punitive-expedition"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "Second Mexican Empire",
+      "note": "Held by the Second Mexican Empire of Maximilian and its French allies since Chihuahua fell in August 1865, while the republic of Benito Juárez fought on",
+      "since": "1865-08-15",
+      "source": {
+       "title": "Second Mexican Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "apacheria-chihuahua",
+      "mapimi-chihuahua"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-08-15",
+   "what": "The French take Chihuahua; Juárez withdraws to Paso del Norte",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2709",
+      "punitive-expedition"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "apacheria-chihuahua",
+      "mapimi-chihuahua"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-03-29",
+   "what": "The French take Guaymas",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2712",
+      "yaqui-river"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "apacheria-sonora"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    },
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-02-09",
+   "what": "Porfirio Díaz surrenders Oaxaca to Bazaine",
+   "source": {
+    "title": "Siege of Oaxaca (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Oaxaca"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2723"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-11-13",
+   "what": "The French take Mazatlán",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2711"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-11-10",
+   "what": "The French take Colima and Manzanillo",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2718"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-09-26",
+   "what": "Cortina hands Matamoros to the Empire",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2716"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-08-26",
+   "what": "The French take Monterrey; Juárez withdraws to Chihuahua",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2708",
+      "MEX-2714"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-07-04",
+   "what": "The French take Durango",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2710"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-02-06",
+   "what": "The French take Zacatecas",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2713",
+      "MEX-2717"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-01-22",
+   "what": "Campeche surrenders and the peninsula goes over to the Empire",
+   "source": {
+    "title": "Second Mexican Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2737",
+      "MEX+99?"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "chan-santa-cruz"
+     ],
+     "owner": "Chan Santa Cruz",
+     "source": {
+      "title": "Chan Santa Cruz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    },
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Icaiché Maya",
+     "source": {
+      "title": "Icaiché Maya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Icaiché_Maya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-01-06",
+   "what": "The French take Guadalajara; Lozada brings Tepic over to the Empire",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2721",
+      "MEX-2719"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-12-25",
+   "what": "The French take San Luis Potosí",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2715"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-12-09",
+   "what": "Imperial troops take Guanajuato",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2728"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-11-30",
+   "what": "Imperial troops take Morelia",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2720"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-11-17",
+   "what": "Imperial troops take Querétaro",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2733"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-07-10",
+   "what": "The Assembly of Notables proclaims a Mexican Empire and offers its crown to Maximilian of Austria",
+   "source": {
+    "title": "Second Mexican Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2734"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "France",
+      "note": "Held by the French army since it broke the Convention of La Soledad in April 1862",
+      "occupied": true,
+      "since": "1862-04-19",
+      "source": {
+       "title": "Second French intervention in Mexico (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2731",
+      "MEX-2732",
+      "MEX-2730",
+      "MEX-2726",
+      "MEX-2727"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "France",
+      "note": "Held by the French army since it entered Mexico City in June 1863",
+      "occupied": true,
+      "since": "1863-06-07",
+      "source": {
+       "title": "Second French intervention in Mexico (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2724"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "France",
+      "note": "Held by the French army since the fall of Puebla in May 1863",
+      "occupied": true,
+      "since": "1863-05-17",
+      "source": {
+       "title": "Second French intervention in Mexico (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-06-07",
+   "what": "The French army enters Mexico City; Juárez withdraws to San Luis Potosí",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2731",
+      "MEX-2732",
+      "MEX-2730",
+      "MEX-2726",
+      "MEX-2727"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-05-17",
+   "what": "Puebla surrenders to the French after a two-month siege",
+   "source": {
+    "title": "Siege of Puebla (1863) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Puebla_(1863)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2724"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1862-04-19",
+   "what": "The French break the Convention of La Soledad and stay in Veracruz and Orizaba, after Britain and Spain leave",
+   "source": {
+    "title": "Second French intervention in Mexico (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2734"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-09-01",
+   "what": "The Maya of the south, at Chichanhá, make peace with Yucatán: as the pacíficos del sur they keep the forests of southern Campeche under their own chiefs, later from Icaiché",
+   "source": {
+    "title": "Caste War of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucatán"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-08-31",
+   "what": "The United States garrisons leave Baja California",
+   "source": {
+    "title": "Mexican–American War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2707"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since it landed at La Paz in July 1847, during the Mexican–American War",
+      "occupied": true,
+      "since": "1847-07-21",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-08-17",
+   "what": "Barbachano restores Yucatán to Mexico in exchange for help against the Maya",
+   "source": {
+    "title": "Republic of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2737",
+      "MEX+99?",
+      "icaiche-campeche"
+     ],
+     "owner": "Republic of Yucatán",
+     "source": {
+      "title": "Republic of Yucatán (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+     }
+    },
+    {
+     "pieces": [
+      "chan-santa-cruz"
+     ],
+     "owner": "Chan Santa Cruz",
+     "source": {
+      "title": "Chan Santa Cruz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-08-02",
+   "what": "The last United States troops sail from Veracruz",
+   "source": {
+    "title": "Treaty of Guadalupe Hidalgo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2734"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since Veracruz surrendered in March 1847, during the Mexican–American War",
+      "occupied": true,
+      "since": "1847-03-29",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-06-12",
+   "what": "The last United States troops leave Mexico City after the Treaty of Guadalupe Hidalgo",
+   "source": {
+    "title": "Treaty of Guadalupe Hidalgo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2708"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since it took Saltillo in November 1846, during the Mexican–American War",
+      "occupied": true,
+      "since": "1846-11-16",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2716"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since it took Matamoros in May 1846, during the Mexican–American War",
+      "occupied": true,
+      "since": "1846-05-18",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2714"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since Monterrey surrendered in September 1846, during the Mexican–American War",
+      "occupied": true,
+      "since": "1846-09-24",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2724"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since it took Puebla in May 1847, during the Mexican–American War",
+      "occupied": true,
+      "since": "1847-05-15",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MEX-2727"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Held by the United States army since it took Mexico City on 14 September 1847, during the Mexican–American War",
+      "occupied": true,
+      "since": "1847-09-14",
+      "source": {
+       "title": "Mexican–American War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-09-14",
+   "what": "The United States army enters Mexico City",
+   "source": {
+    "title": "Battle for Mexico City (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_for_Mexico_City"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2727"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-07-30",
+   "what": "The Maya rise at Tepich: the Caste War begins, and the rebels hold the east of the peninsula",
+   "source": {
+    "title": "Caste War of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucatán"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chan-santa-cruz"
+     ],
+     "owner": "Republic of Yucatán",
+     "source": {
+      "title": "Republic of Yucatán (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-07-21",
+   "what": "New York volunteers land at La Paz, Baja California",
+   "source": {
+    "title": "Mexican–American War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2707"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-05-15",
+   "what": "Scott occupies Puebla",
+   "source": {
+    "title": "Mexican–American War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2724"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-03-29",
+   "what": "Veracruz surrenders to Winfield Scott",
+   "source": {
+    "title": "Siege of Veracruz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Veracruz"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2734"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-11-16",
+   "what": "The United States army takes Saltillo",
+   "source": {
+    "title": "Mexican–American War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2708"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-09-24",
+   "what": "Monterrey surrenders to Taylor",
+   "source": {
+    "title": "Battle of Monterrey (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Monterrey"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2714"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-05-18",
+   "what": "Zachary Taylor takes Matamoros",
+   "source": {
+    "title": "Mexican–American War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2716"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-01-01",
+   "what": "The Mexican Congress having revoked the conventions, the Assembly of Yucatán declares independence again",
+   "source": {
+    "title": "Republic of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2737",
+      "MEX+99?",
+      "chan-santa-cruz",
+      "icaiche-campeche"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-12-05",
+   "what": "Yucatán rejoins Mexico under conventions that leave it wide autonomy",
+   "source": {
+    "title": "Republic of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2737",
+      "MEX+99?",
+      "chan-santa-cruz",
+      "icaiche-campeche"
+     ],
+     "owner": "Republic of Yucatán",
+     "source": {
+      "title": "Republic of Yucatán (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-09-11",
+   "what": "Santa Anna's troops occupy the Soconusco and Mexico annexes it to Chiapas",
+   "source": {
+    "title": "Soconusco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soconusco"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "soconusco"
+     ],
+     "owner": "Soconusco",
+     "source": {
+      "title": "Soconusco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Soconusco"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-02-18",
+   "what": "Santiago Imán proclaims Yucatán separate from centralist Mexico; the Republic of Yucatán declares its independence in 1841",
+   "source": {
+    "title": "Republic of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Yucatán"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2737",
+      "MEX+99?",
+      "chan-santa-cruz",
+      "icaiche-campeche"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-10-01",
+   "what": "The Apaches leave the peace settlements at the northern presidios, now unfunded, and hold the northern Sierra Madre against Mexico",
+   "source": {
+    "title": "Apache–Mexico Wars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Apache–Mexico_Wars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "apacheria-sonora",
+      "apacheria-chihuahua"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-09-14",
+   "what": "A vote of the towns of Chiapas joins it to the United Mexican States",
+   "source": {
+    "title": "History of Chiapas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Chiapas"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2735"
+     ],
+     "owner": "Chiapas",
+     "source": {
+      "title": "History of Chiapas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Chiapas"
+     }
+    },
+    {
+     "pieces": [
+      "soconusco"
+     ],
+     "owner": "Soconusco",
+     "source": {
+      "title": "Soconusco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Soconusco"
+     }
+    },
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-07-24",
+   "what": "Tapachula and the Soconusco declare for the Central American Federation and split from Chiapas; the district is left neutral",
+   "source": {
+    "title": "Soconusco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soconusco"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "soconusco"
+     ],
+     "owner": "Chiapas",
+     "source": {
+      "title": "History of Chiapas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Chiapas"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-07-31",
+   "what": "After the fall of Iturbide, the Supreme Provisional Junta at Ciudad Real declares Chiapas free and independent of Mexico",
+   "source": {
+    "title": "History of Chiapas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Chiapas"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2735",
+      "soconusco"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-09-27",
+   "what": "The Army of the Three Guarantees enters Mexico City: Mexico is independent of Spain",
+   "source": {
+    "title": "Mexican War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2712",
+      "MEX-2706",
+      "MEX-2709",
+      "MEX-2708",
+      "MEX-2716",
+      "MEX-2714",
+      "MEX-2736",
+      "MEX-2722",
+      "MEX-2725",
+      "MEX-2718",
+      "MEX-2721",
+      "MEX-2707",
+      "MEX-2711",
+      "MEX-2737",
+      "MEX-2734",
+      "MEX-2719",
+      "MEX-2720",
+      "MEX-2729",
+      "MEX-2723",
+      "MEX-2731",
+      "MEX-2724",
+      "MEX-2732",
+      "MEX-2733",
+      "MEX-2730",
+      "MEX-2728",
+      "MEX-2715",
+      "MEX-2713",
+      "MEX-2717",
+      "MEX-2710",
+      "MEX-2726",
+      "MEX-2727",
+      "MEX+99?",
+      "chan-santa-cruz",
+      "yaqui-river",
+      "apacheria-sonora",
+      "apacheria-chihuahua",
+      "punitive-expedition",
+      "icaiche-campeche"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "New Spain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Spain"
+     },
+     "territory": "New Spain"
+    },
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
+    },
+    {
+     "pieces": [
+      "cucapa-lands"
+     ],
+     "owner": "Cucapá",
+     "source": {
+      "title": "Cocopah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocopah"
+     }
+    },
+    {
+     "pieces": [
+      "mapimi-chihuahua",
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-09-03",
+   "what": "Comitán, Ciudad Real and Tuxtla declare Chiapas free of Spain and join the Mexican Empire of the Plan of Iguala",
+   "source": {
+    "title": "History of Chiapas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Chiapas"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MEX-2735",
+      "soconusco"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Guatemala (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Guatemala"
+     },
+     "territory": "Captaincy General of Guatemala"
+    },
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
+    }
+   ]
+  }
+ ]
+}
