@@ -42,7 +42,13 @@
     "yaqui-river",
     "apacheria-sonora",
     "apacheria-chihuahua",
-    "punitive-expedition"
+    "punitive-expedition",
+    "mapimi-chihuahua",
+    "mapimi-coahuila",
+    "seri-lands",
+    "cucapa-lands",
+    "icaiche-campeche",
+    "lacandon-forest"
    ],
    "from": 1815,
    "why": "Mexico: today's states, rebuilt back to 1815"
@@ -102,8 +108,50 @@
    ]
   },
   {
+   "date": "1904-01-01",
+   "what": "Governor Izábal’s campaign against the Seri lands on Tiburón Island; Mexican ranchers and fishermen take over their coast",
+   "source": {
+    "title": "Seri people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Seri_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-03-14",
+   "what": "Mexicali is founded and the Colorado River Land Company takes over the Cucapá delta",
+   "source": {
+    "title": "Mexicali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mexicali"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cucapa-lands"
+     ],
+     "owner": "Cucapá",
+     "source": {
+      "title": "Cocopah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocopah"
+     }
+    }
+   ]
+  },
+  {
    "date": "1901-05-05",
-   "what": "General Ignacio Bravo occupies Chan Santa Cruz",
+   "what": "General Ignacio Bravo occupies Chan Santa Cruz; the southern Maya groups submit",
    "source": {
     "title": "Caste War of Yucatán (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucatán"
@@ -118,6 +166,16 @@
      "source": {
       "title": "Chan Santa Cruz (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    },
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Icaiché Maya",
+     "source": {
+      "title": "Icaiché Maya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Icaiché_Maya"
      }
     }
    ]
@@ -161,6 +219,49 @@
      "source": {
       "title": "Yaqui Wars (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Yaqui_Wars"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-09-27",
+   "what": "The border treaty with Guatemala opens the Lacandón forest to Mexican logging concessions",
+   "source": {
+    "title": "Lacandon Jungle (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-10-15",
+   "what": "Victorio's Apaches are destroyed at Tres Castillos; Mexican troops clear the Apache refuges of the Bolsón de Mapimí",
+   "source": {
+    "title": "Battle of Tres Castillos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tres_Castillos"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mapimi-chihuahua",
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
      }
     }
    ]
@@ -289,6 +390,16 @@
      "source": {
       "title": "Chan Santa Cruz (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    },
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Icaiché Maya",
+     "source": {
+      "title": "Icaiché Maya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Icaiché_Maya"
      }
     }
    ]
@@ -641,6 +752,16 @@
       "title": "Apacheria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Apacheria"
      }
+    },
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
     }
    ]
   },
@@ -702,6 +823,16 @@
        "url": "https://en.wikipedia.org/wiki/Second_Mexican_Empire"
       }
      }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
     }
    ]
   },
@@ -736,7 +867,8 @@
     },
     {
      "pieces": [
-      "apacheria-chihuahua"
+      "apacheria-chihuahua",
+      "mapimi-chihuahua"
      ],
      "owner": "Apachería",
      "source": {
@@ -768,7 +900,8 @@
     },
     {
      "pieces": [
-      "apacheria-chihuahua"
+      "apacheria-chihuahua",
+      "mapimi-chihuahua"
      ],
      "owner": "Apachería",
      "source": {
@@ -806,6 +939,16 @@
      "source": {
       "title": "Apacheria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
+    },
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
      }
     }
    ]
@@ -913,6 +1056,16 @@
       "title": "Mexico (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mexico"
      }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
     }
    ]
   },
@@ -989,6 +1142,16 @@
      "source": {
       "title": "Chan Santa Cruz (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+     }
+    },
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Icaiché Maya",
+     "source": {
+      "title": "Icaiché Maya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Icaiché_Maya"
      }
     }
    ]
@@ -1242,6 +1405,27 @@
    ]
   },
   {
+   "date": "1853-09-01",
+   "what": "The Maya of the south, at Chichanhá, make peace with Yucatán: as the pacíficos del sur they keep the forests of southern Campeche under their own chiefs, later from Icaiché",
+   "source": {
+    "title": "Caste War of Yucatán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucatán"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "icaiche-campeche"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Mexico (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    }
+   ]
+  },
+  {
    "date": "1848-08-31",
    "what": "The United States garrisons leave Baja California",
    "source": {
@@ -1286,7 +1470,8 @@
       "MEX-2736",
       "MEX-2722",
       "MEX-2737",
-      "MEX+99?"
+      "MEX+99?",
+      "icaiche-campeche"
      ],
      "owner": "Republic of Yucatán",
      "source": {
@@ -1445,6 +1630,16 @@
        "url": "https://en.wikipedia.org/wiki/Mexican–American_War"
       }
      }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
     }
    ]
   },
@@ -1571,6 +1766,16 @@
       "title": "Mexico (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mexico"
      }
+    },
+    {
+     "pieces": [
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
     }
    ]
   },
@@ -1631,7 +1836,8 @@
       "MEX-2722",
       "MEX-2737",
       "MEX+99?",
-      "chan-santa-cruz"
+      "chan-santa-cruz",
+      "icaiche-campeche"
      ],
      "owner": "Mexico",
      "source": {
@@ -1656,7 +1862,8 @@
       "MEX-2722",
       "MEX-2737",
       "MEX+99?",
-      "chan-santa-cruz"
+      "chan-santa-cruz",
+      "icaiche-campeche"
      ],
      "owner": "Republic of Yucatán",
      "source": {
@@ -1702,7 +1909,8 @@
       "MEX-2722",
       "MEX-2737",
       "MEX+99?",
-      "chan-santa-cruz"
+      "chan-santa-cruz",
+      "icaiche-campeche"
      ],
      "owner": "Mexico",
      "source": {
@@ -1762,6 +1970,16 @@
       "title": "Soconusco (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Soconusco"
      }
+    },
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
     }
    ]
   },
@@ -1804,6 +2022,16 @@
      "source": {
       "title": "Mexico (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mexico"
+     }
+    },
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
      }
     }
    ]
@@ -1855,7 +2083,8 @@
       "yaqui-river",
       "apacheria-sonora",
       "apacheria-chihuahua",
-      "punitive-expedition"
+      "punitive-expedition",
+      "icaiche-campeche"
      ],
      "owner": "Spain",
      "source": {
@@ -1863,6 +2092,37 @@
       "url": "https://en.wikipedia.org/wiki/New_Spain"
      },
      "territory": "New Spain"
+    },
+    {
+     "pieces": [
+      "seri-lands"
+     ],
+     "owner": "Seri",
+     "source": {
+      "title": "Seri people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Seri_people"
+     }
+    },
+    {
+     "pieces": [
+      "cucapa-lands"
+     ],
+     "owner": "Cucapá",
+     "source": {
+      "title": "Cocopah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocopah"
+     }
+    },
+    {
+     "pieces": [
+      "mapimi-chihuahua",
+      "mapimi-coahuila"
+     ],
+     "owner": "Apachería",
+     "source": {
+      "title": "Apacheria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Apacheria"
+     }
     }
    ]
   },
@@ -1886,6 +2146,16 @@
       "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Guatemala"
      },
      "territory": "Captaincy General of Guatemala"
+    },
+    {
+     "pieces": [
+      "lacandon-forest"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Lacandon Jungle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+     }
     }
    ]
   }
