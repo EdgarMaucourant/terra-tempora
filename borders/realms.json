@@ -575,7 +575,20 @@
   "wikipedia": "Belize",
   "wikidata": "Q242",
   "fr": "Belize",
-  "es": "Belice"
+  "es": "Belice",
+  "periods": [
+   {
+    "from": "1981-09-21",
+    "name": "Belize",
+    "wikipedia": "Politics of Belize",
+    "fr": "Belize",
+    "es": "Belice",
+    "detail": "Parliamentary democracy, Commonwealth realm",
+    "detailFr": "Démocratie parlementaire, royaume du Commonwealth",
+    "detailEs": "Democracia parlamentaria, reino de la Mancomunidad",
+    "note": "Independent under the constitution of 1981, with the British monarch as head of state"
+   }
+  ]
  },
  "Benin": {
   "wikipedia": "Benin",
@@ -5715,6 +5728,23 @@
   "withOwner": false,
   "periods": [
    {
+    "from": "1783-09-03",
+    "name": "Belize Settlement",
+    "wikipedia": "British Honduras",
+    "fr": "Établissement du Belize",
+    "es": "Asentamiento de Belice",
+    "withOwner": true,
+    "note": "The Settlement of Belize in the Bay of Honduras, run by the Baymen's Public Meeting and a British superintendent; Spain kept the sovereignty until it lost Central America in 1821, and the name British Honduras came into use from 1840"
+   },
+   {
+    "from": "1862-05-12",
+    "name": "British Honduras",
+    "wikipedia": "British Honduras",
+    "fr": "Honduras britannique",
+    "es": "Honduras Británica",
+    "note": "Declared the Colony of British Honduras, under a lieutenant governor answering to the governor of Jamaica; a crown colony from 1871, separate from Jamaica from 1884, self-governing from 1964"
+   },
+   {
     "from": "1973-06-01",
     "name": "Belize",
     "wikipedia": "British Honduras",
@@ -5723,7 +5753,8 @@
     "note": "The colony is renamed Belize",
     "withOwner": true
    }
-  ]
+  ],
+  "note": "The British settlement on the Bay of Honduras, where Baymen cut logwood and mahogany under treaties with Spain of 1783 and 1786, a British colony from 1862 and Belize from 1973"
  },
  "Saint Christopher-Nevis-Anguilla": {
   "wikipedia": "Saint Christopher-Nevis-Anguilla",
@@ -9087,5 +9118,11 @@
   "fr": "État de Los Altos",
   "es": "Estado de Los Altos",
   "note": "The western highlands of Guatemala around Quetzaltenango, a separate liberal state in 1838-40, recognised as the sixth state of the Central American federation, and again in 1848-49"
+ },
+ "San Pedro Maya": {
+  "wikipedia": "British Honduras",
+  "fr": "Mayas de San Pedro",
+  "es": "Mayas de San Pedro",
+  "note": "Maya of the Chichanhá group, refugees of the Caste War, who settled the Yalbac Hills beyond the British woodcutting frontier from about 1857 under their own chiefs, Asunción Ek and later Marcos Canul, until British troops burned their villages in 1867"
  }
 }
