@@ -1,0 +1,114 @@
+{
+ "family": "Belize",
+ "note": "Belize walked back from 2026 to 1815. Independence (1981) and British Honduras are in the United Kingdom family; this family draws how the British settlement grew: the treaty land between the Hondo and the Sibun (1783, 1786) with the coast south to Stann Creek in 1815; the Sarstoon and the Belize River valley from 1834 (rough); the far west from the 1859 treaty with Guatemala; the San Pedro Maya of the Yalbac Hills in 1857-67. Guatemala's claim was never held land and is not drawn.",
+ "reviewed": [
+  {
+   "pieces": [
+    "BLZ-1325",
+    "BLZ-1326",
+    "BLZ-1323",
+    "cayo-east",
+    "belize-south-of-sibun",
+    "BLZ-1355",
+    "BLZ-1356",
+    "cayo-valley",
+    "BLZ-1324",
+    "orange-walk-west",
+    "yalbac-orange-walk",
+    "yalbac-cayo"
+   ],
+   "from": 1815,
+   "why": "Belize: today's districts and the settlement's frontiers, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1867-02-01",
+   "what": "Early in 1867, after the San Pedro Maya beat a West India Regiment detachment at San Pedro in December 1866, over 300 British troops destroy the Maya villages of the Yalbac Hills",
+   "source": {
+    "title": "British Honduras (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Honduras"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yalbac-orange-walk",
+      "yalbac-cayo"
+     ],
+     "owner": "San Pedro Maya",
+     "source": {
+      "title": "British Honduras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Honduras"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-04-30",
+   "what": "By the Wyke–Aycinena Treaty Guatemala accepts British Honduras from the Hondo to the Sarstoon, with a line from Gracias a Dios Falls to Garbutt's Falls and due north to Mexico",
+   "source": {
+    "title": "Wyke–Aycinena Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wyke%E2%80%93Aycinena_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BLZ-1324",
+      "orange-walk-west"
+     ],
+     "owner": null,
+     "source": {
+      "title": "British Honduras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Honduras"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1857-01-01",
+   "what": "Maya refugees of the Caste War who refuse to become British subjects settle the Yalbac Hills, beyond the woodcutting frontier; by 1862 about 1,000 live in ten villages around San Pedro",
+   "source": {
+    "title": "British Honduras (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Honduras"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yalbac-orange-walk",
+      "yalbac-cayo"
+     ],
+     "owner": null,
+     "source": {
+      "title": "British Honduras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Honduras"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-01-01",
+   "what": "The magistrates of the settlement define its bounds as the Hondo in the north and the Sarstoon in the south, with a line from Garbutt's Falls in the west; the Baymen had pushed south to the Sarstoon and up the Belize River in the 1820s",
+   "source": {
+    "title": "Belizean–Guatemalan territorial dispute (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Belizean%E2%80%93Guatemalan_territorial_dispute"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BLZ-1356",
+      "cayo-valley"
+     ],
+     "owner": null,
+     "source": {
+      "title": "British Honduras (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Honduras"
+     }
+    }
+   ]
+  }
+ ]
+}
