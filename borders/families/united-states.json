@@ -205,21 +205,6 @@
     "HTI-1387",
     "HTI-1388",
     "HTI-1389",
-    "NIC-24",
-    "NIC-4800",
-    "NIC-654",
-    "NIC-655",
-    "NIC-656",
-    "NIC-658",
-    "NIC-659",
-    "NIC-660",
-    "NIC-663",
-    "NIC-664",
-    "NIC-665",
-    "NIC-666",
-    "NIC-667",
-    "NIC-668",
-    "NIC-669",
     "san-juan-islands",
     "gadsden-arizona",
     "gadsden-newmexico",
@@ -265,7 +250,7 @@
     "athabaskan-lands"
    ],
    "from": 1914,
-   "why": "The United States and its territories from 1914, with the Japanese-held Aleutians and Wake and the occupations of Haiti and Nicaragua"
+   "why": "The United States and its territories from 1914, with the Japanese-held Aleutians and Wake and the occupation of Haiti (Nicaragua's is in its own family)"
   },
   {
    "pieces": [
@@ -1211,129 +1196,6 @@
    ]
   },
   {
-   "date": "1933-01-02",
-   "what": "The last US Marines leave Nicaragua",
-   "source": {
-    "title": "United States occupation of Nicaragua (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NIC-24",
-      "NIC-4800",
-      "NIC-654",
-      "NIC-655",
-      "NIC-656",
-      "NIC-658",
-      "NIC-659",
-      "NIC-660",
-      "NIC-663",
-      "NIC-664",
-      "NIC-665",
-      "NIC-666",
-      "NIC-667",
-      "NIC-668",
-      "NIC-669"
-     ],
-     "owner": "Nicaragua",
-     "source": {
-      "title": "United States occupation of Nicaragua (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-     },
-     "hatch": {
-      "by": "United States",
-      "since": "1927-01-06",
-      "note": "US Marines land again during the Constitutionalist War and fight Sandino's rebels until 1933",
-      "source": {
-       "title": "United States occupation of Nicaragua (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1927-01-06",
-   "what": "US Marines land in Nicaragua again during the Constitutionalist War",
-   "source": {
-    "title": "United States occupation of Nicaragua (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NIC-24",
-      "NIC-4800",
-      "NIC-654",
-      "NIC-655",
-      "NIC-656",
-      "NIC-658",
-      "NIC-659",
-      "NIC-660",
-      "NIC-663",
-      "NIC-664",
-      "NIC-665",
-      "NIC-666",
-      "NIC-667",
-      "NIC-668",
-      "NIC-669"
-     ],
-     "owner": "Nicaragua",
-     "source": {
-      "title": "United States occupation of Nicaragua (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1925-08-04",
-   "what": "The US Marine legation guard leaves Managua",
-   "source": {
-    "title": "United States occupation of Nicaragua (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NIC-24",
-      "NIC-4800",
-      "NIC-654",
-      "NIC-655",
-      "NIC-656",
-      "NIC-658",
-      "NIC-659",
-      "NIC-660",
-      "NIC-663",
-      "NIC-664",
-      "NIC-665",
-      "NIC-666",
-      "NIC-667",
-      "NIC-668",
-      "NIC-669"
-     ],
-     "owner": "Nicaragua",
-     "source": {
-      "title": "United States occupation of Nicaragua (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-     },
-     "hatch": {
-      "by": "United States",
-      "since": "1912-08-04",
-      "note": "US Marines land to put down a revolt against President Adolfo Díaz and keep a garrison in Managua until 1925",
-      "source": {
-       "title": "United States occupation of Nicaragua (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-03-31",
    "what": "Denmark hands the Danish West Indies over to the United States, which bought them for 25 million dollars",
    "source": {
@@ -1383,41 +1245,6 @@
      "source": {
       "title": "Haiti (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Haiti"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1912-08-04",
-   "what": "US Marines land in Nicaragua to put down the revolt against President Adolfo Díaz",
-   "source": {
-    "title": "United States occupation of Nicaragua (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Nicaragua"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NIC-24",
-      "NIC-4800",
-      "NIC-654",
-      "NIC-655",
-      "NIC-656",
-      "NIC-658",
-      "NIC-659",
-      "NIC-660",
-      "NIC-663",
-      "NIC-664",
-      "NIC-665",
-      "NIC-666",
-      "NIC-667",
-      "NIC-668",
-      "NIC-669"
-     ],
-     "owner": "Nicaragua",
-     "source": {
-      "title": "Nicaragua (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nicaragua"
      }
     }
    ]
