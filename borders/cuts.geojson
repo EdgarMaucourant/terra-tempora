@@ -78137,6 +78137,144 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "talamanca",
+    "from": "CRI-1329",
+    "note": "Talamanca: the Caribbean slope of the Talamanca range south of the Estrella valley, with the Sixaola valley and the coast from Cahuita, land of the Bribri and Cabécar, roughly",
+    "source": {
+     "title": "Kingdom of Talamanca (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kingdom_of_Talamanca"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.85,
+       9.45
+      ],
+      [
+       -83.45,
+       9.88
+      ],
+      [
+       -82.95,
+       9.81
+      ],
+      [
+       -82.6,
+       9.77
+      ],
+      [
+       -82.3,
+       9.5
+      ],
+      [
+       -82.3,
+       8.9
+      ],
+      [
+       -83.85,
+       8.9
+      ],
+      [
+       -83.85,
+       9.45
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "coto",
+    "from": "CRI-1330",
+    "note": "Coto: the Coto valley and the Burica side east of the Golfo Dulce, administered by Colombia and then Panama until 1921, roughly",
+    "source": {
+     "title": "Coto War (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Coto_War"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.3,
+       8.2
+      ],
+      [
+       -83.3,
+       8.56
+      ],
+      [
+       -83.1,
+       8.72
+      ],
+      [
+       -82.97,
+       8.9
+      ],
+      [
+       -82.7,
+       8.9
+      ],
+      [
+       -82.7,
+       8.2
+      ],
+      [
+       -83.3,
+       8.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cocos-island",
+    "from": "CRI-1330",
+    "note": "Cocos Island, taken into possession by Costa Rica in 1869",
+    "source": {
+     "title": "Cocos Island (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cocos_Island"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -87.25,
+       5.4
+      ],
+      [
+       -87.25,
+       5.68
+      ],
+      [
+       -86.9,
+       5.68
+      ],
+      [
+       -86.9,
+       5.4
+      ],
+      [
+       -87.25,
+       5.4
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
