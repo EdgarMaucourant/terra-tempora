@@ -1,0 +1,387 @@
+{
+ "family": "Panama",
+ "note": "Panama walked back from 2026 to 1815: part of the Viceroyalty of New Granada under Spain until November 1821, then of Gran Colombia, New Granada and Colombia until November 1903, with the short separations of 1830 (Espinar), 1831 (Alzuru) and the Free State of the Isthmus of 1840-41 drawn as Panama. Bocas del Toro is blank until New Granada took possession of it in December 1836; Guna Yala is drawn as the land of the Guna until Panama set up the San Blas circumscription in 1915. The US occupation of Chiriquí in 1918-20 is hatched. The Canal Zone (1904-79) and the canal area (1979-99) stay in the US family; Coto (Panamanian until 1921) is in the Costa Rica family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "PAN-1958",
+    "PAN-1419",
+    "PAN-1332",
+    "PAN-3455",
+    "PAN-1418",
+    "PAN-1340",
+    "PAN-1336",
+    "PAN-1341",
+    "PAN-1337",
+    "PAN-3454",
+    "PAN-1339",
+    "PAN-1338",
+    "canal-zone-colon",
+    "canal-zone-panama"
+   ],
+   "from": 1815,
+   "why": "Panama: today's provinces and comarcas rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1920-08-16",
+   "what": "The last US troops leave Chiriquí",
+   "source": {
+    "title": "History of Panama (1904–1964) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Panama_(1904–1964)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Separation of Panama from Colombia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Separation_of_Panama_from_Colombia"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "US troops from the Canal Zone occupy Chiriquí after the disputed elections of 1918, to keep order and protect American landowners, and stay two years over Panama's protests",
+      "since": "1918-07-07",
+      "source": {
+       "title": "History of Panama (1904–1964) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/History_of_Panama_(1904–1964)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-07-07",
+   "what": "US troops occupy Chiriquí after the disputed elections of 1918",
+   "source": {
+    "title": "History of Panama (1904–1964) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Panama_(1904–1964)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Separation of Panama from Colombia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Separation_of_Panama_from_Colombia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-03-06",
+   "what": "Decree 33 creates the Circunscripción de San Blas: Panama sets up a government at El Porvenir and police posts on the Guna islands",
+   "source": {
+    "title": "Guna Yala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guna_Yala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1419"
+     ],
+     "owner": "Guna Yala",
+     "source": {
+      "title": "Guna Yala (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guna_Yala"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-11-03",
+   "what": "Panama separates from Colombia",
+   "source": {
+    "title": "Separation of Panama from Colombia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Separation_of_Panama_from_Colombia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1958",
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Republic of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-12-31",
+   "what": "The Free State of the Isthmus rejoins the Republic of New Granada",
+   "source": {
+    "title": "Tomás de Herrera (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tomás_de_Herrera"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1958",
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "coto",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Tomás de Herrera (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tomás_de_Herrera"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-11-18",
+   "what": "During the War of the Supremes, Panama and Veragua proclaim the Free State of the Isthmus under Tomás Herrera",
+   "source": {
+    "title": "Tomás de Herrera (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tomás_de_Herrera"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1958",
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "coto",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Isthmus Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-12-18",
+   "what": "A New Granadan expedition lands at Bocas del Toro, sends away the Central American officials and takes possession of the islands and coast",
+   "source": {
+    "title": "Bocas del Toro Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bocas_del_Toro_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1958"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Bocas del Toro Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bocas_del_Toro_Province"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-08-28",
+   "what": "Tomás Herrera defeats Alzuru, who is shot; the Isthmus returns to the new Republic of New Granada",
+   "source": {
+    "title": "Isthmus Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "coto",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Isthmus Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-07-09",
+   "what": "Colonel Juan Eligio Alzuru takes power in Panama City and separates the Isthmus again",
+   "source": {
+    "title": "Isthmus Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "coto",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Isthmus Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-12-11",
+   "what": "Espinar's government brings the Isthmus back into Gran Colombia",
+   "source": {
+    "title": "Isthmus Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "coto",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Isthmus Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-09-26",
+   "what": "General José Domingo Espinar separates the Isthmus from Gran Colombia and asks Bolívar to come and rule it",
+   "source": {
+    "title": "Isthmus Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "coto",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Isthmus Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Isthmus_Department"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-11-28",
+   "what": "Panama declares its independence from Spain and joins Gran Colombia",
+   "source": {
+    "title": "Independence of Panama from Spain (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Independence_of_Panama_from_Spain"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAN-1332",
+      "PAN-3455",
+      "PAN-1418",
+      "PAN-1340",
+      "PAN-1336",
+      "PAN-1341",
+      "PAN-1337",
+      "PAN-3454",
+      "PAN-1339",
+      "PAN-1338",
+      "canal-zone-panama",
+      "canal-zone-colon"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  }
+ ]
+}
