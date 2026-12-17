@@ -78020,6 +78020,123 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mosquito-reserve-north",
+    "from": "NIC-657",
+    "note": "The Mosquito Reserve of the Treaty of Managua (1860-94), northern part: the coast from about 13° N to the Hueso River, inland to 84°15' W, roughly",
+    "source": {
+     "title": "Treaty of Managua (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Managua"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -84.25,
+       11.75
+      ],
+      [
+       -84.25,
+       14.17
+      ],
+      [
+       -83.2,
+       14.17
+      ],
+      [
+       -83.2,
+       11.75
+      ],
+      [
+       -84.25,
+       11.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mosquito-reserve-south",
+    "from": "NIC-644",
+    "note": "The Mosquito Reserve of the Treaty of Managua (1860-94), southern part: the coast from the Rama River to about 13° N with Bluefields, inland to 84°15' W, roughly",
+    "source": {
+     "title": "Treaty of Managua (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Treaty_of_Managua"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -84.25,
+       11.75
+      ],
+      [
+       -84.25,
+       14.17
+      ],
+      [
+       -83.2,
+       14.17
+      ],
+      [
+       -83.2,
+       11.75
+      ],
+      [
+       -84.25,
+       11.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "greytown",
+    "from": "NIC-4800",
+    "note": "San Juan del Norte (Greytown) and the mouth of the San Juan River, held by the British for the Miskito kingdom in 1848-60, roughly",
+    "source": {
+     "title": "San Juan de Nicaragua (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/San_Juan_de_Nicaragua"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -83.95,
+       10.7
+      ],
+      [
+       -83.95,
+       11.12
+      ],
+      [
+       -83.4,
+       11.12
+      ],
+      [
+       -83.4,
+       10.7
+      ],
+      [
+       -83.95,
+       10.7
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
