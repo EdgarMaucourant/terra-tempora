@@ -1,0 +1,354 @@
+{
+ "family": "Costa Rica",
+ "note": "Costa Rica walked back from 2026 to 1815: the Province of Costa Rica in the Captaincy General of Guatemala under Spain; independence in October 1821 under provincial juntas, which never swore allegiance to the Mexican Empire; a state of the United Provinces, then Federal Republic, of Central America until November 1838. Guanacaste, the Partido de Nicoya, follows Nicaragua until the federation (it joined Costa Rica in 1824, inside the federation). Talamanca is drawn as the land of the Bribri and Cabécar until the 1867 decree that made their kings Costa Rican officials; Coto as Colombian and then Panamanian until 1921; Cocos Island blank until 1869. Costa Rica's hold on the San Juan River in 1856-58 is hatched in the Nicaragua family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "CRI-1333",
+    "CRI-1334",
+    "CRI-1329",
+    "CRI-1330",
+    "CRI-1328",
+    "CRI-1331",
+    "CRI-1327",
+    "talamanca",
+    "coto",
+    "cocos-island"
+   ],
+   "from": 1815,
+   "why": "Costa Rica: today's provinces rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1921-09-05",
+   "what": "Under US pressure after the Coto War, Panama lets Costa Rica take over the Coto region awarded to it by the White award",
+   "source": {
+    "title": "Coto War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Coto_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "coto"
+     ],
+     "owner": "Panama",
+     "source": {
+      "title": "Coto War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Coto_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-11-03",
+   "what": "Panama separates from Colombia",
+   "source": {
+    "title": "Separation of Panama from Colombia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Separation_of_Panama_from_Colombia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "coto"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Republic of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-09-15",
+   "what": "A Costa Rican expedition takes possession of Cocos Island and raises the flag there",
+   "source": {
+    "title": "Cocos Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cocos_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "cocos-island"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Cocos Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocos_Island"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-07-25",
+   "what": "An executive decree makes the Bribri kings of Talamanca political chiefs of the region under the Costa Rican government",
+   "source": {
+    "title": "Kingdom of Talamanca (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Talamanca"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "talamanca"
+     ],
+     "owner": "Talamanca",
+     "source": {
+      "title": "Kingdom of Talamanca (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Talamanca"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1838-11-14",
+   "what": "Costa Rica declares itself a free, sovereign and independent state, leaving the Central American federation",
+   "source": {
+    "title": "Federal Republic of Central America (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federal_Republic_of_Central_America"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CRI-1333",
+      "CRI-1334",
+      "CRI-1329",
+      "CRI-1330",
+      "CRI-1328",
+      "CRI-1331",
+      "CRI-1327"
+     ],
+     "owner": "Federal Republic of Central America",
+     "source": {
+      "title": "Federal Republic of Central America (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_Republic_of_Central_America"
+     }
+    },
+    {
+     "pieces": [
+      "talamanca"
+     ],
+     "owner": "Talamanca",
+     "source": {
+      "title": "Kingdom of Talamanca (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Talamanca"
+     }
+    },
+    {
+     "pieces": [
+      "coto"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Republic of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_New_Granada"
+     }
+    },
+    {
+     "pieces": [
+      "cocos-island"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Cocos Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocos_Island"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-07-01",
+   "what": "The National Constituent Assembly declares Central America independent of Mexico: the United Provinces of Central America",
+   "source": {
+    "title": "Federal Republic of Central America (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federal_Republic_of_Central_America"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CRI-1333",
+      "CRI-1329",
+      "CRI-1330",
+      "CRI-1328",
+      "CRI-1331",
+      "CRI-1327"
+     ],
+     "owner": "Costa Rica",
+     "source": {
+      "title": "History of Costa Rica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica"
+     }
+    },
+    {
+     "pieces": [
+      "CRI-1334"
+     ],
+     "owner": "Mexico",
+     "source": {
+      "title": "Central America under Mexican rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Central_America_under_Mexican_rule"
+     }
+    },
+    {
+     "pieces": [
+      "talamanca"
+     ],
+     "owner": "Talamanca",
+     "source": {
+      "title": "Kingdom of Talamanca (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Talamanca"
+     }
+    },
+    {
+     "pieces": [
+      "coto"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Republic of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_New_Granada"
+     }
+    },
+    {
+     "pieces": [
+      "cocos-island"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Cocos Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocos_Island"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1822-01-05",
+   "what": "Central America, Nicaragua and the Partido de Nicoya included, is joined to the Mexican Empire; Costa Rica's junta never swears allegiance",
+   "source": {
+    "title": "Central America under Mexican rule (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Central_America_under_Mexican_rule"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CRI-1334"
+     ],
+     "owner": "Nicaragua",
+     "source": {
+      "title": "Act of Independence of Central America (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Act_of_Independence_of_Central_America"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-11-28",
+   "what": "Panama, Chiriquí included, declares its independence from Spain and joins Gran Colombia",
+   "source": {
+    "title": "Independence of Panama from Spain (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Independence_of_Panama_from_Spain"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "coto"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1821-10-29",
+   "what": "The town council of Cartago declares Costa Rica independent of Spain; a provincial junta under the Pacto de Concordia governs it",
+   "source": {
+    "title": "History of Costa Rica (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Costa_Rica"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CRI-1333",
+      "CRI-1329",
+      "CRI-1330",
+      "CRI-1328",
+      "CRI-1331",
+      "CRI-1327"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Province of Costa Rica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Province_of_Costa_Rica"
+     },
+     "territory": "Captaincy General of Guatemala"
+    },
+    {
+     "pieces": [
+      "talamanca"
+     ],
+     "owner": "Talamanca",
+     "source": {
+      "title": "Kingdom of Talamanca (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Talamanca"
+     }
+    },
+    {
+     "pieces": [
+      "coto"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    },
+    {
+     "pieces": [
+      "cocos-island"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Cocos Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cocos_Island"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-09-15",
+   "what": "The Act of Independence of Central America ends Spanish rule; the Partido de Nicoya follows León, its intendancy",
+   "source": {
+    "title": "Act of Independence of Central America (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Act_of_Independence_of_Central_America"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CRI-1334"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Intendancy of León (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Intendancy_of_León"
+     },
+     "territory": "Captaincy General of Guatemala"
+    }
+   ]
+  }
+ ]
+}
