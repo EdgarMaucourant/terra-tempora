@@ -1,0 +1,248 @@
+{
+ "family": "Cuba",
+ "note": "Cuba walked back from 2026 to 1815: a Spanish colony (the Captaincy General of Cuba) until 1 January 1899, with the Santiago district held by US forces from July 1898; then Cuba, ruled by the US Military Government until May 1902 and by the US Provisional Government from September 1906 to January 1909 (both hatched). Guantanamo Bay is leased to the United States from December 1903. The rebel-held countryside of the wars of independence (1868-78, 1895-98) and of 1958 is not drawn.",
+ "reviewed": [
+  {
+   "pieces": [
+    "CUB",
+    "USG"
+   ],
+   "from": 1815,
+   "why": "Cuba: Spanish until 1898, under US rule 1899-1902 and 1906-09, then independent"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1909-01-28",
+   "what": "José Miguel Gómez takes office and the US provisional government ends",
+   "source": {
+    "title": "Provisional Government of Cuba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Provisional_Government_of_Cuba"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CUB-1319",
+      "CUB-1320",
+      "CUB-1321",
+      "CUB-1322",
+      "CUB-1363",
+      "CUB-1364",
+      "CUB-1365",
+      "CUB-1366",
+      "CUB-1367",
+      "CUB-1368",
+      "CUB-1369",
+      "CUB-1428",
+      "CUB-1429",
+      "CUB-1430",
+      "CUB-1431",
+      "CUB-5489"
+     ],
+     "owner": "Cuba",
+     "source": {
+      "title": "Military Government of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Ruled by the US Provisional Government of Cuba (William Howard Taft, then Charles Magoon) after President Estrada Palma resigned in the August Revolution, until José Miguel Gómez took office on 28 January 1909",
+      "occupied": true,
+      "since": "1906-09-29",
+      "source": {
+       "title": "Provisional Government of Cuba (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Provisional_Government_of_Cuba"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-09-29",
+   "what": "After President Estrada Palma resigns, the United States sets up a provisional government in Cuba",
+   "source": {
+    "title": "Provisional Government of Cuba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Provisional_Government_of_Cuba"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CUB-1319",
+      "CUB-1320",
+      "CUB-1321",
+      "CUB-1322",
+      "CUB-1363",
+      "CUB-1364",
+      "CUB-1365",
+      "CUB-1366",
+      "CUB-1367",
+      "CUB-1368",
+      "CUB-1369",
+      "CUB-1428",
+      "CUB-1429",
+      "CUB-1430",
+      "CUB-1431",
+      "CUB-5489"
+     ],
+     "owner": "Cuba",
+     "source": {
+      "title": "Military Government of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-12-10",
+   "what": "Cuba leases Guantanamo Bay to the United States as a naval station",
+   "source": {
+    "title": "Guantanamo Bay Naval Base (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "USG"
+     ],
+     "owner": "Cuba",
+     "source": {
+      "title": "Military Government of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-05-20",
+   "what": "The Republic of Cuba takes office and US troops leave",
+   "source": {
+    "title": "Military Government of Cuba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CUB-1319",
+      "CUB-1320",
+      "CUB-1321",
+      "CUB-1322",
+      "CUB-1363",
+      "CUB-1364",
+      "CUB-1365",
+      "CUB-1366",
+      "CUB-1367",
+      "CUB-1368",
+      "CUB-1369",
+      "CUB-1428",
+      "CUB-1429",
+      "CUB-1430",
+      "CUB-1431",
+      "CUB-5489",
+      "USG"
+     ],
+     "owner": "Cuba",
+     "source": {
+      "title": "Military Government of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Ruled by the US Military Government of Cuba from Spain's departure on 1 January 1899 until the Republic of Cuba took office on 20 May 1902",
+      "occupied": true,
+      "since": "1899-01-01",
+      "source": {
+       "title": "Military Government of Cuba (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-01-01",
+   "what": "Spain leaves Cuba, handed over to US military rule",
+   "source": {
+    "title": "Military Government of Cuba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CUB-1319",
+      "CUB-1320",
+      "CUB-1321",
+      "CUB-1322",
+      "CUB-1363",
+      "CUB-1364",
+      "CUB-1366",
+      "CUB-1367",
+      "CUB-1368",
+      "CUB-1428",
+      "CUB-1429",
+      "CUB-1430",
+      "CUB-1431",
+      "CUB-5489"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Cuba"
+     },
+     "territory": "Cuba"
+    },
+    {
+     "pieces": [
+      "CUB-1365",
+      "CUB-1369",
+      "USG"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Cuba"
+     },
+     "territory": "Cuba",
+     "hatch": {
+      "by": "United States",
+      "note": "The eastern district of Santiago de Cuba, surrendered to US forces on 17 July 1898",
+      "occupied": true,
+      "since": "1898-07-17",
+      "source": {
+       "title": "Siege of Santiago (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Santiago"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-07-17",
+   "what": "The Spanish army at Santiago de Cuba surrenders to US forces with the eastern district",
+   "source": {
+    "title": "Siege of Santiago (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Santiago"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CUB-1365",
+      "CUB-1369",
+      "USG"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Cuba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Cuba"
+     },
+     "territory": "Cuba"
+    }
+   ]
+  }
+ ]
+}
