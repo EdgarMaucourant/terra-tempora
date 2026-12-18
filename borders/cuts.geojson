@@ -78275,6 +78275,135 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "mirebalais",
+    "from": "HTI-1385",
+    "note": "Mirebalais and the upper Artibonite valley south of the Central Plateau, held by the Republic of Haiti against the Kingdom, roughly",
+    "source": {
+     "title": "Republic of Haiti (1806–1820) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Republic_of_Haiti_(1806–1820)"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -72.3,
+       18.62
+      ],
+      [
+       -71.95,
+       18.62
+      ],
+      [
+       -71.95,
+       18.97
+      ],
+      [
+       -72.3,
+       18.97
+      ],
+      [
+       -72.3,
+       18.62
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "goman-grand-anse",
+    "from": "HTI-1359",
+    "note": "The mountains of the Grand'Anse between Jérémie and the southern coast, where Goman's rebels held out against the Republic until 1820, roughly",
+    "source": {
+     "title": "Jean-Baptiste Perrier (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Perrier"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.3,
+       18.15
+      ],
+      [
+       -73.55,
+       18.15
+      ],
+      [
+       -73.55,
+       18.53
+      ],
+      [
+       -74.05,
+       18.53
+      ],
+      [
+       -74.3,
+       18.45
+      ],
+      [
+       -74.3,
+       18.15
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "goman-sud",
+    "from": "HTI-1362",
+    "note": "The northern mountains of the Sud department (the Massif de la Hotte above the plain of Les Cayes), part of Goman's rebel land until 1820, roughly",
+    "source": {
+     "title": "Jean-Baptiste Perrier (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Perrier"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -74.3,
+       18.33
+      ],
+      [
+       -73.95,
+       18.27
+      ],
+      [
+       -73.62,
+       18.3
+      ],
+      [
+       -73.55,
+       18.33
+      ],
+      [
+       -73.55,
+       18.6
+      ],
+      [
+       -74.3,
+       18.6
+      ],
+      [
+       -74.3,
+       18.33
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

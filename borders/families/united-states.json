@@ -195,16 +195,6 @@
     "canal-zone-panama",
     "attu",
     "kiska",
-    "HTI-1359",
-    "HTI-1360",
-    "HTI-1361",
-    "HTI-1362",
-    "HTI-1384",
-    "HTI-1385",
-    "HTI-1386",
-    "HTI-1387",
-    "HTI-1388",
-    "HTI-1389",
     "san-juan-islands",
     "gadsden-arizona",
     "gadsden-newmexico",
@@ -250,7 +240,7 @@
     "athabaskan-lands"
    ],
    "from": 1914,
-   "why": "The United States and its territories from 1914, with the Japanese-held Aleutians and Wake and the occupation of Haiti (Nicaragua's is in its own family)"
+   "why": "The United States and its territories from 1914, with the Japanese-held Aleutians and Wake (Nicaragua's and Haiti's are in their own families)"
   },
   {
    "pieces": [
@@ -1157,45 +1147,6 @@
    ]
   },
   {
-   "date": "1934-08-15",
-   "what": "The last US Marines leave Haiti, ending the occupation",
-   "source": {
-    "title": "United States occupation of Haiti (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "HTI-1359",
-      "HTI-1360",
-      "HTI-1361",
-      "HTI-1362",
-      "HTI-1384",
-      "HTI-1385",
-      "HTI-1386",
-      "HTI-1387",
-      "HTI-1388",
-      "HTI-1389"
-     ],
-     "owner": "Haiti",
-     "source": {
-      "title": "United States occupation of Haiti (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
-     },
-     "hatch": {
-      "by": "United States",
-      "since": "1915-07-28",
-      "note": "Occupied by the United States, which ran the country's finances, customs and army behind a Haitian government",
-      "source": {
-       "title": "United States occupation of Haiti (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-03-31",
    "what": "Denmark hands the Danish West Indies over to the United States, which bought them for 25 million dollars",
    "source": {
@@ -1216,36 +1167,6 @@
       "url": "https://en.wikipedia.org/wiki/Danish_West_Indies"
      },
      "territory": "Danish West Indies"
-    }
-   ]
-  },
-  {
-   "date": "1915-07-28",
-   "what": "US Marines land at Port-au-Prince after President Vilbrun Guillaume Sam is killed",
-   "source": {
-    "title": "United States occupation of Haiti (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "HTI-1359",
-      "HTI-1360",
-      "HTI-1361",
-      "HTI-1362",
-      "HTI-1384",
-      "HTI-1385",
-      "HTI-1386",
-      "HTI-1387",
-      "HTI-1388",
-      "HTI-1389"
-     ],
-     "owner": "Haiti",
-     "source": {
-      "title": "Haiti (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Haiti"
-     }
     }
    ]
   },
