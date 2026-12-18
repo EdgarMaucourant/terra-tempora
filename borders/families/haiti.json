@@ -1,0 +1,160 @@
+{
+ "family": "Haiti",
+ "note": "Haiti walked back from 2026 to 1815: split until October 1820 between the Republic of Haiti in the south and west (Pétion, then Boyer from 1818) and Henri Christophe's Kingdom of Haiti in the north, Artibonite and Central Plateau (line near Saint-Marc and Mirebalais, rough), with Goman's rebels holding the Grand'Anse mountains until 1820 (rough). Haiti's rule over the eastern part of the island (1822-44) is in the Spain family with Santo Domingo. Occupied by the United States from July 1915 to August 1934 (hatched). The rival governments of the 1868-69 civil war and the gang-held districts of the 2020s are not drawn.",
+ "reviewed": [
+  {
+   "pieces": [
+    "HTI-1359",
+    "HTI-1360",
+    "HTI-1361",
+    "HTI-1362",
+    "HTI-1384",
+    "HTI-1385",
+    "HTI-1386",
+    "HTI-1387",
+    "HTI-1388",
+    "HTI-1389",
+    "mirebalais",
+    "goman-grand-anse",
+    "goman-sud"
+   ],
+   "from": 1815,
+   "why": "Haiti: today's departments rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1934-08-15",
+   "what": "The last US Marines leave Haiti, ending the occupation",
+   "source": {
+    "title": "United States occupation of Haiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HTI-1359",
+      "HTI-1360",
+      "HTI-1361",
+      "HTI-1362",
+      "HTI-1384",
+      "HTI-1385",
+      "HTI-1386",
+      "HTI-1387",
+      "HTI-1388",
+      "HTI-1389",
+      "mirebalais",
+      "goman-grand-anse",
+      "goman-sud"
+     ],
+     "owner": "Haiti",
+     "source": {
+      "title": "Republic of Haiti (1859–1957) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Haiti_(1859–1957)"
+     },
+     "hatch": {
+      "by": "United States",
+      "note": "Occupied by the United States, which ran the country's finances, customs and army behind a Haitian government",
+      "occupied": true,
+      "since": "1915-07-28",
+      "source": {
+       "title": "United States occupation of Haiti (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-07-28",
+   "what": "US Marines land at Port-au-Prince after President Vilbrun Guillaume Sam is killed",
+   "source": {
+    "title": "United States occupation of Haiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_States_occupation_of_Haiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "HTI-1359",
+      "HTI-1360",
+      "HTI-1361",
+      "HTI-1362",
+      "HTI-1384",
+      "HTI-1385",
+      "HTI-1386",
+      "HTI-1387",
+      "HTI-1388",
+      "HTI-1389",
+      "mirebalais",
+      "goman-grand-anse",
+      "goman-sud"
+     ],
+     "owner": "Haiti",
+     "source": {
+      "title": "Republic of Haiti (1859–1957) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Haiti_(1859–1957)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-10-26",
+   "what": "After the death of King Henri Christophe, President Boyer enters Cap-Haïtien and reunites the north with the Republic",
+   "source": {
+    "title": "Kingdom of Haiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Haiti"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "HTI-1361",
+      "HTI-1384",
+      "HTI-1385",
+      "HTI-1386",
+      "HTI-1387"
+     ],
+     "owner": "Kingdom of Haiti",
+     "source": {
+      "title": "Kingdom of Haiti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Haiti"
+     }
+    },
+    {
+     "pieces": [
+      "mirebalais"
+     ],
+     "owner": "Haiti",
+     "source": {
+      "title": "Republic of Haiti (1806–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Haiti_(1806–1820)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-01-01",
+   "what": "Goman's rebels in the Grand'Anse mountains are crushed by the Republic's troops under Borgella",
+   "source": {
+    "title": "Jean-Baptiste Perrier (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Perrier"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "goman-grand-anse",
+      "goman-sud"
+     ],
+     "owner": "Grand'Anse rebels",
+     "source": {
+      "title": "Jean-Baptiste Perrier (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Perrier"
+     }
+    }
+   ]
+  }
+ ]
+}
