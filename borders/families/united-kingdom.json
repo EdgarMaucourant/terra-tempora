@@ -2444,7 +2444,7 @@
   },
   {
    "date": "1958-01-03",
-   "what": "Ten British Caribbean colonies form the West Indies Federation",
+   "what": "Ten British Caribbean colonies form the West Indies Federation; Jamaica brings its dependencies, the Cayman Islands and the Turks and Caicos Islands",
    "source": {
     "title": "West Indies Federation (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/West_Indies_Federation"
@@ -2468,10 +2468,11 @@
      ],
      "owner": "United Kingdom",
      "source": {
-      "title": "Cayman Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Cayman_Islands"
+      "title": "History of the Cayman Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Cayman_Islands"
      },
-     "territory": "Cayman Islands"
+     "territory": "Jamaica",
+     "note": "A dependency of Jamaica, run by a magistrate, then a commissioner, named by the governor of Jamaica (formally from 1863)"
     },
     {
      "pieces": [
@@ -2479,10 +2480,11 @@
      ],
      "owner": "United Kingdom",
      "source": {
-      "title": "Turks and Caicos Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Turks_and_Caicos_Islands"
+      "title": "History of the Turks and Caicos Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Turks_and_Caicos_Islands"
      },
-     "territory": "Turks and Caicos Islands"
+     "territory": "Jamaica",
+     "note": "A dependency of Jamaica under a commissioner from 1874"
     },
     {
      "pieces": [
@@ -9557,6 +9559,29 @@
       "title": "Pangkor Treaty of 1874 (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Pangkor_Treaty_of_1874"
      }
+    }
+   ]
+  },
+  {
+   "date": "1874-01-01",
+   "what": "The Turks and Caicos Islands, a separate colony since 1848, are annexed to Jamaica under the Turks and Caicos Islands Act 1873",
+   "source": {
+    "title": "History of the Turks and Caicos Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Turks_and_Caicos_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TCA"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "List of council presidents of the Turks and Caicos Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_council_presidents_of_the_Turks_and_Caicos_Islands"
+     },
+     "territory": "Turks and Caicos Islands",
+     "note": "A separate colony under a council president, watched over by the governor of Jamaica, after leaving the Bahamas in 1848"
     }
    ]
   },
