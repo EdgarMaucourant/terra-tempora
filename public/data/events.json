@@ -6853,7 +6853,9 @@
     "jamaica",
     "trinidad-and-tobago",
     "antigua",
-    "saint-christopher-nevis-anguilla"
+    "saint-christopher-nevis-anguilla",
+    "dominica",
+    "british-windward-islands"
    ],
    "summary": "Formed in 1958 to lead ten British Caribbean colonies to independence together, the West Indies Federation has its capital at Port of Spain and Grantley Adams as prime minister. Jamaica, the largest member, votes to leave in a referendum in September 1961, and Trinidad’s Eric Williams follows: “one from ten leaves nought”. The federation is dissolved on 31 May 1962, and Jamaica and Trinidad and Tobago become independent on their own that August.",
    "wikipedia": "West_Indies_Federation",
@@ -7176,7 +7178,9 @@
     "jamaica",
     "trinidad-and-tobago",
     "barbados",
-    "british-leeward-islands"
+    "british-leeward-islands",
+    "dominica",
+    "british-windward-islands"
    ],
    "summary": "Ten British Caribbean colonies, from Jamaica to Trinidad, are joined in the West Indies Federation on 3 January 1958, meant to become one independent country. Barbados’s Grantley Adams becomes its prime minister after the first federal elections and the capital is set at Port of Spain, but the big islands keep most of the power and money, and the federation breaks up in 1962.",
    "wikipedia": "West_Indies_Federation",
@@ -31994,7 +31998,8 @@
     "british-leeward-islands",
     "antigua-barbuda-montserrat",
     "united-kingdom",
-    "saint-christopher-nevis-anguilla-virgin-islands"
+    "saint-christopher-nevis-anguilla-virgin-islands",
+    "dominica"
    ],
    "summary": "Evan MacGregor, commissioned in December 1832, becomes governor-in-chief of all the Leeward Islands, with Dominica added to them, and sits at Antigua. The two colonies of 1816 are joined again under one governor, though each island keeps its own legislature. A year later, on 1 August 1834, Antigua frees its slaves outright, without the apprenticeship used in the other colonies.",
    "wikipedia": "British_Leeward_Islands",
@@ -32031,7 +32036,8 @@
    ],
    "civs": [
     "british-leeward-islands",
-    "united-kingdom"
+    "united-kingdom",
+    "dominica"
    ],
    "summary": "The Leeward Islands Act of 1871 turns the islands into a single Federal Colony of the Leeward Islands, with one governor at Antigua, a federal executive council and a federal legislative council, half elected and half appointed, meeting once a year. Antigua, St Kitts-Nevis, Dominica, Montserrat and the Virgin Islands become presidencies, each with its own councils.",
    "wikipedia": "British_Leeward_Islands",
@@ -32260,6 +32266,155 @@
    "summary": "On 19 September 1983 the Federation of Saint Kitts and Nevis becomes independent within the Commonwealth, with Queen Elizabeth II as head of state and Kennedy Simmonds as prime minister. To win over Nevis, the constitution gives it its own Island Assembly and the right to secede by a two-thirds vote in a referendum.",
    "wikipedia": "Saint_Kitts_and_Nevis",
    "search": "Saint Kitts and Nevis independence 19 September 1983 Federation of Saint Kitts and Nevis Kennedy Simmonds prime minister Nevis Island Assembly secession clause Commonwealth"
+  },
+  {
+   "id": "dominica-half-elected-assembly-1865",
+   "kind": "revolution",
+   "year": 1865,
+   "title": "Dominica's assembly loses its elected majority, 1865",
+   "place": "Roseau",
+   "lonLat": [
+    -61.36,
+    15.33
+   ],
+   "civs": [
+    "british-leeward-islands",
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "Since 1838 the men of colour elected to Dominica's House of Assembly had held a majority there, to the alarm of the white planters. After years of agitation the Colonial Office replaces the elected assembly in 1865 with one of fourteen members, seven elected and seven appointed by the Crown.",
+   "wikipedia": "History_of_Dominica",
+   "search": "Dominica 1865 House of Assembly half elected half nominated Colonial Office planters Mulatto Ascendancy coloured members"
+  },
+  {
+   "id": "dominica-crown-colony-1898",
+   "kind": "revolution",
+   "year": 1898,
+   "title": "Dominica becomes a crown colony, 1898",
+   "place": "Roseau",
+   "lonLat": [
+    -61.38,
+    15.36
+   ],
+   "civs": [
+    "british-leeward-islands",
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "Close to bankruptcy, and told by Joseph Chamberlain that London will only give aid if it controls the island's finances, the Dominica assembly votes 8 to 6 in July 1898 to give up its elected members. Dominica becomes a crown colony, ruled by its administrator with a fully appointed council.",
+   "wikipedia": "History_of_Dominica",
+   "search": "Dominica 1898 crown colony assembly surrenders representative government 8 to 6 vote Joseph Chamberlain financial aid Leeward Islands"
+  },
+  {
+   "id": "dominica-elected-members-1924",
+   "kind": "revolution",
+   "year": 1924,
+   "title": "Elected members return to Dominica's council, 1924",
+   "place": "Dominica",
+   "lonLat": [
+    -61.4,
+    15.42
+   ],
+   "civs": [
+    "british-leeward-islands",
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "Pressed by the Representative Government Association, founded after the First World War, Britain gives Dominica's Legislative Council elected members again in 1924. The association wins a third of the seats, and half of them in 1936, though the appointed members keep control.",
+   "wikipedia": "History_of_Dominica",
+   "search": "Dominica 1924 Legislative Council elected members Representative Government Association Cecil Rawle J. R. Ralph Casimir crown colony reform"
+  },
+  {
+   "id": "dominica-windward-islands-1940",
+   "kind": "empire",
+   "year": 1940,
+   "title": "Dominica moves to the Windward Islands, 1940",
+   "place": "Dominica",
+   "lonLat": [
+    -61.33,
+    15.48
+   ],
+   "civs": [
+    "british-windward-islands",
+    "british-leeward-islands",
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "On 1 January 1940 Dominica leaves the federal colony of the Leeward Islands, to which it had belonged since 1871, and is placed under the governor of the Windward Islands at Grenada, alongside Grenada, St Vincent and St Lucia. It keeps its own administrator and council until it joins the West Indies Federation in 1958.",
+   "wikipedia": "British_Windward_Islands",
+   "search": "Dominica 1 January 1940 transferred Leeward Islands Windward Islands governor Grenada administrator Roseau"
+  },
+  {
+   "id": "dominica-universal-suffrage-1951",
+   "kind": "revolution",
+   "year": 1951,
+   "title": "Every adult votes in Dominica, 1951",
+   "place": "Dominica",
+   "lonLat": [
+    -61.42,
+    15.52
+   ],
+   "civs": [
+    "british-windward-islands",
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "A new constitution gives Dominica universal adult suffrage and an elected majority in its Legislative Council, first used in the elections of 1951. Party politics follow: Phyllis Shand Allfrey and Emanuel Christopher Loblack found the Dominica Labour Party in 1955.",
+   "wikipedia": "History_of_Dominica",
+   "search": "Dominica universal adult suffrage 1951 Legislative Council elected majority Windward Islands constitution"
+  },
+  {
+   "id": "dominica-associated-state-1967",
+   "kind": "revolution",
+   "year": 1967,
+   "title": "Dominica becomes an associated state, 1967",
+   "place": "Roseau",
+   "lonLat": [
+    -61.36,
+    15.27
+   ],
+   "civs": [
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "On 1 March 1967 Dominica becomes one of the West Indies Associated States: it runs all its own affairs under a premier, Edward LeBlanc of the Dominica Labour Party, while Britain keeps defence and foreign affairs. Patrick John succeeds LeBlanc in 1974 and leads the island to independence.",
+   "wikipedia": "West_Indies_Associated_States",
+   "search": "Dominica associated state 1 March 1967 West Indies Act 1967 premier Edward LeBlanc internal self-government"
+  },
+  {
+   "id": "dominica-independence-1978",
+   "kind": "empire",
+   "year": 1978,
+   "title": "Dominica becomes independent, 3 November 1978",
+   "place": "Roseau",
+   "lonLat": [
+    -61.39,
+    15.31
+   ],
+   "civs": [
+    "dominica",
+    "united-kingdom"
+   ],
+   "summary": "On 3 November 1978 Dominica becomes independent as the Commonwealth of Dominica, a republic within the Commonwealth, with a president elected by parliament and Patrick John as prime minister. It is the first of the former associated states to choose a republic from the start.",
+   "wikipedia": "Dominica",
+   "search": "Dominica independence 3 November 1978 Commonwealth of Dominica republic Patrick John prime minister Fred Degazon president"
+  },
+  {
+   "id": "dominica-patrick-john-ousted-1979",
+   "kind": "revolution",
+   "year": 1979,
+   "title": "Patrick John is forced out, 1979",
+   "place": "Roseau",
+   "lonLat": [
+    -61.41,
+    15.25
+   ],
+   "civs": [
+    "dominica"
+   ],
+   "summary": "In May 1979 police fire on a crowd protesting laws against unions and the press in Roseau, killing two. A general strike and the Committee for National Salvation force Prime Minister Patrick John out in June, and Oliver Seraphin leads an interim government until the 1980 election, won by Eugenia Charles, the Caribbean's first woman prime minister.",
+   "wikipedia": "Patrick_John",
+   "search": "Dominica 1979 Patrick John ousted protests 29 May Committee for National Salvation Oliver Seraphin interim government Eugenia Charles 1980 election"
   }
  ]
 }
