@@ -624,11 +624,12 @@
      ],
      "owner": "United Kingdom",
      "source": {
-      "title": "West Indies Associated States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/West_Indies_Associated_States"
+      "title": "Associated State of Antigua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Associated_State_of_Antigua"
      },
      "map": "https://commons.wikimedia.org/wiki/File:ATG orthographic.svg",
-     "territory": "Antigua and Barbuda"
+     "territory": "Antigua",
+     "note": "A British colony after the West Indies Federation ended in 1962, then from 27 February 1967 the Associated State of Antigua, self-governing with Barbuda and Redonda as its dependencies, Britain keeping defence and foreign affairs"
     }
    ]
   },
@@ -9659,6 +9660,28 @@
    ]
   },
   {
+   "date": "1872-03-26",
+   "what": "Redonda, an uninhabited rock mined for guano, is annexed to the colony of Antigua",
+   "source": {
+    "title": "Redonda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Redonda"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ATG-5092"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Redonda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Redonda"
+     },
+     "note": "Sighted by Columbus in 1493 but held by no one; guano mining began in the 1860s and Antigua took charge of the island in 1869, formalised by the Redonda Annexation Act of 1872"
+    }
+   ]
+  },
+  {
    "date": "1871-12-01",
    "what": "Jassim Al Thani flies the Ottoman flag and lets Ottoman troops into Al Bidda: Qatar becomes an Ottoman district",
    "source": {
@@ -10478,6 +10501,36 @@
    ]
   },
   {
+   "date": "1832-12-19",
+   "what": "Evan MacGregor is commissioned governor of all the Leeward Islands and Dominica, uniting them again under the governor of Antigua",
+   "source": {
+    "title": "British Leeward Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Leeward_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ATG-5093",
+      "ATG-5094",
+      "ATG-5095",
+      "ATG-5096",
+      "ATG-5097",
+      "ATG-5098",
+      "ATG-5091",
+      "MSR"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Antigua-Barbuda-Montserrat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Antigua-Barbuda-Montserrat"
+     },
+     "territory": "Antigua-Barbuda-Montserrat",
+     "note": "From 1816 to 1833 the Leeward Islands government was split in two: Antigua, Barbuda and Montserrat formed one colony under a governor at St John's, each island keeping its own legislature"
+    }
+   ]
+  },
+  {
    "date": "1826-08-01",
    "what": "Penang, Malacca and Singapore are joined as the Straits Settlements, governed from Penang",
    "source": {
@@ -10824,6 +10877,36 @@
       "title": "Treaty of Sugauli (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Sugauli"
      }
+    }
+   ]
+  },
+  {
+   "date": "1816-01-01",
+   "what": "The Leeward Islands government is split into two colonies: Antigua-Barbuda-Montserrat and Saint Christopher-Nevis-Anguilla-Virgin Islands",
+   "source": {
+    "title": "British Leeward Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Leeward_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ATG-5093",
+      "ATG-5094",
+      "ATG-5095",
+      "ATG-5096",
+      "ATG-5097",
+      "ATG-5098",
+      "ATG-5091",
+      "MSR"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Leeward Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Leeward_Islands"
+     },
+     "territory": "British Leeward Islands",
+     "note": "The Leeward Islands, one colony since 1671 under a governor usually seated at Antigua, with an assembly on each island"
     }
    ]
   },
