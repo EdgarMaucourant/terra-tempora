@@ -6852,7 +6852,8 @@
     "west-indies-federation",
     "jamaica",
     "trinidad-and-tobago",
-    "antigua"
+    "antigua",
+    "saint-christopher-nevis-anguilla"
    ],
    "summary": "Formed in 1958 to lead ten British Caribbean colonies to independence together, the West Indies Federation has its capital at Port of Spain and Grantley Adams as prime minister. Jamaica, the largest member, votes to leave in a referendum in September 1961, and Trinidad’s Eric Williams follows: “one from ten leaves nought”. The federation is dissolved on 31 May 1962, and Jamaica and Trinidad and Tobago become independent on their own that August.",
    "wikipedia": "West_Indies_Federation",
@@ -31972,7 +31973,8 @@
    "civs": [
     "antigua-barbuda-montserrat",
     "british-leeward-islands",
-    "united-kingdom"
+    "united-kingdom",
+    "saint-christopher-nevis-anguilla-virgin-islands"
    ],
    "summary": "In 1816 Britain divides the government of the Leeward Islands, one colony since 1671, into two: Antigua, Barbuda and Montserrat under a governor at St John's, and St Kitts, Nevis, Anguilla and the Virgin Islands under another at Basseterre. Each island keeps its own council and elected assembly.",
    "wikipedia": "Antigua-Barbuda-Montserrat",
@@ -31991,7 +31993,8 @@
    "civs": [
     "british-leeward-islands",
     "antigua-barbuda-montserrat",
-    "united-kingdom"
+    "united-kingdom",
+    "saint-christopher-nevis-anguilla-virgin-islands"
    ],
    "summary": "Evan MacGregor, commissioned in December 1832, becomes governor-in-chief of all the Leeward Islands, with Dominica added to them, and sits at Antigua. The two colonies of 1816 are joined again under one governor, though each island keeps its own legislature. A year later, on 1 August 1834, Antigua frees its slaves outright, without the apprenticeship used in the other colonies.",
    "wikipedia": "British_Leeward_Islands",
@@ -32144,6 +32147,119 @@
    "summary": "After the Antigua Labour Party wins the 1980 election on a promise of independence, Britain ends the association, and on 1 November 1981 Antigua and Barbuda becomes an independent state within the Commonwealth, with Queen Elizabeth II as head of state and Vere Bird as prime minister. Barbudans, who had asked to stay apart from Antigua, are given only their own council, set up in 1976.",
    "wikipedia": "Antigua_and_Barbuda",
    "search": "Antigua and Barbuda independence 1 November 1981 Antigua Termination of Association Order Vere Bird prime minister Princess Margaret Barbuda secession Commonwealth"
+  },
+  {
+   "id": "st-kitts-and-nevis-united-1882",
+   "kind": "empire",
+   "year": 1882,
+   "title": "St Kitts and Nevis are united, 1882",
+   "place": "St Kitts and Nevis",
+   "lonLat": [
+    -62.66,
+    17.22
+   ],
+   "civs": [
+    "british-leeward-islands",
+    "saint-kitts-and-nevis",
+    "united-kingdom"
+   ],
+   "summary": "On 16 June 1882 the Leeward Islands legislature merges the presidencies of St Kitts and Nevis, with Anguilla, into one presidency of Saint Christopher and Nevis governed from Basseterre. Nevis, which had kept its own legislature since the 1620s and had fought off a merger proposed in 1867, loses it; its people long resent rule from St Kitts.",
+   "wikipedia": "Saint_Christopher-Nevis-Anguilla",
+   "search": "St Kitts Nevis united 16 June 1882 presidency Saint Christopher and Nevis Anguilla Leeward Islands federal colony Nevis legislature abolished Basseterre"
+  },
+  {
+   "id": "st-kitts-universal-suffrage-1952",
+   "kind": "revolution",
+   "year": 1952,
+   "title": "Every adult votes in St Kitts-Nevis-Anguilla, 1952",
+   "place": "St Kitts",
+   "lonLat": [
+    -62.76,
+    17.33
+   ],
+   "civs": [
+    "british-leeward-islands",
+    "saint-kitts-and-nevis",
+    "united-kingdom"
+   ],
+   "summary": "Universal adult suffrage, granted in 1951, is used for the first time in the 1952 election. The St Kitts-Nevis-Anguilla Labour Party, born from the trade union movement after the labour riots of 1935-36, wins the election; its leader Robert Bradshaw dominates the islands' politics until his death in 1978.",
+   "wikipedia": "Robert_Llewellyn_Bradshaw",
+   "search": "St Kitts Nevis Anguilla universal adult suffrage 1952 general election Robert Bradshaw St Kitts-Nevis-Anguilla Labour Party Workers League trade union"
+  },
+  {
+   "id": "st-kitts-associated-state-1967",
+   "kind": "revolution",
+   "year": 1967,
+   "title": "St Kitts-Nevis-Anguilla becomes an associated state, 1967",
+   "place": "Basseterre",
+   "lonLat": [
+    -62.7,
+    17.28
+   ],
+   "civs": [
+    "saint-christopher-nevis-anguilla",
+    "united-kingdom"
+   ],
+   "summary": "On 27 February 1967 Saint Christopher-Nevis-Anguilla becomes one of the West Indies Associated States: it runs all its own affairs under a premier, Robert Bradshaw, while Britain keeps defence and foreign affairs. Many Anguillans, who never wanted rule from Basseterre, reject the new state from the start.",
+   "wikipedia": "Saint_Christopher-Nevis-Anguilla",
+   "search": "Saint Christopher-Nevis-Anguilla associated state 27 February 1967 West Indies Act 1967 premier Robert Bradshaw internal self-government"
+  },
+  {
+   "id": "anguilla-revolution-1967",
+   "kind": "revolution",
+   "year": 1967,
+   "title": "Anguilla throws out the St Kitts police, 30 May 1967",
+   "place": "Anguilla",
+   "lonLat": [
+    -63.0,
+    18.2
+   ],
+   "civs": [
+    "anguilla",
+    "saint-christopher-nevis-anguilla",
+    "united-kingdom"
+   ],
+   "summary": "On 30 May 1967, now Anguilla Day, islanders drive the St Kitts police off Anguilla and refuse rule from Basseterre. A referendum in July votes almost unanimously to secede, and under Ronald Webster the island runs itself, declaring a republic in February 1969, until British troops land the next month.",
+   "wikipedia": "Anguillian_Revolution",
+   "search": "Anguillian Revolution 30 May 1967 Anguilla Day St Kitts police expelled Ronald Webster Peter Adams referendum secession Republic of Anguilla"
+  },
+  {
+   "id": "anguilla-separated-1980",
+   "kind": "empire",
+   "year": 1980,
+   "title": "Anguilla is separated from St Kitts and Nevis, 1980",
+   "place": "Anguilla",
+   "lonLat": [
+    -63.09,
+    18.24
+   ],
+   "civs": [
+    "anguilla",
+    "saint-christopher-nevis-anguilla",
+    "united-kingdom"
+   ],
+   "summary": "Run by Britain since 1969 and given its own constitution in 1976, Anguilla is formally separated from Saint Christopher-Nevis-Anguilla on 19 December 1980 by the Anguilla Act, and becomes a British dependency of its own. The associated state left behind is called Saint Christopher and Nevis.",
+   "wikipedia": "Anguilla_Act_1980",
+   "search": "Anguilla Act 1980 19 December 1980 separated from Saint Christopher-Nevis-Anguilla separate British dependency Saint Christopher and Nevis"
+  },
+  {
+   "id": "saint-kitts-and-nevis-independence-1983",
+   "kind": "empire",
+   "year": 1983,
+   "title": "Saint Kitts and Nevis becomes independent, 19 September 1983",
+   "place": "Basseterre",
+   "lonLat": [
+    -62.74,
+    17.31
+   ],
+   "civs": [
+    "saint-kitts-and-nevis",
+    "saint-christopher-nevis-anguilla",
+    "united-kingdom"
+   ],
+   "summary": "On 19 September 1983 the Federation of Saint Kitts and Nevis becomes independent within the Commonwealth, with Queen Elizabeth II as head of state and Kennedy Simmonds as prime minister. To win over Nevis, the constitution gives it its own Island Assembly and the right to secede by a two-thirds vote in a referendum.",
+   "wikipedia": "Saint_Kitts_and_Nevis",
+   "search": "Saint Kitts and Nevis independence 19 September 1983 Federation of Saint Kitts and Nevis Kennedy Simmonds prime minister Nevis Island Assembly secession clause Commonwealth"
   }
  ]
 }
