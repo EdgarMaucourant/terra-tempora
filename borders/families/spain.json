@@ -37,14 +37,6 @@
   },
   {
    "pieces": [
-    "CUB",
-    "USG"
-   ],
-   "from": 1815,
-   "why": "Cuba: Spanish until 1898, under US military rule 1899-1902, then independent"
-  },
-  {
-   "pieces": [
     "PRI"
    ],
    "from": 1815,
@@ -3773,74 +3765,6 @@
    ]
   },
   {
-   "date": "1903-12-10",
-   "what": "Cuba leases Guantanamo Bay to the United States as a naval station",
-   "source": {
-    "title": "Guantanamo Bay Naval Base (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "USG"
-     ],
-     "owner": "Cuba",
-     "source": {
-      "title": "Guantanamo Bay Naval Base (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1902-05-20",
-   "what": "The Republic of Cuba takes office and US troops leave",
-   "source": {
-    "title": "Military Government of Cuba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "CUB-1319",
-      "CUB-1320",
-      "CUB-1321",
-      "CUB-1322",
-      "CUB-1363",
-      "CUB-1364",
-      "CUB-1365",
-      "CUB-1366",
-      "CUB-1367",
-      "CUB-1368",
-      "CUB-1369",
-      "CUB-1428",
-      "CUB-1429",
-      "CUB-1430",
-      "CUB-1431",
-      "CUB-5489",
-      "USG"
-     ],
-     "owner": "Cuba",
-     "source": {
-      "title": "Military Government of Cuba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
-     },
-     "hatch": {
-      "by": "United States",
-      "since": "1899-01-01",
-      "note": "Ruled by the US Military Government of Cuba from Spain's departure on 1 January 1899 until the Republic of Cuba took office on 20 May 1902",
-      "source": {
-       "title": "Military Government of Cuba (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
-      },
-      "occupied": true
-     }
-    }
-   ]
-  },
-  {
    "date": "1900-06-27",
    "what": "The Treaty of Paris with France fixes the borders of Río Muni and leaves Spain the coast between the Muni and Campo rivers",
    "source": {
@@ -4208,64 +4132,6 @@
    ]
   },
   {
-   "date": "1899-01-01",
-   "what": "Spain leaves Cuba, handed over to US military rule",
-   "source": {
-    "title": "Military Government of Cuba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Military_Government_of_Cuba"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "CUB-1369",
-      "CUB-1365",
-      "USG"
-     ],
-     "owner": "Spain",
-     "source": {
-      "title": "Captaincy General of Cuba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Cuba"
-     },
-     "territory": "Cuba",
-     "hatch": {
-      "by": "United States",
-      "since": "1898-07-17",
-      "note": "The eastern district of Santiago de Cuba, surrendered to US forces on 17 July 1898",
-      "source": {
-       "title": "Siege of Santiago (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Siege_of_Santiago"
-      },
-      "occupied": true
-     }
-    },
-    {
-     "pieces": [
-      "CUB-1319",
-      "CUB-1320",
-      "CUB-1321",
-      "CUB-1322",
-      "CUB-1363",
-      "CUB-1364",
-      "CUB-1366",
-      "CUB-1367",
-      "CUB-1368",
-      "CUB-1428",
-      "CUB-1429",
-      "CUB-1430",
-      "CUB-1431",
-      "CUB-5489"
-     ],
-     "owner": "Spain",
-     "source": {
-      "title": "Captaincy General of Cuba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Cuba"
-     },
-     "territory": "Cuba"
-    }
-   ]
-  },
-  {
    "date": "1898-10-18",
    "what": "Spain hands Puerto Rico over to the United States at San Juan",
    "source": {
@@ -4354,30 +4220,6 @@
       "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Puerto_Rico"
      },
      "territory": "Puerto Rico"
-    }
-   ]
-  },
-  {
-   "date": "1898-07-17",
-   "what": "The Spanish army at Santiago de Cuba surrenders to US forces with the eastern district",
-   "source": {
-    "title": "Siege of Santiago (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Siege_of_Santiago"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "CUB-1369",
-      "CUB-1365",
-      "USG"
-     ],
-     "owner": "Spain",
-     "source": {
-      "title": "Captaincy General of Cuba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Cuba"
-     },
-     "territory": "Cuba"
     }
    ]
   },
