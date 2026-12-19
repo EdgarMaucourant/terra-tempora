@@ -1,0 +1,723 @@
+{
+ "family": "Paraguay",
+ "note": "Paraguay walked back from 2026 to 1815. Eastern Paraguay (the old province, with the mission towns north of the Paraná and the river forts up to Fuerte Olimpo) is Paraguayan throughout; the Kaiowá hills of Amambay are drawn as their own until the yerba companies came in 1886 (rough). The Chaco west of the river is drawn as the land of its peoples (Qom, Enxet, Nivaclé, Ayoreo, Ishir) until Paraguay or Bolivia really held it: Villa Hayes from 1855, the river ports and ranches from 1889, the Mennonite colonies and Paraguayan forts of the central Chaco from 1927, the Bolivian forts of the Pilcomayo (1905), the central Chaco (1924) and the north (1928), Puerto Pacheco (Bolivian 1885-88); the Chaco War moves the line east to west at the end of 1932, 1933 and 1934, and the ceasefire of 1935 leaves the whole of today's Paraguayan Chaco to Paraguay (all Chaco lines rough). In the Paraguayan War the land taken by the Brazilian and Argentine armies is hatched as they advanced (1866-70), Asunción until the Brazilian troops left in 1876, and Villa Occidental by Argentina until the Hayes award (1869-79). The Paraguayan-held Misiones south of the Paraná (1821-32, 1834-65) and the occupation of southern Mato Grosso (1864-68) are in the Argentina and Brazil families.",
+ "reviewed": [
+  {
+   "pieces": [
+    "PRY-598",
+    "PRY-605",
+    "PRY-607",
+    "PRY-4837",
+    "PRY-616",
+    "PRY-620",
+    "PRY-610",
+    "PRY-609",
+    "PRY-597",
+    "PRY-603",
+    "PRY-615",
+    "PRY-619",
+    "PRY-606",
+    "PRY-617",
+    "PRY-604",
+    "PRY-618",
+    "PRY-611",
+    "PRY-608",
+    "villa-hayes",
+    "fuerte-olimpo",
+    "bahia-negra",
+    "chaco-river-ph",
+    "chaco-river-ag",
+    "boqueron-ballivian",
+    "boqueron-munoz",
+    "chaco-camacho-bq",
+    "chaco-camacho-ph",
+    "chaco-northwest-bq",
+    "chaco-northwest-ag",
+    "chaco-north",
+    "tuyuti",
+    "humaita",
+    "neembucu-south",
+    "villeta"
+   ],
+   "from": 1815,
+   "why": "Paraguay: today's departments rebuilt back to 1815, with the land of the Chaco peoples until Paraguay or Bolivia held it, and the war lines of 1866-70 and 1932-35"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1935-06-12",
+   "what": "The Chaco War ceasefire: the Paraguayan army holds the whole Chaco Boreal; the Ayoreo forest of the north comes under its forts",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PRY-597",
+      "chaco-north"
+     ],
+     "owner": "Ayoreo",
+     "source": {
+      "title": "Ayoreo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ayoreo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-12-08",
+   "what": "The Paraguayans take Picuiba and Yrendagüé in the northern Chaco",
+   "source": {
+    "title": "Battle of Yrendagüé (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Yrendagüé"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-northwest-bq",
+      "chaco-northwest-ag"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Chaco War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chaco_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-11-17",
+   "what": "After the rout of El Carmen, Bolivia abandons Ballivián and falls back to Villa Montes",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "boqueron-ballivian"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Chaco War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chaco_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-12-18",
+   "what": "After the encirclement at Campo Vía, the Bolivians evacuate Muñoz and Saavedra",
+   "source": {
+    "title": "Campo Vía pocket (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Campo_Vía_pocket"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "boqueron-munoz"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Chaco War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chaco_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-10-23",
+   "what": "After taking Boquerón in September, the Paraguayan army takes Arce and the Bolivian forts of the central Chaco",
+   "source": {
+    "title": "Battle of Boquerón (1932) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Boquerón_(1932)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-camacho-bq",
+      "chaco-camacho-ph"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Chaco War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chaco_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1928-01-01",
+   "what": "Bolivia sets forts in the northern Chaco (Ravelo, Picuiba, Vanguardia)",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-northwest-bq",
+      "chaco-northwest-ag"
+     ],
+     "owner": "Ayoreo",
+     "source": {
+      "title": "Ayoreo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ayoreo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1927-06-01",
+   "what": "Mennonites from Canada found the Menno Colony in the central Chaco; Paraguayan forts (Boquerón, Toledo, Nanawa) guard the Chaco south of the Bolivian line",
+   "source": {
+    "title": "Menno Colony (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menno_Colony"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PRY-598",
+      "PRY-605"
+     ],
+     "owner": "Enxet",
+     "source": {
+      "title": "Enxet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Enxet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-01-01",
+   "what": "Bolivia pushes its line of forts east into the central Chaco (Muñoz, Saavedra, Arce, Alihuatá, Camacho)",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "boqueron-munoz",
+      "chaco-camacho-bq",
+      "chaco-camacho-ph"
+     ],
+     "owner": "Nivaclé",
+     "source": {
+      "title": "Nivaclé (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nivaclé"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-01-01",
+   "what": "Bolivia founds the forts of Ballivián and Guachalla on the Pilcomayo",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "boqueron-ballivian"
+     ],
+     "owner": "Nivaclé",
+     "source": {
+      "title": "Nivaclé (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nivaclé"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-01-01",
+   "what": "After the sale of the public lands of the Chaco (1885-87), Carlos Casado founds Puerto Casado and the tannin ports and ranches line the west bank of the Paraguay River",
+   "source": {
+    "title": "Puerto Casado (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Casado"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-river-ph"
+     ],
+     "owner": "Enxet",
+     "source": {
+      "title": "Enxet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Enxet"
+     }
+    },
+    {
+     "pieces": [
+      "chaco-river-ag"
+     ],
+     "owner": "Ishir",
+     "source": {
+      "title": "Chamacoco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chamacoco"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-09-01",
+   "what": "Paraguayan troops take Puerto Pacheco and rename it Bahía Negra",
+   "source": {
+    "title": "Bahía Negra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahía_Negra"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bahia-negra"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Bahía Negra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bahía_Negra"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-01-01",
+   "what": "The yerba forests of the Amambay hills are leased to La Industrial Paraguaya and the Matte Larangeira company; the Kaiowá land is opened up",
+   "source": {
+    "title": "Pedro Juan Caballero, Paraguay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pedro_Juan_Caballero,_Paraguay"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PRY-615"
+     ],
+     "owner": "Kaiowá",
+     "source": {
+      "title": "Guarani-Kaiowá (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guarani-Kaiowá"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-07-16",
+   "what": "Bolivia founds Puerto Pacheco on the Bahía Negra, its outlet on the upper Paraguay River",
+   "source": {
+    "title": "Bahía Negra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahía_Negra"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bahia-negra"
+     ],
+     "owner": "Ishir",
+     "source": {
+      "title": "Chamacoco (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chamacoco"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-05-14",
+   "what": "After the Hayes award (12 November 1878) Argentina hands Villa Occidental back to Paraguay; it becomes Villa Hayes",
+   "source": {
+    "title": "Villa Hayes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Villa_Hayes"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "villa-hayes"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Bernardino Caballero (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bernardino_Caballero"
+     },
+     "hatch": {
+      "by": "Argentina",
+      "note": "Argentine troops hold Villa Occidental after the Paraguayan War; it is the capital of Argentina's Chaco territory from 1872 until the Hayes award gives it back to Paraguay",
+      "occupied": true,
+      "since": "1869-11-01",
+      "source": {
+       "title": "Villa Hayes (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Villa_Hayes"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-06-22",
+   "what": "The last Brazilian troops leave Asunción after the peace treaties with Brazil (1872) and Argentina (1876)",
+   "source": {
+    "title": "Paraguayan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PRY-4837"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Bernardino Caballero (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bernardino_Caballero"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "The allies take Asunción on 1 January 1869 and keep garrisons there after the war, until the Brazilian troops leave on 22 June 1876",
+      "occupied": true,
+      "since": "1869-01-01",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-03-01",
+   "what": "López is killed at Cerro Corá: the Paraguayan War ends",
+   "source": {
+    "title": "Battle of Cerro Corá (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cerro_Corá"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PRY-607"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "The allied armies enter Asunción, abandoned by López, on 1 January 1869",
+      "occupied": true,
+      "since": "1869-01-01",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    },
+    {
+     "pieces": [
+      "PRY-616",
+      "PRY-620",
+      "PRY-609",
+      "PRY-617",
+      "PRY-604",
+      "PRY-618",
+      "PRY-611",
+      "PRY-608"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "In the Campaign of the Cordillera the allies take Piribebuy and destroy López's last army at Acosta Ñu; the south and centre of the country are in allied hands while López retreats north",
+      "occupied": true,
+      "since": "1869-08-16",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    },
+    {
+     "pieces": [
+      "PRY-610",
+      "humaita"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "After the fall of Humaitá the allies hold Ñeembucú and advance up the river to the Tebicuary and Pikysyry",
+      "occupied": true,
+      "since": "1868-08-05",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    },
+    {
+     "pieces": [
+      "tuyuti"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "The Brazilian and Argentine armies (with Uruguay) cross the Paraná at Paso de la Patria and hold the bridgehead of Tuyutí and, from September 1866, Curuzú, facing the Paraguayan lines of Humaitá and Curupayty",
+      "occupied": true,
+      "since": "1866-04-16",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    },
+    {
+     "pieces": [
+      "neembucu-south"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "The allied armies march round Humaitá (Tuyú-Cué, San Solano) and cut its river link at Tayí; the fortress falls in August 1868",
+      "occupied": true,
+      "since": "1867-11-02",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    },
+    {
+     "pieces": [
+      "villeta"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     },
+     "hatch": {
+      "by": "Brazil",
+      "note": "Caxias's Piquissiri manoeuvre: the allies take Villeta, crush López at Lomas Valentinas and receive the surrender of Angostura on 30 December 1868",
+      "occupied": true,
+      "since": "1868-12-27",
+      "source": {
+       "title": "Paraguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+      },
+      "with": "Argentina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-11-01",
+   "what": "Argentine troops occupy Villa Occidental on the Chaco bank",
+   "source": {
+    "title": "Villa Hayes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Villa_Hayes"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "villa-hayes"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-08-16",
+   "what": "The Campaign of the Cordillera: Piribebuy and Acosta Ñu; the allies hold the south and centre of Paraguay",
+   "source": {
+    "title": "Battle of Acosta Ñu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Acosta_Ñu"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PRY-616",
+      "PRY-620",
+      "PRY-609",
+      "PRY-617",
+      "PRY-604",
+      "PRY-618",
+      "PRY-611",
+      "PRY-608"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Paraguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-01-01",
+   "what": "The allied armies occupy Asunción",
+   "source": {
+    "title": "Paraguayan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PRY-607",
+      "PRY-4837"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Francisco Solano López (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Solano_López"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1868-12-27",
+   "what": "López's army is crushed at Lomas Valentinas; Villeta and Angostura fall",
+   "source": {
+    "title": "Battle of Lomas Valentinas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lomas_Valentinas"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "villeta"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Francisco Solano López (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Solano_López"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1868-08-05",
+   "what": "The Paraguayan garrison of Humaitá surrenders; Ñeembucú is in allied hands",
+   "source": {
+    "title": "Siege of Humaitá (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Humaitá"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PRY-610",
+      "humaita"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Francisco Solano López (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Solano_López"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-11-02",
+   "what": "The allies complete the encirclement of Humaitá and take Tayí on the Paraguay River",
+   "source": {
+    "title": "Siege of Humaitá (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Humaitá"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "neembucu-south"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Francisco Solano López (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Solano_López"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-04-16",
+   "what": "The allied armies cross the Paraná into Paraguay at Paso de la Patria",
+   "source": {
+    "title": "Paraguayan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Paraguayan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tuyuti"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Francisco Solano López (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Solano_López"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-06-01",
+   "what": "Carlos Antonio López settles French colonists at Nueva Burdeos, on the Chaco bank facing Asunción (Villa Occidental from 1856)",
+   "source": {
+    "title": "Villa Hayes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Villa_Hayes"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "villa-hayes"
+     ],
+     "owner": "Qom",
+     "source": {
+      "title": "Qom people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qom_people"
+     }
+    }
+   ]
+  }
+ ]
+}
