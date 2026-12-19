@@ -1,0 +1,292 @@
+{
+ "family": "Uruguay",
+ "note": "Uruguay walked back from 2026 to 1815. Before the Portuguese conquest the Banda Oriental is drawn as Artigas's Federal League (the Orientals held Montevideo from February 1815): Rocha falls to Portugal in November 1816, the coast with Montevideo in January 1817 and the interior after Tacuarembó in January 1820. The Brazil family draws Portuguese and Brazilian Cisplatina (1817-1829) and the countryside under the United Provinces in 1825-28. During the Guerra Grande the country outside Montevideo is hatched by Oribe's Government of the Cerrito (1843-51, rough); in the Uruguayan War Melo (Cerro Largo) is hatched by Flores's Liberating Crusade and Salto by the Crusade and Brazil (1864-65). Uruguay's land border has not changed since 1829: the treaties of 1851 (Brazil), 1909 (Lagoon Mirim), 1961 (Uruguay River) and 1973 (Río de la Plata) moved only lines in rivers, lakes and the estuary.",
+ "reviewed": [
+  {
+   "pieces": [
+    "URY-21",
+    "URY-17",
+    "URY-20",
+    "URY-22",
+    "URY-4",
+    "URY-5",
+    "URY-11",
+    "URY-9",
+    "URY-8",
+    "URY-10",
+    "URY-6",
+    "URY-14",
+    "URY-15",
+    "URY-12",
+    "URY-16",
+    "URY-19",
+    "URY-18",
+    "URY-7",
+    "URY-13"
+   ],
+   "from": 1815,
+   "why": "Uruguay: the Banda Oriental under Artigas from 1815, then Cisplatina (Brazil family), then Uruguay with its civil-war hatches"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1865-02-20",
+   "what": "The peace of Villa de la Unión: the Blanco government hands Montevideo and the presidency to Venancio Flores, ending the Uruguayan War",
+   "source": {
+    "title": "Uruguayan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "URY-12"
+     ],
+     "owner": "Uruguay",
+     "source": {
+      "title": "Uruguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+     },
+     "hatch": {
+      "by": "Liberating Crusade",
+      "since": "1864-10-24",
+      "note": "Venancio Flores's Colorado rebels hold Melo, handed over by the Brazilian army that had taken it on 16 October, until the peace of Villa de la Unión",
+      "source": {
+       "title": "Uruguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "URY-10",
+      "URY-6"
+     ],
+     "owner": "Uruguay",
+     "source": {
+      "title": "Uruguayan War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+     },
+     "hatch": {
+      "by": "Liberating Crusade",
+      "with": "Brazil",
+      "occupied": true,
+      "since": "1864-11-28",
+      "note": "Salto surrenders to Flores's rebels and the Brazilian navy and is held by a Colorado and Brazilian garrison until the peace of Villa de la Unión",
+      "source": {
+       "title": "Uruguayan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-11-28",
+   "what": "Salto surrenders to Flores and the Brazilian navy",
+   "source": {
+    "title": "Uruguayan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "URY-10",
+      "URY-6"
+     ],
+     "owner": "Uruguay",
+     "source": {
+      "title": "Uruguay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uruguay"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-10-24",
+   "what": "The Brazilian army, which entered Cerro Largo and took Melo on 16 October, hands the town to Flores's Colorados",
+   "source": {
+    "title": "Uruguayan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uruguayan_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "URY-12"
+     ],
+     "owner": "Uruguay",
+     "source": {
+      "title": "Uruguay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uruguay"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1851-10-08",
+   "what": "Oribe capitulates to Urquiza and the Brazilian-backed Colorados (\"neither victors nor vanquished\"), ending the Guerra Grande",
+   "source": {
+    "title": "Uruguayan Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uruguayan_Civil_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "URY-17",
+      "URY-20",
+      "URY-22",
+      "URY-4",
+      "URY-5",
+      "URY-11",
+      "URY-9",
+      "URY-8",
+      "URY-10",
+      "URY-6",
+      "URY-14",
+      "URY-15",
+      "URY-12",
+      "URY-16",
+      "URY-19",
+      "URY-18",
+      "URY-7",
+      "URY-13"
+     ],
+     "owner": "Uruguay",
+     "source": {
+      "title": "Uruguayan Civil War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uruguayan_Civil_War"
+     },
+     "hatch": {
+      "by": "Government of the Cerrito",
+      "since": "1843-02-16",
+      "note": "Manuel Oribe's Blanco government at the Cerrito, backed by Rosas's Argentine Confederation, rules the countryside while the Colorado Government of the Defence holds besieged Montevideo (and at times Colonia and other ports held with Anglo-French help), until the peace of 8 October 1851",
+      "source": {
+       "title": "Uruguayan Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Uruguayan_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-02-16",
+   "what": "After Arroyo Grande, Oribe's army reaches Montevideo and lays the Great Siege; his Government of the Cerrito rules the rest of the country",
+   "source": {
+    "title": "Uruguayan Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uruguayan_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "URY-17",
+      "URY-20",
+      "URY-22",
+      "URY-4",
+      "URY-5",
+      "URY-11",
+      "URY-9",
+      "URY-8",
+      "URY-10",
+      "URY-6",
+      "URY-14",
+      "URY-15",
+      "URY-12",
+      "URY-16",
+      "URY-19",
+      "URY-18",
+      "URY-7",
+      "URY-13"
+     ],
+     "owner": "Uruguay",
+     "source": {
+      "title": "Uruguay (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uruguay"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-01-22",
+   "what": "Artigas's last army is destroyed by the Portuguese at Tacuarembó; the interior of the Banda Oriental falls to Portugal",
+   "source": {
+    "title": "Portuguese conquest of the Banda Oriental (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Banda_Oriental"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "URY-4",
+      "URY-5",
+      "URY-11",
+      "URY-9",
+      "URY-8",
+      "URY-10",
+      "URY-6",
+      "URY-14",
+      "URY-15",
+      "URY-12",
+      "URY-16",
+      "URY-19",
+      "URY-18",
+      "URY-7",
+      "URY-13"
+     ],
+     "owner": "Federal League",
+     "source": {
+      "title": "Federal League (1815–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1817-01-20",
+   "what": "Lecor's Portuguese army enters Montevideo, abandoned by Artigas's governor, and holds the coast from Maldonado to Colonia's edge",
+   "source": {
+    "title": "Portuguese conquest of the Banda Oriental (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Banda_Oriental"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "URY-21",
+      "URY-17",
+      "URY-20"
+     ],
+     "owner": "Federal League",
+     "source": {
+      "title": "Federal League (1815–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-11-19",
+   "what": "The Portuguese, holding the fort of Santa Teresa since August, rout the Orientals at India Muerta and take the Rocha coast",
+   "source": {
+    "title": "Portuguese conquest of the Banda Oriental (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Banda_Oriental"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "URY-22"
+     ],
+     "owner": "Federal League",
+     "source": {
+      "title": "Federal League (1815–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+     }
+    }
+   ]
+  }
+ ]
+}
