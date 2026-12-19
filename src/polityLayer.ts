@@ -546,6 +546,9 @@ export class PolityLayer {
     if (p.kind === "unreviewed") return this.showContext;
     // Land no state held is always shown, so that visitors see it and can tell us about it.
     if (p.kind === "blank") return true;
+    // A group's gold outline (Sweden-Norway) shows on the world's map, or when
+    // it is chosen: beside another chosen country it would look chosen too.
+    if (p.kind === "group" && this.highlight.size && !this.ownerFirst) return this.isHighlighted(p);
     return this.showContext || this.isHighlighted(p);
   }
 
