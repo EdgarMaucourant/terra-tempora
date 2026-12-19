@@ -1,0 +1,835 @@
+{
+ "family": "Peru",
+ "note": "Peru walked back from 2026 to 1815. Until the patriots took each region (Trujillo and the north at the end of 1820, Chachapoyas and Maynas in 1821, Lima in July 1821, the central highlands after Junín and the south after Ayacucho in 1824) it is the royalist Viceroyalty of Peru; Callao is royalist again from February 1824 to January 1826. From 1836 to 1839 the land is the Republics of North and South Peru of the Peru-Bolivian Confederation. Hatches: Bolivia in Tacna, Moquegua and Puno after Ingavi (1841-42); Chile in Tacna (1880-84) and in Lima, Callao and Ica (1881-83). The Amazon lands of Native peoples are drawn as their own until Peru really held them (all rough lines): the Selva Central of the Asháninka (Chanchamayo 1847, Perené, Oxapampa and Pachitea 1891, Satipo 1928), the Ucayali of the Shipibo-Conibo (lower 1866, middle 1880, upper 1900), the lower Urubamba of the Matsigenka (1895), the Yavarí of the Matsés (1900), the Napo and Putumayo (1901), the Madre de Dios and Puno lowlands (1902), and the Awajún, Wampis and Achuar lands north of the Marañón until the garrisons after the war of 1941; the lower Madre de Dios and the Tahuamanu are Bolivian from 1890 to the treaty of 1909. Tarata and Tacna south of the Sama, with Arica and Tarapacá, are in the Chile family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "PER-568",
+    "PER-567",
+    "PER-566",
+    "PER-580",
+    "PER-578",
+    "PER-584",
+    "PER-582",
+    "PER-585",
+    "PER-583",
+    "PER-579",
+    "PER-581",
+    "PER-590",
+    "PER-577",
+    "PER-591",
+    "PER-587",
+    "PER-3505",
+    "PER-589",
+    "PER-588",
+    "PER-586",
+    "PER-569",
+    "PER-571",
+    "PER-573",
+    "PER-570",
+    "PER-574",
+    "PER-575",
+    "PER-572",
+    "pastaza-morona",
+    "napo-putumayo",
+    "yavari",
+    "lower-ucayali",
+    "condorcanqui",
+    "ucayali-north",
+    "pachitea",
+    "oxapampa",
+    "chanchamayo",
+    "perene",
+    "satipo",
+    "urubamba-lowlands",
+    "heath-tahuamanu",
+    "puno-lowlands"
+   ],
+   "from": 1815,
+   "why": "Peru: today's regions rebuilt back to 1815, with the royalist viceroyalty, the Peru-Bolivian Confederation, the Bolivian and Chilean occupations and the Amazon lands of Native peoples until Peru reached them"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1941-07-31",
+   "what": "After the war with Ecuador, Peruvian garrisons hold the Cenepa, Santiago, Morona and Pastaza",
+   "source": {
+    "title": "Ecuadorian–Peruvian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ecuadorian–Peruvian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pastaza-morona"
+     ],
+     "owner": "Achuar",
+     "source": {
+      "title": "Achuar people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Achuar_people"
+     }
+    },
+    {
+     "pieces": [
+      "condorcanqui"
+     ],
+     "owner": "Awajún and Wampis",
+     "source": {
+      "title": "Awajún people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Awajún_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1928-01-01",
+   "what": "The colony and road of Satipo open the Ene and Satipo forest",
+   "source": {
+    "title": "Satipo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Satipo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "satipo"
+     ],
+     "owner": "Asháninka",
+     "source": {
+      "title": "Asháninka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asháninka_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-09-17",
+   "what": "The Polo–Sánchez Bustamante treaty fixes the border: the lower Madre de Dios and the Tahuamanu go to Peru",
+   "source": {
+    "title": "Bolivian–Peruvian territorial dispute (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bolivian–Peruvian_territorial_dispute"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "heath-tahuamanu"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Bolivian–Peruvian territorial dispute (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bolivian–Peruvian_territorial_dispute"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-07-10",
+   "what": "Peru founds Puerto Maldonado on the Madre de Dios",
+   "source": {
+    "title": "Puerto Maldonado (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Maldonado"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-572",
+      "puno-lowlands"
+     ],
+     "owner": "Peoples of the Madre de Dios",
+     "source": {
+      "title": "Indigenous peoples of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-01-01",
+   "what": "Peruvian rubber firms settle the Napo and the Putumayo",
+   "source": {
+    "title": "Peruvian Amazon Company (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian_Amazon_Company"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "napo-putumayo"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Witoto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Witoto"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-01-01",
+   "what": "Rubber tappers spread up the Yavarí and the upper Ucayali",
+   "source": {
+    "title": "Amazon rubber cycle (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amazon_rubber_cycle"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-583"
+     ],
+     "owner": "Asháninka",
+     "source": {
+      "title": "Asháninka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asháninka_people"
+     }
+    },
+    {
+     "pieces": [
+      "yavari"
+     ],
+     "owner": "Matsés",
+     "source": {
+      "title": "Matsés (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Matsés"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-01-01",
+   "what": "Rubber posts on the lower Urubamba",
+   "source": {
+    "title": "Amazon rubber cycle (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amazon_rubber_cycle"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "urubamba-lowlands"
+     ],
+     "owner": "Matsigenka",
+     "source": {
+      "title": "Matsigenka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Matsigenka_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-01-01",
+   "what": "The Perené colony of the Peruvian Corporation and the Oxapampa and Pachitea settlements open the Selva Central",
+   "source": {
+    "title": "Perené River (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Perené_River"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pachitea",
+      "oxapampa",
+      "perene"
+     ],
+     "owner": "Asháninka",
+     "source": {
+      "title": "Asháninka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asháninka_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-01-01",
+   "what": "Bolivian rubber firms settle the lower Madre de Dios and the Tahuamanu",
+   "source": {
+    "title": "Bolivian–Peruvian territorial dispute (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bolivian–Peruvian_territorial_dispute"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "heath-tahuamanu"
+     ],
+     "owner": "Peoples of the Madre de Dios",
+     "source": {
+      "title": "Indigenous peoples of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_of_Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-03-28",
+   "what": "The Treaty of Ancón comes into force: Tacna north of the Sama returns to Peru",
+   "source": {
+    "title": "Treaty of Ancón (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Ancón"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-575"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Miguel Iglesias (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Miguel_Iglesias"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile occupies Tacna after the Battle of the Alto de la Alianza, until the Treaty of Ancón",
+      "occupied": true,
+      "since": "1880-05-26",
+      "source": {
+       "title": "Battle of Tacna (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Tacna"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-10-29",
+   "what": "After the Treaty of Ancón the Chilean army leaves Lima and the central coast",
+   "source": {
+    "title": "Treaty of Ancón (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Ancón"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PER-591",
+      "PER-587",
+      "PER-3505",
+      "PER-589"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Miguel Iglesias (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Miguel_Iglesias"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile occupies Lima, Callao and the central coast after Chorrillos and Miraflores, until it withdraws after the Treaty of Ancón",
+      "occupied": true,
+      "since": "1881-01-17",
+      "source": {
+       "title": "Occupation of Lima (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Lima"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-01-17",
+   "what": "After Chorrillos and Miraflores the Chilean army enters Lima",
+   "source": {
+    "title": "Occupation of Lima (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Lima"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-591",
+      "PER-587",
+      "PER-3505",
+      "PER-589"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Nicolás de Piérola (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nicolás_de_Piérola"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-05-26",
+   "what": "Chile wins the Battle of the Alto de la Alianza and occupies Tacna",
+   "source": {
+    "title": "Battle of Tacna (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tacna"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-575"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Nicolás de Piérola (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nicolás_de_Piérola"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-01-01",
+   "what": "Peruvian posts on the middle Ucayali",
+   "source": {
+    "title": "Pucallpa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pucallpa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ucayali-north"
+     ],
+     "owner": "Shipibo-Conibo",
+     "source": {
+      "title": "Shipibo-Conibo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shipibo-Conibo_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-01-01",
+   "what": "Peruvian river steamers and posts on the lower Ucayali, ruled from the new naval station of Iquitos",
+   "source": {
+    "title": "Iquitos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iquitos"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lower-ucayali"
+     ],
+     "owner": "Shipibo-Conibo",
+     "source": {
+      "title": "Shipibo-Conibo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shipibo-Conibo_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-01-01",
+   "what": "Peru builds the fort of San Ramón and retakes the Chanchamayo valley",
+   "source": {
+    "title": "Chanchamayo Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chanchamayo_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chanchamayo"
+     ],
+     "owner": "Asháninka",
+     "source": {
+      "title": "Asháninka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asháninka_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-06-07",
+   "what": "The Treaty of Puno ends the war; Bolivia leaves southern Peru",
+   "source": {
+    "title": "Treaty of Puno (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Puno"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-573",
+      "PER-574"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "First Militarism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Militarism"
+     },
+     "hatch": {
+      "by": "Bolivia",
+      "note": "After Ingavi the Bolivian army of Ballivián occupies southern Peru, until it falls back in 1842 and the Treaty of Puno",
+      "occupied": true,
+      "since": "1841-12-09",
+      "source": {
+       "title": "Peruvian–Bolivian War of 1841–42 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian–Bolivian_War_of_1841–42"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-02-15",
+   "what": "The Bolivians leave Tacna and fall back on Moquegua and Puno",
+   "source": {
+    "title": "Peruvian–Bolivian War of 1841–42 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian–Bolivian_War_of_1841–42"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-575"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "First Militarism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Militarism"
+     },
+     "hatch": {
+      "by": "Bolivia",
+      "note": "After Ingavi the Bolivian army of Ballivián occupies southern Peru, until it falls back in 1842 and the Treaty of Puno",
+      "occupied": true,
+      "since": "1841-12-09",
+      "source": {
+       "title": "Peruvian–Bolivian War of 1841–42 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian–Bolivian_War_of_1841–42"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-12-09",
+   "what": "After Ingavi the Bolivian army occupies Tacna, Moquegua and Puno",
+   "source": {
+    "title": "Peruvian–Bolivian War of 1841–42 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian–Bolivian_War_of_1841–42"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-573",
+      "PER-574",
+      "PER-575"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "First Militarism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Militarism"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-08-25",
+   "what": "After Yungay, Gamarra's congress declares the Peru-Bolivian Confederation dissolved: Peru is one republic again",
+   "source": {
+    "title": "Peru–Bolivian Confederation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peru–Bolivian_Confederation"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-568",
+      "PER-567",
+      "PER-566",
+      "PER-580",
+      "PER-578",
+      "PER-584",
+      "PER-582",
+      "PER-585",
+      "PER-579",
+      "PER-581",
+      "PER-590",
+      "PER-577",
+      "PER-591",
+      "PER-587",
+      "PER-3505",
+      "PER-589"
+     ],
+     "owner": "Republic of North Peru",
+     "source": {
+      "title": "Republic of North Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_North_Peru"
+     }
+    },
+    {
+     "pieces": [
+      "PER-588",
+      "PER-586",
+      "PER-569",
+      "PER-571",
+      "PER-573",
+      "PER-570",
+      "PER-574",
+      "PER-575"
+     ],
+     "owner": "Republic of South Peru",
+     "source": {
+      "title": "Republic of South Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_South_Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-08-11",
+   "what": "The assembly of Huaura founds the Republic of North Peru",
+   "source": {
+    "title": "Republic of North Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_North_Peru"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-568",
+      "PER-567",
+      "PER-566",
+      "PER-580",
+      "PER-578",
+      "PER-584",
+      "PER-582",
+      "PER-585",
+      "PER-579",
+      "PER-581",
+      "PER-590",
+      "PER-577",
+      "PER-591",
+      "PER-587",
+      "PER-3505",
+      "PER-589"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "First Militarism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Militarism"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-03-17",
+   "what": "The assembly of Sicuani founds the Republic of South Peru under Santa Cruz",
+   "source": {
+    "title": "Republic of South Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_South_Peru"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-588",
+      "PER-586",
+      "PER-569",
+      "PER-571",
+      "PER-573",
+      "PER-570",
+      "PER-574",
+      "PER-575"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "First Militarism (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Militarism"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-01-23",
+   "what": "Rodil surrenders the fortress of Callao, the last Spanish foothold in South America",
+   "source": {
+    "title": "Second siege of Callao (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_siege_of_Callao"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-3505"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1824-12-09",
+   "what": "The royalist army surrenders after Ayacucho: southern Peru and Cusco pass to the patriots",
+   "source": {
+    "title": "Capitulation of Ayacucho (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capitulation_of_Ayacucho"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-588",
+      "PER-586",
+      "PER-569",
+      "PER-571",
+      "PER-573",
+      "PER-570",
+      "PER-574",
+      "PER-575"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1824-08-06",
+   "what": "Bolívar's cavalry wins at Junín: the central highlands pass to the patriots",
+   "source": {
+    "title": "Battle of Junín (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Junín"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-579",
+      "PER-581",
+      "PER-590"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1824-02-05",
+   "what": "The garrison of Callao mutinies and hands the Real Felipe fortress to the royalists",
+   "source": {
+    "title": "Second siege of Callao (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_siege_of_Callao"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PER-3505"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Constituent Congress of Peru (1822) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Constituent_Congress_of_Peru_(1822)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-07-12",
+   "what": "The viceroy leaves Lima and San Martín enters it; Peru's independence is declared on 28 July",
+   "source": {
+    "title": "Protectorate of Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Protectorate_of_Peru"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PER-577",
+      "PER-591",
+      "PER-587",
+      "PER-3505",
+      "PER-589"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1821-06-06",
+   "what": "The patriots win at Higos Urco: Chachapoyas, Moyobamba and Maynas pass to independent Peru",
+   "source": {
+    "title": "Battle of Higos Urco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Higos_Urco"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-584",
+      "PER-582",
+      "PER-585"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1821-01-08",
+   "what": "Piura, Tumbes and Cajamarca declare for independence",
+   "source": {
+    "title": "Peruvian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PER-568",
+      "PER-567",
+      "PER-578"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1820-12-29",
+   "what": "The intendant of Trujillo, the Marquis of Torre Tagle, declares for independence: Trujillo and Lambayeque join San Martín",
+   "source": {
+    "title": "Peruvian War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PER-566",
+      "PER-580"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  }
+ ]
+}
