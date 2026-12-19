@@ -28,6 +28,8 @@ export interface Polity {
   display?: string;
   /** The country's regime in these years (Third Republic), shown on hover rather than in its name. */
   regime?: string;
+  /** Land held by an Indigenous people (Comanchería, the Mapuche) rather than a state: drawn with a dashed border. */
+  native?: boolean;
   /**
    * Not a realm's land: "hatch" is land held by another state than its owner
    * (`name`), drawn hatched over it; "unreviewed" is land whose borders for

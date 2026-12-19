@@ -1035,7 +1035,8 @@ function shortSource(s: BorderSource): string {
 function showSource(p: Polity, el = $("info-source")) {
   const s = p.source;
   el.replaceChildren();
-  el.hidden = !s && !p.by;
+  el.hidden = !s && !p.by && !p.native;
+  if (p.native) el.append(`${t("info.native")} `);
   if (p.by) {
     const date = p.since ? formatDate(p.since) : "";
     el.append(
@@ -1123,6 +1124,8 @@ function hoverRealm(p: Polity | null | undefined, x: number, y: number) {
     Object.assign(document.createElement("strong"), { textContent: p.partOf || p.display || p.kind ? shownName(under ?? p) : civ.name }),
     // The regime of the time (Third Republic), kept out of the name itself.
     ...((under ?? p).regime ? [line(placeName((under ?? p).regime!))] : []),
+    // Land held by an Indigenous people rather than a state, which its dashed border shows.
+    ...(p.native ? [line(t("tooltip.native"))] : []),
     ...groups.map((group) => line(t("tooltip.partOf", { group }))),
     ...(p.by
       ? [
