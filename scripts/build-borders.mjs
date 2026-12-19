@@ -914,6 +914,21 @@ for (const [id, s] of state) {
     spans[name] = span ? [Math.min(span[0], from), Math.max(span[1], to), span[2] + pieceArea.get(id)] : [from, to, pieceArea.get(id)];
   }
 }
+// The country of today whose land each Indigenous people mostly held (the
+// Lakota: the United States): their land is drawn in its colour, dashed.
+const nativeOf = {};
+{
+  const areas = {};
+  for (const [id, s] of state) {
+    if (!s) continue;
+    for (const [name] of heldBy.get(id) ?? []) {
+      if (!realms[name]?.indigenous) continue;
+      const byCountry = areas[name] ?? (areas[name] = {});
+      byCountry[s.owner] = (byCountry[s.owner] ?? 0) + pieceArea.get(id);
+    }
+  }
+  for (const [name, byCountry] of Object.entries(areas)) nativeOf[name] = Object.entries(byCountry).sort((a, b) => b[1] - a[1])[0][0];
+}
 for (const [place, spans] of Object.entries(places)) {
   places[place] = Object.entries(spans)
     .sort((a, b) => a[1][0] - b[1][0] || a[1][1] - b[1][1])
@@ -973,6 +988,7 @@ writeFileSync(
     realms: spans,
     names,
     notCountries: Object.keys(realms).filter((n) => realms[n].notACountry),
+    nativeOf,
     // Groups of territories (French Indochina), drawn only as their members, with their own links.
     groups: Object.fromEntries(
       [...new Set(Object.values(realms).map((r) => r.group).filter(Boolean))].map((g) => [g, { wikipedia: realms[g]?.wikipedia ?? null, wikidata: realms[g]?.wikidata ?? null }]),

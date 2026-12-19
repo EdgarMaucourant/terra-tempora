@@ -137,6 +137,8 @@ interface Index {
   places?: Record<string, { name: string; from: number; to: number; share?: number }[]>;
   /** Realms that are not countries (the Tangier International Zone). */
   notCountries?: string[];
+  /** Each Indigenous people's country of today, the one whose land it mostly held: its land takes that country's colour. */
+  nativeOf?: Record<string, string>;
   /** Realms and territories before and after each one on the same land, from the rebuilt borders. */
   lineage?: Record<string, { before: string[]; after: string[] }>;
   /** Each realm's colour on the home globe, as a position in TODAY_COLOURS, worked out by the build. */

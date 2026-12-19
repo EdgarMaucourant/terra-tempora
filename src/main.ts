@@ -1984,6 +1984,16 @@ function showHighlight() {
     active,
     highlighted.filter((c) => c !== active),
   );
+  // An Indigenous people's land takes the colour of the country of today
+  // it lies in (the Kulin: Australia), and stands apart by its dashed border.
+  const nativeOf = data?.index.nativeOf ?? {};
+  for (const c of highlighted) {
+    const land = c.names.map((n) => nativeOf[n]).find(Boolean);
+    if (!land) continue;
+    const owner = highlighted.find((h) => !h.names.some((n) => nativeOf[n]) && h.names.includes(land));
+    const colour = colors.get(owner?.name ?? active.name);
+    if (colour) colors.set(c.name, colour);
+  }
   const byRealm = new Map<string, string>();
   for (const c of highlighted) for (const n of c.names) byRealm.set(n, colors.get(c.name)!);
   viewColours = byRealm;
@@ -2504,7 +2514,8 @@ function colourRealms(shapes: Polity[]) {
     const at = seats.get(name);
     const [from, to] = spans.get(name)!;
     // The build gives every rebuilt realm its colour, the same on every visit.
-    const fixed = data?.index.homeColours?.[name];
+    // An Indigenous people's land takes the colour of its country of today.
+    const fixed = data?.index.homeColours?.[data?.index.nativeOf?.[name] ?? name] ?? data?.index.homeColours?.[name];
     let colour = palette[(fixed ?? homeColours.size) % palette.length];
     if (fixed !== undefined) {
       if (at) homePlaced.push({ at, from, to, colour });
