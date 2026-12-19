@@ -1,0 +1,789 @@
+{
+ "family": "Chile",
+ "note": "Chile walked back from 2026 to 1815. Spain holds the country again after Rancagua (1814) until Chacabuco (February 1817); Concepción changes hands in 1817-19, Valdivia and Osorno stay royalist until 1820 and Chiloé until 1826. The land of Native peoples beyond the frontier is drawn as their own (rough lines): the Mapuche between the Biobío and the Toltén until the occupation of Araucanía (1862 to 1883), the Pehuenche of the upper Biobío, the Tehuelche, Kawésqar, Selk'nam and Yaghan of Magallanes (1843 to 1894). Aysén, continental Chiloé and Llanquihue are blank until settled. The north is Spanish, then Peruvian (Tarapacá, Arica, Tacna; South Peru in the Confederation of 1836-39) and Bolivian (the Atacama coast north of the 24th parallel), hatched by Chile from the War of the Pacific and Chilean from the treaties of 1884; Tarata returns to Peru in 1925 and Tacna in 1929. Rapa Nui is its own until the annexation of 1888.",
+ "reviewed": [
+  {
+   "pieces": [
+    "CHL-2694",
+    "CHL-2693",
+    "CHL-2695",
+    "CHL-2696",
+    "CHL-2697",
+    "CHL-2698",
+    "CHL-2699",
+    "CHL-2703",
+    "CHL-2705",
+    "CHL-20010",
+    "CHL-2702",
+    "CHL-2700",
+    "CHL-2701",
+    "CHL-2704",
+    "CHL-2691",
+    "CHL-2692",
+    "tarata",
+    "tacna-sama",
+    "antofagasta-south",
+    "rapa-nui",
+    "alto-biobio",
+    "biobio-south",
+    "araucania-1883",
+    "araucania-1881",
+    "araucania-1878",
+    "angol",
+    "panguipulli",
+    "chiloe",
+    "palena",
+    "llanquihue",
+    "strait-magellan",
+    "magallanes-steppe",
+    "tierra-del-fuego-cl",
+    "cape-horn-islands"
+   ],
+   "from": 1815,
+   "why": "Chile: today's regions rebuilt back to 1815, with the royalist south, the land of Native peoples until the frontier reached it, and Tacna and Tarata while Chile held them"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1929-08-28",
+   "what": "By the Treaty of Lima Tacna returns to Peru; Arica stays Chilean",
+   "source": {
+    "title": "Treaty of Lima (1929) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Lima_(1929)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "tacna-sama"
+     ],
+     "owner": "Chile",
+     "source": {
+      "title": "Presidential Republic (1925–1973) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Presidential_Republic_(1925–1973)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-09-01",
+   "what": "Chile hands Tarata back to Peru",
+   "source": {
+    "title": "Tarata (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tarata"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tarata"
+     ],
+     "owner": "Chile",
+     "source": {
+      "title": "Parliamentary Republic (Chile) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parliamentary_Republic_(Chile)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-11-20",
+   "what": "The British award fixes the Andes border; Chile opens Aysén and Palena to settlement",
+   "source": {
+    "title": "Aysén Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aysén_Region"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2691",
+      "palena"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Parliamentary Republic (Chile) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Parliamentary_Republic_(Chile)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-06-20",
+   "what": "Porvenir is founded on Tierra del Fuego; ranches and the genocide of the Selk'nam take the island",
+   "source": {
+    "title": "Selkʼnam genocide (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Selkʼnam_genocide"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tierra-del-fuego-cl"
+     ],
+     "owner": "Selk'nam",
+     "source": {
+      "title": "Selkʼnam people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Selkʼnam_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-01-01",
+   "what": "Puerto Toro is founded on Navarino Island in the Cape Horn gold rush",
+   "source": {
+    "title": "Puerto Toro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Toro"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cape-horn-islands"
+     ],
+     "owner": "Yaghan",
+     "source": {
+      "title": "Yahgan people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yahgan_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-09-09",
+   "what": "Policarpo Toro signs the annexation of Easter Island with the Rapa Nui chiefs",
+   "source": {
+    "title": "Policarpo Toro (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Policarpo_Toro"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "rapa-nui"
+     ],
+     "owner": "Rapa Nui",
+     "source": {
+      "title": "History of Easter Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Easter_Island"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-01-01",
+   "what": "Chilean sheep stations spread over the Patagonian steppe and the channels of Magallanes",
+   "source": {
+    "title": "Magallanes Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Magallanes_Region"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2692"
+     ],
+     "owner": "Kawésqar",
+     "source": {
+      "title": "Kawésqar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kawésqar"
+     }
+    },
+    {
+     "pieces": [
+      "magallanes-steppe"
+     ],
+     "owner": "Tehuelche",
+     "source": {
+      "title": "Tehuelche people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tehuelche_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-04-04",
+   "what": "The truce of Valparaíso with Bolivia leaves the Bolivian coast under Chilean rule (ceded by the treaty of 1904)",
+   "source": {
+    "title": "Treaty of Peace and Friendship (1904) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Peace_and_Friendship_(1904)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2695"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Litoral Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Litoral_Department"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile occupies Antofagasta and the Bolivian coast at the start of the War of the Pacific, until the truce of 1884",
+      "occupied": true,
+      "since": "1879-02-14",
+      "source": {
+       "title": "War of the Pacific (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-03-28",
+   "what": "The Treaty of Ancón comes into force: Peru cedes Tarapacá, and Tacna and Arica stay in Chilean hands pending a plebiscite",
+   "source": {
+    "title": "Treaty of Ancón (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Ancón"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2694"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile takes the Morro of Arica and holds the province, until the Treaty of Ancón",
+      "occupied": true,
+      "since": "1880-06-07",
+      "source": {
+       "title": "Battle of Arica (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Arica"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "CHL-2693"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile occupies Tarapacá after the battles of Pisagua and San Francisco, until the Treaty of Ancón",
+      "occupied": true,
+      "since": "1879-11-23",
+      "source": {
+       "title": "Tarapacá campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tarapacá_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "tarata",
+      "tacna-sama"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile occupies Tacna after the Battle of the Alto de la Alianza, until the Treaty of Ancón",
+      "occupied": true,
+      "since": "1880-05-26",
+      "source": {
+       "title": "Battle of Tacna (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Tacna"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-01-01",
+   "what": "Chilean troops refound Villarrica: the occupation of Araucanía and the Andes valleys is completed",
+   "source": {
+    "title": "Occupation of Araucanía (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Araucanía"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "alto-biobio"
+     ],
+     "owner": "Pehuenche",
+     "source": {
+      "title": "Pehuenche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pehuenche"
+     }
+    },
+    {
+     "pieces": [
+      "araucania-1883",
+      "panguipulli"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-02-24",
+   "what": "After the War of the Pacific frees the army, Temuco is founded on the Cautín and the frontier moves south once more",
+   "source": {
+    "title": "Temuco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Temuco"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "araucania-1881"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-06-07",
+   "what": "Chile storms the Morro of Arica",
+   "source": {
+    "title": "Battle of Arica (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Arica"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2694"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-05-26",
+   "what": "The Battle of Tacna (Alto de la Alianza): Chile takes Tacna",
+   "source": {
+    "title": "Battle of Tacna (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Tacna"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "tarata",
+      "tacna-sama"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-11-23",
+   "what": "After Pisagua and San Francisco, Chile occupies Iquique and Tarapacá",
+   "source": {
+    "title": "Tarapacá campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tarapacá_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2693"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-02-14",
+   "what": "Chilean troops land at Antofagasta: the War of the Pacific begins, and Chile takes the Bolivian coast",
+   "source": {
+    "title": "War of the Pacific (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2695"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Litoral Department (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Litoral_Department"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-12-02",
+   "what": "Traiguén is founded: the frontier moves from the Malleco to the Traiguén line",
+   "source": {
+    "title": "Traiguén (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Traiguén"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "araucania-1878"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-11-22",
+   "what": "Collipulli is founded on the Malleco and the line of forts is closed",
+   "source": {
+    "title": "Occupation of Araucanía (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Araucanía"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2700"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1862-12-06",
+   "what": "Cornelio Saavedra refounds Angol: the Chilean frontier moves south of the Biobío to the Malleco, with Lebu and Mulchén",
+   "source": {
+    "title": "Occupation of Araucanía (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Araucanía"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "biobio-south",
+      "angol"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-02-12",
+   "what": "Vicente Pérez Rosales founds Puerto Montt for the German settlers of Lake Llanquihue",
+   "source": {
+    "title": "Puerto Montt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Montt"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "llanquihue"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Diego Portales (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Diego_Portales"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-09-21",
+   "what": "The schooner Ancud takes possession of the Strait of Magellan for Chile: Fuerte Bulnes is founded, then Punta Arenas in 1848",
+   "source": {
+    "title": "Fuerte Bulnes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fuerte_Bulnes"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "strait-magellan"
+     ],
+     "owner": "Kawésqar",
+     "source": {
+      "title": "Kawésqar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kawésqar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-08-25",
+   "what": "After the Chilean victory at Yungay, Gamarra declares the Peru-Bolivian Confederation dissolved; South Peru rejoins Peru",
+   "source": {
+    "title": "Peru–Bolivian Confederation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peru–Bolivian_Confederation"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2694",
+      "CHL-2693",
+      "tarata",
+      "tacna-sama"
+     ],
+     "owner": "Republic of South Peru",
+     "source": {
+      "title": "Republic of South Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_South_Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-03-17",
+   "what": "The assembly of Sicuani proclaims the Republic of South Peru, with Arequipa, Cuzco, Puno and Tacna, under Santa Cruz",
+   "source": {
+    "title": "Republic of South Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_South_Peru"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2694",
+      "CHL-2693",
+      "tarata",
+      "tacna-sama"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peru"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-01-19",
+   "what": "By the Treaty of Tantauco, after the battles of Pudeto and Bellavista, the royalist governor Quintanilla hands Chiloé to Chile, the last Spanish land in Chile",
+   "source": {
+    "title": "Antonio de Quintanilla (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Antonio_de_Quintanilla"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "chiloe"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Chiloé Archipelago (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chiloé_Archipelago"
+     },
+     "territory": "Chiloé"
+    }
+   ]
+  },
+  {
+   "date": "1825-08-06",
+   "what": "Upper Peru, with the Atacama coast, becomes independent as Bolivia",
+   "source": {
+    "title": "Upper Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Peru"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2695"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Upper Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Peru"
+     },
+     "territory": "Upper Peru"
+    }
+   ]
+  },
+  {
+   "date": "1824-12-09",
+   "what": "The royalist army of Peru capitulates after Ayacucho: southern Peru, with Arica and Tarapacá, passes to the Republic of Peru",
+   "source": {
+    "title": "Battle of Ayacucho (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Ayacucho"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2694",
+      "CHL-2693",
+      "tarata",
+      "tacna-sama"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1820-02-04",
+   "what": "Cochrane takes the forts of Valdivia; Osorno falls soon after",
+   "source": {
+    "title": "Capture of Valdivia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Valdivia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2701",
+      "CHL-2704"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Reconquest (Chile) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reconquest_(Chile)"
+     },
+     "territory": "Captaincy General of Chile"
+    }
+   ]
+  },
+  {
+   "date": "1819-01-19",
+   "what": "Balcarce defeats Sánchez at the Biobío: the royalists are driven out of Concepción, and the war goes on south of the river as the War to the Death",
+   "source": {
+    "title": "Guerra a muerte (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guerra_a_muerte"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CHL-20010",
+      "CHL-2702"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Reconquest (Chile) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reconquest_(Chile)"
+     },
+     "territory": "Captaincy General of Chile"
+    }
+   ]
+  },
+  {
+   "date": "1818-01-01",
+   "what": "O'Higgins gives up the siege of Talcahuano and leaves the province of Concepción to the royalists, who march north under Osorio",
+   "source": {
+    "title": "Talcahuano (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Talcahuano"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHL-20010",
+      "CHL-2702"
+     ],
+     "owner": "Chile",
+     "source": {
+      "title": "New Fatherland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Fatherland"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1817-04-05",
+   "what": "Las Heras takes Concepción; the royalists hold on in Talcahuano",
+   "source": {
+    "title": "Talcahuano (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Talcahuano"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "CHL-20010",
+      "CHL-2702"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Reconquest (Chile) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reconquest_(Chile)"
+     },
+     "territory": "Captaincy General of Chile"
+    }
+   ]
+  },
+  {
+   "date": "1817-02-12",
+   "what": "The Army of the Andes of San Martín and O'Higgins defeats the royalists at Chacabuco and enters Santiago: central Chile is free of Spain again",
+   "source": {
+    "title": "Battle of Chacabuco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Chacabuco"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "CHL-2696",
+      "CHL-2697",
+      "CHL-2698",
+      "CHL-2699",
+      "CHL-2703",
+      "CHL-2705",
+      "antofagasta-south"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Reconquest (Chile) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reconquest_(Chile)"
+     },
+     "territory": "Captaincy General of Chile"
+    }
+   ]
+  }
+ ]
+}
