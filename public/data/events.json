@@ -32940,7 +32940,7 @@
    "civs": [
     "brazil",
     "uruguay",
-    "united-provinces-of-the-rio-de-la-plata"
+    "argentina"
    ],
    "summary": "Juan Antonio Lavalleja and the Thirty-Three Orientals land on 19 April 1825; on 25 August the Florida Congress declares the province free of Brazil and part of the United Provinces of the Río de la Plata. After Sarandí, Brazil holds only Montevideo and Colonia, and the war with Buenos Aires drags on until 1828.",
    "wikipedia": "Cisplatine_War",
@@ -32959,7 +32959,7 @@
    "civs": [
     "brazil",
     "uruguay",
-    "united-provinces-of-the-rio-de-la-plata"
+    "argentina"
    ],
    "summary": "With British mediation, Brazil and the United Provinces sign a preliminary peace on 27 August 1828: both give up the Banda Oriental, which becomes the independent State of Montevideo, later Uruguay. The last Brazilian troops leave Montevideo in April 1829.",
    "wikipedia": "Preliminary_Peace_Convention_(1828)",
@@ -33542,6 +33542,728 @@
    "summary": "On 5 October 1988 Congress, sitting as a constituent assembly under Ulysses Guimarães, adopts Brazil's present constitution: direct elections for president, from 1989, broad social rights and, for the first time, the right of Native peoples to the lands they traditionally occupy.",
    "wikipedia": "Constitution_of_Brazil",
    "search": "Constitution of 1988 5 October 1988 Citizen Constitution Ulysses Guimarães direct elections 1989 indigenous land rights"
+  },
+  {
+   "id": "federal-league-1815",
+   "kind": "revolution",
+   "year": 1815,
+   "to": 1820,
+   "title": "Artigas's Federal League, 1815",
+   "place": "Concepción del Uruguay",
+   "lonLat": [
+    -58.3,
+    -32.45
+   ],
+   "civs": [
+    "federal-league",
+    "argentina"
+   ],
+   "summary": "José Artigas, \"Protector of the Free Peoples\", leads the Banda Oriental, Entre Ríos, Corrientes, Misiones, Santa Fe and, for a time, Córdoba against the Directorate in Buenos Aires. On 29 June 1815 the Congress of the East at Concepción del Uruguay calls for a federal union of free provinces.",
+   "wikipedia": "Federal_League_(1815–1820)",
+   "search": "Federal League League of the Free Peoples José Artigas Protector Congress of the East Concepción del Uruguay 29 June 1815 Entre Ríos Corrientes Misiones Santa Fe Córdoba"
+  },
+  {
+   "id": "argentine-independence-1816",
+   "kind": "revolution",
+   "year": 1816,
+   "title": "Independence is declared at Tucumán, 1816",
+   "place": "San Miguel de Tucumán",
+   "lonLat": [
+    -65.2,
+    -26.8
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 9 July 1816 the Congress of Tucumán declares the United Provinces of the Río de la Plata independent of Spain and of any foreign power. Juan Martín de Pueyrredón is Supreme Director; the provinces of Artigas's league send no deputies.",
+   "wikipedia": "Argentine_Declaration_of_Independence",
+   "search": "Declaration of Independence 9 July 1816 Congress of Tucumán United Provinces of South America Pueyrredón Supreme Director"
+  },
+  {
+   "id": "cepeda-and-pilar-1820",
+   "kind": "revolution",
+   "year": 1820,
+   "title": "Cepeda and the Treaty of Pilar, 1820",
+   "place": "Pilar",
+   "lonLat": [
+    -58.9,
+    -34.45
+   ],
+   "civs": [
+    "argentina",
+    "federal-league"
+   ],
+   "summary": "The caudillos of Entre Ríos and Santa Fe, Francisco Ramírez and Estanislao López, defeat the Directorate's army at Cepeda on 1 February 1820. The Directorate and the Congress dissolve, and on 23 February the Treaty of Pilar makes peace: each province now governs itself, and Artigas's league falls apart.",
+   "wikipedia": "Treaty_of_Pilar",
+   "search": "Battle of Cepeda 1 February 1820 Treaty of Pilar 23 February 1820 end of the Directorate Ramírez López Sarratea anarchy of the year XX"
+  },
+  {
+   "id": "republic-of-entre-rios-1820",
+   "kind": "revolution",
+   "year": 1820,
+   "to": 1821,
+   "title": "The Republic of Entre Ríos, 1820 – 1821",
+   "place": "Entre Ríos and Corrientes",
+   "lonLat": [
+    -59.3,
+    -30.6
+   ],
+   "civs": [
+    "republic-of-entre-rios",
+    "federal-league",
+    "argentina"
+   ],
+   "summary": "Turning on Artigas, Francisco Ramírez drives him into exile in Paraguay and on 29 September 1820 proclaims the Republic of Entre Ríos, with Corrientes and Misiones. Ramírez is killed in July 1821, and by October Entre Ríos and Corrientes are provinces again.",
+   "wikipedia": "Republic_of_Entre_Ríos",
+   "search": "Republic of Entre Ríos 29 September 1820 Francisco Ramírez Supreme Chief Corrientes Misiones Artigas defeated death of Ramírez 10 July 1821 Mansilla"
+  },
+  {
+   "id": "republic-of-tucuman-1820",
+   "kind": "revolution",
+   "year": 1820,
+   "to": 1821,
+   "title": "The Republic of Tucumán, 1820 – 1821",
+   "place": "Tucumán and Catamarca",
+   "lonLat": [
+    -65.6,
+    -27.3
+   ],
+   "civs": [
+    "republic-of-tucuman",
+    "argentina"
+   ],
+   "summary": "With no national government left, the governor Bernabé Aráoz proclaims the Republic of Tucumán on 18 September 1820, with Catamarca; Santiago del Estero refuses to join. Catamarca breaks away on 25 August 1821, and four days later a revolution overthrows Aráoz and ends the republic.",
+   "wikipedia": "Republic_of_Tucumán",
+   "search": "Republic of Tucumán Bernabé Aráoz 18 September 1820 Catamarca Santiago del Estero Ibarra Abraham González August 1821"
+  },
+  {
+   "id": "paraguay-occupies-misiones-1821",
+   "kind": "war",
+   "year": 1821,
+   "to": 1834,
+   "title": "Paraguay takes the Misiones, 1821 – 1834",
+   "place": "Misiones",
+   "lonLat": [
+    -55.6,
+    -27.75
+   ],
+   "civs": [
+    "paraguay",
+    "argentina"
+   ],
+   "summary": "In December 1821 Paraguayan troops of Dr Francia occupy the old Jesuit missions north of the Aguapey and burn their towns. Corrientes retakes Candelaria in 1832, but in 1834 Paraguay returns in force and fortifies the Trinchera de San José, today's Posadas, which it holds until 1865.",
+   "wikipedia": "Misiones_Province",
+   "search": "Paraguay occupies Misiones December 1821 Francia Aguapey mission towns destroyed Candelaria Corrientes 1832 Trinchera de San José 1834 Posadas"
+  },
+  {
+   "id": "rivadavia-presidency-1826",
+   "kind": "revolution",
+   "year": 1826,
+   "to": 1827,
+   "title": "Rivadavia, the first president, 1826 – 1827",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.45,
+    -34.55
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "During the war with Brazil, the constituent congress creates a national presidency and elects Bernardino Rivadavia on 8 February 1826. His unitarian constitution is rejected by the provinces, and he resigns in June 1827; the provinces again govern themselves.",
+   "wikipedia": "Bernardino_Rivadavia",
+   "search": "Bernardino Rivadavia first president 8 February 1826 constituent congress unitarian constitution 1826 resigns 27 June 1827"
+  },
+  {
+   "id": "bahia-blanca-frontier-1828",
+   "kind": "empire",
+   "year": 1828,
+   "to": 1828,
+   "title": "The frontier crosses the Salado, 1823 – 1828",
+   "place": "Bahía Blanca",
+   "lonLat": [
+    -62.3,
+    -38.7
+   ],
+   "civs": [
+    "argentina",
+    "mapuche"
+   ],
+   "summary": "Buenos Aires pushes its frontier with the peoples of the pampas south of the Salado: Fuerte Independencia at Tandil in 1823, Junín in 1827 and, on 11 April 1828, the Fortaleza Protectora Argentina at Bahía Blanca, an outpost far beyond the line.",
+   "wikipedia": "Bahía_Blanca",
+   "search": "frontier south of the Salado Tandil 1823 Fuerte Independencia Junín 1827 Fortaleza Protectora Argentina 11 April 1828 Bahía Blanca Pampa"
+  },
+  {
+   "id": "federal-pact-1831",
+   "kind": "treaty",
+   "year": 1831,
+   "title": "The Federal Pact and the Argentine Confederation, 1831",
+   "place": "Santa Fe",
+   "lonLat": [
+    -60.7,
+    -31.6
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 4 January 1831 Buenos Aires, Santa Fe and Entre Ríos sign the Federal Pact against the unitarian league of the interior; Corrientes and, after the unitarians' defeat, all the other provinces join. The Argentine Confederation that it forms leaves Buenos Aires in charge of foreign affairs.",
+   "wikipedia": "Federal_Pact",
+   "search": "Federal Pact 4 January 1831 Buenos Aires Santa Fe Entre Ríos Corrientes Argentine Confederation Rosas López Unitarian League"
+  },
+  {
+   "id": "rosas-sum-of-public-power-1835",
+   "kind": "revolution",
+   "year": 1835,
+   "title": "Rosas takes the sum of public power, 1835",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.33,
+    -34.55
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "After the murder of Facundo Quiroga, the Buenos Aires legislature gives Juan Manuel de Rosas the \"sum of public power\". From 13 April 1835 he rules the province, and through it the Confederation, as a dictator until 1852.",
+   "wikipedia": "Juan_Manuel_de_Rosas",
+   "search": "Juan Manuel de Rosas 13 April 1835 sum of public power governor Buenos Aires Mazorca federalists Argentine Confederation"
+  },
+  {
+   "id": "battle-of-caseros-1852",
+   "kind": "war",
+   "year": 1852,
+   "title": "The fall of Rosas at Caseros, 1852",
+   "place": "Caseros",
+   "lonLat": [
+    -58.6,
+    -34.6
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "Justo José de Urquiza, governor of Entre Ríos, allied with Brazil and Uruguay, defeats Rosas at Caseros on 3 February 1852. Rosas flees to England, and Urquiza becomes provisional director of the Confederation.",
+   "wikipedia": "Battle_of_Caseros",
+   "search": "Battle of Caseros 3 February 1852 Urquiza Grand Army Brazil Uruguay defeats Rosas exile Southampton Pact of San Nicolás"
+  },
+  {
+   "id": "state-of-buenos-aires-1852",
+   "kind": "revolution",
+   "year": 1852,
+   "to": 1861,
+   "title": "Buenos Aires breaks away, 1852 – 1861",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.21,
+    -34.55
+   ],
+   "civs": [
+    "state-of-buenos-aires",
+    "argentina"
+   ],
+   "summary": "Rejecting Urquiza's Pact of San Nicolás, Buenos Aires rises on 11 September 1852 and leaves the Confederation. As the State of Buenos Aires it keeps its port and customs, gives itself a constitution in 1854 and stays apart until 1861, while the Confederation governs from Paraná.",
+   "wikipedia": "State_of_Buenos_Aires",
+   "search": "Revolution of 11 September 1852 State of Buenos Aires secession Mitre Alsina Argentine Confederation Paraná constitution 1854"
+  },
+  {
+   "id": "argentine-constitution-1853",
+   "kind": "revolution",
+   "year": 1853,
+   "title": "The Constitution of 1853",
+   "place": "Santa Fe",
+   "lonLat": [
+    -60.75,
+    -31.7
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 1 May 1853 the constituent congress at Santa Fe adopts a federal constitution inspired by Juan Bautista Alberdi's \"Bases\". Urquiza becomes the first constitutional president in March 1854, with Paraná as capital; amended, the constitution is still in force.",
+   "wikipedia": "Argentine_Constitution_of_1853",
+   "search": "Constitution of 1853 1 May 1853 Santa Fe constituent congress Alberdi Bases federal republic Urquiza president 1854 Paraná capital"
+  },
+  {
+   "id": "battle-of-pavon-1861",
+   "kind": "war",
+   "year": 1861,
+   "title": "Pavón and the reunification, 1861",
+   "place": "Pavón",
+   "lonLat": [
+    -60.4,
+    -33.25
+   ],
+   "civs": [
+    "argentina",
+    "state-of-buenos-aires"
+   ],
+   "summary": "Defeated at Cepeda in 1859, Buenos Aires agrees to rejoin the nation but quarrels again with the Confederation. At Pavón on 17 September 1861 Urquiza withdraws from the field before Bartolomé Mitre; the Confederation's government falls apart, and on 12 December 1861 Mitre takes charge of a reunited Argentina.",
+   "wikipedia": "Battle_of_Pavón",
+   "search": "Battle of Cepeda 1859 Pact of San José de Flores Battle of Pavón 17 September 1861 Mitre Urquiza withdraws Derqui resigns reunification 12 December 1861"
+  },
+  {
+   "id": "welsh-in-chubut-1865",
+   "kind": "empire",
+   "year": 1865,
+   "title": "The Welsh settle the Chubut valley, 1865",
+   "place": "Rawson, Chubut",
+   "lonLat": [
+    -65.1,
+    -43.3
+   ],
+   "civs": [
+    "argentina",
+    "tehuelche"
+   ],
+   "summary": "About 150 Welsh settlers land from the Mimosa on 28 July 1865 and found Rawson in the lower Chubut valley, the first Argentine settlement in central Patagonia. Helped by the Tehuelche, the colony survives and spreads up the valley.",
+   "wikipedia": "Y_Wladfa",
+   "search": "Welsh settlement Y Wladfa Mimosa 28 July 1865 Puerto Madryn Rawson 15 September 1865 Chubut valley Tehuelche"
+  },
+  {
+   "id": "paraguayan-war-corrientes-1865",
+   "kind": "war",
+   "year": 1865,
+   "to": 1870,
+   "title": "The Paraguayan War reaches Corrientes, 1865 – 1870",
+   "place": "Corrientes",
+   "lonLat": [
+    -58.4,
+    -27.6
+   ],
+   "civs": [
+    "argentina",
+    "paraguay"
+   ],
+   "summary": "Paraguay seizes Corrientes on 13 April 1865, bringing Argentina into the Triple Alliance with Brazil and Uruguay. The Paraguayans withdraw in October, when Argentine troops also take the Trinchera de San José (Posadas) and Candelaria, held by Paraguay since 1834; the war ends with Paraguay's defeat in 1870.",
+   "wikipedia": "Corrientes_campaign",
+   "search": "Paraguayan War invasion of Corrientes 13 April 1865 Triple Alliance Treaty 1 May 1865 Paraguayans withdraw October 1865 Posadas Trinchera 3 October 1865"
+  },
+  {
+   "id": "rio-quinto-frontier-1869",
+   "kind": "empire",
+   "year": 1869,
+   "title": "The frontier moves to the Río Quinto, 1869",
+   "place": "Río Quinto",
+   "lonLat": [
+    -64.0,
+    -33.9
+   ],
+   "civs": [
+    "argentina",
+    "ranquel"
+   ],
+   "summary": "The army moves the southern frontier of Córdoba, San Luis and Santa Fe from the Río Cuarto to a new line of forts on the Río Quinto, deeper into the land of the Ranquel. In 1870 Colonel Lucio V. Mansilla rides to the Ranquel camps at Leuvucó to make a treaty.",
+   "wikipedia": "Ranquel",
+   "search": "Río Quinto frontier 1869 Arredondo Córdoba San Luis Santa Fe Ranquel forts Río Cuarto Mansilla expedition 1870"
+  },
+  {
+   "id": "reconquista-1872",
+   "kind": "empire",
+   "year": 1872,
+   "title": "The Santa Fe frontier moves north: Reconquista, 1872",
+   "place": "Reconquista",
+   "lonLat": [
+    -59.65,
+    -29.15
+   ],
+   "civs": [
+    "argentina",
+    "mocovi"
+   ],
+   "summary": "On 27 April 1872 Colonel Manuel Obligado founds Reconquista on the Paraná, moving the northern frontier of Santa Fe some 200 km into the land of the Mocoví and Abipón.",
+   "wikipedia": "Reconquista,_Santa_Fe",
+   "search": "Reconquista founded 27 April 1872 Manuel Obligado northern frontier Santa Fe Mocoví Chaco forts"
+  },
+  {
+   "id": "zanja-de-alsina-1876",
+   "kind": "empire",
+   "year": 1876,
+   "to": 1877,
+   "title": "Alsina's advance and trench, 1876 – 1877",
+   "place": "Carhué",
+   "lonLat": [
+    -62.76,
+    -37.18
+   ],
+   "civs": [
+    "argentina",
+    "mapuche"
+   ],
+   "summary": "After the great raids of 1875, the war minister Adolfo Alsina occupies Carhué, Guaminí, Puán and Trenque Lauquen in 1876 and links them with a 374 km trench, the Zanja de Alsina, cutting the cattle trails of Namuncurá's Mapuche into the pampa.",
+   "wikipedia": "Zanja_de_Alsina",
+   "search": "Zanja de Alsina 1876 Adolfo Alsina Carhué Guaminí Puán Trenque Lauquen Italó trench Namuncurá Catriel invasión grande 1875"
+  },
+  {
+   "id": "formosa-and-villa-occidental-1879",
+   "kind": "treaty",
+   "year": 1879,
+   "title": "Formosa is founded, 1879",
+   "place": "Formosa",
+   "lonLat": [
+    -58.2,
+    -26.2
+   ],
+   "civs": [
+    "argentina",
+    "paraguay"
+   ],
+   "summary": "After the Paraguayan War Argentina held Villa Occidental on the Paraguayan Chaco. When the arbitration of US President Hayes gives it to Paraguay in 1878, Commander Luis Jorge Fontana founds Formosa on 8 April 1879, on the Argentine side of the Pilcomayo, as the new capital of the Chaco territory.",
+   "wikipedia": "Formosa,_Argentina",
+   "search": "Hayes award 12 November 1878 Villa Occidental handed to Paraguay 14 May 1879 Formosa founded 8 April 1879 Fontana Pilcomayo Bermejo"
+  },
+  {
+   "id": "conquest-of-the-desert-1879",
+   "kind": "war",
+   "year": 1879,
+   "to": 1885,
+   "title": "The Conquest of the Desert, 1878 – 1885",
+   "place": "Choele Choel",
+   "lonLat": [
+    -65.66,
+    -39.29
+   ],
+   "civs": [
+    "argentina",
+    "mapuche",
+    "ranquel",
+    "pehuenche",
+    "tehuelche"
+   ],
+   "summary": "General Julio Argentino Roca's army sweeps the pampa, takes the Ranquel and Mapuche lands and reaches the Río Negro at Choele Choel on 25 May 1879. Further campaigns take Neuquén and the Nahuel Huapi country in 1881-83; Sayhueque surrenders in January 1885. Thousands are killed or deported, and the land is shared out in great estates.",
+   "wikipedia": "Conquest_of_the_Desert",
+   "search": "Conquest of the Desert 1878 1885 Julio Argentino Roca Choele Choel 25 May 1879 Neuquén Ranquel Namuncurá Pincén Villegas Nahuel Huapi Sayhueque surrender January 1885"
+  },
+  {
+   "id": "federalization-of-buenos-aires-1880",
+   "kind": "revolution",
+   "year": 1880,
+   "title": "Buenos Aires becomes the federal capital, 1880",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.09,
+    -34.55
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "Buenos Aires province rises against the national government in June 1880 and is defeated. The city of Buenos Aires is made the federal capital, the province founds La Plata as its new capital, and Julio Argentino Roca begins his presidency on 12 October 1880, opening three decades of rule by his National Autonomist Party.",
+   "wikipedia": "Federalization_of_Buenos_Aires",
+   "search": "Federalization of Buenos Aires 1880 Revolution of 1880 Tejedor Roca president 12 October 1880 federal capital La Plata 1882 National Autonomist Party"
+  },
+  {
+   "id": "ushuaia-1884",
+   "kind": "empire",
+   "year": 1884,
+   "title": "Argentina reaches the Beagle Channel: Ushuaia, 1884",
+   "place": "Ushuaia",
+   "lonLat": [
+    -68.3,
+    -54.75
+   ],
+   "civs": [
+    "argentina",
+    "yaghan"
+   ],
+   "summary": "On 12 October 1884 Commodore Augusto Lasserre raises the flag at the Anglican mission of Ushuaia, among the Yaghan of the Beagle Channel, and sets up a subprefecture. Tierra del Fuego becomes a national territory, and measles and other diseases soon destroy the Yaghan.",
+   "wikipedia": "Ushuaia",
+   "search": "Ushuaia subprefecture 12 October 1884 Augusto Lasserre South Atlantic expedition Anglican mission Thomas Bridges Yaghan Tierra del Fuego national territory"
+  },
+  {
+   "id": "chaco-campaign-1884",
+   "kind": "war",
+   "year": 1884,
+   "title": "The war minister Victorica's Chaco campaign, 1884",
+   "place": "Bermejo River",
+   "lonLat": [
+    -60.5,
+    -25.8
+   ],
+   "civs": [
+    "argentina",
+    "qom",
+    "mocovi"
+   ],
+   "summary": "Five columns under the war minister Benjamín Victorica converge on the Bermejo in late 1884 and set a line of forts across the land of the Qom and Mocoví between the Salado, the Bermejo and the Paraguay River, opening the southern Chaco to settlers and logging.",
+   "wikipedia": "Qom_people",
+   "search": "Conquest of the Chaco Victorica campaign October December 1884 Bermejo Presidencia Roca Puerto Bermejo Qom Toba Mocoví forts"
+  },
+  {
+   "id": "selknam-genocide-1893",
+   "kind": "war",
+   "year": 1893,
+   "to": 1905,
+   "title": "Sheep ranches take Tierra del Fuego, 1886 – 1905",
+   "place": "Río Grande, Tierra del Fuego",
+   "lonLat": [
+    -67.9,
+    -53.85
+   ],
+   "civs": [
+    "argentina",
+    "selk-nam"
+   ],
+   "summary": "Gold seekers from 1886 and then sheep ranchers occupy the main island of Tierra del Fuego. Hunted by the ranches' gunmen and struck by disease, the Selk'nam lose their land; the Salesian mission of La Candelaria at Río Grande (1893) takes in the survivors, a few hundred out of some four thousand.",
+   "wikipedia": "Selkʼnam_genocide",
+   "search": "Selk'nam genocide Tierra del Fuego sheep ranches Popper Menéndez bounty hunters Salesian mission La Candelaria 11 November 1893 Río Grande Ona"
+  },
+  {
+   "id": "puna-de-atacama-1899",
+   "kind": "treaty",
+   "year": 1899,
+   "title": "The Puna de Atacama goes to Argentina, 1899",
+   "place": "Puna de Atacama",
+   "lonLat": [
+    -67.3,
+    -25.0
+   ],
+   "civs": [
+    "argentina",
+    "chile",
+    "bolivia"
+   ],
+   "summary": "Bolivia had ceded its claim to the high Puna de Atacama to Argentina in 1889, but Chile had held it since the War of the Pacific. On 24 March 1899 an arbitration led by the US minister William Buchanan gives about 85% of it to Argentina, which makes it the Los Andes territory.",
+   "wikipedia": "Puna_de_Atacama_dispute",
+   "search": "Puna de Atacama dispute Buchanan arbitration 24 March 1899 Chile Argentina Bolivia 1889 treaty Los Andes territory 1900 San Antonio de los Cobres"
+  },
+  {
+   "id": "chaco-campaign-1911",
+   "kind": "war",
+   "year": 1911,
+   "to": 1917,
+   "title": "The last Chaco campaigns, 1911 – 1917",
+   "place": "Pilcomayo River",
+   "lonLat": [
+    -61.8,
+    -23.7
+   ],
+   "civs": [
+    "argentina",
+    "wichi",
+    "qom"
+   ],
+   "summary": "Colonel Enrique Rostagno's campaign of 1911 sets a line of forts along the Pilcomayo and takes the western Chaco and Formosa from the Wichí, Qom and Pilagá. The army declares the conquest of the Chaco complete in 1917; the peoples are pushed into sugar mills and reservations.",
+   "wikipedia": "Wichí",
+   "search": "Rostagno campaign 1911 Pilcomayo line of forts western Chaco Wichí Qom Pilagá Formosa Impenetrable 1917 end of military campaigns"
+  },
+  {
+   "id": "yrigoyen-1916",
+   "kind": "revolution",
+   "year": 1916,
+   "title": "Yrigoyen and the Radicals take power, 1916",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.45,
+    -34.65
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "In the first presidential election held with the secret, compulsory male vote of the Sáenz Peña law, the Radical Civic Union's Hipólito Yrigoyen wins, ending the rule of the conservative National Autonomist Party. He takes office on 12 October 1916.",
+   "wikipedia": "Hipólito_Yrigoyen",
+   "search": "Hipólito Yrigoyen 12 October 1916 Radical Civic Union Sáenz Peña law secret ballot first president elected"
+  },
+  {
+   "id": "argentine-coup-1930",
+   "kind": "revolution",
+   "year": 1930,
+   "title": "The coup of 1930",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.33,
+    -34.65
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 6 September 1930, in the depths of the Depression, General José Félix Uriburu overthrows the aged President Yrigoyen in Argentina's first military coup of the century.",
+   "wikipedia": "1930_Argentine_coup_d'état",
+   "search": "1930 coup 6 September 1930 José Félix Uriburu overthrows Yrigoyen Great Depression first military coup"
+  },
+  {
+   "id": "infamous-decade-1932",
+   "kind": "revolution",
+   "year": 1932,
+   "title": "The \"Infamous Decade\" begins, 1932",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.21,
+    -34.65
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "General Agustín P. Justo takes office on 20 February 1932 after elections from which the Radicals were barred. The conservative Concordancia keeps power through \"patriotic fraud\" until 1943.",
+   "wikipedia": "Infamous_Decade",
+   "search": "Infamous Decade Agustín P. Justo 20 February 1932 Concordancia electoral fraud Roca-Runciman"
+  },
+  {
+   "id": "argentine-revolution-1943",
+   "kind": "revolution",
+   "year": 1943,
+   "title": "The Revolution of 1943",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.09,
+    -34.65
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 4 June 1943 army officers of the secret GOU lodge overthrow President Ramón Castillo. Under Generals Ramírez and Farrell, Colonel Juan Perón builds a following among the workers as secretary of labour.",
+   "wikipedia": "1943_Argentine_Revolution",
+   "search": "Revolution of 1943 4 June 1943 GOU Rawson Ramírez Farrell Perón coup Castillo"
+  },
+  {
+   "id": "peron-president-1946",
+   "kind": "revolution",
+   "year": 1946,
+   "title": "Perón becomes president, 1946",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.45,
+    -34.75
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "Freed by a huge workers' demonstration on 17 October 1945, Juan Perón wins the election of February 1946 and takes office on 4 June. With his wife Eva he builds Peronism: unions, social rights, nationalisations and a personal regime.",
+   "wikipedia": "Juan_Perón",
+   "search": "Juan Perón elected president 24 February 1946 takes office 4 June 1946 17 October 1945 Peronism Eva Perón"
+  },
+  {
+   "id": "revolucion-libertadora-1955",
+   "kind": "revolution",
+   "year": 1955,
+   "title": "The \"Liberating Revolution\" overthrows Perón, 1955",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.33,
+    -34.75
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "After the bombing of the Plaza de Mayo in June, army and navy rebels rise on 16 September 1955 and force Perón into exile. Generals Lonardi and then Aramburu rule and ban Peronism.",
+   "wikipedia": "Revolución_Libertadora",
+   "search": "Revolución Libertadora 16 September 1955 Lonardi Aramburu Perón overthrown exile Peronism banned"
+  },
+  {
+   "id": "frondizi-1958",
+   "kind": "revolution",
+   "year": 1958,
+   "title": "Frondizi's elected government, 1958 – 1962",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.21,
+    -34.75
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "With the votes of the banned Peronists, Arturo Frondizi is elected and takes office on 1 May 1958. His developmentalist government lasts until the armed forces remove him in March 1962, after Peronists win provincial elections.",
+   "wikipedia": "Arturo_Frondizi",
+   "search": "Arturo Frondizi elected 1958 takes office 1 May 1958 developmentalism Peronist votes removed 29 March 1962"
+  },
+  {
+   "id": "guido-1962",
+   "kind": "revolution",
+   "year": 1962,
+   "title": "Frondizi is removed: Guido's government, 1962",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.09,
+    -34.75
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "The armed forces arrest President Frondizi on 29 March 1962. The Senate president José María Guido is sworn in and governs under military control, annulling the elections, while army factions fight each other.",
+   "wikipedia": "José_María_Guido",
+   "search": "José María Guido 29 March 1962 Frondizi deposed Azules Colorados military tutelage"
+  },
+  {
+   "id": "illia-1963",
+   "kind": "revolution",
+   "year": 1963,
+   "title": "Illia is elected, 1963",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.45,
+    -34.85
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "With Peronism still banned, the Radical doctor Arturo Illia wins the election of July 1963 with a quarter of the vote and takes office on 12 October.",
+   "wikipedia": "Arturo_Umberto_Illia",
+   "search": "Arturo Illia elected July 1963 takes office 12 October 1963 Radical Peronism banned"
+  },
+  {
+   "id": "argentine-revolution-1966",
+   "kind": "revolution",
+   "year": 1966,
+   "to": 1973,
+   "title": "The \"Argentine Revolution\", 1966 – 1973",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.33,
+    -34.85
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 28 June 1966 the army deposes Illia and General Juan Carlos Onganía dissolves Congress and the parties, meaning to rule without limit of time. After the Cordobazo uprising of 1969, Generals Levingston and Lanusse follow and call elections in 1973.",
+   "wikipedia": "Argentine_Revolution",
+   "search": "Argentine Revolution 28 June 1966 Onganía coup Illia deposed Cordobazo 1969 Levingston Lanusse"
+  },
+  {
+   "id": "return-of-peron-1973",
+   "kind": "revolution",
+   "year": 1973,
+   "to": 1976,
+   "title": "The Peronists return, 1973 – 1976",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.21,
+    -34.85
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "Héctor Cámpora takes office on 25 May 1973 and steps down so that Perón, back from eighteen years of exile, can be elected; Perón is president from October 1973 until his death in July 1974, followed by his widow Isabel amid political violence.",
+   "wikipedia": "Héctor_José_Cámpora",
+   "search": "Héctor Cámpora 25 May 1973 return of Perón 20 June 1973 Ezeiza Perón president October 1973 death July 1974 Isabel Perón"
+  },
+  {
+   "id": "argentine-coup-1976",
+   "kind": "revolution",
+   "year": 1976,
+   "to": 1983,
+   "title": "The coup of 1976 and the dictatorship",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.09,
+    -34.85
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "On 24 March 1976 the armed forces depose Isabel Perón. The juntas of the \"National Reorganization Process\" wage a \"dirty war\" in which some 30,000 people disappear, and lead the country into the Falklands War in 1982.",
+   "wikipedia": "National_Reorganization_Process",
+   "search": "coup 24 March 1976 Videla Massera Agosti junta National Reorganization Process dirty war disappeared"
+  },
+  {
+   "id": "return-to-democracy-1983",
+   "kind": "revolution",
+   "year": 1983,
+   "title": "Democracy returns, 1983",
+   "place": "Buenos Aires",
+   "lonLat": [
+    -58.45,
+    -34.95
+   ],
+   "civs": [
+    "argentina"
+   ],
+   "summary": "Discredited by defeat in the Falklands, the military calls elections. The Radical Raúl Alfonsín wins on 30 October 1983 and takes office on 10 December; the leaders of the juntas are tried in 1985.",
+   "wikipedia": "Raúl_Alfonsín",
+   "search": "return to democracy 10 December 1983 Raúl Alfonsín elected 30 October 1983 Trial of the Juntas CONADEP"
   }
  ]
 }

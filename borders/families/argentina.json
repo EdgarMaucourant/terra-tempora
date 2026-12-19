@@ -1,0 +1,921 @@
+{
+ "family": "Argentina",
+ "note": "Argentina walked back from 2026 to 1815. The United Provinces of the Río de la Plata (independent from 1816) are drawn as Argentina with their period names; the Littoral (Entre Ríos, Corrientes, Misiones, Santa Fe from 1816 and Córdoba in 1815) as Artigas's Federal League until 1820, then Ramírez's Republic of Entre Ríos (1820-21) and Aráoz's Republic of Tucumán (1820-21, with Catamarca); the State of Buenos Aires apart from the Confederation from 1852 to 1861. Paraguay held the Misiones in 1821-32 and Candelaria and Posadas on the Paraná until 1865. The Puna de Atacama is Spanish (Upper Peru), then Bolivian, held by Chile from 1879 and Argentine from the award of 1899. The land of Native peoples beyond the frontier is drawn as their own (rough lines): the Mapuche, Ranquel, Pehuenche and Tehuelche until the Conquest of the Desert (1828 to 1885), the Yaghan and Selk'nam of Tierra del Fuego (1884, 1893), and the Mocoví, Qom and Wichí of the Chaco (1872 to 1911). The northern forests of Misiones are blank until 1881.",
+ "reviewed": [
+  {
+   "pieces": [
+    "ARG-1295",
+    "ARG-5493",
+    "ARG-1299",
+    "ARG-1310",
+    "ARG-1309",
+    "ARG-1308",
+    "ARG-1312",
+    "ARG-1306",
+    "ARG-1307",
+    "ARG-1303",
+    "ARG-1301",
+    "ARG-1305",
+    "ARG-1304",
+    "ARG-1300",
+    "ARG-1302",
+    "ARG-1273",
+    "ARG-1298",
+    "ARG-1275",
+    "ARG-1296",
+    "ARG-1276",
+    "ARG-1297",
+    "ARG-1274",
+    "ARG-1271",
+    "ARG-1272",
+    "patagones-ba",
+    "patagones-rn",
+    "bahia-blanca",
+    "pampa-1879",
+    "pampa-1876",
+    "pampa-1865",
+    "pampa-1828",
+    "cordoba-1879",
+    "cordoba-1869",
+    "san-luis-1879",
+    "san-luis-1856",
+    "mendoza-south",
+    "la-pampa-ranquel",
+    "neuquen-north",
+    "rio-negro-north",
+    "nahuel-huapi",
+    "chubut-valley",
+    "tierra-del-fuego-beagle",
+    "resistencia",
+    "chaco-west",
+    "formosa-town",
+    "formosa-west",
+    "salta-chaco",
+    "santiago-chaco",
+    "santa-fe-chaco",
+    "santa-fe-north",
+    "santa-fe-southwest",
+    "puna-de-atacama-ju",
+    "puna-de-atacama-sa",
+    "puna-de-atacama-ca",
+    "misiones-paraguay",
+    "misiones-north"
+   ],
+   "from": 1815,
+   "why": "Argentina: today's provinces rebuilt back to 1815, with the land of Native peoples until the frontier reached it"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1911-10-01",
+   "what": "Rostagno's campaign sets a line of forts along the Pilcomayo and takes the western Chaco from the Wichí, Qom and Pilagá",
+   "source": {
+    "title": "Wichí (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wichí"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-west",
+      "formosa-west",
+      "salta-chaco"
+     ],
+     "owner": "Wichí",
+     "source": {
+      "title": "Wichí (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wichí"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-03-24",
+   "what": "The Buchanan award gives most of the Puna de Atacama to Argentina",
+   "source": {
+    "title": "Puna de Atacama dispute (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "puna-de-atacama-ju",
+      "puna-de-atacama-sa",
+      "puna-de-atacama-ca"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Puna de Atacama dispute (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute"
+     },
+     "hatch": {
+      "by": "Chile",
+      "note": "Chile takes the Bolivian coast and Atacama in the War of the Pacific and holds the Puna de Atacama until the boundary award of 1899",
+      "since": "1879-03-23",
+      "source": {
+       "title": "Puna de Atacama dispute (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-11-11",
+   "what": "The Salesian mission of La Candelaria is founded at Río Grande; sheep ranches and the genocide of the Selk'nam take the island",
+   "source": {
+    "title": "Selk'nam genocide (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Selk'nam_genocide"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1272"
+     ],
+     "owner": "Selk'nam",
+     "source": {
+      "title": "Selkʼnam people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Selkʼnam_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-01-01",
+   "what": "Sayhueque, Inacayal and Foyel surrender: Chubut and Santa Cruz come under Argentine rule",
+   "source": {
+    "title": "Conquest of the Desert (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1274",
+      "ARG-1271"
+     ],
+     "owner": "Tehuelche",
+     "source": {
+      "title": "Tehuelche people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tehuelche_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-12-01",
+   "what": "Victorica's Chaco campaign occupies the land between the Salado, the Bermejo and the Paraguay River",
+   "source": {
+    "title": "Qom people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qom_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1306",
+      "ARG-1307"
+     ],
+     "owner": "Qom",
+     "source": {
+      "title": "Qom people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qom_people"
+     }
+    },
+    {
+     "pieces": [
+      "santiago-chaco",
+      "santa-fe-chaco"
+     ],
+     "owner": "Mocoví",
+     "source": {
+      "title": "Mocoví (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mocoví"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-10-18",
+   "what": "The last battle of the Conquest of the Desert; the Patagonian plateau south of the Río Negro is taken",
+   "source": {
+    "title": "Conquest of the Desert (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1297"
+     ],
+     "owner": "Tehuelche",
+     "source": {
+      "title": "Tehuelche people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tehuelche_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-10-12",
+   "what": "Augusto Lasserre founds the subprefecture of Ushuaia on the Beagle Channel",
+   "source": {
+    "title": "Ushuaia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ushuaia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "tierra-del-fuego-beagle"
+     ],
+     "owner": "Yaghan",
+     "source": {
+      "title": "Yahgan people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yahgan_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-04-01",
+   "what": "Villegas's Andes campaign takes southern Neuquén and the Nahuel Huapi country from the Mapuche",
+   "source": {
+    "title": "Conquest of the Desert (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1276",
+      "nahuel-huapi"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-12-22",
+   "what": "Misiones is made a national territory, separated from Corrientes",
+   "source": {
+    "title": "Misiones Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Misiones_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "misiones-north"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Argentina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Argentina"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-06-11",
+   "what": "Roca reaches the confluence of the Neuquén and the Limay; Uriburu's division takes the Pehuenche land north of the Neuquén",
+   "source": {
+    "title": "Conquest of the Desert (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "neuquen-north"
+     ],
+     "owner": "Pehuenche",
+     "source": {
+      "title": "Pehuenche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pehuenche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-05-25",
+   "what": "Roca's army reaches the Río Negro at Choele Choel: the Ranquel, Calfucurá's confederation and the pampa down to the Río Negro are taken in the Conquest of the Desert",
+   "source": {
+    "title": "Conquest of the Desert (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1296",
+      "pampa-1879",
+      "rio-negro-north"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    },
+    {
+     "pieces": [
+      "cordoba-1879",
+      "san-luis-1879",
+      "la-pampa-ranquel"
+     ],
+     "owner": "Ranquel",
+     "source": {
+      "title": "Ranquel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ranquel"
+     }
+    },
+    {
+     "pieces": [
+      "mendoza-south"
+     ],
+     "owner": "Pehuenche",
+     "source": {
+      "title": "Pehuenche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pehuenche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-04-08",
+   "what": "Formosa is founded on the Paraguay River after Argentina hands Villa Occidental to Paraguay",
+   "source": {
+    "title": "Formosa, Argentina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Formosa,_Argentina"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "formosa-town"
+     ],
+     "owner": "Qom",
+     "source": {
+      "title": "Qom people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qom_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-03-23",
+   "what": "Chile takes Calama and the Bolivian Atacama in the War of the Pacific",
+   "source": {
+    "title": "Puna de Atacama dispute (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "puna-de-atacama-ju",
+      "puna-de-atacama-sa",
+      "puna-de-atacama-ca"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Puna de Atacama dispute (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-01-27",
+   "what": "Italian settlers found the colony of Resistencia on the Chaco shore of the Paraná",
+   "source": {
+    "title": "Resistencia, Chaco (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Resistencia,_Chaco"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "resistencia"
+     ],
+     "owner": "Qom",
+     "source": {
+      "title": "Qom people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qom_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-04-01",
+   "what": "Alsina's advance: the army occupies Carhué, Guaminí, Puán and Trenque Lauquen and digs the Zanja de Alsina",
+   "source": {
+    "title": "Zanja de Alsina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zanja_de_Alsina"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pampa-1876"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-04-27",
+   "what": "Reconquista is founded on the Paraná: the frontier of Santa Fe moves north into the Mocoví land",
+   "source": {
+    "title": "Reconquista, Santa Fe (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Reconquista,_Santa_Fe"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "santa-fe-north"
+     ],
+     "owner": "Mocoví",
+     "source": {
+      "title": "Mocoví (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mocoví"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1869-01-01",
+   "what": "The southern frontier of Córdoba and Santa Fe is moved from the Río Cuarto to the Río Quinto",
+   "source": {
+    "title": "Ranquel (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ranquel"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cordoba-1869",
+      "santa-fe-southwest"
+     ],
+     "owner": "Ranquel",
+     "source": {
+      "title": "Ranquel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ranquel"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-10-03",
+   "what": "Argentine troops take the Trinchera de los Paraguayos (Posadas) and Candelaria from Paraguay",
+   "source": {
+    "title": "Posadas, Misiones (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Posadas,_Misiones"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "misiones-paraguay"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Posadas, Misiones (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Posadas,_Misiones"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-09-15",
+   "what": "The Welsh settlers of the Mimosa found Rawson in the lower Chubut valley, under Argentine authority",
+   "source": {
+    "title": "Rawson, Chubut (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rawson,_Chubut"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "chubut-valley"
+     ],
+     "owner": "Tehuelche",
+     "source": {
+      "title": "Tehuelche people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tehuelche_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-01-01",
+   "what": "The Buenos Aires frontier moves out to new forts and towns: Bragado, 9 de Julio (1863), Lincoln (1865), Olavarría and Benito Juárez (1867)",
+   "source": {
+    "title": "Conquest of the Desert (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Desert"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pampa-1865"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-12-12",
+   "what": "After its victory at Pavón, Buenos Aires rejoins the nation, now under Bartolomé Mitre",
+   "source": {
+    "title": "State of Buenos Aires (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/State_of_Buenos_Aires"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1295",
+      "ARG-5493",
+      "patagones-ba",
+      "patagones-rn",
+      "bahia-blanca",
+      "pampa-1828"
+     ],
+     "owner": "State of Buenos Aires",
+     "source": {
+      "title": "State of Buenos Aires (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/State_of_Buenos_Aires"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-12-01",
+   "what": "Fuerte Constitucional (Villa Mercedes) moves the San Luis frontier south to the Río Quinto",
+   "source": {
+    "title": "Villa Mercedes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Villa_Mercedes"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "san-luis-1856"
+     ],
+     "owner": "Ranquel",
+     "source": {
+      "title": "Ranquel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ranquel"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1852-09-11",
+   "what": "The Revolution of 11 September: Buenos Aires breaks away from Urquiza's Argentine Confederation as the State of Buenos Aires",
+   "source": {
+    "title": "State of Buenos Aires (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/State_of_Buenos_Aires"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1295",
+      "ARG-5493",
+      "patagones-ba",
+      "patagones-rn",
+      "bahia-blanca",
+      "pampa-1828"
+     ],
+     "owner": "Argentina",
+     "source": {
+      "title": "Argentine Confederation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Argentine_Confederation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-07-01",
+   "what": "Paraguay retakes Candelaria and fortifies the Trinchera de San José (Posadas)",
+   "source": {
+    "title": "Posadas, Misiones (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Posadas,_Misiones"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "misiones-paraguay"
+     ],
+     "owner": "Argentina",
+     "source": {
+      "title": "Argentine Confederation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Argentine_Confederation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-09-01",
+   "what": "Corrientes troops take Candelaria and the Misiones from Paraguay",
+   "source": {
+    "title": "Misiones Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Misiones_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1312",
+      "misiones-paraguay"
+     ],
+     "owner": "Paraguay",
+     "source": {
+      "title": "Posadas, Misiones (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Posadas,_Misiones"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1828-04-11",
+   "what": "The frontier of Buenos Aires is pushed south of the Salado: Tandil (1823), Junín (1827) and the Fortaleza Protectora Argentina at Bahía Blanca (11 April 1828)",
+   "source": {
+    "title": "Bahía Blanca (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahía_Blanca"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bahia-blanca",
+      "pampa-1828"
+     ],
+     "owner": "Mapuche",
+     "source": {
+      "title": "Mapuche (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mapuche"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1825-08-06",
+   "what": "Upper Peru, with the Atacama and its Puna, becomes independent as Bolivia",
+   "source": {
+    "title": "Upper Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Peru"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "puna-de-atacama-ju",
+      "puna-de-atacama-sa",
+      "puna-de-atacama-ca"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Upper Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Peru"
+     },
+     "territory": "Upper Peru"
+    }
+   ]
+  },
+  {
+   "date": "1821-12-01",
+   "what": "Paraguayan troops occupy the Misiones north of the Aguapey and destroy its mission towns",
+   "source": {
+    "title": "Misiones Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Misiones_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1312",
+      "misiones-paraguay"
+     ],
+     "owner": "Republic of Entre Ríos",
+     "source": {
+      "title": "Republic of Entre Ríos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Entre_Ríos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-10-12",
+   "what": "Corrientes deposes Ramírez's governor and becomes a province of its own again",
+   "source": {
+    "title": "Republic of Entre Ríos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Entre_Ríos"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1308"
+     ],
+     "owner": "Republic of Entre Ríos",
+     "source": {
+      "title": "Republic of Entre Ríos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Entre_Ríos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-09-28",
+   "what": "After the death of Ramírez, Lucio Mansilla takes power in Entre Ríos and ends the Republic of Entre Ríos",
+   "source": {
+    "title": "Republic of Entre Ríos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Entre_Ríos"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1309"
+     ],
+     "owner": "Republic of Entre Ríos",
+     "source": {
+      "title": "Republic of Entre Ríos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Entre_Ríos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-08-29",
+   "what": "Abraham González overthrows Aráoz: Tucumán becomes a province again",
+   "source": {
+    "title": "Republic of Tucumán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Tucumán"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1305"
+     ],
+     "owner": "Republic of Tucumán",
+     "source": {
+      "title": "Republic of Tucumán (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Tucumán"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-08-25",
+   "what": "Catamarca breaks away from the Republic of Tucumán",
+   "source": {
+    "title": "Republic of Tucumán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Tucumán"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1300"
+     ],
+     "owner": "Republic of Tucumán",
+     "source": {
+      "title": "Republic of Tucumán (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Tucumán"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-09-29",
+   "what": "Francisco Ramírez, having driven Artigas out, proclaims the Republic of Entre Ríos with Corrientes and Misiones",
+   "source": {
+    "title": "Republic of Entre Ríos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Entre_Ríos"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1309",
+      "ARG-1308",
+      "ARG-1312",
+      "misiones-paraguay"
+     ],
+     "owner": "Federal League",
+     "source": {
+      "title": "Federal League (1815–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-09-18",
+   "what": "Bernabé Aráoz proclaims the Republic of Tucumán, with Catamarca",
+   "source": {
+    "title": "Republic of Tucumán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Tucumán"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1305",
+      "ARG-1300"
+     ],
+     "owner": "Argentina",
+     "source": {
+      "title": "Treaty of Pilar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Pilar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-02-23",
+   "what": "After the defeat of the Directorate at Cepeda, the Treaty of Pilar makes peace between Buenos Aires and Santa Fe and Entre Ríos; the Federal League falls apart",
+   "source": {
+    "title": "Treaty of Pilar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Pilar"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1310"
+     ],
+     "owner": "Federal League",
+     "source": {
+      "title": "Federal League (1815–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-03-31",
+   "what": "Santa Fe rises against the Buenos Aires army of occupation and returns to the Federal League",
+   "source": {
+    "title": "Federal League (1815–1820) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1310"
+     ],
+     "owner": "Argentina",
+     "source": {
+      "title": "Supreme Director of the United Provinces of the Río de la Plata (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Supreme_Director_of_the_United_Provinces_of_the_Río_de_la_Plata"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-03-24",
+   "what": "Córdoba sends its deputies to the Congress of Tucumán and leaves Artigas's Federal League",
+   "source": {
+    "title": "Congress of Tucumán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Congress_of_Tucumán"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ARG-1299"
+     ],
+     "owner": "Federal League",
+     "source": {
+      "title": "Federal League (1815–1820) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federal_League_(1815–1820)"
+     }
+    }
+   ]
+  }
+ ]
+}
