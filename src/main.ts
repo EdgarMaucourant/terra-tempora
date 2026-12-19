@@ -588,6 +588,7 @@ function setYear(next: number) {
   updateLookahead();
   ensureBorders();
   if (home) colourAround(year);
+  else refreshHeld();
   schedulePlaceNow();
   render();
 }
@@ -1964,6 +1965,37 @@ function lanePeriods(c: Civilization): Lane["periods"] {
 // The view's colours by realm, and the group territory picked out of them.
 let viewColours = new Map<string, string>();
 let focusedMember: string | null | undefined;
+// The realms coloured in the year shown, so a change of year recolours only when they change.
+let heldKey = "";
+
+/**
+ * In a country's view, another realm is coloured only in the years it held
+ * part of the country's land: Mexico, which held Honduras in 1822-23, is not
+ * picked out with the Federal Republic of Central America in 1833.
+ */
+function heldNow(colours: Map<string, string>): Map<string, string> {
+  const own = country && civs?.get(country.civ);
+  const history = placeHistory();
+  if (!own || !history) return colours;
+  const out = new Map<string, string>();
+  for (const [name, colour] of colours) {
+    const spans = history.filter((h) => h.name === name);
+    // Within a year of the span's ends: the history counts whole years.
+    if (own.names.includes(name) || !spans.length || spans.some((h) => h.from - 1 < year && year < h.to + 1)) out.set(name, colour);
+  }
+  return out;
+}
+
+/** Recolours the country's view when the year shown changes which realms held its land. */
+function refreshHeld() {
+  if (!country || !active || focusedMember) return;
+  const colours = heldNow(viewColours);
+  const key = [...colours.keys()].join("|");
+  if (key === heldKey) return;
+  heldKey = key;
+  layer.setHighlight(colours);
+  map.setHighlight(colours);
+}
 /**
  * A territory opened in a group (French Cochinchina in French Indochina)
  * stands alone in the view's colour, its neighbours in the group unselected;
@@ -1972,7 +2004,8 @@ let focusedMember: string | null | undefined;
 function focusMember(realm: string | null) {
   if (realm === focusedMember || !active) return;
   focusedMember = realm;
-  const colours = realm ? new Map([[realm, colors.get(active.name) ?? [...viewColours.values()][0]]]) : viewColours;
+  const colours = realm ? new Map([[realm, colors.get(active.name) ?? [...viewColours.values()][0]]]) : heldNow(viewColours);
+  heldKey = [...colours.keys()].join("|");
   layer.setHighlight(colours);
   map.setHighlight(colours);
   render();
