@@ -1,0 +1,293 @@
+{
+ "family": "Bolivia",
+ "note": "Bolivia walked back from 2026 to 1815. The Andes, the valleys and the old mission lands of Moxos and Chiquitos are Upper Peru, held for the king by the royalist armies until 1825, then Bolivia. The land of Native peoples is drawn as their own until Bolivia really held it (all rough lines): the Chiriguano foothills of the cordillera until Kuruyuki (1892), the Gran Chaco lowlands of Tarija until the mission of 1862, the Chaco plain of the Wichí until the Pilcomayo forts (1905) and of the Ayoreo until the northern forts (1928), the Ayoreo forest south of Chiquitos until the end of the Chaco War, the Otuquis country until Puerto Suárez (1875), northern Beni and Pando until the rubber boom (1882, 1890). The Chaco plain east of Villamontes and Charagua is hatched by Paraguay from the end of 1934 to the peace award of 1938. The Litoral (Antofagasta) is in the Chile family, the Puna de Atacama in the Argentina family, Acre in the Brazil family and the Bolivian Chaco forts in today's Paraguay in the Paraguay family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "BOL-1936",
+    "BOL-1937",
+    "BOL-1939",
+    "BOL-1941",
+    "BOL-1940",
+    "BOL-1292",
+    "BOL-1938",
+    "BOL-1293",
+    "BOL-1291",
+    "chaco-pilcomayo-tj",
+    "chaco-pilcomayo-ch",
+    "gran-chaco-west",
+    "chaco-cordillera-east-sc",
+    "chaco-cordillera-east-ch",
+    "chiriguano-cordillera-sc",
+    "chiriguano-cordillera-ch",
+    "ayoreo-forest",
+    "otuquis",
+    "beni-north",
+    "madre-de-dios-lp"
+   ],
+   "from": 1815,
+   "why": "Bolivia: today's departments rebuilt back to 1815, with the land of Native peoples until Bolivia reached it and the Paraguayan-held Chaco of 1934-38"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1938-10-10",
+   "what": "The arbitral award of the Chaco Peace Conference fixes the border; Paraguay leaves the land west of the line to Bolivia",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-pilcomayo-tj",
+      "chaco-pilcomayo-ch",
+      "chaco-cordillera-east-sc",
+      "chaco-cordillera-east-ch"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "David Toro (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/David_Toro"
+     },
+     "hatch": {
+      "by": "Paraguay",
+      "note": "Paraguay holds the Bolivian Chaco east of Villamontes and Charagua after the battles of El Carmen and Yrendagüé, through the ceasefire of 1935, until the peace award of October 1938",
+      "occupied": true,
+      "since": "1934-12-08",
+      "source": {
+       "title": "Chaco War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Chaco_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1935-06-12",
+   "what": "The Chaco ceasefire; Bolivian posts and the railway to Santa Cruz open the Ayoreo forest",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ayoreo-forest"
+     ],
+     "owner": "Ayoreo",
+     "source": {
+      "title": "Ayoreo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ayoreo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-12-08",
+   "what": "After El Carmen and Yrendagüé the Bolivian army falls back on Villamontes: Paraguay holds the Chaco plain",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-pilcomayo-tj",
+      "chaco-pilcomayo-ch",
+      "chaco-cordillera-east-sc",
+      "chaco-cordillera-east-ch"
+     ],
+     "owner": "Bolivia",
+     "source": {
+      "title": "Republican Party (Bolivia) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republican_Party_(Bolivia)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1928-01-01",
+   "what": "Bolivia sets forts in the northern Chaco (Ravelo, Picuiba, Vanguardia)",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-cordillera-east-sc",
+      "chaco-cordillera-east-ch"
+     ],
+     "owner": "Ayoreo",
+     "source": {
+      "title": "Ayoreo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ayoreo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-01-01",
+   "what": "Bolivia founds the forts of Ballivián and Guachalla on the Pilcomayo, and Villa Montes becomes the seat of the Gran Chaco delegation",
+   "source": {
+    "title": "Chaco War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chaco_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chaco-pilcomayo-tj",
+      "chaco-pilcomayo-ch"
+     ],
+     "owner": "Wichí",
+     "source": {
+      "title": "Wichí (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wichí"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-01-28",
+   "what": "The Chiriguano rising led by Apiaguaiki Tumpa is crushed at Kuruyuki: the last free Guaraní villages of the cordillera fall to Bolivia",
+   "source": {
+    "title": "Battle of Kuruyuki (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kuruyuki"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "chiriguano-cordillera-sc",
+      "chiriguano-cordillera-ch"
+     ],
+     "owner": "Chiriguano",
+     "source": {
+      "title": "Ava Guarani people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ava_Guarani_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-01-01",
+   "what": "Rubber posts spread up the Madre de Dios, Orthon and Tahuamanu rivers: the future Pando comes under Bolivian rule",
+   "source": {
+    "title": "Pando Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pando_Department"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BOL-1938",
+      "madre-de-dios-lp"
+     ],
+     "owner": "Peoples of the Madre de Dios",
+     "source": {
+      "title": "Indigenous peoples in Bolivia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Bolivia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-01-01",
+   "what": "The rubber firms of the Suárez brothers settle at Cachuela Esperanza on the Beni, and tappers spread over northern Beni",
+   "source": {
+    "title": "Cachuela Esperanza (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cachuela_Esperanza"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "beni-north"
+     ],
+     "owner": "Peoples of the Madre de Dios",
+     "source": {
+      "title": "Indigenous peoples in Bolivia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Bolivia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-10-10",
+   "what": "Miguel Suárez Arana founds Puerto Suárez on the Cáceres lagoon, Bolivia's port on the Paraguay River",
+   "source": {
+    "title": "Puerto Suárez (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Suárez"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "otuquis"
+     ],
+     "owner": "Ayoreo",
+     "source": {
+      "title": "Ayoreo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ayoreo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1862-10-04",
+   "what": "The Franciscan mission of San Francisco Solano is moved to the site of Villamontes; with the colonies of Caiza and Yacuiba, Bolivia holds the Gran Chaco lowlands of Tarija",
+   "source": {
+    "title": "Villamontes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Villamontes"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gran-chaco-west"
+     ],
+     "owner": "Chiriguano",
+     "source": {
+      "title": "Ava Guarani people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ava_Guarani_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1825-08-06",
+   "what": "After the royalist general Olañeta falls at Tumusla (1 April 1825), the assembly of Upper Peru at Chuquisaca declares independence: the Republic of Bolívar, soon Bolivia",
+   "source": {
+    "title": "Bolivian Declaration of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bolivian_Declaration_of_Independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BOL-1936",
+      "BOL-1937",
+      "BOL-1939",
+      "BOL-1941",
+      "BOL-1940",
+      "BOL-1292",
+      "BOL-1293",
+      "BOL-1291"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Upper Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Peru"
+     },
+     "territory": "Upper Peru"
+    }
+   ]
+  }
+ ]
+}
