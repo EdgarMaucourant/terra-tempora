@@ -513,7 +513,10 @@ export class MapView {
       }
       if (p.kind === "group") {
         const opacity = shapeOpacity(p, this.year);
-        if (opacity > 0.002 && (this.showContext || highlightOf(this.highlight, p, this.ownerFirst) !== undefined)) grouped.push({ p, opacity });
+        const chosen = highlightOf(this.highlight, p, this.ownerFirst) !== undefined;
+        // Beside another chosen country, a group's gold outline would look chosen too.
+        const context = this.showContext && (!this.highlight.size || this.ownerFirst);
+        if (opacity > 0.002 && (context || chosen)) grouped.push({ p, opacity });
         continue;
       }
       if (p.kind) {
