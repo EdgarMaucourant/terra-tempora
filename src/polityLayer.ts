@@ -15,6 +15,7 @@ import {
   Scene,
   SceneTransforms,
 } from "cesium";
+import { dashRuns, NATIVE_DASH, NATIVE_DASH_COARSE } from "./dashes";
 import { BLANK_COLOR, BLANK_FILL_ALPHA, JOINT_DARK, JOINT_LIGHT, MUTED, LABEL_OUTLINE, ROUGH_COLOR, ROUGH_LABEL_AREA } from "./colors";
 import { foldedInGroup, highlightOf, isOverlay, withClosedGroups, type Polity } from "./data";
 import { FlatLabel, FlatLabels, wrapLabel } from "./flatLabels";
@@ -241,10 +242,10 @@ function fillParts(part: Part): Part[] {
   return slices;
 }
 
-function border(ring: number[], height: number, width: number, id?: object): GeometryInstance {
+function border(ring: number[], height: number, width: number, id?: object, open = false): GeometryInstance {
   const positions: number[] = [];
   for (let i = 0; i < ring.length; i += 2) positions.push(ring[i], ring[i + 1], height);
-  positions.push(ring[0], ring[1], height);
+  if (!open) positions.push(ring[0], ring[1], height);
   return new GeometryInstance({
     id,
     geometry: new PolylineGeometry({
@@ -845,7 +846,7 @@ export class PolityLayer {
     const highlighted = !p.kind && color !== undefined;
     // A hatching sits just above its land, which is higher when highlighted.
     const lifted = p.kind === "hatch" && this.landHighlighted(p);
-    const style = `${p.kind ?? ""}:${color ?? ""}${lifted ? ":lifted" : ""}`;
+    const style = `${p.kind ?? ""}:${color ?? ""}${lifted ? ":lifted" : ""}${p.native && !p.kind ? ":native" : ""}`;
     // Each sizeable outline is its own piece; the small ones go together.
     const groups: Part[][] = [];
     const small: Part[] = [];
@@ -862,7 +863,7 @@ export class PolityLayer {
 
     const pieces = groups.map((rings, i) => {
       let piece = this.pieces.get(keys[i]);
-      if (!piece) this.pieces.set(keys[i], (piece = this.build(keys[i], rings, color, p.coarse, p.kind, lifted)));
+      if (!piece) this.pieces.set(keys[i], (piece = this.build(keys[i], rings, color, p.coarse, p.kind, lifted, p.native && !p.kind)));
       piece.users.add(p);
       return piece;
     });
@@ -934,7 +935,7 @@ export class PolityLayer {
     if (this.retiring.get(p.id) === p) this.retiring.delete(p.id);
   }
 
-  private build(key: string, parts: Part[], color: string | undefined, coarse?: boolean, kind?: Polity["kind"], lifted = false): Piece {
+  private build(key: string, parts: Part[], color: string | undefined, coarse?: boolean, kind?: Polity["kind"], lifted = false, native = false): Piece {
     const highlighted = !kind && color !== undefined;
     const height =
       kind === "group"
@@ -949,12 +950,18 @@ export class PolityLayer {
     const fillColor2 = second ? Color.fromCssColorString(second) : undefined;
     const lineColor = kind
       ? fillColor.withAlpha(kind === "hatch" ? 0.7 : kind === "group" ? 0.9 : kind === "blank" ? 0.8 : 0)
+      : native
+        ? // Dark dashes on a coloured land, light ones on a greyed land, so they show against its fill.
+          highlighted
+          ? Color.multiplyByScalar(fillColor, 0.4, new Color()).withAlpha(0.95)
+          : Color.fromCssColorString("#e4e7ea").withAlpha(0.7)
       : highlighted
         ? Color.fromCssColorString(color!).brighten(0.35, new Color()).withAlpha(0.95)
         : Color.fromCssColorString("#e4e7ea").withAlpha(0.45);
     const fillMaterial =
       kind === "hatch" ? hatchMaterial(fillColor.withAlpha(0), (fillColor2 ?? fillColor).withAlpha(0)) : Material.fromType("Color", { color: fillColor.withAlpha(0) });
-    // Land no state held has a dashed outline of today's borders.
+    // Land no state held has a dashed outline of today's borders, and land
+    // held by an Indigenous people, not a state, a dashed border of its own.
     const lineMaterial =
       kind === "blank"
         ? Material.fromType("PolylineDash", { color: lineColor.withAlpha(0), dashLength: 16 })
@@ -995,7 +1002,10 @@ export class PolityLayer {
     piece.line = new Primitive({
       geometryInstances: parts
         .flatMap((part) => [part.ring, ...part.holes])
-        .map((ring) => border(ring, height + 300, kind === "group" ? 3 : highlighted || kind === "blank" ? 2 : 1, piece)),
+        // Land held by an Indigenous people has its border cut into dashes
+        // on the ground, so they stay put while the globe turns.
+        .flatMap((ring) => (native ? dashRuns(ring, coarse ? NATIVE_DASH_COARSE : NATIVE_DASH) : [ring]))
+        .map((ring) => border(ring, height + 300, kind === "group" ? 3 : native ? (highlighted ? 2.5 : 1.5) : highlighted || kind === "blank" ? 2 : 1, piece, native)),
       appearance: new PolylineMaterialAppearance({ material: lineMaterial, translucent: true }),
       asynchronous: true,
       allowPicking: kind !== "blank",

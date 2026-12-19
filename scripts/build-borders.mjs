@@ -673,6 +673,8 @@ for (const [key, list] of runs) {
       ...(m.groups && { groups: m.groups }),
       ...(m.display && { display: m.display }),
       ...(m.regime && { regime: m.regime }),
+      // Land held by an Indigenous people rather than a state: drawn with a dashed border.
+      ...(!m.kind && realm?.indigenous && { native: true }),
       ...(m.kind && { kind: m.kind }),
       ...(m.land && { land: m.land }),
       ...(m.by && { by: m.by, since: m.since, note: m.note }),

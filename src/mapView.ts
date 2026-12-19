@@ -1,9 +1,10 @@
 import { geoArea, geoContains, geoEqualEarth, geoEquirectangular, geoGraticule10, geoMercator, geoNaturalEarth1, geoPath, type GeoPermissibleObjects, type GeoProjection } from "d3-geo";
 import { geoCylindricalEqualArea, geoEckert4, geoMiller, geoMollweide, geoRobinson, geoWinkel3 } from "d3-geo-projection";
-import type { Feature, MultiPolygon, Polygon } from "geojson";
+import type { Feature, MultiLineString, MultiPolygon, Polygon } from "geojson";
 import { feature } from "topojson-client";
 import landUrl from "world-atlas/land-50m.json?url";
 import { BLANK_COLOR, BLANK_FILL_ALPHA, JOINT_DARK, JOINT_LIGHT, MUTED, LABEL_OUTLINE, ROUGH_COLOR, ROUGH_LABEL_AREA } from "./colors";
+import { dashRuns, NATIVE_DASH, NATIVE_DASH_COARSE } from "./dashes";
 import { foldedInGroup, highlightOf, withClosedGroups, type Polity } from "./data";
 import { shapeOpacity } from "./polityLayer";
 import { badgeUrl, eventOpacity, supersededYears, type EventKind, type HistoryEvent } from "./events";
@@ -89,6 +90,7 @@ export class MapView {
   private ctx: CanvasRenderingContext2D;
   private polities = new Map<number, Polity>();
   private shapes = new Map<number, Shape>();
+  private dashes = new Map<number, Feature<MultiLineString, null>>();
   private land: GeoPermissibleObjects | null = null;
   private landLoading: Promise<void> | null = null;
   private highlight = new Map<string, string>();
@@ -155,6 +157,7 @@ export class MapView {
       if (known && !(known.coarse && !p.coarse)) continue;
       this.polities.set(p.id, p);
       this.shapes.delete(p.id);
+      this.dashes.delete(p.id);
     }
     // A group's members, now known, take its colour.
     if (this.chosen.size) this.highlight = withClosedGroups(this.chosen, this.polities.values(), this.openGroups, this.ownerFirst);
@@ -167,6 +170,19 @@ export class MapView {
       this.shapes.set(p.id, shape);
     }
     return shape;
+  }
+
+  /** The dashed border of land held by an Indigenous people, as lines. */
+  private dashesOf(p: Polity): Feature<MultiLineString, null> {
+    let dashes = this.dashes.get(p.id);
+    if (!dashes) {
+      const lines = [...p.rings, ...(p.holes?.flat() ?? [])]
+        .flatMap((ring) => dashRuns(ring, p.coarse ? NATIVE_DASH_COARSE : NATIVE_DASH))
+        .map((run) => Array.from({ length: run.length / 2 }, (_, i) => [run[2 * i], run[2 * i + 1]]));
+      dashes = { type: "Feature", properties: null, geometry: { type: "MultiLineString", coordinates: lines } };
+      this.dashes.set(p.id, dashes);
+    }
+    return dashes;
   }
 
   /** Draws these rings as a dashed border on top of the realms, or none. */
@@ -551,6 +567,16 @@ export class MapView {
       ctx.globalAlpha = (color || hovered ? 0.95 : 0.45) * opacity;
       ctx.strokeStyle = color ? lighten(color) : "#e4e7ea";
       ctx.lineWidth = color ? 1.6 : 0.8;
+      // Land held by an Indigenous people, not a state: a dashed border.
+      // Land held by an Indigenous people: dashes cut on the ground, as on
+      // the globe; dark on a coloured land, light ones on a greyed land.
+      if (p.native) {
+        ctx.globalAlpha = (color ? 0.95 : 0.7) * opacity;
+        if (color) ctx.strokeStyle = darken(color);
+        ctx.lineWidth = color ? 2 : 1.2;
+        ctx.beginPath();
+        path(this.dashesOf(p));
+      }
       ctx.stroke();
       ctx.globalAlpha = 1;
       if (opacity > 0.5) this.drawn.push({ p, shape });
@@ -847,6 +873,12 @@ function flightPath([x0, y0, w0]: View, [x1, y1, w1]: View): (t: number) => View
     const u = (w0 / (rho * rho * d)) * (c0 * Math.tanh(rho * s + r0) - Math.sinh(r0));
     return [x0 + u * dx, y0 + u * dy, (w0 * c0) / Math.cosh(rho * s + r0)];
   };
+}
+
+function darken(hex: string): string {
+  const n = parseInt(hex.slice(1), 16);
+  const mix = (c: number) => Math.round(c * 0.4);
+  return `rgb(${mix(n >> 16)}, ${mix((n >> 8) & 255)}, ${mix(n & 255)})`;
 }
 
 function lighten(hex: string): string {
