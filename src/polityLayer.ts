@@ -15,6 +15,7 @@ import {
   Scene,
   SceneTransforms,
 } from "cesium";
+import { dashRuns, NATIVE_DASH, NATIVE_DASH_COARSE } from "./dashes";
 import { BLANK_COLOR, BLANK_FILL_ALPHA, JOINT_DARK, JOINT_LIGHT, MUTED, LABEL_OUTLINE, ROUGH_COLOR, ROUGH_LABEL_AREA } from "./colors";
 import { foldedInGroup, highlightOf, isOverlay, withClosedGroups, type Polity } from "./data";
 import { FlatLabel, FlatLabels, wrapLabel } from "./flatLabels";
@@ -241,10 +242,10 @@ function fillParts(part: Part): Part[] {
   return slices;
 }
 
-function border(ring: number[], height: number, width: number, id?: object): GeometryInstance {
+function border(ring: number[], height: number, width: number, id?: object, open = false): GeometryInstance {
   const positions: number[] = [];
   for (let i = 0; i < ring.length; i += 2) positions.push(ring[i], ring[i + 1], height);
-  positions.push(ring[0], ring[1], height);
+  if (!open) positions.push(ring[0], ring[1], height);
   return new GeometryInstance({
     id,
     geometry: new PolylineGeometry({
@@ -964,11 +965,7 @@ export class PolityLayer {
     const lineMaterial =
       kind === "blank"
         ? Material.fromType("PolylineDash", { color: lineColor.withAlpha(0), dashLength: 16 })
-        : native
-          ? // The dash sits in the middle of each period (0x0ff0), so two lands
-            // sharing a border, traced in opposite directions, dash in step.
-            Material.fromType("PolylineDash", { color: lineColor.withAlpha(0), dashLength: 22, dashPattern: 0x0ff0 })
-          : Material.fromType("Color", { color: lineColor.withAlpha(0) });
+        : Material.fromType("Color", { color: lineColor.withAlpha(0) });
     const piece = new Piece(key, fillMaterial, lineMaterial, fillColor, lineColor, highlighted, fillColor2);
     piece.kind = kind;
     const vertexFormat = (kind === "hatch" ? MaterialAppearance.MaterialSupport.TEXTURED : MaterialAppearance.MaterialSupport.BASIC).vertexFormat;
@@ -1005,7 +1002,10 @@ export class PolityLayer {
     piece.line = new Primitive({
       geometryInstances: parts
         .flatMap((part) => [part.ring, ...part.holes])
-        .map((ring) => border(ring, height + 300, kind === "group" ? 3 : native ? (highlighted ? 2.5 : 1.5) : highlighted || kind === "blank" ? 2 : 1, piece)),
+        // Land held by an Indigenous people has its border cut into dashes
+        // on the ground, so they stay put while the globe turns.
+        .flatMap((ring) => (native ? dashRuns(ring, coarse ? NATIVE_DASH_COARSE : NATIVE_DASH) : [ring]))
+        .map((ring) => border(ring, height + 300, kind === "group" ? 3 : native ? (highlighted ? 2.5 : 1.5) : highlighted || kind === "blank" ? 2 : 1, piece, native)),
       appearance: new PolylineMaterialAppearance({ material: lineMaterial, translucent: true }),
       asynchronous: true,
       allowPicking: kind !== "blank",
