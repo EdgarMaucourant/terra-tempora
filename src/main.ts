@@ -816,7 +816,7 @@ function placeDrawn(name: string, at: number): boolean {
 }
 
 /** The history of the place open, when its land is rebuilt: Portuguese Timor, then Timor-Leste. */
-function placeHistory(): { name: string; from: number; to: number }[] | undefined {
+function placeHistory(): { name: string; from: number; to: number; share?: number }[] | undefined {
   const places = data?.index.places;
   const c = country && civs?.get(country.civ);
   return c && places ? c.names.map((n) => places[n]).find((h) => !!h) : undefined;
@@ -1967,16 +1967,29 @@ let viewColours = new Map<string, string>();
 let focusedMember: string | null | undefined;
 // The realms coloured in the year shown, so a change of year recolours only when they change.
 let heldKey = "";
+let heldAsked = 0;
 
 /**
- * In a country's view, another realm is coloured only in the years it held
- * part of the country's land: Mexico, which held Honduras in 1822-23, is not
- * picked out with the Federal Republic of Central America in 1833.
+ * A country's view shows what it held in the year shown: the USA in 1833 is
+ * the USA alone, not Mexico or the Alaska peoples on land it holds today. In a
+ * year the country itself held none of its land (Honduras in 1833), the realm
+ * that held most of it stands for it (the Federal Republic of Central
+ * America). The land view (#t=) colours every realm on the land in the years
+ * it held part of it. `drawn` is the realms drawn this year, once loaded.
  */
-function heldNow(colours: Map<string, string>): Map<string, string> {
+function heldNow(colours: Map<string, string>, drawn?: Set<string>): Map<string, string> {
   const own = country && civs?.get(country.civ);
   const history = placeHistory();
   if (!own || !history) return colours;
+  const at = Math.round(year);
+  const covering = history.filter((h) => h.from <= at && at <= h.to && colours.has(h.name));
+  const keep = (names: Set<string>) => new Map([...colours].filter(([name]) => names.has(name)));
+  if (countryView === "nationality" && drawn) {
+    const mine = own.names.filter((n) => drawn.has(n));
+    if (mine.length) return keep(new Set(mine));
+    const holder = covering.filter((h) => drawn.has(h.name)).sort((a, b) => (b.share ?? 0) - (a.share ?? 0))[0];
+    if (holder) return keep(new Set([holder.name]));
+  }
   const out = new Map<string, string>();
   for (const [name, colour] of colours) {
     const spans = history.filter((h) => h.name === name);
@@ -1986,16 +1999,27 @@ function heldNow(colours: Map<string, string>): Map<string, string> {
   return out;
 }
 
-/** Recolours the country's view when the year shown changes which realms held its land. */
-function refreshHeld() {
-  if (!country || !active || focusedMember) return;
-  const colours = heldNow(viewColours);
+function applyHeld(colours: Map<string, string>) {
   const key = [...colours.keys()].join("|");
   if (key === heldKey) return;
   heldKey = key;
   layer.setHighlight(colours);
   map.setHighlight(colours);
+  render();
 }
+
+/** Recolours the country's view for the year shown, once its borders are loaded. */
+function refreshHeld() {
+  if (!country || !active || focusedMember || !data) return;
+  const asked = ++heldAsked;
+  const at = Math.round(year);
+  void data.load(at, at).then((shapes) => {
+    if (asked !== heldAsked || !country || !active || focusedMember) return;
+    const drawn = new Set(shapes.filter((q) => !q.kind && q.from <= at && at <= q.to).map((q) => q.name));
+    applyHeld(heldNow(viewColours, drawn));
+  });
+}
+
 /**
  * A territory opened in a group (French Cochinchina in French Indochina)
  * stands alone in the view's colour, its neighbours in the group unselected;
@@ -2006,6 +2030,7 @@ function focusMember(realm: string | null) {
   focusedMember = realm;
   const colours = realm ? new Map([[realm, colors.get(active.name) ?? [...viewColours.values()][0]]]) : heldNow(viewColours);
   heldKey = [...colours.keys()].join("|");
+  if (!realm) refreshHeld();
   layer.setHighlight(colours);
   map.setHighlight(colours);
   render();
