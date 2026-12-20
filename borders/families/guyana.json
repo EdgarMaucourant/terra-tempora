@@ -1,0 +1,179 @@
+{
+ "family": "Guyana",
+ "note": "Guyana walked back from 1966 (independence, in the United Kingdom family) to 1815. At the end of 1815 Britain holds the two former Dutch colonies it took in 1803 and kept in 1814: Demerara-Essequibo (with the Pomeroon coast) and Berbice (east of the Abary, with the Corentyne coast), united as British Guiana on 21 July 1831. The colony held the coast and the lower rivers; the interior is drawn as the land of its Native peoples until the colony really reached it (all rough lines): the Warao, Carib and Arawak North West until Britain proclaimed the Schomburgk Line and posted officers on the Barima and Waini (1886); the Akawaio and Patamona forests of the middle Cuyuni, Mazaruni and Potaro until the gold rush (1884) and the Pakaraima highlands until the Upper Mazaruni station (1946); the Makushi and Wapishana Rupununi until the 1904 award with Brazil; and the Waiwai far south until the missions of 1949. Guayana Esequiba, claimed by Venezuela, was never held by Venezuela and stays with Guyana; Brazil's share of the Pirara district is in the Brazil family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "GUY-675",
+    "GUY-680",
+    "GUY-678",
+    "GUY-677",
+    "GUY-679",
+    "GUY-671",
+    "GUY-676",
+    "GUY-672",
+    "GUY-674",
+    "GUY-673",
+    "pakaraima-cm",
+    "pakaraima-pt",
+    "gold-fields",
+    "rupununi",
+    "upper-corentyne",
+    "abary-east",
+    "upper-berbice"
+   ],
+   "from": 1815,
+   "why": "Guyana: today's regions rebuilt back to 1815, with Demerara-Essequibo and Berbice to 1831 and the lands of Native peoples until the colony reached them"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1949-01-01",
+   "what": "Missionaries settle among the Waiwai at Kanashen on the upper Essequibo",
+   "source": {
+    "title": "Wai-wai people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wai-wai_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GUY-674",
+      "upper-corentyne"
+     ],
+     "owner": "Tiriyó",
+     "source": {
+      "title": "Wai-wai people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wai-wai_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-01-01",
+   "what": "A government station and the Upper Mazaruni reserve are set up in the Pakaraima highlands",
+   "source": {
+    "title": "Akawaio people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Akawaio_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pakaraima-cm",
+      "pakaraima-pt"
+     ],
+     "owner": "Akawaio and Patamona",
+     "source": {
+      "title": "Akawaio people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Akawaio_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-06-06",
+   "what": "The award of King Victor Emmanuel III fixes the Rupununi border with Brazil; the savannas come under the colony",
+   "source": {
+    "title": "Rupununi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rupununi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "rupununi"
+     ],
+     "owner": "Makushi and Wapishana",
+     "source": {
+      "title": "Macushi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Macushi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-10-21",
+   "what": "Britain proclaims the Schomburgk Line its provisional frontier and posts magistrates and police on the Barima, Amakura and Waini (the North West District)",
+   "source": {
+    "title": "Schomburgk Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Schomburgk_Line"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GUY-675"
+     ],
+     "owner": "Warao",
+     "source": {
+      "title": "Warao people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Warao_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-01-01",
+   "what": "The gold rush on the Cuyuni, Mazaruni, Puruni and Potaro: the colony licenses the diggings and posts wardens and police on the rivers",
+   "source": {
+    "title": "Mining in Guyana (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mining_in_Guyana"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GUY-672",
+      "gold-fields"
+     ],
+     "owner": "Akawaio and Patamona",
+     "source": {
+      "title": "Akawaio people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Akawaio_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-07-21",
+   "what": "Demerara-Essequibo and Berbice are united as the colony of British Guiana",
+   "source": {
+    "title": "British Guiana (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Guiana"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GUY-680",
+      "GUY-678",
+      "GUY-677",
+      "GUY-679",
+      "GUY-676",
+      "GUY-673"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Demerara-Essequibo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Demerara-Essequibo"
+     },
+     "territory": "Demerara-Essequibo"
+    },
+    {
+     "pieces": [
+      "GUY-671",
+      "abary-east",
+      "upper-berbice"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Berbice (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Berbice"
+     },
+     "territory": "Berbice"
+    }
+   ]
+  }
+ ]
+}
