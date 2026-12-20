@@ -1,0 +1,596 @@
+{
+ "family": "Venezuela",
+ "note": "Venezuela walked back from 2026 to 1815. At the end of 1815, after the fall of the Second Republic, Spain holds the whole Captaincy General. The patriots come back from 1816: the Paria coast and the plains of Maturín (June 1816), Apure under Páez (October 1816), Margarita (November 1816), Guayana with Angostura (July 1817), Barcelona (1819), Táchira (1819), Mérida and Trujillo (1820), Barinas (armistice of Trujillo, 1820), Maracaibo (January 1821), Coro (May 1821) and, after Carabobo, the centre and Caracas (June 1821) and Cumaná (October 1821). From the Congress of Angostura (December 1819) the patriot land belongs to the Republic of Colombia (Gran Colombia, owner \"Colombia\", as in the Colombia, Panama and Ecuador families) until Venezuela leaves it in January 1830. Morales retakes Coro and Maracaibo for Spain in 1822-23, and Puerto Cabello holds out until November 1823. The lands of Native peoples are drawn as their own until Venezuela really held them (all rough lines): the Wayuu Guajira until Paraguaipoa (1882), the Pemon Gran Sabana until the mission of Santa Elena de Uairén (1931), the Yanomami and Ye'kuana upper Orinoco and upper Caura until the Salesian missions (1957), and the Barí Sierra de Perijá until peaceful contact (1960). Guayana Esequiba, claimed by Venezuela but never held, stays with Guyana.",
+ "reviewed": [
+  {
+   "pieces": [
+    "VEN-65",
+    "VEN-39",
+    "VEN-38",
+    "VEN-31",
+    "VEN-28",
+    "VEN-25",
+    "VEN-27",
+    "VEN-29",
+    "VEN-23",
+    "VEN-36",
+    "VEN-33",
+    "VEN-41",
+    "VEN-42",
+    "VEN-47",
+    "VEN-40",
+    "VEN-49",
+    "VEN-46",
+    "VEN-48",
+    "VEN-44",
+    "VEN+99?",
+    "VEN-45",
+    "VEN-32",
+    "VEN-43",
+    "VEN-26",
+    "VEN-34",
+    "VEN-35",
+    "puerto-cabello",
+    "cumana",
+    "guajira-ve",
+    "perija-bari",
+    "upper-orinoco-am",
+    "upper-orinoco-bo",
+    "gran-sabana"
+   ],
+   "from": 1815,
+   "why": "Venezuela: today's states rebuilt back to 1815, with the royalist Captaincy General, the patriot reconquest of 1816-23, Gran Colombia and the lands of Native peoples until Venezuela reached them"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1960-01-01",
+   "what": "Capuchin missionaries make peaceful contact with the Barí of the Sierra de Perijá",
+   "source": {
+    "title": "Barí people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barí_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "perija-bari"
+     ],
+     "owner": "Barí",
+     "source": {
+      "title": "Barí people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barí_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1957-01-01",
+   "what": "Salesian missions settle on the upper Orinoco among the Yanomami (Ocamo, Mavaca, Platanal)",
+   "source": {
+    "title": "Yanomami (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yanomami"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "upper-orinoco-am",
+      "upper-orinoco-bo"
+     ],
+     "owner": "Yanomami",
+     "source": {
+      "title": "Yanomami (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yanomami"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-01-01",
+   "what": "Capuchin missionaries settle at Santa Elena de Uairén in the Gran Sabana",
+   "source": {
+    "title": "Santa Elena de Uairén (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Santa_Elena_de_Uairén"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gran-sabana"
+     ],
+     "owner": "Pemon",
+     "source": {
+      "title": "Pemon people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pemon_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-01-01",
+   "what": "Venezuela founds Paraguaipoa in the Guajira and posts garrisons among the Wayuu",
+   "source": {
+    "title": "Wayuu people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wayuu_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "guajira-ve"
+     ],
+     "owner": "Wayuu",
+     "source": {
+      "title": "Wayuu people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wayuu_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-01-13",
+   "what": "Páez takes power as Venezuela leaves the Republic of Colombia",
+   "source": {
+    "title": "State of Venezuela (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/State_of_Venezuela"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "VEN-65",
+      "VEN-39",
+      "VEN-38",
+      "VEN-31",
+      "VEN-28",
+      "VEN-25",
+      "VEN-27",
+      "VEN-29",
+      "VEN-23",
+      "VEN-36",
+      "VEN-33",
+      "VEN-41",
+      "VEN-42",
+      "VEN-47",
+      "VEN-40",
+      "VEN-49",
+      "VEN-46",
+      "VEN-48",
+      "VEN-44",
+      "VEN+99?",
+      "VEN-45",
+      "VEN-32",
+      "VEN-43",
+      "VEN-26",
+      "VEN-34",
+      "VEN-35",
+      "puerto-cabello",
+      "cumana"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Gran Colombia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-11-08",
+   "what": "Páez storms Puerto Cabello, the last royalist stronghold in Venezuela",
+   "source": {
+    "title": "Puerto Cabello (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Cabello"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "puerto-cabello"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1823-08-03",
+   "what": "After the naval battle of Lake Maracaibo, Morales capitulates and the royalists leave Maracaibo and Coro",
+   "source": {
+    "title": "Battle of Lake Maracaibo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lake_Maracaibo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VEN-31",
+      "VEN-23"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1822-09-07",
+   "what": "Morales takes Maracaibo for Spain",
+   "source": {
+    "title": "Battle of Lake Maracaibo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Lake_Maracaibo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "VEN-31"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Gran Colombia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1822-08-24",
+   "what": "Francisco Tomás Morales sails from Puerto Cabello and retakes Coro for Spain",
+   "source": {
+    "title": "Francisco Tomás Morales (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Francisco_Tomás_Morales"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-23"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Gran Colombia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-10-16",
+   "what": "Royalist Cumaná surrenders to Bermúdez",
+   "source": {
+    "title": "Cumaná (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cumaná"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "cumana"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1821-06-29",
+   "what": "Bolívar enters Caracas after Carabobo",
+   "source": {
+    "title": "Battle of Carabobo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Carabobo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VEN-41",
+      "VEN-42",
+      "VEN-47",
+      "VEN-44",
+      "VEN+99?",
+      "VEN-43"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1821-06-24",
+   "what": "Bolívar destroys the royalist army at Carabobo; Valencia, the central plains and the west go over to Colombia, except Puerto Cabello",
+   "source": {
+    "title": "Battle of Carabobo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Carabobo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VEN-36",
+      "VEN-33",
+      "VEN-45",
+      "VEN-32",
+      "VEN-34",
+      "VEN-35"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1821-05-11",
+   "what": "Patriot forces enter Coro",
+   "source": {
+    "title": "Francisco Tomás Morales (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Francisco_Tomás_Morales"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-23"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1821-01-28",
+   "what": "Maracaibo rises against Spain and joins Colombia",
+   "source": {
+    "title": "Maracaibo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Maracaibo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VEN-31"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1820-11-26",
+   "what": "The armistice of Trujillo leaves the patriots in Barinas south of the line from Barinas to Boconó",
+   "source": {
+    "title": "Pablo Morillo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pablo_Morillo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-26"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1820-10-01",
+   "what": "Bolívar's army comes down from Cúcuta and takes Mérida and Trujillo",
+   "source": {
+    "title": "Pablo Morillo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pablo_Morillo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-27",
+      "VEN-29"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1819-12-17",
+   "what": "The Congress of Angostura joins Venezuela and New Granada in the Republic of Colombia",
+   "source": {
+    "title": "Congress of Angostura (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Congress_of_Angostura"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "VEN-65",
+      "VEN-39",
+      "VEN-38",
+      "VEN-28",
+      "VEN-25",
+      "VEN-40",
+      "VEN-49",
+      "VEN-46",
+      "VEN-48"
+     ],
+     "owner": "Venezuela",
+     "source": {
+      "title": "Third Republic of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Third_Republic_of_Venezuela"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-09-15",
+   "what": "After Boyacá the patriots take the valleys of Cúcuta and San Cristóbal",
+   "source": {
+    "title": "San Cristóbal, Táchira (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/San_Cristóbal,_Táchira"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-28"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1819-07-17",
+   "what": "Urdaneta's expedition with the British Legion takes Barcelona; the patriots hold the province east of the Unare",
+   "source": {
+    "title": "Barcelona, Venezuela (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barcelona,_Venezuela"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-40"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1817-07-17",
+   "what": "The royalists abandon Angostura after Piar's victory at San Félix; Guayana, the Orinoco delta and the upper Orinoco go over to the patriots",
+   "source": {
+    "title": "Ciudad Bolívar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ciudad_Bolívar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "VEN-65",
+      "VEN-39",
+      "VEN-38"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1816-11-03",
+   "what": "The Spanish garrison evacuates Margarita, which Arismendi's islanders hold for the patriots",
+   "source": {
+    "title": "San Carlos de Borromeo Fortress (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/San_Carlos_de_Borromeo_Fortress"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "VEN-48"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1816-10-08",
+   "what": "Páez beats the royalists at El Yagual and takes Achaguas: the plains of Apure go over to the patriots",
+   "source": {
+    "title": "José Antonio Páez (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/José_Antonio_Páez"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-25"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  },
+  {
+   "date": "1816-06-01",
+   "what": "Bolívar's expedition from Haiti lands at Carúpano; Mariño, Piar and the plainsmen of Maturín hold the Paria coast and the eastern plains for the patriots",
+   "source": {
+    "title": "Santiago Mariño (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Santiago_Mariño"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "VEN-49",
+      "VEN-46"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Captaincy General of Venezuela (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Captaincy_General_of_Venezuela"
+     },
+     "territory": "Captaincy General of Venezuela"
+    }
+   ]
+  }
+ ]
+}
