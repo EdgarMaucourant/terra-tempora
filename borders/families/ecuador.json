@@ -1,0 +1,457 @@
+{
+ "family": "Ecuador",
+ "note": "Ecuador walked back from 2026 to 1815. Until 1822 the land is Spanish (the Audiencia of Quito in the Viceroyalty of New Granada); the coast is the Free Province of Guayaquil from October 1820. The highlands join Gran Colombia after Pichincha (May 1822) and Guayaquil in July 1822; Ecuador is its own state from May 1830 and takes the Galápagos in 1832. In the crisis of 1859-60 the coast is held by Franco's government of Guayaquil and Loja (with the Zamora country) by its federal government. Peru's occupation of El Oro in 1941-42 is hatched. The Amazon lands of Native peoples are drawn as their own until Ecuador really held them (all rough lines): the Shuar of the Upano and Zamora valleys until the missions of 1893, the Shuar and Achuar beyond the Kutukú and in eastern Pastaza until the border garrisons after the Rio Protocol of 1942, the lower Napo until Coca (1958), Sucumbíos until the oil of Lago Agrio (1967), and the Waorani forest until the Waorani protectorate of 1969. Macas, the upper Napo (Tena, Archidona) and the Canelos and Puyo country stay Ecuadorian throughout.",
+ "reviewed": [
+  {
+   "pieces": [
+    "ECU-1335",
+    "ECU-1409",
+    "ECU-1411",
+    "ECU-1286",
+    "ECU-1288",
+    "ECU-1285",
+    "ECU-1269",
+    "ECU-1268",
+    "ECU-1267",
+    "ECU-1280",
+    "ECU-1270",
+    "ECU-5507",
+    "ECU-1282",
+    "ECU-1266",
+    "ECU-1278",
+    "ECU-1289",
+    "ECU-1290",
+    "ECU-1284",
+    "ECU-1277",
+    "ECU-1410",
+    "ECU-1279",
+    "ECU-1281",
+    "ECU-1287",
+    "ECU-5508",
+    "waorani-or",
+    "waorani-pa",
+    "pastaza-east",
+    "trans-kutuku",
+    "upano-south",
+    "zamora-nangaritza"
+   ],
+   "from": 1815,
+   "why": "Ecuador: today's provinces rebuilt back to 1815, with Spanish rule, the Free Province of Guayaquil, Gran Colombia, the crisis of 1859-60, the Peruvian occupation of El Oro and the Amazon lands of Native peoples until Ecuador reached them"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1969-01-01",
+   "what": "Ecuador sets up the Waorani protectorate as oil roads enter the Waorani forest",
+   "source": {
+    "title": "Waorani people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Waorani_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "waorani-or",
+      "waorani-pa"
+     ],
+     "owner": "Waorani",
+     "source": {
+      "title": "Waorani people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Waorani_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1967-03-29",
+   "what": "Texaco and Gulf strike oil at Lago Agrio: roads and settlers open the Sucumbíos forest",
+   "source": {
+    "title": "Nueva Loja (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nueva_Loja"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1411"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Cofán people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cofán_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1958-01-01",
+   "what": "The Capuchin mission of Coca (Puerto Francisco de Orellana) is founded on the lower Napo",
+   "source": {
+    "title": "Puerto Francisco de Orellana (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Francisco_de_Orellana"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1286"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Cofán people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cofán_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-02-12",
+   "what": "Peruvian troops leave El Oro",
+   "source": {
+    "title": "Peruvian occupation of Ecuador (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian_occupation_of_Ecuador"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1267"
+     ],
+     "owner": "Ecuador",
+     "source": {
+      "title": "History of Ecuador (1925–1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Ecuador_(1925–1944)"
+     },
+     "hatch": {
+      "by": "Peru",
+      "note": "Peru occupies El Oro in the war of 1941 and runs it from Machala until it withdraws after the Rio Protocol",
+      "occupied": true,
+      "since": "1941-07-31",
+      "source": {
+       "title": "Peruvian occupation of Ecuador (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Peruvian_occupation_of_Ecuador"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-01-29",
+   "what": "The Rio Protocol ends the war with Peru; Ecuador sets garrisons along its new Amazon border",
+   "source": {
+    "title": "Rio Protocol (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rio_Protocol"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pastaza-east"
+     ],
+     "owner": "Achuar",
+     "source": {
+      "title": "Achuar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Achuar"
+     }
+    },
+    {
+     "pieces": [
+      "trans-kutuku"
+     ],
+     "owner": "Shuar",
+     "source": {
+      "title": "Shuar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shuar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-07-31",
+   "what": "After the battle of Zarumilla Peru occupies El Oro; a ceasefire follows on 31 July",
+   "source": {
+    "title": "Peruvian occupation of Ecuador (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian_occupation_of_Ecuador"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1267"
+     ],
+     "owner": "Ecuador",
+     "source": {
+      "title": "History of Ecuador (1925–1944) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Ecuador_(1925–1944)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-02-08",
+   "what": "The Vicariates of Zamora and of Méndez and Gualaquiza are founded: Franciscan and Salesian missions settle in Shuar land",
+   "source": {
+    "title": "Gualaquiza (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gualaquiza"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "upano-south",
+      "zamora-nangaritza"
+     ],
+     "owner": "Shuar",
+     "source": {
+      "title": "Shuar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shuar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-01-10",
+   "what": "The national convention meets in Quito and Loja rejoins Ecuador",
+   "source": {
+    "title": "Gabriel García Moreno (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gabriel_García_Moreno"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1269",
+      "ECU-1268"
+     ],
+     "owner": "Federal Government of Loja",
+     "source": {
+      "title": "Loja, Ecuador (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Loja,_Ecuador"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-09-24",
+   "what": "García Moreno and Flores take Guayaquil: Franco flees and the coast returns to the government of Quito",
+   "source": {
+    "title": "Battle of Guayaquil (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Guayaquil"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1267",
+      "ECU-1280",
+      "ECU-5507",
+      "ECU-1282",
+      "ECU-1281"
+     ],
+     "owner": "Government of Guayaquil",
+     "source": {
+      "title": "Guillermo Franco (Ecuadorian general) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guillermo_Franco_(Ecuadorian_general)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-09-19",
+   "what": "Loja proclaims a federal government under Manuel Carrión Pinzano",
+   "source": {
+    "title": "Loja, Ecuador (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Loja,_Ecuador"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1269",
+      "ECU-1268"
+     ],
+     "owner": "Ecuador",
+     "source": {
+      "title": "Gabriel García Moreno (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gabriel_García_Moreno"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1859-09-17",
+   "what": "General Guillermo Franco makes himself Supreme Chief in Guayaquil, ruling the coast against the provisional government of Quito",
+   "source": {
+    "title": "Guillermo Franco (Ecuadorian general) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guillermo_Franco_(Ecuadorian_general)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1267",
+      "ECU-1280",
+      "ECU-5507",
+      "ECU-1282",
+      "ECU-1281"
+     ],
+     "owner": "Ecuador",
+     "source": {
+      "title": "Gabriel García Moreno (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gabriel_García_Moreno"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-02-12",
+   "what": "Ecuador takes possession of the Galápagos Islands",
+   "source": {
+    "title": "Galápagos Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Galápagos_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1270"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Galápagos Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Galápagos_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-05-13",
+   "what": "Quito's assembly separates the south from Gran Colombia: the State of Ecuador is born under Juan José Flores",
+   "source": {
+    "title": "History of Ecuador (1830–1860) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Ecuador_(1830–1860)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1335",
+      "ECU-1409",
+      "ECU-1288",
+      "ECU-1285",
+      "ECU-1269",
+      "ECU-1268",
+      "ECU-1267",
+      "ECU-1280",
+      "ECU-5507",
+      "ECU-1282",
+      "ECU-1266",
+      "ECU-1278",
+      "ECU-1289",
+      "ECU-1290",
+      "ECU-1284",
+      "ECU-1277",
+      "ECU-1410",
+      "ECU-1279",
+      "ECU-1281",
+      "ECU-1287",
+      "ECU-5508"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Gran Colombia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1822-07-13",
+   "what": "Bolívar takes over Guayaquil, which joins Gran Colombia",
+   "source": {
+    "title": "Free Province of Guayaquil (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_Province_of_Guayaquil"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1267",
+      "ECU-1280",
+      "ECU-5507",
+      "ECU-1282",
+      "ECU-1281"
+     ],
+     "owner": "Free Province of Guayaquil",
+     "source": {
+      "title": "Free Province of Guayaquil (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Free_Province_of_Guayaquil"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1822-05-24",
+   "what": "Sucre wins the Battle of Pichincha: Quito, the highlands and Esmeraldas join Gran Colombia",
+   "source": {
+    "title": "Battle of Pichincha (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pichincha"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1335",
+      "ECU-1409",
+      "ECU-1288",
+      "ECU-1285",
+      "ECU-1269",
+      "ECU-1268",
+      "ECU-1266",
+      "ECU-1278",
+      "ECU-1289",
+      "ECU-1290",
+      "ECU-1284",
+      "ECU-1277",
+      "ECU-1410",
+      "ECU-1279",
+      "ECU-1287",
+      "ECU-5508"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Real Audiencia of Quito (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Real_Audiencia_of_Quito"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1820-10-09",
+   "what": "Guayaquil declares its independence from Spain: the Free Province of Guayaquil takes in the coast from Manabí to Machala",
+   "source": {
+    "title": "Free Province of Guayaquil (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Free_Province_of_Guayaquil"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ECU-1267",
+      "ECU-1280",
+      "ECU-5507",
+      "ECU-1282",
+      "ECU-1281"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Real Audiencia of Quito (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Real_Audiencia_of_Quito"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  }
+ ]
+}
