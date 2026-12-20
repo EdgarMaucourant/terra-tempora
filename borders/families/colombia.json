@@ -1,0 +1,817 @@
+{
+ "family": "Colombia",
+ "note": "Colombia walked back from 2026 to 1815. At the end of 1815 the patriot United Provinces of New Granada still hold the interior, while Spain holds Santa Marta, Riohacha, Pasto and, from December, Cartagena; Morillo's reconquest takes the rest in 1816, except the plains of Casanare and Arauca held by patriot guerrillas. After Boyacá (August 1819) the land joins the Republic of Colombia (Gran Colombia, owner \"Colombia\" throughout, as for Panama, Ecuador and Venezuela): Popayán in 1820, Santa Marta in 1820, Cartagena in 1821, Pasto and San Andrés in 1822. Ecuador holds Pasto (1830-32) and the Cauca (1830-32). Peru holds the Amazon bank of the Leticia trapezium until 1930 and Arana's Putumayo rubber country between the Caquetá and the Putumayo from about 1904 to 1930; its seizure of Leticia (1932-33) and the League of Nations commission (1933-34) are hatched. The lands of Native peoples are drawn as their own until Colombia really held them (all rough lines): the Wayuu peninsula until Uribia (1935), the Barí Catatumbo until Tibú (1945), the Sikuani plains of the Vichada (1913) and the eastern Meta (1932), the forests of the Caquetá, Putumayo, Vaupés, Guaviare, Amazonas and Guainía between 1902 and 1963. Panama is its own family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "COL-1406",
+    "COL-1407",
+    "COL-1415",
+    "COL-1424",
+    "COL-1426",
+    "COL-1283",
+    "COL-1318",
+    "COL-1414",
+    "COL-1421",
+    "COL-1420",
+    "COL-1315",
+    "COL-1427",
+    "COL-1404",
+    "COL-1408",
+    "COL-1314",
+    "COL-1316",
+    "COL-1417",
+    "COL-1413",
+    "COL-1412",
+    "COL-1416",
+    "COL-1342",
+    "COL+99?",
+    "COL-1403",
+    "COL-1405",
+    "COL-1423",
+    "COL-1397",
+    "COL-1422",
+    "COL-1425",
+    "COL-1399",
+    "COL-1317",
+    "COL-1402",
+    "COL-1400",
+    "COL-1398",
+    "COL-1401",
+    "alta-guajira",
+    "catatumbo",
+    "meta-east",
+    "putumayo-leguizamo",
+    "putumayo-lowland",
+    "caqueta-lowland",
+    "leticia",
+    "amazonas-putumayo"
+   ],
+   "from": 1815,
+   "why": "Colombia: today's departments rebuilt back to 1815, with the United Provinces, the Spanish reconquest, Gran Colombia, the Ecuadorian Cauca of 1830-32, the Peruvian Amazon and the lands of Native peoples until Colombia reached them"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1963-07-13",
+   "what": "Colombia creates the Comisaría of the Guainía, with Puerto Inírida as its capital",
+   "source": {
+    "title": "Guainía Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guainía_Department"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1424"
+     ],
+     "owner": "Peoples of the Vaupés and Guainía",
+     "source": {
+      "title": "Tucano people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tucano_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-01-01",
+   "what": "The oil camp of Tibú is founded in the Barí forest of the Catatumbo",
+   "source": {
+    "title": "Tibú (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tibú"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "catatumbo"
+     ],
+     "owner": "Barí",
+     "source": {
+      "title": "Barí people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barí_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1935-03-01",
+   "what": "Uribia is founded as the capital of the Comisaría of La Guajira in the Wayuu peninsula",
+   "source": {
+    "title": "Uribia, La Guajira (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uribia,_La_Guajira"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "alta-guajira"
+     ],
+     "owner": "Wayuu",
+     "source": {
+      "title": "Wayuu people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wayuu_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-06-19",
+   "what": "The League of Nations commission hands Leticia to Colombia",
+   "source": {
+    "title": "Colombia–Peru War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colombia–Peru_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "leticia"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "History of Colombia (1930–1946) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Colombia_(1930–1946)"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "note": "A League of Nations commission governs Leticia for a year under the agreement of May 1933, then hands it to Colombia",
+      "since": "1933-06-25",
+      "source": {
+       "title": "Colombia–Peru War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Colombia–Peru_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-06-25",
+   "what": "Peru hands Leticia to a League of Nations commission",
+   "source": {
+    "title": "Colombia–Peru War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colombia–Peru_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "leticia"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "History of Colombia (1930–1946) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Colombia_(1930–1946)"
+     },
+     "hatch": {
+      "by": "Peru",
+      "note": "Peruvian civilians and soldiers from Iquitos seize Leticia and hold the trapezium until Peru hands it to the League of Nations commission",
+      "occupied": true,
+      "since": "1932-09-01",
+      "source": {
+       "title": "Colombia–Peru War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Colombia–Peru_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-03-26",
+   "what": "Colombian troops retake Güepí and set up the naval base of Caucayá (Puerto Leguízamo)",
+   "source": {
+    "title": "Puerto Leguízamo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Leguízamo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "putumayo-leguizamo"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Witoto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Witoto"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-12-01",
+   "what": "Colombia builds bases in the Caquetá forest (Tres Esquinas) for the war with Peru",
+   "source": {
+    "title": "Colombia–Peru War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colombia–Peru_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "caqueta-lowland"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Witoto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Witoto"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-09-01",
+   "what": "Peruvians seize Leticia; Colombia sends troops up the Caquetá and the Putumayo",
+   "source": {
+    "title": "Colombia–Peru War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colombia–Peru_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "leticia"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "History of Colombia (1930–1946) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Colombia_(1930–1946)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-01-01",
+   "what": "River ports on the Meta (Puerto López, Puerto Gaitán) open the eastern plains",
+   "source": {
+    "title": "Puerto Gaitán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Gaitán"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "meta-east"
+     ],
+     "owner": "Sikuani",
+     "source": {
+      "title": "Guahibo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guahibo_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-08-17",
+   "what": "Peru hands Leticia and the north bank of the Putumayo to Colombia under the Salomón–Lozano Treaty",
+   "source": {
+    "title": "Salomón–Lozano Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Salomón–Lozano_Treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "leticia"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Leticia, Amazonas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Leticia,_Amazonas"
+     }
+    },
+    {
+     "pieces": [
+      "amazonas-putumayo"
+     ],
+     "owner": "Peru",
+     "source": {
+      "title": "Peruvian Amazon Company (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Peruvian_Amazon_Company"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-01-01",
+   "what": "Colombia creates the Comisaría of the Vichada on the Orinoco",
+   "source": {
+    "title": "Vichada Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vichada_Department"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1427"
+     ],
+     "owner": "Sikuani",
+     "source": {
+      "title": "Guahibo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guahibo_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-05-03",
+   "what": "Capuchin missionaries found Puerto Asís on the Putumayo",
+   "source": {
+    "title": "Puerto Asís (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Asís"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "putumayo-lowland"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Witoto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Witoto"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-01-01",
+   "what": "A Colombian garrison is posted at La Pedrera on the lower Caquetá",
+   "source": {
+    "title": "La Pedrera (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/La_Pedrera"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1283"
+     ],
+     "owner": "Peoples of the Vaupés and Guainía",
+     "source": {
+      "title": "Tucano people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tucano_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1910-01-01",
+   "what": "The Comisaría of the Vaupés is set up at Calamar as Colombian rubber traders settle the Vaupés and the Guaviare",
+   "source": {
+    "title": "Vaupés Department (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Vaupés_Department"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1426",
+      "COL-1423"
+     ],
+     "owner": "Peoples of the Vaupés and Guainía",
+     "source": {
+      "title": "Tucano people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tucano_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-01-01",
+   "what": "After Larrañaga's death Arana's rubber firm takes over La Chorrera and El Encanto: the Putumayo stations come under Peru",
+   "source": {
+    "title": "Peruvian Amazon Company (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Peruvian_Amazon_Company"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amazonas-putumayo"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Witoto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Witoto"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-12-25",
+   "what": "Florencia is founded by rubber traders in the Caquetá foothills, where Colombian settlement takes hold",
+   "source": {
+    "title": "Florencia, Caquetá (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Florencia,_Caquetá"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1403"
+     ],
+     "owner": "Peoples of the Napo and Putumayo",
+     "source": {
+      "title": "Witoto (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Witoto"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-09-22",
+   "what": "Obando enters Pasto after the Ecuadorian troops withdraw south of the Carchi; the Treaty of Pasto follows in December",
+   "source": {
+    "title": "José María Obando (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/José_María_Obando"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1406",
+      "COL-1407"
+     ],
+     "owner": "Ecuador",
+     "source": {
+      "title": "Juan José Flores (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Juan_José_Flores"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-01-31",
+   "what": "José Hilario López takes command at Popayán and the Cauca valley returns to New Granada",
+   "source": {
+    "title": "José María Obando (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/José_María_Obando"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1404",
+      "COL-1408",
+      "COL+99?"
+     ],
+     "owner": "Ecuador",
+     "source": {
+      "title": "Juan José Flores (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Juan_José_Flores"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-12-20",
+   "what": "Flores declares the Cauca (Popayán and the Cauca valley) part of Ecuador",
+   "source": {
+    "title": "Juan José Flores (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Juan_José_Flores"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1404",
+      "COL-1408",
+      "COL+99?"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Rafael Urdaneta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Urdaneta"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-11-03",
+   "what": "Pasto and the province of Buenaventura join the new State of Ecuador",
+   "source": {
+    "title": "Juan José Flores (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Juan_José_Flores"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1406",
+      "COL-1407"
+     ],
+     "owner": "Colombia",
+     "source": {
+      "title": "Rafael Urdaneta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Urdaneta"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1822-06-23",
+   "what": "San Andrés and Providencia declare for Colombia under the Constitution of Cúcuta",
+   "source": {
+    "title": "San Andrés (island) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/San_Andrés_(island)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1342"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1822-06-08",
+   "what": "After Bomboná royalist Pasto capitulates and Bolívar enters the city",
+   "source": {
+    "title": "Battle of Bomboná (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Bomboná"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COL-1406",
+      "COL-1407"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1821-10-10",
+   "what": "Cartagena surrenders after a fourteen-month siege; the last royalist stronghold of the coast goes to Colombia",
+   "source": {
+    "title": "Gran Colombia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1316",
+      "COL-1417",
+      "COL-1413"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1821-06-06",
+   "what": "Maynas, with the Amazon bank of the later Leticia trapezium, declares for independent Peru",
+   "source": {
+    "title": "Viceroyalty of Peru (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "leticia"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of Peru (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_Peru"
+     },
+     "territory": "Viceroyalty of Peru"
+    }
+   ]
+  },
+  {
+   "date": "1820-11-11",
+   "what": "Patriot forces take Santa Marta after the battle of Ciénaga; Riohacha and Barranquilla are patriot too",
+   "source": {
+    "title": "Gran Colombia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gran_Colombia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1318",
+      "COL-1414",
+      "COL-1412",
+      "COL-1416"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1820-06-06",
+   "what": "The patriots beat the royalists at Pitayó and hold Popayán",
+   "source": {
+    "title": "Popayán (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Popayán"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1404"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    }
+   ]
+  },
+  {
+   "date": "1819-08-10",
+   "what": "After the Battle of Boyacá Bolívar enters Bogotá: the centre of New Granada, Antioquia and the Cauca valley go over to the patriots, joined with Casanare in the new Republic of Colombia",
+   "source": {
+    "title": "Battle of Boyacá (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Boyacá"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1415",
+      "COL-1421",
+      "COL-1315",
+      "COL-1408",
+      "COL-1314",
+      "COL+99?",
+      "COL-1405",
+      "COL-1397",
+      "COL-1425",
+      "COL-1399",
+      "COL-1317",
+      "COL-1402",
+      "COL-1400",
+      "COL-1398",
+      "COL-1401"
+     ],
+     "owner": "Spain",
+     "source": {
+      "title": "Viceroyalty of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viceroyalty_of_New_Granada"
+     },
+     "territory": "New Granada"
+    },
+    {
+     "pieces": [
+      "COL-1420",
+      "COL-1422"
+     ],
+     "owner": "United Provinces of New Granada",
+     "source": {
+      "title": "United Provinces of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-06-29",
+   "what": "The last patriot army is destroyed at the Cuchilla del Tambo and the royalists retake Popayán and the Cauca valley",
+   "source": {
+    "title": "Battle of Cuchilla del Tambo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cuchilla_del_Tambo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1404",
+      "COL-1408",
+      "COL+99?"
+     ],
+     "owner": "United Provinces of New Granada",
+     "source": {
+      "title": "United Provinces of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-05-06",
+   "what": "Miguel de la Torre takes Bogotá: the United Provinces collapse and Antioquia, the Chocó and the upper Magdalena fall to the royalists",
+   "source": {
+    "title": "Spanish reconquest of New Granada (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Spanish_reconquest_of_New_Granada"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1415",
+      "COL-1314",
+      "COL-1405",
+      "COL-1397",
+      "COL-1425",
+      "COL-1399",
+      "COL-1402",
+      "COL-1400",
+      "COL-1398",
+      "COL-1401"
+     ],
+     "owner": "United Provinces of New Granada",
+     "source": {
+      "title": "United Provinces of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-02-22",
+   "what": "The patriot army is crushed at Cachirí: Socorro, Tunja and the north-east fall to the royalists",
+   "source": {
+    "title": "Battle of Cachirí (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cachirí"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COL-1315",
+      "COL-1317"
+     ],
+     "owner": "United Provinces of New Granada",
+     "source": {
+      "title": "United Provinces of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1815-12-06",
+   "what": "Starved by Morillo's siege, Cartagena falls to the Spanish, who take back the province",
+   "source": {
+    "title": "Siege of Cartagena (1815) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Cartagena_(1815)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COL-1316",
+      "COL-1417",
+      "COL-1413",
+      "COL-1412"
+     ],
+     "owner": "United Provinces of New Granada",
+     "source": {
+      "title": "United Provinces of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1815-11-25",
+   "what": "Royalist troops from Venezuela under Sebastián de la Calzada beat the patriots at Balaga and take Pamplona and Cúcuta",
+   "source": {
+    "title": "Spanish reconquest of New Granada (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Spanish_reconquest_of_New_Granada"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COL-1421"
+     ],
+     "owner": "United Provinces of New Granada",
+     "source": {
+      "title": "United Provinces of New Granada (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/United_Provinces_of_New_Granada"
+     }
+    }
+   ]
+  }
+ ]
+}
