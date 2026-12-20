@@ -93,7 +93,8 @@
     "port-arthur",
     "shaan-gan-ning",
     "three-districts",
-    "zhoushan"
+    "zhoushan",
+    "hulunbuir"
    ],
    "from": 1815,
    "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from 1815; Kiautschou and the Kwantung Leased Territory (port-arthur)"
@@ -454,7 +455,8 @@
     },
     {
      "pieces": [
-      "east-inner-mongolia"
+      "east-inner-mongolia",
+      "hulunbuir"
      ],
      "owner": "China",
      "source": {
@@ -1501,7 +1503,8 @@
    "before": [
     {
      "pieces": [
-      "east-inner-mongolia"
+      "east-inner-mongolia",
+      "hulunbuir"
      ],
      "owner": "China",
      "source": {
@@ -1920,7 +1923,8 @@
    "before": [
     {
      "pieces": [
-      "east-inner-mongolia"
+      "east-inner-mongolia",
+      "hulunbuir"
      ],
      "owner": "China",
      "source": {
@@ -2566,7 +2570,8 @@
     },
     {
      "pieces": [
-      "east-inner-mongolia"
+      "east-inner-mongolia",
+      "hulunbuir"
      ],
      "owner": "China",
      "source": {
@@ -2683,6 +2688,101 @@
    ]
   },
   {
+   "date": "1921-07-06",
+   "what": "The Mongolian People's Party and the Red Army take Urga from Ungern; the People's Government takes power on 11 July",
+   "source": {
+    "title": "Mongolian Revolution of 1921 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1921"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3326",
+      "MNG-3328"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     },
+     "hatch": {
+      "by": "Mongolian People's Party",
+      "since": "1921-03-18",
+      "note": "Held by the Mongolian People's Party and its Provisional People's Government at Kyakhta, rival of the Bogd Khan's government under Ungern, until it took Urga in July 1921",
+      "source": {
+       "title": "Mongolian Revolution of 1921 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1921"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-04-02",
+   "what": "Ungern's horsemen take Choir and Zamyn-Uud and beat the last Chinese army at Talyn Ulaankhad; the Chinese leave Outer Mongolia",
+   "source": {
+    "title": "Roman von Ungern-Sternberg (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Roman_von_Ungern-Sternberg"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3330",
+      "MNG-3297"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     },
+     "hatch": {
+      "by": "China",
+      "since": "1919-11-22",
+      "note": "Held by Chinese troops, who kept the Gobi road (Choir, Zamyn-Uud) after the fall of Urga until Ungern beat them in late March and early April 1921",
+      "source": {
+       "title": "Occupation of Mongolia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Mongolia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-03-18",
+   "what": "Sukhbaatar's partisans take Maimaicheng (Altanbulag) at Kyakhta from the Chinese; the Provisional People's Government sits there",
+   "source": {
+    "title": "Mongolian Revolution of 1921 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mongolian_Revolution_of_1921"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MNG-3326",
+      "MNG-3328"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     },
+     "hatch": {
+      "by": "China",
+      "since": "1919-11-22",
+      "note": "Held by the Chinese garrison of Maimaicheng (Kyakhta) until the Mongolian partisans of Sukhbaatar took it on 18 March 1921",
+      "source": {
+       "title": "Occupation of Mongolia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Mongolia"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1921-02-04",
    "what": "The White Russian army of Baron Ungern takes Urga and drives out the Chinese garrison; the Bogd Khan is restored",
    "source": {
@@ -2694,7 +2794,6 @@
     {
      "pieces": [
       "MNG-3208",
-      "MNG-3297",
       "MNG-3298",
       "MNG-3315",
       "MNG-3316",
@@ -2707,14 +2806,34 @@
       "MNG-3323",
       "MNG-3324",
       "MNG-3325",
-      "MNG-3326",
       "MNG-3327",
-      "MNG-3328",
       "MNG-3329",
-      "MNG-3330",
       "MNG-3331",
       "MNG-3332",
       "MNG-3333"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     },
+     "hatch": {
+      "by": "China",
+      "since": "1919-11-22",
+      "note": "Occupied by Chinese troops, which abolished Mongolia's autonomy in November 1919, until Baron Ungern took Urga in February 1921",
+      "source": {
+       "title": "Occupation of Mongolia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupation_of_Mongolia"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "MNG-3330",
+      "MNG-3297",
+      "MNG-3326",
+      "MNG-3328"
      ],
      "owner": "Mongolia",
      "source": {
@@ -2830,6 +2949,27 @@
    ]
   },
   {
+   "date": "1915-11-06",
+   "what": "A Russian-Chinese agreement makes Hulunbuir a special district under the Chinese government, with wide self-rule; Barga leaves the Bogd Khanate",
+   "source": {
+    "title": "Hulunbuir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hulunbuir"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hulunbuir"
+     ],
+     "owner": "Mongolia",
+     "source": {
+      "title": "Bogd Khanate of Mongolia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bogd_Khanate_of_Mongolia"
+     }
+    }
+   ]
+  },
+  {
    "date": "1914-11-07",
    "what": "Japanese and British troops take Tsingtao from Germany",
    "source": {
@@ -2893,6 +3033,27 @@
       "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
      },
      "territory": "Tibet"
+    }
+   ]
+  },
+  {
+   "date": "1912-01-15",
+   "what": "The Barga Mongols drive the Chinese troops and officials out of Hailar and declare for the Bogd Khan of Mongolia",
+   "source": {
+    "title": "Hulunbuir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hulunbuir"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hulunbuir"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Hulunbuir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hulunbuir"
+     }
     }
    ]
   },
@@ -3646,7 +3807,8 @@
       "CHN-1839",
       "CHN-1828",
       "CHN-1813",
-      "east-inner-mongolia"
+      "east-inner-mongolia",
+      "hulunbuir"
      ],
      "owner": "China",
      "source": {
@@ -3702,7 +3864,8 @@
       "CHN-1839",
       "CHN-1828",
       "CHN-1813",
-      "east-inner-mongolia"
+      "east-inner-mongolia",
+      "hulunbuir"
      ],
      "owner": "China",
      "source": {
