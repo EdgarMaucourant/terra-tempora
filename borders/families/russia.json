@@ -109,7 +109,17 @@
     "alash-aqtobe",
     "yany-kurgan",
     "hungry-steppe",
-    "bostanliq"
+    "bostanliq",
+    "upper-zarafshan",
+    "khujand",
+    "isfara-kanibadam",
+    "hisar",
+    "karategin",
+    "kulob",
+    "darvaz",
+    "east-pamir",
+    "shughnan",
+    "wakhan-right"
    ],
    "from": 1815,
    "why": "Russia and the other fourteen republics of the former Soviet Union, with the land held by breakaway states (Chechnya, Transnistria, Abkhazia, South Ossetia, Nagorno-Karabakh) hatched"
@@ -6829,7 +6839,13 @@
       "TKM-352",
       "TKM-351",
       "TKM-360",
-      "bostanliq"
+      "bostanliq",
+      "khujand",
+      "isfara-kanibadam",
+      "upper-zarafshan",
+      "shughnan",
+      "wakhan-right",
+      "east-pamir"
      ],
      "owner": "Russia",
      "source": {
@@ -6846,7 +6862,11 @@
       "TJK-367",
       "TJK-368",
       "TJK-5491",
-      "TKM-359"
+      "TKM-359",
+      "hisar",
+      "karategin",
+      "kulob",
+      "darvaz"
      ],
      "owner": "Bukharan People's Soviet Republic",
      "source": {
@@ -7195,6 +7215,33 @@
    ]
   },
   {
+   "date": "1921-03-01",
+   "what": "Driven from Bukhara, Emir Alim Khan holds eastern Bukhara from Dushanbe and Kulob until the Red Army takes Dushanbe in February 1921; in March he crosses the Panj into Afghanistan",
+   "source": {
+    "title": "Mohammed Alim Khan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mohammed_Alim_Khan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TJK-367",
+      "TJK-368",
+      "TJK-5491",
+      "hisar",
+      "karategin",
+      "kulob",
+      "darvaz"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Mohammed Alim Khan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mohammed_Alim_Khan"
+     }
+    }
+   ]
+  },
+  {
    "date": "1920-12-25",
    "what": "Garegin Nzhdeh declares Syunik (Zangezur) self-governing and refuses Soviet rule",
    "source": {
@@ -7347,7 +7394,11 @@
       "TJK-367",
       "TJK-368",
       "TJK-5491",
-      "TKM-359"
+      "TKM-359",
+      "hisar",
+      "karategin",
+      "kulob",
+      "darvaz"
      ],
      "owner": "Emirate of Bukhara",
      "source": {
@@ -9739,7 +9790,6 @@
       "UZB-362",
       "TJK-367",
       "TJK-368",
-      "TJK-5491",
       "TKM-359"
      ],
      "owner": "Emirate of Bukhara",
@@ -9775,6 +9825,83 @@
       "source": {
        "title": "Khanate of Khiva (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Khanate_of_Khiva"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "hisar",
+      "TJK-5491"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Hisor, Tajikistan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hisor,_Tajikistan"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1869-10-01",
+      "note": "Bukharan land under the Russian protectorate (Bukhara a Russian vassal since 1868, a protectorate from 1873)",
+      "source": {
+       "title": "Russian conquest of Bukhara (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Bukhara"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "kulob"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Kulob (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kulob"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1870-10-01",
+      "note": "Bukharan land under the Russian protectorate (Bukhara a Russian vassal since 1868, a protectorate from 1873)",
+      "source": {
+       "title": "Russian conquest of Bukhara (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Bukhara"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "karategin"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Rasht Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rasht_Valley"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1876-08-01",
+      "note": "Bukharan land under the Russian protectorate (Bukhara a Russian vassal since 1868, a protectorate from 1873)",
+      "source": {
+       "title": "Russian conquest of Bukhara (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Bukhara"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "darvaz"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Darvaz (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Darvaz_(region)"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1878-04-01",
+      "note": "Bukharan land under the Russian protectorate (Bukhara a Russian vassal since 1868, a protectorate from 1873)",
+      "source": {
+       "title": "Russian conquest of Bukhara (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Bukhara"
       }
      }
     }
@@ -10607,7 +10734,7 @@
   },
   {
    "date": "1895-03-11",
-   "what": "The Anglo-Russian Pamir agreement fixes Russia's border with Afghanistan on the Panj; Russia keeps the Pamirs north of it, held since its expeditions of 1891-1893",
+   "what": "The Anglo-Russian Pamir agreement fixes Russia's border with Afghanistan on the Panj: Afghanistan gives up Shughnan, Roshan and Wakhan north of the river, Bukhara the Darvaz land south of it; Russia keeps the eastern Pamirs, held since 1892",
    "source": {
     "title": "Pamir Mountains (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Pamir_Mountains"
@@ -10620,8 +10747,69 @@
      ],
      "owner": null,
      "source": {
-      "title": "Great Game (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Great_Game"
+      "title": "Pamir Mountains (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pamir_Mountains"
+     }
+    },
+    {
+     "pieces": [
+      "shughnan",
+      "wakhan-right"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Shighnan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shighnan"
+     }
+    },
+    {
+     "pieces": [
+      "east-pamir"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Pamir Mountains (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pamir_Mountains"
+     }
+    },
+    {
+     "pieces": [
+      "darvaz"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Darvaz (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Darvaz_(region)"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1878-04-01",
+      "note": "Bukharan land under the Russian protectorate (Bukhara a Russian vassal since 1868, a protectorate from 1873)",
+      "source": {
+       "title": "Russian conquest of Bukhara (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Bukhara"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-07-01",
+   "what": "Colonel Ionov's Pamir detachment drives Afghan and Chinese posts from the eastern Pamirs and sets up the Russian Pamir post on the Murghab (rough date)",
+   "source": {
+    "title": "Pamir Mountains (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pamir_Mountains"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "east-pamir"
+     ],
+     "owner": "Kyrgyz tribes",
+     "source": {
+      "title": "Murghob District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Murghob_District"
      }
     }
    ]
@@ -10643,6 +10831,37 @@
      "source": {
       "title": "Panjdeh incident (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-09-01",
+   "what": "Emir Abdur Rahman of Afghanistan annexes Shughnan and Roshan, deposing their mir, and takes Wakhan; the last mir of Wakhan flees to Chitral",
+   "source": {
+    "title": "Shighnan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shighnan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "shughnan"
+     ],
+     "owner": "Shughnan",
+     "source": {
+      "title": "Shighnan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shighnan"
+     }
+    },
+    {
+     "pieces": [
+      "wakhan-right"
+     ],
+     "owner": "Wakhan",
+     "source": {
+      "title": "Wakhan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wakhan"
      }
     }
    ]
@@ -10788,6 +11007,27 @@
    ]
   },
   {
+   "date": "1878-04-01",
+   "what": "After Shah Sirajuddin refuses tribute, Bukhara invades Darvaz in December 1877 and holds it by spring 1878, ending the principality",
+   "source": {
+    "title": "Darvaz (region) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Darvaz_(region)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "darvaz"
+     ],
+     "owner": "Darvaz",
+     "source": {
+      "title": "Darvaz (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Darvaz_(region)"
+     }
+    }
+   ]
+  },
+  {
    "date": "1877-11-18",
    "what": "Russian troops storm Kars",
    "source": {
@@ -10830,6 +11070,27 @@
    ]
   },
   {
+   "date": "1876-08-01",
+   "what": "With Russia busy ending the Khanate of Kokand, Emir Muzaffar of Bukhara invades Karategin and deposes its mir, Muhammad Rahim",
+   "source": {
+    "title": "Darvaz (region) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Darvaz_(region)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "karategin"
+     ],
+     "owner": "Karategin",
+     "source": {
+      "title": "Rasht Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rasht_Valley"
+     }
+    }
+   ]
+  },
+  {
    "date": "1876-02-19",
    "what": "Russia annexes the Khanate of Kokand as the Fergana Oblast, after crushing a revolt against the khan",
    "source": {
@@ -10846,6 +11107,16 @@
       "KGZ-1119",
       "KGZ-1120",
       "KGZ-1122"
+     ],
+     "owner": "Khanate of Kokand",
+     "source": {
+      "title": "Khanate of Kokand (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kokand"
+     }
+    },
+    {
+     "pieces": [
+      "isfara-kanibadam"
      ],
      "owner": "Khanate of Kokand",
      "source": {
@@ -10931,6 +11202,27 @@
    ]
   },
   {
+   "date": "1870-10-01",
+   "what": "Emir Muzaffar of Bukhara, a Russian vassal since 1868, brings the bekdom of Kulob under his rule (rough date)",
+   "source": {
+    "title": "Kulob (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kulob"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kulob"
+     ],
+     "owner": "Kulob",
+     "source": {
+      "title": "Kulob (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kulob"
+     }
+    }
+   ]
+  },
+  {
    "date": "1869-11-17",
    "what": "Russian troops land on the Caspian shore and found Krasnovodsk, the start of Russian rule among the Turkmens",
    "source": {
@@ -10952,8 +11244,30 @@
    ]
   },
   {
+   "date": "1869-10-01",
+   "what": "With Russian backing after the 1868 treaty, Emir Muzaffar of Bukhara takes back the bekdom of Hisar, with Dushanbe (rough date)",
+   "source": {
+    "title": "Hisor, Tajikistan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hisor,_Tajikistan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hisar",
+      "TJK-5491"
+     ],
+     "owner": "Hisar",
+     "source": {
+      "title": "Hisor, Tajikistan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hisor,_Tajikistan"
+     }
+    }
+   ]
+  },
+  {
    "date": "1868-06-23",
-   "what": "After losing Samarkand, the Emir of Bukhara signs a peace treaty that makes the emirate a Russian protectorate",
+   "what": "After losing Samarkand, the Emir of Bukhara signs a peace treaty that makes the emirate a Russian protectorate; the upper Zarafshan valley with Panjakent becomes Russian",
    "source": {
     "title": "Russian conquest of Bukhara (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Russian_conquest_of_Bukhara"
@@ -10968,13 +11282,22 @@
       "UZB-362",
       "TJK-367",
       "TJK-368",
-      "TJK-5491",
       "TKM-359"
      ],
      "owner": "Emirate of Bukhara",
      "source": {
       "title": "Emirate of Bukhara (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Emirate_of_Bukhara"
+     }
+    },
+    {
+     "pieces": [
+      "upper-zarafshan"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Panjakent (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Panjakent"
      }
     }
    ]
@@ -11210,6 +11533,27 @@
    ]
   },
   {
+   "date": "1866-05-24",
+   "what": "Russian troops under Romanovsky storm Khujand, which Bukhara had taken from Kokand the year before",
+   "source": {
+    "title": "Siege of Khujand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Khujand"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "khujand"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Khujand (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khujand"
+     }
+    }
+   ]
+  },
+  {
    "date": "1865-06-29",
    "what": "Russian troops under Chernyayev take Tashkent from Kokand",
    "source": {
@@ -11229,6 +11573,27 @@
      "source": {
       "title": "Siege of Tashkent (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Siege_of_Tashkent"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-06-01",
+   "what": "After Kokand loses Tashkent to Russia, Emir Muzaffar of Bukhara invades the Fergana valley and takes Khujand (rough date)",
+   "source": {
+    "title": "Khujand (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khujand"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "khujand"
+     ],
+     "owner": "Khanate of Kokand",
+     "source": {
+      "title": "Khujand (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khujand"
      }
     }
    ]
