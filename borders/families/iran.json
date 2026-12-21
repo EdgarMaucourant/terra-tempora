@@ -1,0 +1,930 @@
+{
+ "family": "Iran",
+ "note": "Iran walked back from 2026 to 1815: Persia under the Qajar shahs, then the Pahlavis (Iran from 1935) and the Islamic Republic from 1979. Held by others in the period: Tabriz (Russia, 1827-28); Bandar Abbas, Qeshm and Hormuz (held by the Sultan of Muscat under a lease, to 1854 and 1856-68); Chabahar (Muscat, to 1872); Kharg and Bushehr (British, 1838-42 and 1856-57); Gilan (the Persian Socialist Soviet Republic with Soviet troops, 1920-21); the Soviet and British zones of 1941-46 with the Azerbaijan People's Government and the Republic of Mahabad; and the Iraqi-held land of 1980-82. Land not yet under the shah: the Baloch land of Bampur (to 1849) and Makran (to 1871), Sistan (to 1865), the Turkmen Sahra (to 1925); the Arab sheikhdom of Mohammerah is drawn on its own under Sheikh Khazal (1897-1925). All the cuts are rough.",
+ "reviewed": [
+  {
+   "pieces": [
+    "IRN-3237",
+    "IRN-3238",
+    "IRN-3230",
+    "IRN-3240",
+    "IRN-3241",
+    "IRN-3239",
+    "IRN-3221",
+    "IRN-3219",
+    "IRN-3246",
+    "IRN-3213",
+    "IRN-3245",
+    "IRN-3244",
+    "IRN-3247",
+    "IRN-3210",
+    "IRN-3228",
+    "IRN-3214",
+    "IRN-3215",
+    "IRN-3234",
+    "IRN-3235",
+    "IRN-3231",
+    "IRN-3211",
+    "IRN-3218",
+    "IRN-3209",
+    "IRN-3212",
+    "IRN-3248",
+    "IRN-3233",
+    "IRN-3220",
+    "IRN-3217",
+    "IRN-3232",
+    "IRN-3216",
+    "IRN-5490",
+    "bandar-abbas-lease",
+    "chabahar",
+    "sistan",
+    "makran",
+    "iraqi-held-khuzestan",
+    "mohammerah",
+    "iraqi-held-ilam",
+    "iraqi-held-kermanshah",
+    "turkmen-sahra",
+    "mahabad",
+    "bushire",
+    "kharg"
+   ],
+   "from": 1815,
+   "why": "Iran: today's provinces rebuilt back to 1815, with the Gulf leases, the Baloch, Sistani and Turkmen lands until Persia took them, the sheikhdom of Mohammerah, the Gilan republic, the occupations of 1827-28, 1838-42, 1856-57, 1941-46 and 1980-82, and the republics of 1945-46"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1982-06-30",
+   "what": "Iraq pulls its troops back from most of the Iranian land it still holds on the central front, after its defeat at Khorramshahr (rough date and line)",
+   "source": {
+    "title": "Iran–Iraq War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "iraqi-held-ilam",
+      "iraqi-held-kermanshah"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Iran–Iraq War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+     },
+     "hatch": {
+      "by": "Iraq",
+      "since": "1980-09-22",
+      "note": "Held by the Iraqi army from its invasion of September 1980 until the withdrawal of June 1982 (rough line)",
+      "occupied": true,
+      "source": {
+       "title": "Iraqi invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Iran"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1982-05-24",
+   "what": "Iran retakes Khorramshahr; the Iraqi army is driven out of Khuzestan (Bostan was retaken in December 1981, so the line for 1981 is rough)",
+   "source": {
+    "title": "Liberation of Khorramshahr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liberation_of_Khorramshahr"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "iraqi-held-khuzestan"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Iran–Iraq War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+     },
+     "hatch": {
+      "by": "Iraq",
+      "since": "1980-09-22",
+      "note": "Held by the Iraqi army from its invasion of September 1980 (Khorramshahr fell in October) until the Iranian counter-offensives of 1981-82 (rough line)",
+      "occupied": true,
+      "source": {
+       "title": "Iraqi invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Iran"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1980-09-22",
+   "what": "Iraq invades Iran; by December it holds a strip of Khuzestan up to the Karun and Karkheh, with Khorramshahr, and land around Mehran and Qasr-e Shirin (rough line)",
+   "source": {
+    "title": "Iraqi invasion of Iran (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Iran"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "iraqi-held-khuzestan",
+      "iraqi-held-ilam",
+      "iraqi-held-kermanshah"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Iran–Iraq War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-12-15",
+   "what": "Iranian troops enter Mahabad and end the Kurdish republic; Qazi Muhammad surrenders",
+   "source": {
+    "title": "Republic of Mahabad (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Mahabad"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mahabad"
+     ],
+     "owner": "Republic of Mahabad",
+     "source": {
+      "title": "Republic of Mahabad (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Mahabad"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-12-12",
+   "what": "The Iranian army enters Tabriz and the Azerbaijan People's Government falls",
+   "source": {
+    "title": "Iran crisis of 1946 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran_crisis_of_1946"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3238",
+      "IRN-3230",
+      "IRN-3234",
+      "IRN-3237"
+     ],
+     "owner": "Azerbaijan People's Government",
+     "source": {
+      "title": "Azerbaijan People's Government (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijan_People's_Government"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-05-09",
+   "what": "The last Soviet troops leave northern Iran, after the Iran crisis of 1946",
+   "source": {
+    "title": "Iran crisis of 1946 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran_crisis_of_1946"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3238",
+      "IRN-3230",
+      "IRN-3234",
+      "IRN-3237"
+     ],
+     "owner": "Azerbaijan People's Government",
+     "source": {
+      "title": "Azerbaijan People's Government (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijan_People's_Government"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1941-08-25",
+      "note": "Occupied by the Soviet Union from the Anglo-Soviet invasion of August 1941 until May 1946; the Soviet zone is drawn roughly by province",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "mahabad"
+     ],
+     "owner": "Republic of Mahabad",
+     "source": {
+      "title": "Republic of Mahabad (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Republic_of_Mahabad"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1941-08-25",
+      "note": "Occupied by the Soviet Union from the Anglo-Soviet invasion of August 1941 until May 1946; the Soviet zone is drawn roughly by province",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRN-3240",
+      "IRN-3214",
+      "IRN-3213",
+      "turkmen-sahra",
+      "IRN-3235",
+      "IRN-3246",
+      "IRN-3245",
+      "IRN-3215"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1941-08-25",
+      "note": "Occupied by the Soviet Union from the Anglo-Soviet invasion of August 1941 until May 1946; the Soviet zone is drawn roughly by province",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-03-02",
+   "what": "British troops leave southern Iran (rough line)",
+   "source": {
+    "title": "Iran crisis of 1946 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran_crisis_of_1946"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3219",
+      "iraqi-held-khuzestan",
+      "mohammerah",
+      "IRN-3221",
+      "iraqi-held-ilam",
+      "IRN-3239",
+      "iraqi-held-kermanshah",
+      "IRN-3220",
+      "IRN-3210",
+      "bushire",
+      "kharg"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-08-25",
+      "note": "Occupied by British and Indian troops from the Anglo-Soviet invasion of August 1941 until March 1946; the British zone, which guarded the oil fields and the supply road to the Soviet Union, is drawn roughly by province",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-01-22",
+   "what": "Qazi Muhammad proclaims the Kurdish Republic of Mahabad, under Soviet protection (rough line)",
+   "source": {
+    "title": "Republic of Mahabad (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Republic_of_Mahabad"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mahabad"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1941-08-25",
+      "note": "Occupied by the Soviet Union from the Anglo-Soviet invasion of August 1941 until May 1946; the Soviet zone is drawn roughly by province",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-11-21",
+   "what": "The Azerbaijan Democratic Party, backed by the Soviet army, takes over Iranian Azerbaijan; its government sits in Tabriz from December (rough line)",
+   "source": {
+    "title": "Azerbaijan People's Government (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Azerbaijan_People's_Government"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3238",
+      "IRN-3230",
+      "IRN-3234",
+      "IRN-3237",
+      "mahabad"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1941-08-25",
+      "note": "Occupied by the Soviet Union from the Anglo-Soviet invasion of August 1941 until May 1946; the Soviet zone is drawn roughly by province",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-08-25",
+   "what": "Soviet troops invade Iran from the north and British and Indian troops from the south and west",
+   "source": {
+    "title": "Anglo-Soviet invasion of Iran (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Soviet_invasion_of_Iran"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3238",
+      "IRN-3237",
+      "IRN-3230",
+      "IRN-3234",
+      "IRN-3240",
+      "IRN-3214",
+      "IRN-3213",
+      "turkmen-sahra",
+      "IRN-3235",
+      "IRN-3246",
+      "IRN-3245",
+      "IRN-3215",
+      "mahabad",
+      "IRN-3219",
+      "iraqi-held-khuzestan",
+      "mohammerah",
+      "IRN-3221",
+      "iraqi-held-ilam",
+      "IRN-3239",
+      "iraqi-held-kermanshah",
+      "IRN-3220",
+      "IRN-3210",
+      "bushire",
+      "kharg"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-07-01",
+   "what": "Reza Khan's army puts down the Turkmen of the Gorgan plain and brings the Turkmen Sahra under government rule (rough date and line)",
+   "source": {
+    "title": "Turkmen Sahra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkmen_Sahra"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "turkmen-sahra"
+     ],
+     "owner": "Turkmen tribes",
+     "source": {
+      "title": "Turkmen Sahra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Turkmen_Sahra"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-04-20",
+   "what": "Reza Khan's troops seize Sheikh Khazal at Mohammerah and end his autonomous sheikhdom; Mohammerah becomes Khorramshahr (rough line)",
+   "source": {
+    "title": "Khaz'al al-Ka'bi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khaz'al_al-Ka'bi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mohammerah",
+      "iraqi-held-khuzestan"
+     ],
+     "owner": "Sheikhdom of Mohammerah",
+     "source": {
+      "title": "Khaz'al al-Ka'bi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khaz'al_al-Ka'bi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-09-30",
+   "what": "After the Soviet troops leave under the Russo-Persian treaty, Reza Khan's Cossacks retake Gilan and the Persian Socialist Soviet Republic collapses (rough date)",
+   "source": {
+    "title": "Persian Socialist Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3240"
+     ],
+     "owner": "Persian Socialist Soviet Republic",
+     "source": {
+      "title": "Persian Socialist Soviet Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1920-05-18",
+      "note": "Held by the Red Army and the Soviet Caspian fleet, which landed at Anzali in May 1920, until 1921",
+      "occupied": true,
+      "source": {
+       "title": "Persian Socialist Soviet Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-06-05",
+   "what": "Mirza Kuchik Khan's Jangalis and Persian communists proclaim the Persian Socialist Soviet Republic at Rasht",
+   "source": {
+    "title": "Persian Socialist Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3240"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1920-05-18",
+      "note": "Held by the Red Army and the Soviet Caspian fleet, which landed at Anzali in May 1920, until 1921",
+      "occupied": true,
+      "source": {
+       "title": "Persian Socialist Soviet Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-05-18",
+   "what": "The Soviet Caspian fleet lands at Anzali to take back the ships of the White Russians",
+   "source": {
+    "title": "Persian Socialist Soviet Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Persian_Socialist_Soviet_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3240"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-06-02",
+   "what": "Sheikh Khazal takes over the Arab sheikhdom of Mohammerah, which he rules as a near-independent prince under British protection (rough line)",
+   "source": {
+    "title": "Khaz'al al-Ka'bi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khaz'al_al-Ka'bi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mohammerah",
+      "iraqi-held-khuzestan"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-06-01",
+   "what": "Persia takes Chabahar from the Sultanate of Muscat (rough date)",
+   "source": {
+    "title": "Chabahar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chabahar"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chabahar"
+     ],
+     "owner": "Oman",
+     "source": {
+      "title": "Chabahar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chabahar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-09-04",
+   "what": "Persia, which has conquered western Makran and Sarbaz, accepts the Goldsmid line with Kalat as the frontier of Persian Baluchistan (rough date and line)",
+   "source": {
+    "title": "Goldsmid Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Goldsmid_Line"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "makran"
+     ],
+     "owner": "Baloch tribes",
+     "source": {
+      "title": "Baloch people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baloch_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1868-11-01",
+   "what": "Persia cancels the Omani lease of Bandar Abbas, Qeshm and Hormuz after the sultan of Muscat is overthrown (rough date)",
+   "source": {
+    "title": "Bandar Abbas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bandar_Abbas"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bandar-abbas-lease"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "Oman",
+      "since": "1856-06-01",
+      "note": "Held by the Sultan of Muscat under a lease from the shah, renewed in 1856 and 1868, as part of the province of Fars under the Persian flag",
+      "source": {
+       "title": "Bandar Abbas (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bandar_Abbas"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-01-01",
+   "what": "Persia takes Sistan from its local chiefs (rough date)",
+   "source": {
+    "title": "Sistan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sistan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sistan"
+     ],
+     "owner": "Sistan",
+     "source": {
+      "title": "Sistan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sistan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1857-10-01",
+   "what": "British troops leave Bushehr and Kharg once Persia has left Herat (rough date)",
+   "source": {
+    "title": "Anglo-Persian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Persian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bushire"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1856-12-10",
+      "note": "Held by British and Indian troops from the landing of December 1856 until 1857",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Persian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Persian_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "kharg"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1856-12-04",
+      "note": "Held by British and Indian troops from December 1856 until 1857",
+      "occupied": true,
+      "source": {
+       "title": "Anglo-Persian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Persian_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-12-10",
+   "what": "British and Indian troops take Bushehr",
+   "source": {
+    "title": "Anglo-Persian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Persian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bushire"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-12-04",
+   "what": "British and Indian troops land on Kharg island",
+   "source": {
+    "title": "Anglo-Persian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Persian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kharg"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-06-01",
+   "what": "Under British pressure Persia leases Bandar Abbas, Qeshm and Hormuz to the Sultan of Muscat again (rough date)",
+   "source": {
+    "title": "Bandar Abbas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bandar_Abbas"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bandar-abbas-lease"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1854-11-01",
+   "what": "While the Sultan of Muscat is away in Zanzibar, Persia retakes Bandar Abbas and its islands (rough date)",
+   "source": {
+    "title": "Bandar Abbas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bandar_Abbas"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bandar-abbas-lease"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "Oman",
+      "since": "1794-01-01",
+      "note": "Held by the Sultan of Muscat under a lease from the shah since 1794",
+      "source": {
+       "title": "Bandar Abbas (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bandar_Abbas"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-01-01",
+   "what": "Persian troops take Bampur, the stronghold of the Baloch chiefs of the Bampur plain, after years of fighting (rough date and line)",
+   "source": {
+    "title": "Bampur (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bampur"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3247"
+     ],
+     "owner": "Baloch tribes",
+     "source": {
+      "title": "Baloch people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baloch_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-01-01",
+   "what": "British troops leave Kharg (rough date)",
+   "source": {
+    "title": "Kharg Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kharg_Island"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kharg"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1838-06-19",
+      "note": "Held by British and Indian troops from June 1838, during the Persian siege of Herat, until about 1842",
+      "occupied": true,
+      "source": {
+       "title": "Siege of Herat (1838) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Herat_(1838)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1838-06-19",
+   "what": "British and Indian troops land on Kharg to force Persia to lift the siege of Herat",
+   "source": {
+    "title": "Siege of Herat (1838) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Herat_(1838)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kharg"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1828-02-22",
+   "what": "Under the Treaty of Turkmenchay the Russian army leaves Tabriz (rough date)",
+   "source": {
+    "title": "Treaty of Turkmenchay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Turkmenchay"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3238"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1827-10-31",
+      "note": "Held by the Russian army of General Paskevich, which took Tabriz in October 1827, until the peace of Turkmenchay",
+      "occupied": true,
+      "source": {
+       "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1827-10-31",
+   "what": "The Russian army takes Tabriz",
+   "source": {
+    "title": "Russo-Persian War (1826–1828) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Russo-Persian_War_(1826–1828)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRN-3238"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Qajar Iran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qajar_Iran"
+     }
+    }
+   ]
+  }
+ ]
+}
