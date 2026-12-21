@@ -122,7 +122,10 @@
     "wakhan-right",
     "kyzylkum",
     "bukharan-samarkand",
-    "shahrisabz"
+    "shahrisabz",
+    "panjdeh",
+    "tejen-sarakhs",
+    "serdar"
    ],
    "from": 1815,
    "why": "Russia and the other fourteen republics of the former Soviet Union, with the land held by breakaway states (Chechnya, Transnistria, Abkhazia, South Ossetia, Nagorno-Karabakh) hatched"
@@ -6849,7 +6852,10 @@
       "shughnan",
       "wakhan-right",
       "east-pamir",
-      "kyzylkum"
+      "kyzylkum",
+      "serdar",
+      "tejen-sarakhs",
+      "panjdeh"
      ],
      "owner": "Russia",
      "source": {
@@ -7623,6 +7629,28 @@
    ]
   },
   {
+   "date": "1920-02-06",
+   "what": "The Red Army takes Krasnovodsk; the last White troops of Transcaspia sail for Dagestan",
+   "source": {
+    "title": "Transcaspian Oblast (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Transcaspian_Oblast"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TKM-351",
+      "serdar"
+     ],
+     "owner": "Transcaspian Government",
+     "source": {
+      "title": "Transcaspian Government (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Transcaspian_Government"
+     }
+    }
+   ]
+  },
+  {
    "date": "1920-02-02",
    "what": "Treaty of Tartu: Soviet Russia recognises Estonia, with Ivangorod and Pechory (Petseri), held by Estonia since 1919",
    "source": {
@@ -7998,6 +8026,28 @@
    ]
   },
   {
+   "date": "1919-07-09",
+   "what": "The Red Army takes Tejen and then Ashgabat; the Transcaspian forces fall back along the railway towards Krasnovodsk",
+   "source": {
+    "title": "Turkestan Army (Armed Forces of South Russia) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkestan_Army_(Armed_Forces_of_South_Russia)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TKM-352",
+      "tejen-sarakhs"
+     ],
+     "owner": "Transcaspian Government",
+     "source": {
+      "title": "Transcaspian Government (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Transcaspian_Government"
+     }
+    }
+   ]
+  },
+  {
    "date": "1919-06-15",
    "what": "The army of the Azerbaijan Democratic Republic takes Lankaran and ends the Mughan Soviet Republic",
    "source": {
@@ -8079,6 +8129,28 @@
      "source": {
       "title": "Petseri County (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Petseri_County"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-05-23",
+   "what": "After the British withdrawal, the Red Army takes Bayramaly and Merv, and Kushka the next day",
+   "source": {
+    "title": "Turkestan Army (Armed Forces of South Russia) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkestan_Army_(Armed_Forces_of_South_Russia)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TKM-360",
+      "panjdeh"
+     ],
+     "owner": "Transcaspian Government",
+     "source": {
+      "title": "Transcaspian Government (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Transcaspian_Government"
      }
     }
    ]
@@ -9271,6 +9343,32 @@
      "source": {
       "title": "Republic of Aras (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Republic_of_Aras"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-07-12",
+   "what": "Railway workers and Socialist Revolutionaries overthrow the Bolsheviks in Ashgabat and set up the Transcaspian Government, which calls in British troops from Persia",
+   "source": {
+    "title": "Transcaspian Government (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Transcaspian_Government"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TKM-351",
+      "serdar",
+      "TKM-352",
+      "tejen-sarakhs",
+      "TKM-360",
+      "panjdeh"
+     ],
+     "owner": "Russia",
+     "source": {
+      "title": "Transcaspian Oblast (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Transcaspian_Oblast"
      }
     }
    ]
@@ -10843,8 +10941,50 @@
    ]
   },
   {
+   "date": "1885-03-30",
+   "what": "Panjdeh incident: General Komarov drives the Afghan garrison out of Panjdeh on the Kushk; the border commission of 1885-87 leaves the oasis and Kushka to Russia",
+   "source": {
+    "title": "Panjdeh incident (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "panjdeh"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Panjdeh incident (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-06-01",
+   "what": "The Saryk Turkmens of Panjdeh, refusing Russian rule, call themselves subjects of the emir of Kabul, and Afghan troops move in and build a fort at Ak Tepe (rough date)",
+   "source": {
+    "title": "Panjdeh incident (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "panjdeh"
+     ],
+     "owner": "Turkmen tribes",
+     "source": {
+      "title": "Saryk (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saryk"
+     }
+    }
+   ]
+  },
+  {
    "date": "1884-03-13",
-   "what": "The Merv oasis submits to Russia; Russia takes Panjdeh in March 1885, fixing its border with Afghanistan",
+   "what": "The Tekke Turkmens of Merv submit to Russia, with Tejen and Old Sarakhs; the Saryks of Yoloten follow in May",
    "source": {
     "title": "Merv (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Merv"
@@ -10853,12 +10993,13 @@
    "before": [
     {
      "pieces": [
-      "TKM-360"
+      "TKM-360",
+      "tejen-sarakhs"
      ],
-     "owner": null,
+     "owner": "Turkmen tribes",
      "source": {
-      "title": "Panjdeh incident (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Panjdeh_incident"
+      "title": "Merv (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Merv"
      }
     }
    ]
@@ -10927,7 +11068,7 @@
   },
   {
    "date": "1881-01-24",
-   "what": "Russia storms the Turkmen fortress of Geok Tepe and annexes the Akhal oasis; Ashgabat is founded the same year",
+   "what": "Russia storms the Turkmen fortress of Geok Tepe and annexes the Akhal oasis; Ashgabat is founded the same year, with Kyzyl-Arvat and the upper Atrek, reached by Russian columns since 1877",
    "source": {
     "title": "Battle of Geok Tepe (1881) (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Geok_Tepe_(1881)"
@@ -10936,9 +11077,10 @@
    "before": [
     {
      "pieces": [
-      "TKM-352"
+      "TKM-352",
+      "serdar"
      ],
-     "owner": null,
+     "owner": "Turkmen tribes",
      "source": {
       "title": "Battle of Geok Tepe (1881) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Geok_Tepe_(1881)"
@@ -11304,10 +11446,10 @@
      "pieces": [
       "TKM-351"
      ],
-     "owner": null,
+     "owner": "Turkmen tribes",
      "source": {
-      "title": "Transcaspian Oblast (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Transcaspian_Oblast"
+      "title": "Yomut (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yomut"
      }
     }
    ]
@@ -12125,6 +12267,27 @@
        "title": "Crimean War (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Crimean_War"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-01-01",
+   "what": "Driven north by Persia, the Tekke Turkmens of the Tejen take the Merv oasis from Khiva, a year after they killed Khan Muhammad Amin of Khiva at Sarakhs (rough date)",
+   "source": {
+    "title": "Merv (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Merv"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TKM-360"
+     ],
+     "owner": "Khanate of Khiva",
+     "source": {
+      "title": "Khanate of Khiva (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khanate_of_Khiva"
      }
     }
    ]
@@ -13081,6 +13244,27 @@
        "title": "Junior jüz (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Junior_jüz"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-01-01",
+   "what": "The Khanate of Khiva takes the ruined Merv oasis from Bukhara (rough date)",
+   "source": {
+    "title": "Merv (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Merv"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TKM-360"
+     ],
+     "owner": "Emirate of Bukhara",
+     "source": {
+      "title": "Merv (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Merv"
      }
     }
    ]
