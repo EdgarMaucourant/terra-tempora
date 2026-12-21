@@ -1,0 +1,130 @@
+{
+ "family": "Bhutan",
+ "note": "Bhutan walked back from 2026 to 1815. Under the dual system of the Zhabdrung and the Druk Desi until Ugyen Wangchuck, master of the country since the battle of Changlimithang (1885), is elected first king in 1907; a constitutional monarchy since 2008. Bhutan lost the Assam Duars in 1841 and the Bengal Duars with Kalimpong in 1865 (drawn in the United Kingdom family). Dewangiri (Dewathang), taken by British troops in December 1864 and ceded with the Duars in 1865, was British India and then India until the treaty of 1949 returned it (rough cut). The British control of Bhutan's foreign relations under the Treaty of Punakha (1910-47) is not hatched, as for Afghanistan; Bhutan's estates in western Tibet, lost in 1959, are left to China's map.",
+ "reviewed": [
+  {
+   "pieces": [
+    "BTN-2484",
+    "BTN-2483",
+    "BTN-2480",
+    "BTN-2435",
+    "BTN-2438",
+    "BTN-2433",
+    "BTN-2482",
+    "BTN-2485",
+    "BTN-2492",
+    "BTN-2493",
+    "BTN-2439",
+    "BTN-2436",
+    "BTN-2437",
+    "BTN-2481",
+    "BTN-2487",
+    "BTN-2434",
+    "BTN-2440",
+    "BTN-2490",
+    "BTN-2486",
+    "BTN-2491",
+    "dewangiri"
+   ],
+   "from": 1815,
+   "why": "Bhutan: today's districts rebuilt back to 1815, with Dewangiri British-held in the Duar War, British from 1865 and Indian until 1949"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1949-08-08",
+   "what": "By the Indo-Bhutan Treaty of Friendship, India agrees to return the 32 square miles of Dewangiri to Bhutan (handed over within the year; rough date)",
+   "source": {
+    "title": "Indo-Bhutan Friendship Treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indo-Bhutan_Friendship_Treaty"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dewangiri"
+     ],
+     "owner": "India",
+     "source": {
+      "title": "Indo-Bhutan Friendship Treaty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Indo-Bhutan_Friendship_Treaty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-08-15",
+   "what": "British India becomes independent; Dewangiri, part of Assam, passes to India",
+   "source": {
+    "title": "Partition of India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dewangiri"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Duar War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duar_War"
+     },
+     "territory": "British Raj"
+    }
+   ]
+  },
+  {
+   "date": "1865-11-11",
+   "what": "By the Treaty of Sinchula, after the Duar War, Bhutan cedes Dewangiri to Britain with the Duars",
+   "source": {
+    "title": "Duar War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duar_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dewangiri"
+     ],
+     "owner": "Bhutan",
+     "source": {
+      "title": "Duar War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duar_War"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1864-12-01",
+      "note": "Held by British troops during the Duar War (retaken by the Bhutanese from January to April 1865)",
+      "occupied": true,
+      "source": {
+       "title": "Duar War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Duar_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-12-01",
+   "what": "In the Duar War, a British column takes the fort of Dewangiri in the eastern foothills (rough date)",
+   "source": {
+    "title": "Duar War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duar_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dewangiri"
+     ],
+     "owner": "Bhutan",
+     "source": {
+      "title": "Duar War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duar_War"
+     }
+    }
+   ]
+  }
+ ]
+}
