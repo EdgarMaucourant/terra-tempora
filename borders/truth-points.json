@@ -11136,7 +11136,16 @@
     1825
    ],
    "realm": "Kingdom of Burma",
-   "why": "Arakan ceded by the Treaty of Yandabo, 1826"
+   "why": "Arakan ceded by the Treaty of Yandabo, 1826",
+   "heldBy": [
+    {
+     "years": [
+      1825,
+      1825
+     ],
+     "by": "United Kingdom"
+    }
+   ]
   },
   {
    "place": "Dawei (Burma)",
@@ -11149,7 +11158,16 @@
     1825
    ],
    "realm": "Kingdom of Burma",
-   "why": "Tenasserim ceded by the Treaty of Yandabo, 1826"
+   "why": "Tenasserim ceded by the Treaty of Yandabo, 1826",
+   "heldBy": [
+    {
+     "years": [
+      1824,
+      1825
+     ],
+     "by": "United Kingdom"
+    }
+   ]
   },
   {
    "place": "Guwahati (Ahom)",
@@ -39642,6 +39660,119 @@
    ],
    "realm": "Chittagong hill peoples",
    "why": "Hill peoples' land until the hill district of 1860"
+  },
+  {
+   "place": "Hakha",
+   "lonLat": [
+    93.61,
+    22.65
+   ],
+   "years": [
+    1815,
+    1889
+   ],
+   "realm": "Chin peoples",
+   "why": "Chin land until the Chin-Lushai expedition of 1889-90"
+  },
+  {
+   "place": "Sumprabum",
+   "lonLat": [
+    97.57,
+    26.55
+   ],
+   "years": [
+    1815,
+    1913
+   ],
+   "realm": "Kachin peoples",
+   "why": "Kachin land until Fort Hertz, 1914"
+  },
+  {
+   "place": "Bhamo",
+   "lonLat": [
+    97.24,
+    24.27
+   ],
+   "years": [
+    1815,
+    1884
+   ],
+   "realm": "Kingdom of Burma",
+   "why": "Burmese until 1885"
+  },
+  {
+   "place": "Loikaw",
+   "lonLat": [
+    97.21,
+    19.68
+   ],
+   "years": [
+    1815,
+    1891
+   ],
+   "realm": "Karenni States",
+   "why": "Karenni States until 1892"
+  },
+  {
+   "place": "Thaton",
+   "lonLat": [
+    97.37,
+    16.92
+   ],
+   "years": [
+    1826,
+    1851
+   ],
+   "realm": "Kingdom of Burma",
+   "why": "West of the Salween, Burmese until 1852"
+  },
+  {
+   "place": "Mawlamyine",
+   "lonLat": [
+    97.66,
+    16.47
+   ],
+   "years": [
+    1826,
+    1851
+   ],
+   "realm": "Company rule in India",
+   "why": "East of the Salween, British from 1826"
+  },
+  {
+   "place": "Tamu",
+   "lonLat": [
+    94.31,
+    24.22
+   ],
+   "years": [
+    1826,
+    1833
+   ],
+   "realm": "Company rule in India",
+   "why": "Kabaw valley held by Manipur 1826-34"
+  },
+  {
+   "place": "Kengtung",
+   "lonLat": [
+    99.6,
+    21.29
+   ],
+   "years": [
+    1943,
+    1944
+   ],
+   "realm": "British Burma",
+   "why": "Annexed by Thailand 1943-45",
+   "heldBy": [
+    {
+     "years": [
+      1943,
+      1944
+     ],
+     "by": "Thailand"
+    }
+   ]
   }
  ]
 }
