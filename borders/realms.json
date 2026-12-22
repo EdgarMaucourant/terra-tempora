@@ -1991,15 +1991,48 @@
   "es": "Camboya",
   "periods": [
    {
+    "from": "1794-01-01",
+    "name": "Kingdom of Cambodia",
+    "wikipedia": "Post-Angkor Period",
+    "fr": "Royaume du Cambodge",
+    "es": "Reino de Camboya",
+    "detail": "Monarchy paying tribute to Siam and Vietnam",
+    "detailFr": "Monarchie tributaire du Siam et du Viêt Nam",
+    "detailEs": "Monarquía tributaria de Siam y Vietnam",
+    "note": "Kings Ang Eng, Ang Chan and Ang Duong, crowned with the consent of Siam, Vietnam or both, until the French protectorate of 1863"
+   },
+   {
     "from": "1953-11-09",
     "name": "Kingdom of Cambodia",
     "wikipedia": "Kingdom of Cambodia (1953–1970)",
     "fr": "Royaume du Cambodge",
     "es": "Reino de Camboya",
-    "note": "Independent from 9 November 1953",
-    "detail": "Kingdom",
-    "detailFr": "royaume",
-    "detailEs": "reino"
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "Independent from 9 November 1953 under King Norodom Sihanouk"
+   },
+   {
+    "from": "1955-09-11",
+    "name": "Kingdom of Cambodia",
+    "wikipedia": "Sangkum",
+    "fr": "Royaume du Cambodge",
+    "es": "Reino de Camboya",
+    "detail": "Monarchy under the one-party rule of Sihanouk's Sangkum",
+    "detailFr": "Monarchie sous le parti unique de Sihanouk, le Sangkum",
+    "detailEs": "Monarquía bajo el partido único de Sihanouk, el Sangkum",
+    "note": "Sihanouk gives the throne to his father, and his movement, the Sangkum, wins every seat; he is head of state from 1960"
+   },
+   {
+    "from": "1970-03-18",
+    "name": "Cambodia",
+    "wikipedia": "1970 Cambodian coup d'état",
+    "fr": "Cambodge",
+    "es": "Camboya",
+    "detail": "Military-led government of Lon Nol",
+    "detailFr": "Gouvernement de Lon Nol, dominé par l'armée",
+    "detailEs": "Gobierno de Lon Nol, dominado por el ejército",
+    "note": "The National Assembly votes Sihanouk out while he is abroad"
    },
    {
     "from": "1970-10-09",
@@ -2007,20 +2040,35 @@
     "wikipedia": "Khmer Republic",
     "fr": "République khmère",
     "es": "República Jemer",
-    "detail": "Khmer Republic",
-    "detailFr": "République khmère",
-    "detailEs": "República Jemer"
+    "detail": "Military-led republic",
+    "detailFr": "République dominée par l'armée",
+    "detailEs": "República dominada por el ejército",
+    "note": "The monarchy is abolished; Lon Nol is president from 1972"
    },
    {
     "from": "1975-04-17",
+    "name": "Cambodia",
+    "wikipedia": "Khmer Rouge",
+    "fr": "Cambodge",
+    "es": "Camboya",
+    "detail": "Communist dictatorship of the Khmer Rouge",
+    "detailFr": "Dictature communiste des Khmers rouges",
+    "detailEs": "Dictadura comunista de los jemeres rojos",
+    "note": "The Khmer Rouge take Phnom Penh and empty the towns"
+   },
+   {
+    "from": "1976-01-05",
     "name": "Democratic Kampuchea",
     "wikipedia": "Democratic Kampuchea",
     "fr": "Kampuchéa démocratique",
     "es": "Kampuchea Democrática",
-    "note": "The Khmer Rouge take Phnom Penh",
-    "detail": "Democratic Kampuchea",
-    "detailFr": "Kampuchéa démocratique",
-    "detailEs": "Kampuchea Democrática"
+    "label": "Kampuchea",
+    "labelFr": "Kampuchéa",
+    "labelEs": "Kampuchea",
+    "detail": "Communist dictatorship of the Khmer Rouge",
+    "detailFr": "Dictature communiste des Khmers rouges",
+    "detailEs": "Dictadura comunista de los jemeres rojos",
+    "note": "The constitution of January 1976 names the country Democratic Kampuchea, led by Pol Pot"
    },
    {
     "from": "1979-01-10",
@@ -2028,10 +2076,13 @@
     "wikipedia": "People's Republic of Kampuchea",
     "fr": "République populaire du Kampuchéa",
     "es": "República Popular de Kampuchea",
-    "note": "Set up after Vietnam's invasion",
-    "detail": "People's Republic of Kampuchea",
-    "detailFr": "République populaire du Kampuchéa",
-    "detailEs": "República Popular de Kampuchea"
+    "label": "Kampuchea",
+    "labelFr": "Kampuchéa",
+    "labelEs": "Kampuchea",
+    "detail": "One-party communist state backed by Vietnam",
+    "detailFr": "État communiste à parti unique, soutenu par le Viêt Nam",
+    "detailEs": "Estado comunista de partido único, respaldado por Vietnam",
+    "note": "Set up after Vietnam's invasion; the United Nations seat stays with the Khmer Rouge and their allies"
    },
    {
     "from": "1989-05-01",
@@ -2039,17 +2090,32 @@
     "wikipedia": "State of Cambodia",
     "fr": "État du Cambodge",
     "es": "Estado de Camboya",
-    "detail": "State of Cambodia",
-    "detailFr": "État du Cambodge",
-    "detailEs": "Estado de Camboya"
+    "detail": "One-party state",
+    "detailFr": "État à parti unique",
+    "detailEs": "Estado de partido único",
+    "note": "The country takes back the name Cambodia before the Vietnamese troops leave"
+   },
+   {
+    "from": "1992-03-15",
+    "name": "Cambodia",
+    "wikipedia": "United Nations Transitional Authority in Cambodia",
+    "fr": "Cambodge",
+    "es": "Camboya",
+    "detail": "United Nations transitional authority",
+    "detailFr": "Autorité provisoire des Nations unies",
+    "detailEs": "Autoridad provisional de las Naciones Unidas",
+    "note": "Under the Paris agreements of 1991 the United Nations supervises the administration and holds elections in May 1993"
    },
    {
     "from": "1993-09-24",
-    "name": "Cambodia",
+    "name": "Kingdom of Cambodia",
     "wikipedia": "Cambodia",
-    "fr": "Cambodge",
-    "es": "Camboya",
-    "note": "The monarchy is restored"
+    "fr": "Royaume du Cambodge",
+    "es": "Reino de Camboya",
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "The monarchy is restored with Norodom Sihanouk; Hun Sen governs until 2023, followed by his son Hun Manet"
    }
   ]
  },
@@ -15833,5 +15899,20 @@
   "es": "Pathet Lao",
   "notACountry": true,
   "note": "The Lao communist movement led by Prince Souphanouvong and Kaysone Phomvihane, allied to North Vietnam; it held the northeast from 1953 and took over all of Laos in 1975"
+ },
+ "Khmer Rouge": {
+  "wikipedia": "Khmer Rouge",
+  "fr": "Khmers rouges",
+  "es": "Jemeres rojos",
+  "notACountry": true,
+  "note": "The Cambodian communist movement led by Pol Pot; it won the civil war in 1975, ruled as Democratic Kampuchea until Vietnam overthrew it in 1979, and fought on from the Thai border until 1998"
+ },
+ "Bunong": {
+  "wikipedia": "Mnong people",
+  "fr": "Bunong",
+  "es": "Bunong",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Bunong (Phnong, Mnong) of the Mondulkiri highlands, in free villages that no kingdom governed, until the first French posts around 1909; their chief Pou Tran Lung (N'Trang Lơng) fought the French from 1912 to 1935"
  }
 }
