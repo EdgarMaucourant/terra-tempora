@@ -1,0 +1,772 @@
+{
+ "family": "Laos",
+ "note": "Laos walked back from 2026 to 1815, taken over from the France rebuild. Independent as a kingdom from 1953 and a socialist republic from 1975; during the civil war the land held by the Pathet Lao and by the North Vietnamese army is hatched, with rough lines. French Laos dates from the treaty of 1893, the west bank of the Mekong from 1904 (Thai again in 1941-46), and the far north was ceded by China in 1895. Before the French, the Lao kingdoms of Luang Prabang, Vientiane (until 1828) and Champasak were vassals of Siam: they are drawn as Siam and left as own realms for later. Xiangkhouang (Muang Phuan) is drawn as Vietnamese from 1832 to 1848. The Haw bands of the 1870s and 1880s are not drawn, nor the free highland villages of the southeast.",
+ "reviewed": [
+  {
+   "pieces": [
+    "LAO-3271",
+    "LAO-3272",
+    "LAO-3278",
+    "LAO-3280",
+    "LAO-3281",
+    "LAO-3282",
+    "LAO-3283",
+    "LAO-3284",
+    "LAO-3286",
+    "LAO-3288",
+    "LAO-3289",
+    "LAO-3290",
+    "LAO-3291",
+    "LAO-3292",
+    "LAO-3293",
+    "LAO-3294",
+    "LAO-3295",
+    "champasak-west",
+    "khammouan-east",
+    "muang-sing",
+    "phongsali-u",
+    "saravan-north",
+    "savannakhet-east"
+   ],
+   "from": 1815,
+   "why": "Laos: today's provinces rebuilt back to 1815, taken over from the French Indochina rebuild, with the civil war zones, Muang Sing, the two Muang U ceded by China in 1895 and Vietnamese-held Xiangkhouang"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1975-12-02",
+   "what": "The king abdicates and the Pathet Lao, who have taken over the whole country, proclaim the Lao People's Democratic Republic; the civil war zones end",
+   "source": {
+    "title": "Laotian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3291",
+      "phongsali-u"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     },
+     "hatch": {
+      "by": "Pathet Lao",
+      "since": "1961-01-01",
+      "occupied": true,
+      "note": "Held by the Pathet Lao with North Vietnamese troops during the Laotian Civil War; royal and Hmong forces took back parts of the Plain of Jars for a time, as in 1969",
+      "source": {
+       "title": "Laotian Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LAO-3272",
+      "LAO-3290",
+      "muang-sing"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     },
+     "hatch": {
+      "by": "Pathet Lao",
+      "since": "1962-05-06",
+      "occupied": true,
+      "note": "Held by the Pathet Lao with North Vietnamese troops during the Laotian Civil War, after the royal army's defeat at Luang Namtha in May 1962",
+      "source": {
+       "title": "Battle of Luang Namtha (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Luang_Namtha"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LAO-3295",
+      "khammouan-east",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     },
+     "hatch": {
+      "by": "North Vietnam",
+      "since": "1959-07-28",
+      "occupied": true,
+      "note": "Held by the North Vietnamese army during the Vietnam War and crossed by the Ho Chi Minh trail",
+      "source": {
+       "title": "Ho Chi Minh trail (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ho_Chi_Minh_trail"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LAO-3294"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     },
+     "hatch": {
+      "by": "North Vietnam",
+      "since": "1970-05-01",
+      "occupied": true,
+      "note": "Taken by the North Vietnamese army in 1970 to widen the Ho Chi Minh trail",
+      "source": {
+       "title": "Laotian Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1970-05-01",
+   "what": "The North Vietnamese army takes Attapeu",
+   "source": {
+    "title": "Laotian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3294"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-05-06",
+   "what": "The royal army is beaten at Luang Namtha and flees to the Mekong; the far northwest is left to the Pathet Lao and the North Vietnamese (rough lines)",
+   "source": {
+    "title": "Battle of Luang Namtha (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Luang_Namtha"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3272",
+      "LAO-3290",
+      "muang-sing"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1961-01-01",
+   "what": "The Pathet Lao, Kong Le's neutralists and the North Vietnamese drive the royal army from the Plain of Jars; with Houaphanh and Phongsaly the northeast is in their hands (rough lines)",
+   "source": {
+    "title": "Laotian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3291",
+      "phongsali-u"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1959-07-28",
+   "what": "North Vietnamese troops attack along the border and take the land the Ho Chi Minh trail will run through (rough lines)",
+   "source": {
+    "title": "North Vietnamese invasion of Laos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_Vietnamese_invasion_of_Laos"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3295",
+      "khammouan-east",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1957-11-18",
+   "what": "Under the agreement on a coalition government, Prince Souphanouvong hands Houaphanh and Phongsaly back to the royal government",
+   "source": {
+    "title": "Souphanouvong (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Souphanouvong"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3288",
+      "LAO-3291",
+      "phongsali-u"
+     ],
+     "owner": "Laos",
+     "source": {
+      "title": "Kingdom of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+     },
+     "hatch": {
+      "by": "Pathet Lao",
+      "since": "1953-04-19",
+      "occupied": true,
+      "note": "Taken by the Viet Minh in April 1953 and held by the Pathet Lao, who kept the two provinces under the Geneva Accords of 1954 until they were handed back in November 1957",
+      "source": {
+       "title": "Pathet Lao (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Pathet_Lao"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1953-10-22",
+   "what": "Laos becomes fully independent by the Franco-Lao Treaty of Amity and Association",
+   "source": {
+    "title": "Kingdom of Laos (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Laos"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3271",
+      "LAO-3272",
+      "LAO-3278",
+      "LAO-3280",
+      "LAO-3281",
+      "LAO-3282",
+      "LAO-3283",
+      "LAO-3284",
+      "LAO-3286",
+      "LAO-3289",
+      "LAO-3290",
+      "LAO-3292",
+      "LAO-3293",
+      "LAO-3294",
+      "LAO-3295",
+      "champasak-west",
+      "khammouan-east",
+      "muang-sing",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    },
+    {
+     "pieces": [
+      "LAO-3288",
+      "LAO-3291",
+      "phongsali-u"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     },
+     "hatch": {
+      "by": "Pathet Lao",
+      "since": "1953-04-19",
+      "occupied": true,
+      "note": "Taken by the Viet Minh in April 1953 and held by the Pathet Lao, who kept the two provinces under the Geneva Accords of 1954 until they were handed back in November 1957",
+      "source": {
+       "title": "Pathet Lao (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Pathet_Lao"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1953-04-19",
+   "what": "The Viet Minh overrun Phongsaly and Houaphanh, where the Pathet Lao set up their own government at Sam Neua",
+   "source": {
+    "title": "Laotian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Laotian_Civil_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3288",
+      "LAO-3291",
+      "phongsali-u"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-11-17",
+   "what": "By the Washington Accord, Thailand gives back Sainyabuli and the west bank of the Mekong at Champasak, annexed in 1941",
+   "source": {
+    "title": "Franco-Thai War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3278",
+      "champasak-west"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Franco-Thai War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-02-28",
+   "what": "By the Sino-French agreement of Chongqing, China agrees to withdraw its troops from northern Indochina; they leave by the summer of 1946",
+   "source": {
+    "title": "French Indochina in World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3271",
+      "LAO-3272",
+      "LAO-3282",
+      "LAO-3283",
+      "LAO-3284",
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3289",
+      "LAO-3290",
+      "LAO-3291",
+      "LAO-3292",
+      "LAO-3293",
+      "khammouan-east",
+      "muang-sing",
+      "phongsali-u",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     },
+     "hatch": {
+      "by": "China",
+      "since": "1945-09-09",
+      "note": "North of the 16th parallel, Chinese troops take the Japanese surrender and occupy the land until the summer of 1946",
+      "source": {
+       "title": "French Indochina in World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-09",
+   "what": "Chinese troops occupy Indochina north of the 16th parallel to take the Japanese surrender",
+   "source": {
+    "title": "French Indochina in World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3271",
+      "LAO-3272",
+      "LAO-3282",
+      "LAO-3283",
+      "LAO-3284",
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3289",
+      "LAO-3290",
+      "LAO-3291",
+      "LAO-3292",
+      "LAO-3293",
+      "khammouan-east",
+      "muang-sing",
+      "phongsali-u",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-02",
+   "what": "Japan surrenders; its troops leave the government of French Indochina",
+   "source": {
+    "title": "French Indochina in World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3271",
+      "LAO-3272",
+      "LAO-3280",
+      "LAO-3281",
+      "LAO-3282",
+      "LAO-3283",
+      "LAO-3284",
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3289",
+      "LAO-3290",
+      "LAO-3291",
+      "LAO-3292",
+      "LAO-3293",
+      "LAO-3294",
+      "LAO-3295",
+      "khammouan-east",
+      "muang-sing",
+      "phongsali-u",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1941-07-28",
+      "note": "Japanese troops stationed in all of French Indochina from July 1941, under the French administration; Japan takes full control on 9 March 1945",
+      "source": {
+       "title": "French Indochina in World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-07-28",
+   "what": "Japanese troops enter southern Indochina",
+   "source": {
+    "title": "French Indochina in World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3271",
+      "LAO-3272",
+      "LAO-3280",
+      "LAO-3281",
+      "LAO-3282",
+      "LAO-3283",
+      "LAO-3284",
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3289",
+      "LAO-3290",
+      "LAO-3291",
+      "LAO-3292",
+      "LAO-3293",
+      "LAO-3294",
+      "LAO-3295",
+      "khammouan-east",
+      "muang-sing",
+      "phongsali-u",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-05-09",
+   "what": "By the Treaty of Tokyo, France cedes to Thailand the land west of the Mekong in Laos: Sainyabuli and the west bank at Champasak",
+   "source": {
+    "title": "Franco-Thai War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3278",
+      "champasak-west"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-02-13",
+   "what": "By the Franco-Siamese Treaty of 1904, Siam cedes Sainyabuli and the land west of the Mekong at Champasak to French Laos",
+   "source": {
+    "title": "Franco-Siamese Treaty of 1904 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1904"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3278",
+      "champasak-west"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Rattanakosin Kingdom (1782–1932) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782–1932)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-01-15",
+   "what": "By the Anglo-French declaration of January 1896 the Mekong becomes the border between British Burma and French Laos, and Britain gives up Muang Sing",
+   "source": {
+    "title": "Chiang Khaeng (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chiang_Khaeng"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "muang-sing"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1895-05-01",
+      "occupied": true,
+      "note": "Muang Sing, the seat of Chiang Khaeng, claimed by both France and Britain and held by British Gurkha troops in 1895",
+      "source": {
+       "title": "Chiang Khaeng (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Chiang_Khaeng"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-06-20",
+   "what": "By the convention of 20 June 1895 China cedes the two Muang U, in the far north of today's Phongsaly, to France (rough line)",
+   "source": {
+    "title": "Nhot Ou district (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nhot_Ou_district"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "phongsali-u"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Nhot Ou district (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nhot_Ou_district"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-05-01",
+   "what": "British troops move into Muang Sing, which France also claims (rough date and line)",
+   "source": {
+    "title": "Muang Sing (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Muang_Sing"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "muang-sing"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-10-03",
+   "what": "By the Franco-Siamese Treaty, after the Paknam incident, Siam cedes the land east of the Mekong, which becomes French Laos",
+   "source": {
+    "title": "Franco-Siamese crisis of 1893 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_crisis_of_1893"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3271",
+      "LAO-3272",
+      "LAO-3280",
+      "LAO-3281",
+      "LAO-3282",
+      "LAO-3283",
+      "LAO-3284",
+      "LAO-3286",
+      "LAO-3288",
+      "LAO-3289",
+      "LAO-3290",
+      "LAO-3291",
+      "LAO-3292",
+      "LAO-3293",
+      "LAO-3294",
+      "LAO-3295",
+      "khammouan-east",
+      "muang-sing",
+      "saravan-north",
+      "savannakhet-east"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Rattanakosin Kingdom (1782–1932) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782–1932)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-11-28",
+   "what": "The Burmese kingdom falls to Britain; Chiang Khaeng, its tributary, moves its seat to Muang Sing, claimed by Siam (rough date and line)",
+   "source": {
+    "title": "Chiang Khaeng (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chiang_Khaeng"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "muang-sing"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Chiang Khaeng (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chiang_Khaeng"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-01-01",
+   "what": "Muang Phuan, the principality of Xiangkhouang, gets its own prince back and passes from Vietnam to Siam (rough date)",
+   "source": {
+    "title": "Muang Phuan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Muang_Phuan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3286"
+     ],
+     "owner": "Vietnam",
+     "source": {
+      "title": "Muang Phuan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Muang_Phuan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-01-01",
+   "what": "Emperor Minh Mạng of Vietnam, having executed Prince Noi, annexes Muang Phuan as the prefecture of Trấn Ninh (rough lines)",
+   "source": {
+    "title": "Muang Phuan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Muang_Phuan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LAO-3286"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Muang Phuan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Muang_Phuan"
+     }
+    }
+   ]
+  }
+ ]
+}
