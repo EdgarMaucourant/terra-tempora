@@ -1,0 +1,1024 @@
+{
+ "family": "India",
+ "note": "India walked back from 2026 to 1815. Since 1947 India is drawn with Hyderabad until 1948, Jammu and Kashmir from its accession, Sikkim from 1975, French and Portuguese India from 1950-61 (their own families) and Tawang and Kameng held by China at the end of 1962. Before 1947 it is British India (Company rule until 1858), with the princely states drawn as part of it. Before their conquest the map shows the Sikh Empire in the Punjab, Jammu and Kashmir (Kashmir Afghan until 1819, Ladakh and Spiti the kingdom of Ladakh's until 1835), Nepal in Kumaon and Garhwal until 1815, the Maratha lands (with the Southern Maratha Country) and Rajputana until 1818, Coorg until 1834, Ahom Assam, Manipur and Cachar until the Burmese war, the Khasi chiefs until 1833, the Jaintia kingdom until 1835, Sikkim's and Bhutan's border lands, and the peoples of the hills (Garo until 1873, Naga until 1866, Mizo until 1890, the North-East Frontier until 1914) and of the Andaman and Nicobar Islands as their own land. Lines inside today's states are rough.",
+ "reviewed": [
+  {
+   "pieces": [
+    "IND-20011",
+    "IND-20012",
+    "IND-2427",
+    "IND-2428",
+    "IND-2429",
+    "IND-2430",
+    "IND-2431",
+    "IND-2441",
+    "IND-2442",
+    "IND-2443",
+    "IND-2444",
+    "IND-2446",
+    "IND-2447",
+    "IND-2474",
+    "IND-2477",
+    "IND-2478",
+    "IND-2479",
+    "IND-2489",
+    "IND-3249",
+    "IND-3250",
+    "IND-3253",
+    "IND-3254",
+    "IND-3256",
+    "IND-3257",
+    "IND-3258",
+    "IND-3259",
+    "IND-3260",
+    "IND-3261",
+    "IND-3263",
+    "IND-3264",
+    "IND-3299",
+    "IND-3300",
+    "IND-3301",
+    "hyd-marathwada",
+    "hyd-karnataka",
+    "bhadrachalam",
+    "bengal-duars",
+    "nicobar-islands",
+    "majha",
+    "jullundur-doab",
+    "sikkim-morang",
+    "kangra-kullu",
+    "darjeeling-hills",
+    "coorg",
+    "goalpara",
+    "goalpara-duars",
+    "assam-duars",
+    "cachar",
+    "bombay-salsette",
+    "berar",
+    "tawang",
+    "naga-tribal-area",
+    "tranquebar",
+    "serampore",
+    "kashmir-valley",
+    "spiti",
+    "southern-maratha",
+    "garo-hills",
+    "jaintia-hills",
+    "kameng-1962"
+   ],
+   "from": 1815,
+   "why": "India: today's states rebuilt back to 1815, taken over from the British India rebuild, with Afghan Kashmir, the kingdom of Ladakh, the Southern Maratha Country, the hill peoples of the north-east and the Andamans as their own land, the 1947 accession of Jammu and Kashmir and the Chinese-held land of 1962"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1975-05-16",
+   "what": "Sikkim, an Indian protectorate since 1950, becomes a state of India",
+   "source": {
+    "title": "Kingdom of Sikkim (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IND-3259"
+     ],
+     "owner": "India",
+     "source": {
+      "title": "Kingdom of Sikkim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
+     },
+     "territory": "Kingdom of Sikkim"
+    }
+   ]
+  },
+  {
+   "date": "1963-01-15",
+   "what": "After the ceasefire of 21 November 1962, Chinese troops leave Tawang and the Kameng land they took, and Indian civil officials return early in 1963 (rough date and line)",
+   "source": {
+    "title": "Sino-Indian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sino-Indian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tawang",
+      "kameng-1962"
+     ],
+     "owner": "India",
+     "source": {
+      "title": "Tawang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tawang"
+     },
+     "hatch": {
+      "by": "China",
+      "since": "1962-10-23",
+      "occupied": true,
+      "source": {
+       "title": "Sino-Indian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sino-Indian_War"
+      },
+      "note": "Held by the Chinese army from the fall of Tawang in October 1962 (Se La and Bomdila in November) until its withdrawal behind the McMahon Line, completed around the end of 1962"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-10-23",
+   "what": "In the Sino-Indian War, Chinese troops cross the McMahon Line and take Tawang; Se La and Bomdila fall in November (rough line)",
+   "source": {
+    "title": "Sino-Indian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sino-Indian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tawang",
+      "kameng-1962"
+     ],
+     "owner": "India",
+     "source": {
+      "title": "Tawang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tawang"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1951-02-12",
+   "what": "An Indian column takes over Tawang from the Tibetan officials, south of the McMahon Line",
+   "source": {
+    "title": "Tawang district (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tawang_district"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tawang"
+     ],
+     "owner": "Tibet",
+     "source": {
+      "title": "Ganden Phodrang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ganden_Phodrang"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-09-17",
+   "what": "India annexes Hyderabad after a short military operation",
+   "source": {
+    "title": "Indian annexation of Hyderabad (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Hyderabad"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-20011",
+      "hyd-marathwada",
+      "hyd-karnataka"
+     ],
+     "owner": "Hyderabad State",
+     "source": {
+      "title": "Hyderabad State (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hyderabad_State"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-10-26",
+   "what": "Maharaja Hari Singh signs the accession of Jammu and Kashmir to India, two days after tribesmen from Pakistan invade the state",
+   "source": {
+    "title": "Instrument of Accession (Jammu and Kashmir) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IND-2431",
+      "kashmir-valley",
+      "IND-20012"
+     ],
+     "owner": "Jammu and Kashmir",
+     "source": {
+      "title": "Jammu and Kashmir (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-08-15",
+   "what": "British India is partitioned into the independent dominions of India and Pakistan",
+   "source": {
+    "title": "Partition of India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IND-20011",
+      "IND-20012",
+      "IND-2427",
+      "IND-2428",
+      "IND-2429",
+      "IND-2430",
+      "IND-2431",
+      "IND-2441",
+      "IND-2442",
+      "IND-2443",
+      "IND-2444",
+      "IND-2446",
+      "IND-2447",
+      "IND-2474",
+      "IND-2477",
+      "IND-2478",
+      "IND-2479",
+      "IND-2489",
+      "IND-3249",
+      "IND-3250",
+      "IND-3253",
+      "IND-3254",
+      "IND-3256",
+      "IND-3257",
+      "IND-3258",
+      "IND-3260",
+      "IND-3261",
+      "IND-3263",
+      "IND-3264",
+      "IND-3299",
+      "IND-3300",
+      "IND-3301",
+      "hyd-marathwada",
+      "hyd-karnataka",
+      "bhadrachalam",
+      "bengal-duars",
+      "nicobar-islands",
+      "majha",
+      "jullundur-doab",
+      "sikkim-morang",
+      "kangra-kullu",
+      "darjeeling-hills",
+      "coorg",
+      "goalpara",
+      "goalpara-duars",
+      "assam-duars",
+      "cachar",
+      "bombay-salsette",
+      "berar",
+      "tranquebar",
+      "serampore",
+      "kashmir-valley",
+      "spiti",
+      "southern-maratha",
+      "garo-hills",
+      "jaintia-hills",
+      "kameng-1962"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Raj (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Raj"
+     },
+     "territory": "British Raj"
+    },
+    {
+     "pieces": [
+      "IND-3259"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Kingdom of Sikkim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
+     },
+     "territory": "Kingdom of Sikkim"
+    },
+    {
+     "pieces": [
+      "naga-tribal-area"
+     ],
+     "owner": "Naga tribes",
+     "source": {
+      "title": "Naga people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Naga_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-10-07",
+   "what": "The Japanese garrison of the Andaman and Nicobar Islands surrenders",
+   "source": {
+    "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IND-2474",
+      "nicobar-islands"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
+     },
+     "territory": "British Raj",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-23",
+      "note": "Occupied by Japan from March 1942 until October 1945",
+      "source": {
+       "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-03-23",
+   "what": "Japan occupies the Andaman and Nicobar Islands",
+   "source": {
+    "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IND-2474",
+      "nicobar-islands"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Raj (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Raj"
+     },
+     "territory": "British Raj"
+    }
+   ]
+  },
+  {
+   "date": "1914-03-24",
+   "what": "Britain and Tibet agree the McMahon Line, and the hills north of Assam become the North-East Frontier Tracts",
+   "source": {
+    "title": "McMahon Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/McMahon_Line"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-3299",
+      "kameng-1962"
+     ],
+     "owner": "North-East Frontier tribes",
+     "source": {
+      "title": "North-East Frontier Tracts (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North-East_Frontier_Tracts"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-04-30",
+   "what": "The Chin-Lushai Expedition ends: the Chin Hills and the Lushai Hills come under British rule",
+   "source": {
+    "title": "Chin-Lushai Expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chin-Lushai_Expedition"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-3300"
+     ],
+     "owner": "Mizo chiefs",
+     "source": {
+      "title": "Mizo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mizo_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1873-03-01",
+   "what": "The Garo Hills expedition of 1872-73 brings the last free Garo villages under the Garo Hills district, set up in 1869 (rough date and line)",
+   "source": {
+    "title": "Garo Hills (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Garo_Hills"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "garo-hills"
+     ],
+     "owner": "Garo tribes",
+     "source": {
+      "title": "Garo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Garo_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1868-10-16",
+   "what": "Denmark hands its rights over the Nicobar Islands, abandoned since 1848, to Britain",
+   "source": {
+    "title": "Nicobar Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nicobar_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "nicobar-islands"
+     ],
+     "owner": "Nicobarese",
+     "source": {
+      "title": "Nicobarese people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nicobarese_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-01-01",
+   "what": "Britain sets up the Naga Hills district, pushing into the hills from Samaguting; Kohima follows in 1878",
+   "source": {
+    "title": "Nagaland (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nagaland"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-2479"
+     ],
+     "owner": "Naga tribes",
+     "source": {
+      "title": "Naga people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Naga_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-11-11",
+   "what": "By the Treaty of Sinchula, after the Duar War, Bhutan cedes the Bengal and Eastern Duars and Kalimpong to Britain",
+   "source": {
+    "title": "Duar War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duar_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bengal-duars",
+      "goalpara-duars"
+     ],
+     "owner": "Bhutan",
+     "source": {
+      "title": "Duar War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duar_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-03-28",
+   "what": "By the Treaty of Tumlong, Sikkim becomes a British protectorate",
+   "source": {
+    "title": "Kingdom of Sikkim (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IND-3259"
+     ],
+     "owner": "Kingdom of Sikkim",
+     "source": {
+      "title": "Kingdom of Sikkim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-11-01",
+   "what": "Queen Victoria’s proclamation: the Crown takes over the East India Company’s rule in India",
+   "source": {
+    "title": "Company rule in India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IND-2474",
+      "IND-20011",
+      "IND-20012",
+      "IND-2427",
+      "IND-2428",
+      "IND-2429",
+      "IND-2430",
+      "IND-2431",
+      "IND-2441",
+      "IND-2442",
+      "IND-2443",
+      "IND-2444",
+      "IND-2446",
+      "IND-2447",
+      "IND-2477",
+      "IND-2478",
+      "IND-2489",
+      "IND-3249",
+      "IND-3250",
+      "IND-3253",
+      "IND-3254",
+      "IND-3256",
+      "IND-3257",
+      "IND-3258",
+      "IND-3260",
+      "IND-3261",
+      "IND-3263",
+      "IND-3264",
+      "IND-3301",
+      "hyd-marathwada",
+      "hyd-karnataka",
+      "bhadrachalam",
+      "majha",
+      "jullundur-doab",
+      "sikkim-morang",
+      "kangra-kullu",
+      "darjeeling-hills",
+      "coorg",
+      "goalpara",
+      "assam-duars",
+      "cachar",
+      "bombay-salsette",
+      "berar",
+      "tranquebar",
+      "serampore",
+      "kashmir-valley",
+      "spiti",
+      "southern-maratha",
+      "jaintia-hills"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+     },
+     "territory": "Company rule in India"
+    }
+   ]
+  },
+  {
+   "date": "1858-03-10",
+   "what": "The penal settlement of Port Blair is founded on the Andaman Islands",
+   "source": {
+    "title": "Andaman Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Andaman_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IND-2474"
+     ],
+     "owner": "Andamanese peoples",
+     "source": {
+      "title": "Andamanese peoples (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Andamanese_peoples"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1850-02-01",
+   "what": "Britain annexes the Sikkim Terai and the rest of the Darjeeling hills after the Raja of Sikkim had two British travellers seized",
+   "source": {
+    "title": "Darjeeling district (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Darjeeling_district"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sikkim-morang",
+      "darjeeling-hills"
+     ],
+     "owner": "Kingdom of Sikkim",
+     "source": {
+      "title": "Kingdom of Sikkim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-03-29",
+   "what": "After the Second Anglo-Sikh War, the East India Company annexes the Punjab",
+   "source": {
+    "title": "Second Anglo-Sikh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Sikh_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "majha"
+     ],
+     "owner": "Sikh Empire",
+     "source": {
+      "title": "Sikh Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-03-16",
+   "what": "By the Treaty of Amritsar, Britain sells Kashmir to Gulab Singh, who rules Jammu and Kashmir as a princely state under British protection",
+   "source": {
+    "title": "Treaty of Amritsar (1846) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1846)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IND-2431",
+      "IND-20012",
+      "kashmir-valley"
+     ],
+     "owner": "Sikh Empire",
+     "source": {
+      "title": "Sikh Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-03-09",
+   "what": "By the Treaty of Lahore, after the First Anglo-Sikh War, the Sikhs cede the Jullundur Doab and the hill country between the Beas and the Sutlej (Kangra, Kullu) to the East India Company",
+   "source": {
+    "title": "Treaty of Lahore (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Lahore"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "jullundur-doab",
+      "kangra-kullu",
+      "spiti"
+     ],
+     "owner": "Sikh Empire",
+     "source": {
+      "title": "Sikh Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-06-01",
+   "what": "Britain annexes the Assam Duars, the foothill passes of Kamrup and Darrang held by Bhutan",
+   "source": {
+    "title": "Duars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Duars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "assam-duars"
+     ],
+     "owner": "Bhutan",
+     "source": {
+      "title": "Duars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Duars"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-05-01",
+   "what": "Zorawar Singh, general of Gulab Singh of Jammu (a vassal of the Sikh Empire), defeats the Ladakhi army; the king of Ladakh agrees to pay tribute, and is deposed in 1836 (rough date)",
+   "source": {
+    "title": "Zorawar Singh Kahluria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zorawar_Singh_Kahluria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-20012",
+      "spiti"
+     ],
+     "owner": "Kingdom of Ladakh",
+     "source": {
+      "title": "Namgyal dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Namgyal_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-03-15",
+   "what": "The East India Company annexes the Jaintia kingdom, after its raja is blamed for the sacrifice of British subjects",
+   "source": {
+    "title": "Jaintia Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "jaintia-hills"
+     ],
+     "owner": "Jaintia Kingdom",
+     "source": {
+      "title": "Jaintia Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-05-07",
+   "what": "After the Coorg War, the East India Company annexes Coorg",
+   "source": {
+    "title": "Coorg War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Coorg_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "coorg"
+     ],
+     "owner": "Kingdom of Coorg",
+     "source": {
+      "title": "Kingdom of Coorg (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Coorg"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1833-01-01",
+   "what": "The Anglo-Khasi War ends with the surrender of U Tirot Sing: the Khasi chiefs (syiems) come under the East India Company, which keeps their states as dependencies",
+   "source": {
+    "title": "Anglo-Khasi War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Khasi_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-2489"
+     ],
+     "owner": "Khasi chiefdoms",
+     "source": {
+      "title": "Khasi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khasi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-02-24",
+   "what": "By the Treaty of Yandabo, after the First Anglo-Burmese War, Burma cedes Arakan and Tenasserim, gives up Assam and recognises Manipur",
+   "source": {
+    "title": "Treaty of Yandabo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IND-2477",
+      "IND-2478"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Treaty of Yandabo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-03-06",
+   "what": "The raja of Cachar, driven out by the Burmese, puts his kingdom under British protection",
+   "source": {
+    "title": "Dimasa Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cachar"
+     ],
+     "owner": "Dimasa Kingdom",
+     "source": {
+      "title": "Dimasa Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-03-01",
+   "what": "Burmese armies invade Assam for the third time and rule the Ahom kingdom themselves",
+   "source": {
+    "title": "Burmese invasions of Assam (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-2477"
+     ],
+     "owner": "Ahom kingdom",
+     "source": {
+      "title": "Ahom kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-07-03",
+   "what": "At the battle of Shopian the Sikhs take Kashmir from its Afghan governor",
+   "source": {
+    "title": "Battle of Shopian (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shopian"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kashmir-valley"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-06-01",
+   "what": "Burma conquers Manipur and holds it for seven years",
+   "source": {
+    "title": "Manipur (princely state) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Manipur_(princely_state)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-2478"
+     ],
+     "owner": "Kingdom of Manipur",
+     "source": {
+      "title": "Manipur (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Manipur_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-06-03",
+   "what": "The Peshwa surrenders, ending the Third Anglo-Maratha War: his lands are annexed and the other Maratha states come under British protection",
+   "source": {
+    "title": "Third Anglo-Maratha War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Third_Anglo-Maratha_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-3261",
+      "IND-3260",
+      "IND-2447",
+      "southern-maratha"
+     ],
+     "owner": "Maratha Empire",
+     "source": {
+      "title": "Maratha Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maratha_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-01-06",
+   "what": "The Rajput states of Rajputana sign treaties of protection with the East India Company (1817-1818)",
+   "source": {
+    "title": "Rajputana (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rajputana"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IND-3250"
+     ],
+     "owner": "Rajputana",
+     "source": {
+      "title": "Rajputana (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rajputana"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1817-02-10",
+   "what": "By the Treaty of Titalia, the Company gives the land between the Mechi and the Teesta back to Sikkim",
+   "source": {
+    "title": "Treaty of Titalia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Titalia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "sikkim-morang",
+      "darjeeling-hills"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Treaty of Titalia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Titalia"
+     },
+     "territory": "Company rule in India"
+    }
+   ]
+  },
+  {
+   "date": "1816-03-04",
+   "what": "By the Treaty of Sugauli, after the Anglo-Nepalese War, Nepal cedes the Terai and the land between the Mechi and the Teesta",
+   "source": {
+    "title": "Treaty of Sugauli (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Sugauli"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "sikkim-morang",
+      "darjeeling-hills"
+     ],
+     "owner": "Nepal",
+     "source": {
+      "title": "Treaty of Sugauli (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Sugauli"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1815-05-15",
+   "what": "The Gorkha armies surrender Kumaon, Garhwal and the hill states west of the Kali to the East India Company",
+   "source": {
+    "title": "Anglo-Nepalese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IND-3254",
+      "IND-2429"
+     ],
+     "owner": "Nepal",
+     "source": {
+      "title": "Anglo-Nepalese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War"
+     }
+    }
+   ]
+  }
+ ]
+}
