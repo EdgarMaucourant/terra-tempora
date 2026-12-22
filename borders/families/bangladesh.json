@@ -1,0 +1,153 @@
+{
+ "family": "Bangladesh",
+ "note": "Bangladesh walked back from 2026 to 1815. From 1947 to 1971 it is East Bengal (East Pakistan from 1955), the eastern wing of Pakistan. Before 1947 it is British India (Company rule until 1858), with the Jaintia plains north of Sylhet the Jaintia kingdom's until 1835 and the eastern Chittagong Hill Tracts drawn as the hill peoples' own land until the hill district of 1860. The India-Bangladesh enclaves swapped in 2015 are too small to draw. Lines inside today's divisions are rough.",
+ "reviewed": [
+  {
+   "pieces": [
+    "BGD-1806",
+    "BGD-2432",
+    "BGD-2475",
+    "BGD-2476",
+    "BGD-2488",
+    "BGD-3255",
+    "BGD-5492",
+    "jaintia-plains",
+    "cht-east"
+   ],
+   "from": 1815,
+   "why": "Bangladesh: today's divisions rebuilt back to 1815, taken over from the British India rebuild, with the Jaintia plains and the eastern hill tracts as their own land before British rule"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1971-12-16",
+   "what": "The Pakistani army in the east surrenders in Dhaka at the end of the Liberation War: East Pakistan becomes independent Bangladesh, proclaimed on 26 March 1971",
+   "source": {
+    "title": "Bangladesh Liberation War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BGD-1806",
+      "BGD-2432",
+      "BGD-2475",
+      "BGD-2476",
+      "BGD-2488",
+      "BGD-3255",
+      "BGD-5492",
+      "jaintia-plains",
+      "cht-east"
+     ],
+     "owner": "Pakistan",
+     "source": {
+      "title": "East Pakistan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/East_Pakistan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-08-15",
+   "what": "British India is partitioned: East Bengal, with most of Sylhet after the referendum of July 1947, becomes the eastern wing of Pakistan along the Radcliffe Line",
+   "source": {
+    "title": "Radcliffe Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Radcliffe_Line"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BGD-1806",
+      "BGD-2432",
+      "BGD-2475",
+      "BGD-2476",
+      "BGD-2488",
+      "BGD-3255",
+      "BGD-5492",
+      "jaintia-plains",
+      "cht-east"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Raj",
+     "source": {
+      "title": "British Raj (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Raj"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-08-01",
+   "what": "The Chittagong Hill Tracts become a district of their own under a British superintendent, bringing the eastern hills under British rule (rough date and line)",
+   "source": {
+    "title": "Chittagong Hill Tracts (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chittagong_Hill_Tracts"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cht-east"
+     ],
+     "owner": "Chittagong hill peoples",
+     "source": {
+      "title": "Jumma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jumma_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-11-01",
+   "what": "Queen Victoria’s proclamation: the Crown takes over the East India Company’s rule in India",
+   "source": {
+    "title": "Company rule in India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BGD-1806",
+      "BGD-2432",
+      "BGD-2475",
+      "BGD-2476",
+      "BGD-2488",
+      "BGD-3255",
+      "BGD-5492",
+      "jaintia-plains"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-03-15",
+   "what": "The East India Company annexes the Jaintia kingdom, with its plains north of Sylhet, after its raja is blamed for the sacrifice of British subjects (rough line)",
+   "source": {
+    "title": "Jaintia Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jaintia-plains"
+     ],
+     "owner": "Jaintia Kingdom",
+     "source": {
+      "title": "Jaintia Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+     }
+    }
+   ]
+  }
+ ]
+}

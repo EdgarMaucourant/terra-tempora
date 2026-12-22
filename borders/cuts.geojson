@@ -88646,6 +88646,112 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "jaintia-plains",
+    "from": "BGD-2488",
+    "note": "The Jaintia Parganas, the plains of the Jaintia kingdom north of the Surma (Gowainghat, Jaintiapur, Kanaighat), annexed by the East India Company in 1835",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       91.93,
+       25.4
+      ],
+      [
+       92.6,
+       25.4
+      ],
+      [
+       92.6,
+       24.93
+      ],
+      [
+       92.3,
+       24.93
+      ],
+      [
+       92.1,
+       24.95
+      ],
+      [
+       91.98,
+       24.97
+      ],
+      [
+       91.93,
+       25.05
+      ],
+      [
+       91.93,
+       25.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cht-east",
+    "from": "BGD-2476",
+    "note": "The eastern Chittagong Hill Tracts (Sajek, Barkal, Belaichari, Ruma, Thanchi), hill land beyond the Chakma and Bohmong chiefs, outside Company rule until the hill district of 1860",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       92.18,
+       23.75
+      ],
+      [
+       92.9,
+       23.75
+      ],
+      [
+       92.9,
+       21.1
+      ],
+      [
+       92.45,
+       21.1
+      ],
+      [
+       92.4,
+       21.6
+      ],
+      [
+       92.35,
+       22.0
+      ],
+      [
+       92.25,
+       22.9
+      ],
+      [
+       92.2,
+       23.3
+      ],
+      [
+       92.18,
+       23.75
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
