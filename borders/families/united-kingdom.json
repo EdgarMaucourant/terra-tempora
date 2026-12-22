@@ -148,7 +148,6 @@
     "IND-3299",
     "IND-3300",
     "IND-3301",
-    "PAK",
     "BGD",
     "MMR",
     "LKA",
@@ -3276,7 +3275,6 @@
       "IND-3299",
       "IND-3300",
       "IND-3301",
-      "PAK",
       "BGD",
       "hyd-marathwada",
       "hyd-karnataka",
@@ -9501,27 +9499,6 @@
    ]
   },
   {
-   "date": "1876-12-08",
-   "what": "By the Treaty of Jacobabad the Khan of Kalat accepts British protection; Quetta is leased to Britain",
-   "source": {
-    "title": "Khanate of Kalat (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "PAK-1108"
-     ],
-     "owner": "Khanate of Kalat",
-     "source": {
-      "title": "Khanate of Kalat (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
-     }
-    }
-   ]
-  },
-  {
    "date": "1874-11-02",
    "what": "Al-Zubayr Rahma Mansur takes El Fasher: Darfur is annexed to the Egyptian Sudan",
    "source": {
@@ -10057,13 +10034,6 @@
       "hyd-marathwada",
       "hyd-karnataka",
       "bhadrachalam",
-      "PAK-1111",
-      "PAK-1123",
-      "PAK-1112",
-      "PAK-1113",
-      "PAK-1114",
-      "PAK-1109",
-      "PAK-1110",
       "BGD",
       "MMR-3273",
       "MMR-3266",
@@ -10075,7 +10045,6 @@
       "YEM-3510",
       "majha",
       "jullundur-doab",
-      "bahawalpur",
       "sikkim-morang",
       "kangra-kullu",
       "darjeeling-hills",
@@ -10219,25 +10188,12 @@
    "before": [
     {
      "pieces": [
-      "PAK-1113",
-      "PAK-1110",
-      "PAK-1123",
       "majha"
      ],
      "owner": "Sikh Empire",
      "source": {
       "title": "Sikh Empire (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
-     }
-    },
-    {
-     "pieces": [
-      "PAK-1112"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Federally Administered Tribal Areas (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federally_Administered_Tribal_Areas"
      }
     }
    ]
@@ -10298,9 +10254,7 @@
     {
      "pieces": [
       "IND-2431",
-      "IND-20012",
-      "PAK-1109",
-      "PAK-1111"
+      "IND-20012"
      ],
      "owner": "Sikh Empire",
      "source": {
@@ -10328,27 +10282,6 @@
      "source": {
       "title": "Sikh Empire (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1843-03-24",
-   "what": "Charles Napier defeats the Talpur amirs at Miani and Dubba: Sindh is annexed",
-   "source": {
-    "title": "Talpur dynasty (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "PAK-1114"
-     ],
-     "owner": "Talpur dynasty",
-     "source": {
-      "title": "Talpur dynasty (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
      }
     }
    ]

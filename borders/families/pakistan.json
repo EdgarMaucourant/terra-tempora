@@ -1,0 +1,1236 @@
+{
+ "family": "Pakistan",
+ "note": "Pakistan walked back from 2026 to 1815, from Gwadar, bought from Oman in 1958, and the Thar land held by India in 1971-72, through Kalat, Dir and the Kashmir lands that joined in 1947-48, to the British conquests and the states before them. Before 1849 the Punjab, Peshawar, Hazara and the Derajat are the Sikh Empire, which takes Multan (1818), Dera Ghazi Khan (1819), Muzaffarabad (1819), Hazara (1820), Mankera and Dera Ismail Khan (1821) from the Afghans and Peshawar (1834) from its Barakzai sardars; Bahawalpur is its own until 1833; Sindh is the Talpur amirs' until 1843 (Shikarpur Afghan until 1824, Karachi British-held from 1839); Baluchistan is the Khanate of Kalat's until 1876, with Pishin and Sibi Afghan until 1879, Zhob and Loralai Pashtun until 1889 and Chagai Baloch until 1896. In the north Baltistan is the Maqpon rajas' until 1840, Gilgit Dard land until 1842 and Yasin's in 1852-60, Hunza and Nagar their own until 1891, Chilas until 1892, Chitral, Dir and Swat until 1895. The Pashtun tribal areas are drawn as their tribes' own land until the Durand Line (1893), Kurram Afghan until 1879. Princely states under British protection are drawn as part of British India. Lines inside today's provinces are rough.",
+ "reviewed": [
+  {
+   "pieces": [
+    "PAK-1114",
+    "karachi",
+    "shikarpur",
+    "thar-1971",
+    "PAK-1113",
+    "bahawalpur",
+    "dera-ghazi-khan",
+    "mankera",
+    "multan",
+    "PAK-1110",
+    "PAK-1123",
+    "chitral",
+    "dir",
+    "hazara",
+    "peshawar",
+    "dera-ismail-khan",
+    "swat",
+    "PAK-1112",
+    "kurram",
+    "khyber",
+    "PAK-1108",
+    "gwadar",
+    "kalat-state",
+    "chagai",
+    "pishin",
+    "sibi",
+    "zhob-loralai",
+    "PAK-1109",
+    "muzaffarabad",
+    "PAK-1111",
+    "baltistan",
+    "hunza",
+    "nagar",
+    "ghizer",
+    "chilas",
+    "astore"
+   ],
+   "from": 1815,
+   "why": "Pakistan: today's provinces rebuilt back to 1815 with the Sikh Empire's conquests, Talpur Sindh, Bahawalpur, Kalat, the Afghan and tribal lands of the frontier, the northern states, Omani Gwadar and the accessions of 1947-48"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1972-12-20",
+   "what": "After the Simla Agreement, Indian troops leave the Thar desert land of Sindh they took in December 1971 (rough date and line)",
+   "source": {
+    "title": "Simla Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Simla_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "thar-1971"
+     ],
+     "owner": "Pakistan",
+     "source": {
+      "title": "Tharparkar District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tharparkar_District"
+     },
+     "hatch": {
+      "by": "India",
+      "since": "1971-12-05",
+      "note": "Held by India from its advance into the Thar desert (Nagarparkar, Chachro, Islamkot) in December 1971 until the withdrawal after the Simla Agreement in December 1972",
+      "occupied": true,
+      "source": {
+       "title": "Indo-Pakistani war of 1971 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1971"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1971-12-05",
+   "what": "In the Indo-Pakistani war, Indian troops push into the Thar desert of Sindh and take Nagarparkar and Chachro (rough line)",
+   "source": {
+    "title": "Indo-Pakistani war of 1971 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1971"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "thar-1971"
+     ],
+     "owner": "Pakistan",
+     "source": {
+      "title": "Tharparkar District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tharparkar_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1958-09-08",
+   "what": "Oman hands over Gwadar, held by Muscat since 1783, to Pakistan, which buys it for about three million dollars",
+   "source": {
+    "title": "Gwadar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gwadar"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "gwadar"
+     ],
+     "owner": "Oman",
+     "territory": "Gwadar",
+     "source": {
+      "title": "Gwadar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gwadar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-08-14",
+   "what": "The Gilgit Scouts and Azad forces take Skardu after a six-month siege; Baltistan is held by Pakistan (rough line)",
+   "source": {
+    "title": "Indo-Pakistani war of 1947–1948 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indo-Pakistani_war_of_1947–1948"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "baltistan"
+     ],
+     "owner": "India",
+     "source": {
+      "title": "Baltistan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baltistan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-03-27",
+   "what": "The Khan of Kalat signs the accession of his state to Pakistan, ten days after his vassals Kharan, Las Bela and Makran have joined it",
+   "source": {
+    "title": "Khanate of Kalat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kalat-state"
+     ],
+     "owner": "Khanate of Kalat",
+     "source": {
+      "title": "Khanate of Kalat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-02-08",
+   "what": "Jinnah accepts the accession of Dir, which stayed outside India and Pakistan after the partition",
+   "source": {
+    "title": "Dir (princely state) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dir_(princely_state)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "dir"
+     ],
+     "owner": "Dir",
+     "source": {
+      "title": "Dir (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dir_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-11-16",
+   "what": "After the Gilgit rebellion of 1 November against the Maharaja of Kashmir, a Pakistani political agent takes over Gilgit; Hunza and Nagar accede to Pakistan",
+   "source": {
+    "title": "Gilgit rebellion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gilgit_rebellion"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1111",
+      "ghizer",
+      "chilas",
+      "astore"
+     ],
+     "owner": "Jammu and Kashmir",
+     "source": {
+      "title": "Gilgit Agency (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gilgit_Agency"
+     }
+    },
+    {
+     "pieces": [
+      "hunza"
+     ],
+     "owner": "Hunza",
+     "source": {
+      "title": "Hunza (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hunza_(princely_state)"
+     }
+    },
+    {
+     "pieces": [
+      "nagar"
+     ],
+     "owner": "Nagar",
+     "source": {
+      "title": "Nagar (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nagar_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-10-26",
+   "what": "Maharaja Hari Singh signs the accession of Jammu and Kashmir to India; Baltistan is held by the state garrison at Skardu",
+   "source": {
+    "title": "Instrument of Accession (Jammu and Kashmir) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Instrument_of_Accession_(Jammu_and_Kashmir)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "baltistan"
+     ],
+     "owner": "Jammu and Kashmir",
+     "source": {
+      "title": "Jammu and Kashmir (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-10-24",
+   "what": "Rebels in Poonch and Pashtun tribesmen invading from Pakistan proclaim the Azad (Free) Kashmir government in the western districts of Jammu and Kashmir (rough line)",
+   "source": {
+    "title": "Azad Kashmir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Azad_Kashmir"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1109",
+      "muzaffarabad"
+     ],
+     "owner": "Jammu and Kashmir",
+     "source": {
+      "title": "Jammu and Kashmir (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jammu_and_Kashmir_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-08-15",
+   "what": "British India is partitioned: Pakistan becomes an independent dominion; Kalat, Dir and Jammu and Kashmir stay outside it",
+   "source": {
+    "title": "Partition of India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAK"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Raj",
+     "source": {
+      "title": "British Raj (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Raj"
+     }
+    },
+    {
+     "pieces": [
+      "gwadar"
+     ],
+     "owner": "Oman",
+     "territory": "Gwadar",
+     "source": {
+      "title": "Gwadar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gwadar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-05-01",
+   "what": "The Afghan-Baloch boundary commission marks the Chagai border and the Baloch land of Chagai comes under the Baluchistan Agency (rough date and line)",
+   "source": {
+    "title": "Chagai District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chagai_District"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chagai"
+     ],
+     "owner": "Baloch tribes",
+     "source": {
+      "title": "Chagai District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chagai_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-04-20",
+   "what": "The Chitral expedition relieves the besieged British agency; Chitral, with Yasin, Dir and Swat come under British protection in the new Malakand Agency (rough line)",
+   "source": {
+    "title": "Chitral Expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chitral_Expedition"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "chitral",
+      "ghizer"
+     ],
+     "owner": "Kingdom of Chitral",
+     "source": {
+      "title": "Kingdom of Chitral (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Chitral"
+     }
+    },
+    {
+     "pieces": [
+      "dir"
+     ],
+     "owner": "Dir",
+     "source": {
+      "title": "Dir (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dir_(princely_state)"
+     }
+    },
+    {
+     "pieces": [
+      "swat"
+     ],
+     "owner": "Pashtun tribes",
+     "source": {
+      "title": "Swat District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Swat_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-11-12",
+   "what": "The Durand Line agreement with Afghanistan puts the Pashtun tribal lands east of the line in the British sphere; the Waziristan, Kurram and Malakand agencies follow (rough date for the tribal areas)",
+   "source": {
+    "title": "Durand Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Durand_Line"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1112"
+     ],
+     "owner": "Pashtun tribes",
+     "source": {
+      "title": "Federally Administered Tribal Areas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federally_Administered_Tribal_Areas"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-12-01",
+   "what": "After the Chilas tribes attack the British, Chilas is occupied and joined to the Gilgit Agency (rough date)",
+   "source": {
+    "title": "Chilas (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chilas"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "chilas"
+     ],
+     "owner": "Dardistan",
+     "source": {
+      "title": "Chilas (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chilas"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-12-21",
+   "what": "In the Hunza–Nagar campaign British and Kashmiri troops storm Nilt and take Hunza and Nagar, whose mirs then rule under the Gilgit Agency",
+   "source": {
+    "title": "Hunza–Nagar campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hunza–Nagar_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hunza"
+     ],
+     "owner": "Hunza",
+     "source": {
+      "title": "Hunza (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hunza_(princely_state)"
+     }
+    },
+    {
+     "pieces": [
+      "nagar"
+     ],
+     "owner": "Nagar",
+     "source": {
+      "title": "Nagar (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nagar_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-11-01",
+   "what": "British troops occupy the Zhob valley, after Bori (Loralai) in 1886; the Zhob Agency follows in 1890 (rough date and line)",
+   "source": {
+    "title": "Zhob District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zhob_District"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zhob-loralai"
+     ],
+     "owner": "Pashtun tribes",
+     "source": {
+      "title": "Zhob District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zhob_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-06-01",
+   "what": "Aman ul-Mulk, Mehtar of Chitral, takes Yasin and the Ghizer valleys from the Khushwaqt rulers (rough date)",
+   "source": {
+    "title": "Kingdom of Chitral (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Chitral"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ghizer"
+     ],
+     "owner": "Yasin",
+     "source": {
+      "title": "Yasin Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yasin_Valley"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-05-26",
+   "what": "By the Treaty of Gandamak, Afghanistan cedes Pishin, Sibi and the Kurram valley to British India, and leaves it the Khyber Pass",
+   "source": {
+    "title": "Treaty of Gandamak (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Gandamak"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "pishin",
+      "sibi"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Pishin District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pishin_District"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1878-12-01",
+      "note": "Held by British and Indian troops of the Kandahar Field Force from December 1878, before the Treaty of Gandamak",
+      "occupied": true,
+      "source": {
+       "title": "Second Anglo-Afghan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "kurram"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Kurram District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kurram_District"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1878-11-21",
+      "note": "Held by the Kurram Field Force from November 1878, before the Treaty of Gandamak",
+      "occupied": true,
+      "source": {
+       "title": "Second Anglo-Afghan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "khyber"
+     ],
+     "owner": "Pashtun tribes",
+     "source": {
+      "title": "Khyber Pass (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khyber_Pass"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1878-11-21",
+      "note": "Held by British and Indian troops from the taking of Ali Masjid in November 1878",
+      "occupied": true,
+      "source": {
+       "title": "Second Anglo-Afghan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-12-01",
+   "what": "In the Second Anglo-Afghan War, British columns march through the Bolan Pass and occupy Pishin and Sibi (rough date)",
+   "source": {
+    "title": "Second Anglo-Afghan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pishin",
+      "sibi"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Pishin District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pishin_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-11-21",
+   "what": "The Second Anglo-Afghan War begins: British and Indian troops take the Khyber Pass and the Kurram valley",
+   "source": {
+    "title": "Second Anglo-Afghan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Afghan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kurram"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Kurram District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kurram_District"
+     }
+    },
+    {
+     "pieces": [
+      "khyber"
+     ],
+     "owner": "Pashtun tribes",
+     "source": {
+      "title": "Khyber Pass (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khyber_Pass"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-12-08",
+   "what": "By the Treaty of Jacobabad the Khan of Kalat accepts British protection; Quetta is leased to Britain",
+   "source": {
+    "title": "Khanate of Kalat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1108",
+      "kalat-state"
+     ],
+     "owner": "Khanate of Kalat",
+     "source": {
+      "title": "Khanate of Kalat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-06-01",
+   "what": "Dogra troops of Maharaja Ranbir Singh retake Gilgit from Yasin (rough date)",
+   "source": {
+    "title": "Gilgit (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gilgit"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1111"
+     ],
+     "owner": "Yasin",
+     "source": {
+      "title": "Gohar Aman (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gohar_Aman"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-11-01",
+   "what": "Queen Victoria's proclamation: the Crown takes over the East India Company's rule in India",
+   "source": {
+    "title": "Government of India Act 1858 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1858"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1114",
+      "karachi",
+      "shikarpur",
+      "thar-1971",
+      "PAK-1113",
+      "bahawalpur",
+      "dera-ghazi-khan",
+      "mankera",
+      "multan",
+      "PAK-1110",
+      "PAK-1123",
+      "hazara",
+      "peshawar",
+      "dera-ismail-khan",
+      "PAK-1109",
+      "muzaffarabad",
+      "baltistan",
+      "astore"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-11-14",
+   "what": "Dost Mohammad Khan takes Kandahar, with Pishin and Sibi, from his half-brothers",
+   "source": {
+    "title": "Conquest of Kandahar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_Kandahar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pishin",
+      "sibi"
+     ],
+     "owner": "Principality of Kandahar",
+     "source": {
+      "title": "Principality of Kandahar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Kandahar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1852-06-01",
+   "what": "Gauhar Aman of Yasin drives the Dogra garrison out of Gilgit (rough date)",
+   "source": {
+    "title": "Gohar Aman (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gohar_Aman"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1111"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Gilgit (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gilgit"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-03-29",
+   "what": "After the Second Anglo-Sikh War, the East India Company annexes the Punjab",
+   "source": {
+    "title": "Second Anglo-Sikh War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Sikh_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1113",
+      "dera-ghazi-khan",
+      "mankera",
+      "multan",
+      "PAK-1110",
+      "PAK-1123",
+      "hazara",
+      "peshawar",
+      "dera-ismail-khan"
+     ],
+     "owner": "Sikh Empire",
+     "source": {
+      "title": "Sikh Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1847-03-01",
+   "what": "Herbert Edwardes brings Bannu and Marwat under the Lahore government, then run by British residents for the young Maharaja Duleep Singh (rough date and line)",
+   "source": {
+    "title": "Bannu District (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bannu_District"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1123"
+     ],
+     "owner": "Pashtun tribes",
+     "source": {
+      "title": "Bannu District (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bannu_District"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-03-16",
+   "what": "By the Treaty of Amritsar, Britain sells Kashmir to Gulab Singh, who rules Jammu and Kashmir as a princely state under British protection",
+   "source": {
+    "title": "Treaty of Amritsar (1846) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1846)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1109",
+      "muzaffarabad",
+      "baltistan",
+      "astore",
+      "PAK-1111"
+     ],
+     "owner": "Sikh Empire",
+     "source": {
+      "title": "Sikh Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-03-24",
+   "what": "Charles Napier defeats the Talpur amirs at Miani and Dubba: Sindh is annexed",
+   "source": {
+    "title": "Talpur dynasty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1114",
+      "shikarpur",
+      "thar-1971"
+     ],
+     "owner": "Talpur dynasty",
+     "source": {
+      "title": "Talpur dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+     }
+    },
+    {
+     "pieces": [
+      "karachi"
+     ],
+     "owner": "Talpur dynasty",
+     "source": {
+      "title": "Talpur dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1839-02-03",
+      "note": "Held by British troops from the taking of Manora and Karachi in February 1839 until the conquest of Sindh",
+      "occupied": true,
+      "source": {
+       "title": "History of Karachi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/History_of_Karachi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-10-01",
+   "what": "The last British troops leave Quetta as the Army of the Indus withdraws from Afghanistan (rough date)",
+   "source": {
+    "title": "First Anglo-Afghan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1108"
+     ],
+     "owner": "Khanate of Kalat",
+     "source": {
+      "title": "Khanate of Kalat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1839-03-26",
+      "note": "Held by British and Company troops on the road to Kandahar from March 1839 until the withdrawal of 1842",
+      "occupied": true,
+      "source": {
+       "title": "First Anglo-Afghan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-08-10",
+   "what": "The British leave Kandahar; the Kandahar sardars come back to power, also in Pishin and Sibi",
+   "source": {
+    "title": "First Anglo-Afghan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pishin",
+      "sibi"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Shuja Shah Durrani (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shuja_Shah_Durrani"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1839-04-25",
+      "note": "Held by British and Company troops for Shah Shuja from April 1839 until August 1842",
+      "occupied": true,
+      "source": {
+       "title": "First Anglo-Afghan War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-06-01",
+   "what": "Sikh troops sent by Gulab Singh take Gilgit and Astore (rough date)",
+   "source": {
+    "title": "Gilgit (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gilgit"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1111",
+      "astore"
+     ],
+     "owner": "Dardistan",
+     "source": {
+      "title": "Dardistan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dardistan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-08-01",
+   "what": "Zorawar Singh, general of Gulab Singh of Jammu, conquers Baltistan and deposes Ahmad Shah of Skardu (rough date)",
+   "source": {
+    "title": "Zorawar Singh Kahluria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zorawar_Singh_Kahluria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "baltistan"
+     ],
+     "owner": "Baltistan",
+     "source": {
+      "title": "Maqpon dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maqpon_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-04-25",
+   "what": "The Army of the Indus takes Kandahar, with Pishin and Sibi, for Shah Shuja",
+   "source": {
+    "title": "First Anglo-Afghan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pishin",
+      "sibi"
+     ],
+     "owner": "Principality of Kandahar",
+     "source": {
+      "title": "Principality of Kandahar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Kandahar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-03-26",
+   "what": "The Army of the Indus reaches Quetta through the Bolan Pass",
+   "source": {
+    "title": "First Anglo-Afghan War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Afghan_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PAK-1108"
+     ],
+     "owner": "Khanate of Kalat",
+     "source": {
+      "title": "Khanate of Kalat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-02-03",
+   "what": "British troops land at Manora and take Karachi from the Talpur amirs",
+   "source": {
+    "title": "History of Karachi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Karachi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "karachi"
+     ],
+     "owner": "Talpur dynasty",
+     "source": {
+      "title": "Talpur dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-05-06",
+   "what": "Hari Singh Nalwa takes Peshawar for the Sikh Empire from the Barakzai sardars, who had held it as Sikh tributaries since 1823",
+   "source": {
+    "title": "Hari Singh Nalwa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hari_Singh_Nalwa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "peshawar"
+     ],
+     "owner": "Peshawar sardars",
+     "source": {
+      "title": "Sultan Mohammad Khan Telai (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultan_Mohammad_Khan_Telai"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1833-02-22",
+   "what": "Nawab Bahawal Khan III signs a treaty with the East India Company: Bahawalpur becomes a princely state under British protection (rough date)",
+   "source": {
+    "title": "Bahawalpur (princely state) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahawalpur_(princely_state)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bahawalpur"
+     ],
+     "owner": "Bahawalpur",
+     "source": {
+      "title": "Bahawalpur (princely state) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bahawalpur_(princely_state)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-01-01",
+   "what": "The Talpur amirs of Sindh take Shikarpur and Bukkur from the Afghan governors (rough date)",
+   "source": {
+    "title": "Shikarpur, Sindh (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shikarpur,_Sindh"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "shikarpur"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-03-14",
+   "what": "After the battle of Nowshera, Peshawar's Barakzai sardars become tributaries of Ranjit Singh and break with Kabul",
+   "source": {
+    "title": "Battle of Nowshera (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nowshera"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "peshawar"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-12-01",
+   "what": "Ranjit Singh takes Mankera from its Sadozai nawab, who keeps Dera Ismail Khan as a Sikh tributary (rough date and line)",
+   "source": {
+    "title": "Ranjit Singh (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mankera",
+      "dera-ismail-khan"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-01-01",
+   "what": "The Sikhs conquer Hazara from its Afghan governors (rough date and line)",
+   "source": {
+    "title": "Hazara, Pakistan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hazara,_Pakistan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hazara"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-07-03",
+   "what": "At the battle of Shopian the Sikhs take Kashmir, with Muzaffarabad, from its Afghan governor",
+   "source": {
+    "title": "Battle of Shopian (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shopian"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "muzaffarabad"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-03-01",
+   "what": "Ranjit Singh takes Dera Ghazi Khan from the Afghans (rough date)",
+   "source": {
+    "title": "Dera Ghazi Khan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dera_Ghazi_Khan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dera-ghazi-khan"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-08-01",
+   "what": "Fateh Khan's Barakzai brothers take Kandahar, with Pishin and Sibi, and found their own principality (rough date)",
+   "source": {
+    "title": "Principality of Kandahar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Kandahar"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pishin",
+      "sibi"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Durrani Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-06-02",
+   "what": "Ranjit Singh's army storms Multan and kills its Sadozai nawab, Muzaffar Khan",
+   "source": {
+    "title": "Siege of Multan (1818) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Multan_(1818)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "multan"
+     ],
+     "owner": "Afghanistan",
+     "source": {
+      "title": "Siege of Multan (1818) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Multan_(1818)"
+     }
+    }
+   ]
+  }
+ ]
+}
