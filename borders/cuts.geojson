@@ -89420,6 +89420,45 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "dan-sai",
+    "from": "THA-445",
+    "note": "Dan Sai, the western end of Loei by the source of the Nam Heuang: French (Laos) from 1904 to 1907 (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       100.8,
+       17.05
+      ],
+      [
+       100.8,
+       17.7
+      ],
+      [
+       101.35,
+       17.7
+      ],
+      [
+       101.35,
+       17.05
+      ],
+      [
+       100.8,
+       17.05
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
