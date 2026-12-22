@@ -94,7 +94,8 @@
     "shaan-gan-ning",
     "three-districts",
     "zhoushan",
-    "hulunbuir"
+    "hulunbuir",
+    "kyirong-kuti"
    ],
    "from": 1815,
    "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from 1815; Kiautschou and the Kwantung Leased Territory (port-arthur)"
@@ -112,7 +113,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1662"
+      "CHN-1662",
+      "kyirong-kuti"
      ],
      "owner": "Tibet",
      "source": {
@@ -3025,7 +3027,8 @@
    "before": [
     {
      "pieces": [
-      "CHN-1662"
+      "CHN-1662",
+      "kyirong-kuti"
      ],
      "owner": "China",
      "source": {
@@ -4584,6 +4587,60 @@
       "title": "Qing dynasty (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
      }
+    }
+   ]
+  },
+  {
+   "date": "1856-03-24",
+   "what": "By the Treaty of Thapathali Nepal gives back Kyirong, Dzongka and Kuti, in return for a yearly payment of 10,000 rupees and rights for its traders in Lhasa",
+   "source": {
+    "title": "Treaty of Thapathali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Thapathali"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kyirong-kuti"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Tibet under Qing rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tibet_under_Qing_rule"
+     },
+     "territory": "Tibet",
+     "hatch": {
+      "by": "Nepal",
+      "since": "1855-04-03",
+      "occupied": true,
+      "note": "Held by Nepalese troops in the war with Tibet, from April 1855 to the Treaty of Thapathali",
+      "source": {
+       "title": "Nepal–Tibet War (1855–1856) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Nepal–Tibet_War_(1855–1856)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-04-03",
+   "what": "In the war with Tibet, Nepalese armies cross the passes and take Kuti, Kyirong and Dzongka",
+   "source": {
+    "title": "Nepal–Tibet War (1855–1856) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nepal–Tibet_War_(1855–1856)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kyirong-kuti"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Tibet under Qing rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tibet_under_Qing_rule"
+     },
+     "territory": "Tibet"
     }
    ]
   },
