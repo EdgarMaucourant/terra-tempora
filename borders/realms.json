@@ -7705,7 +7705,20 @@
   "wikipedia": "North Vietnam",
   "wikidata": "Q172640",
   "fr": "Nord Viêt Nam",
-  "es": "Vietnam del Norte"
+  "es": "Vietnam del Norte",
+  "periods": [
+   {
+    "from": "1954-07-21",
+    "name": "Democratic Republic of Vietnam",
+    "wikipedia": "North Vietnam",
+    "fr": "République démocratique du Viêt Nam",
+    "es": "República Democrática de Vietnam",
+    "detail": "One-party communist state",
+    "detailFr": "État communiste à parti unique",
+    "detailEs": "Estado comunista de partido único",
+    "note": "Proclaimed by Hồ Chí Minh in 1945 and given the land north of the 17th parallel in 1954"
+   }
+  ]
  },
  "Northern Cyprus": {
   "wikipedia": "Northern Cyprus",
@@ -9311,10 +9324,10 @@
     "wikipedia": "State of Vietnam",
     "fr": "État du Viêt Nam",
     "es": "Estado de Vietnam",
-    "note": "South of the 17th parallel, after the Geneva Accords",
-    "detail": "State of Vietnam",
-    "detailFr": "État du Viêt Nam",
-    "detailEs": "Estado de Vietnam"
+    "detail": "State headed by the former emperor Bảo Đại",
+    "detailFr": "État dirigé par l'ancien empereur Bảo Đại",
+    "detailEs": "Estado encabezado por el antiguo emperador Bảo Đại",
+    "note": "South of the 17th parallel, after the Geneva Accords; Ngô Đình Diệm is prime minister"
    },
    {
     "from": "1955-10-26",
@@ -9322,10 +9335,32 @@
     "wikipedia": "South Vietnam",
     "fr": "République du Viêt Nam",
     "es": "República de Vietnam",
-    "note": "A republic after the 1955 referendum",
-    "detail": "Republic of Vietnam",
-    "detailFr": "république du Viêt Nam",
-    "detailEs": "República de Vietnam"
+    "detail": "Authoritarian republic under Ngô Đình Diệm",
+    "detailFr": "République autoritaire de Ngô Đình Diệm",
+    "detailEs": "República autoritaria de Ngô Đình Diệm",
+    "note": "A republic after a rigged referendum against Bảo Đại"
+   },
+   {
+    "from": "1963-11-02",
+    "name": "Republic of Vietnam",
+    "wikipedia": "1963 South Vietnamese coup d'état",
+    "fr": "République du Viêt Nam",
+    "es": "República de Vietnam",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "The army overthrows and kills Diệm; generals and short-lived civilian cabinets follow one another"
+   },
+   {
+    "from": "1967-09-03",
+    "name": "Republic of Vietnam",
+    "wikipedia": "South Vietnam",
+    "fr": "République du Viêt Nam",
+    "es": "República de Vietnam",
+    "detail": "Presidential republic under General Nguyễn Văn Thiệu",
+    "detailFr": "République présidentielle du général Nguyễn Văn Thiệu",
+    "detailEs": "República presidencial del general Nguyễn Văn Thiệu",
+    "note": "The Second Republic, with a new constitution and an elected president and parliament"
    },
    {
     "from": "1975-04-30",
@@ -9333,10 +9368,10 @@
     "wikipedia": "Provisional Revolutionary Government of the Republic of South Vietnam",
     "fr": "République du Sud-Viêt Nam",
     "es": "República de Vietnam del Sur",
-    "note": "After the fall of Saigon",
-    "detail": "Provisional Revolutionary Government",
-    "detailFr": "Gouvernement révolutionnaire provisoire",
-    "detailEs": "Gobierno Revolucionario Provisional"
+    "detail": "Provisional Revolutionary Government, run by the North",
+    "detailFr": "Gouvernement révolutionnaire provisoire, dirigé par le Nord",
+    "detailEs": "Gobierno Revolucionario Provisional, dirigido por el Norte",
+    "note": "After the fall of Saigon, until reunification"
    }
   ]
  },
@@ -10876,22 +10911,37 @@
   "es": "Vietnam",
   "periods": [
    {
+    "from": "1802-06-01",
+    "name": "Empire of Vietnam",
+    "wikipedia": "Nguyễn dynasty",
+    "fr": "Empire du Viêt Nam",
+    "es": "Imperio de Vietnam",
+    "detail": "Absolute monarchy (Nguyễn emperors)",
+    "detailFr": "Monarchie absolue (empereurs Nguyễn)",
+    "detailEs": "Monarquía absoluta (emperadores Nguyễn)",
+    "note": "United by Emperor Gia Long in 1802 and named Việt Nam in 1804"
+   },
+   {
     "from": "1839-01-01",
     "name": "Đại Nam",
     "wikipedia": "Nguyễn dynasty",
     "fr": "Đại Nam",
     "es": "Đại Nam",
-    "note": "The empire under the Nguyễn dynasty",
-    "detail": "Nguyễn dynasty",
-    "detailFr": "dynastie Nguyễn",
-    "detailEs": "dinastía Nguyễn"
+    "detail": "Absolute monarchy (Nguyễn emperors)",
+    "detailFr": "Monarchie absolue (empereurs Nguyễn)",
+    "detailEs": "Monarquía absoluta (emperadores Nguyễn)",
+    "note": "Emperor Minh Mạng renames the empire Đại Nam, the \"Great South\""
    },
    {
     "from": "1976-07-02",
-    "name": "Vietnam",
+    "name": "Socialist Republic of Vietnam",
     "wikipedia": "Vietnam",
-    "fr": "Viêt Nam",
-    "es": "Vietnam"
+    "fr": "République socialiste du Viêt Nam",
+    "es": "República Socialista de Vietnam",
+    "detail": "One-party communist state",
+    "detailFr": "État communiste à parti unique",
+    "detailEs": "Estado comunista de partido único",
+    "note": "North and South reunited under the Communist Party; since the Đổi Mới reforms of 1986 the economy has been opened to the market, but not politics"
    }
   ]
  },
@@ -15913,6 +15963,58 @@
   "es": "Bunong",
   "notACountry": true,
   "indigenous": true,
-  "note": "The Bunong (Phnong, Mnong) of the Mondulkiri highlands, in free villages that no kingdom governed, until the first French posts around 1909; their chief Pou Tran Lung (N'Trang Lơng) fought the French from 1912 to 1935"
+  "note": "The Bunong (Phnong, Mnong) of the highlands of Mondulkiri and Đắk Nông, in free villages that no kingdom governed, until the first French posts around 1909; their chief Pou Tran Lung (N'Trang Lơng) fought the French from 1912 to 1935"
+ },
+ "Viet Minh": {
+  "wikipedia": "Viet Minh",
+  "fr": "Viêt Minh",
+  "es": "Viet Minh",
+  "notACountry": true,
+  "note": "The independence movement led by the communist Hồ Chí Minh; it proclaimed the Democratic Republic of Vietnam in September 1945 and beat the French in 1954"
+ },
+ "Bahnar and Sedang": {
+  "wikipedia": "Bahnar people",
+  "fr": "Bahnar et Sedang",
+  "es": "Bahnar y sedang",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Bahnar, Rengao and Sedang of the Kon Tum highlands, in free villages under their own elders; a French mission settled among them around 1850, and France took charge in 1889, after Mayréna's short-lived Kingdom of Sedang"
+ },
+ "Jarai": {
+  "wikipedia": "Jarai people",
+  "fr": "Jaraï",
+  "es": "Jarai",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Jarai of the Pleiku plateau, whose Kings of Fire and Water exchanged gifts with the courts of Huế and Phnom Penh but answered to neither, until the French province of 1905"
+ },
+ "Rade": {
+  "wikipedia": "Rade people",
+  "fr": "Rhadés",
+  "es": "Rade",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Rade (Ede) of the Đắk Lắk plateau, under their own village chiefs, until the French post of Buôn Ma Thuột in 1899"
+ },
+ "Koho and Maa": {
+  "wikipedia": "Koho people",
+  "fr": "Koho et Maa",
+  "es": "Koho y maa",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Koho, Maa, Churu and other peoples of the upper Đồng Nai, under their own village chiefs, until the French province of Haut-Donnaï in 1899"
+ },
+ "Champa": {
+  "wikipedia": "Principality of Thuận Thành",
+  "fr": "Champa",
+  "es": "Champa",
+  "note": "Panduranga, the last Cham kingdom, which the Vietnamese called Thuận Thành: a vassal of the Nguyễn, who chose its rulers, until Emperor Minh Mạng annexed it in 1832"
+ },
+ "Sip Song Chau Tai": {
+  "wikipedia": "Sip Song Chau Tai",
+  "fr": "Sip Song Chau Tai",
+  "es": "Sip Song Chau Tai",
+  "notACountry": true,
+  "note": "The twelve Tai chiefdoms of the northwest around Lai Châu, Sơn La and Điện Biên, tributaries of Vietnam, China and Luang Prabang; led by Đèo Văn Trị, they stayed out of French hands until 1889"
  }
 }
