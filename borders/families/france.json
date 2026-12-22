@@ -81,11 +81,10 @@
   },
   {
    "pieces": [
-    "VNM",
-    "KHM"
+    "VNM"
    ],
    "from": 1815,
-   "why": "French Indochina: Vietnam (Tonkin, Annam and Cochinchina, then the State of Vietnam) and Cambodia, with today's borders, until independence in 1953 and 1954, then North and South Vietnam until 1976; Laos has its own family"
+   "why": "French Indochina: Vietnam (Tonkin, Annam and Cochinchina, then the State of Vietnam), with today's borders, until 1954, then North and South Vietnam until 1976; Laos and Cambodia have their own families"
   },
   {
    "pieces": [
@@ -1242,28 +1241,6 @@
    ]
   },
   {
-   "date": "1953-11-09",
-   "what": "Cambodia becomes independent",
-   "source": {
-    "title": "Cambodia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Cambodia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KHM"
-     ],
-     "owner": "France",
-     "territory": "French Cambodia",
-     "source": {
-      "title": "French protectorate of Cambodia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
-     }
-    }
-   ]
-  },
-  {
    "date": "1950-05-02",
    "what": "France hands Chandernagore to India (de facto; the treaty is signed in 1951)",
    "source": {
@@ -1579,33 +1556,6 @@
        "url": "https://en.wikipedia.org/wiki/League_of_Nations_mandate"
       },
       "confirmed": "1922-07-20"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-11-17",
-   "what": "By the Washington Accord, Thailand gives back the land it annexed in 1941 in Cambodia and Laos",
-   "source": {
-    "title": "Franco-Thai War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "KHM-1778",
-      "KHM-1783",
-      "KHM-1777",
-      "KHM-1782",
-      "KHM-1781",
-      "KHM-1791",
-      "stung-treng-west"
-     ],
-     "owner": "Thailand",
-     "source": {
-      "title": "Franco-Thai War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
      }
     }
    ]
@@ -2001,44 +1951,6 @@
      "source": {
       "title": "French Cochinchina (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Cochinchina"
-     },
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-07-28",
-      "note": "Japanese troops stationed in all of French Indochina from July 1941, under the French administration; Japan takes full control on 9 March 1945",
-      "source": {
-       "title": "French Indochina in World War II (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "KHM-1795",
-      "KHM-1794",
-      "KHM-1793",
-      "KHM-1784",
-      "KHM-1801",
-      "KHM-1790",
-      "KHM-1786",
-      "KHM-1802",
-      "KHM-1797",
-      "KHM-1779",
-      "KHM-1780",
-      "KHM-1792",
-      "KHM-1800",
-      "KHM-1798",
-      "KHM-1785",
-      "KHM-1788",
-      "KHM-1787",
-      "KHM-1789",
-      "angkor"
-     ],
-     "owner": "France",
-     "territory": "French Cambodia",
-     "source": {
-      "title": "French protectorate of Cambodia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
      },
      "hatch": {
       "by": "Japan",
@@ -2808,35 +2720,6 @@
     },
     {
      "pieces": [
-      "KHM-1795",
-      "KHM-1794",
-      "KHM-1793",
-      "KHM-1784",
-      "KHM-1801",
-      "KHM-1790",
-      "KHM-1786",
-      "KHM-1802",
-      "KHM-1797",
-      "KHM-1779",
-      "KHM-1780",
-      "KHM-1792",
-      "KHM-1800",
-      "KHM-1798",
-      "KHM-1785",
-      "KHM-1788",
-      "KHM-1787",
-      "KHM-1789",
-      "angkor"
-     ],
-     "owner": "France",
-     "territory": "French Cambodia",
-     "source": {
-      "title": "French protectorate of Cambodia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
-     }
-    },
-    {
-     "pieces": [
       "VNM-456",
       "VNM-475",
       "VNM-474",
@@ -2851,34 +2734,6 @@
      "source": {
       "title": "Annam (French protectorate) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Annam_(French_protectorate)"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1941-05-09",
-   "what": "By the Treaty of Tokyo, France cedes to Thailand Battambang, most of Siem Reap and the land west of the Mekong in Laos and Cambodia",
-   "source": {
-    "title": "Franco-Thai War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "KHM-1778",
-      "KHM-1783",
-      "KHM-1777",
-      "KHM-1782",
-      "KHM-1781",
-      "KHM-1791",
-      "stung-treng-west"
-     ],
-     "owner": "France",
-     "territory": "French Cambodia",
-     "source": {
-      "title": "French protectorate of Cambodia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
      }
     }
    ]
@@ -4681,32 +4536,6 @@
    ]
   },
   {
-   "date": "1907-03-23",
-   "what": "By the Franco-Siamese Treaty of 1907, Siam cedes Battambang, Siem Reap and Sisophon to Cambodia",
-   "source": {
-    "title": "Franco-Siamese Treaty of 1907 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1907"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "KHM-1778",
-      "KHM-1783",
-      "KHM-1777",
-      "KHM-1782",
-      "KHM-1781",
-      "angkor"
-     ],
-     "owner": "Thailand",
-     "source": {
-      "title": "Rattanakosin Kingdom (1782–1932) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782–1932)"
-     }
-    }
-   ]
-  },
-  {
    "date": "1906-10-20",
    "what": "Britain and France agree to rule the New Hebrides jointly, as a condominium",
    "source": {
@@ -4829,41 +4658,6 @@
       "NER-800"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1904-02-13",
-   "what": "By the Franco-Siamese Treaty of 1904, Siam cedes Sainyabuli and the land west of the Mekong at Champasak to Laos, and Mlu Prey and Koh Kong to Cambodia; Stung Treng, with today's Ratanakiri, passes from Laos to Cambodia",
-   "source": {
-    "title": "Franco-Siamese Treaty of 1904 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1904"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "KHM-1779",
-      "KHM-1791",
-      "stung-treng-west"
-     ],
-     "owner": "Thailand",
-     "source": {
-      "title": "Rattanakosin Kingdom (1782–1932) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782–1932)"
-     }
-    },
-    {
-     "pieces": [
-      "KHM-1792",
-      "KHM-1795"
-     ],
-     "owner": "France",
-     "territory": "French Laos",
-     "source": {
-      "title": "French Laos (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Laos"
-     }
     }
    ]
   },
@@ -5448,28 +5242,6 @@
       "MLI-2688"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1893-10-03",
-   "what": "By the Franco-Siamese Treaty, after the Paknam incident, Siam cedes the land east of the Mekong, which becomes French Laos",
-   "source": {
-    "title": "Franco-Siamese crisis of 1893 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_crisis_of_1893"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KHM-1792",
-      "KHM-1795"
-     ],
-     "owner": "Thailand",
-     "source": {
-      "title": "Rattanakosin Kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782%E2%80%931932)"
-     }
     }
    ]
   },
@@ -6682,41 +6454,6 @@
      "source": {
       "title": "Loyalty Islands (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Loyalty_Islands"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1863-08-11",
-   "what": "King Norodom places Cambodia under French protection",
-   "source": {
-    "title": "French protectorate of Cambodia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KHM-1780",
-      "KHM-1784",
-      "KHM-1785",
-      "KHM-1786",
-      "KHM-1787",
-      "KHM-1788",
-      "KHM-1789",
-      "KHM-1790",
-      "KHM-1793",
-      "KHM-1794",
-      "KHM-1797",
-      "KHM-1798",
-      "KHM-1800",
-      "KHM-1801",
-      "KHM-1802"
-     ],
-     "owner": "Cambodia",
-     "source": {
-      "title": "French protectorate of Cambodia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
      }
     }
    ]
