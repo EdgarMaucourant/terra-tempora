@@ -39,13 +39,35 @@
     "nagar",
     "ghizer",
     "chilas",
-    "astore"
+    "astore",
+    "KAS"
    ],
    "from": 1815,
    "why": "Pakistan: today's provinces rebuilt back to 1815 with the Sikh Empire's conquests, Talpur Sindh, Bahawalpur, Kalat, the Afghan and tribal lands of the frontier, the northern states, Omani Gwadar and the accessions of 1947-48"
   }
  ],
  "changes": [
+  {
+   "date": "1984-04-13",
+   "what": "In Operation Meghdoot Indian troops take the Siachen glacier and the Saltoro ridge, beyond the end of the 1949 ceasefire line, which both India and Pakistan claim",
+   "source": {
+    "title": "Siachen conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siachen_conflict"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KAS"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Siachen Glacier (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siachen_Glacier"
+     }
+    }
+   ]
+  },
   {
    "date": "1972-12-20",
    "what": "After the Simla Agreement, Indian troops leave the Thar desert land of Sindh they took in December 1971 (rough date and line)",
@@ -299,6 +321,28 @@
      "source": {
       "title": "Gwadar (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Gwadar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-08-15",
+   "what": "British India is partitioned; the uninhabited Siachen glacier, beyond any line agreed in 1949 and 1972, is held by neither India nor Pakistan",
+   "source": {
+    "title": "Siachen Glacier (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siachen_Glacier"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KAS"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Raj",
+     "source": {
+      "title": "Siachen Glacier (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siachen_Glacier"
      }
     }
    ]
@@ -689,6 +733,28 @@
    ]
   },
   {
+   "date": "1858-11-01",
+   "what": "Queen Victoria's proclamation: the Crown takes over the East India Company's rule in India",
+   "source": {
+    "title": "Government of India Act 1858 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1858"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KAS"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+     }
+    }
+   ]
+  },
+  {
    "date": "1855-11-14",
    "what": "Dost Mohammad Khan takes Kandahar, with Pishin and Sibi, from his half-brothers",
    "source": {
@@ -798,6 +864,27 @@
       "baltistan",
       "astore",
       "PAK-1111"
+     ],
+     "owner": "Sikh Empire",
+     "source": {
+      "title": "Sikh Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1846-03-16",
+   "what": "By the Treaty of Amritsar the Siachen glacier, with Ladakh and Baltistan, passes to Gulab Singh's Jammu and Kashmir",
+   "source": {
+    "title": "Treaty of Amritsar (1846) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1846)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KAS"
      ],
      "owner": "Sikh Empire",
      "source": {
