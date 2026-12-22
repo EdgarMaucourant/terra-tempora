@@ -115,7 +115,6 @@
   },
   {
    "pieces": [
-    "BGD",
     "MMR",
     "LKA",
     "CAN-686"
@@ -1067,27 +1066,6 @@
      "source": {
       "title": "Emirate of Ras Al Khaimah (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1971-12-16",
-   "what": "East Pakistan becomes independent as Bangladesh after the Liberation War",
-   "source": {
-    "title": "Bangladesh Liberation War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BGD"
-     ],
-     "owner": "Pakistan",
-     "source": {
-      "title": "East Pakistan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_Pakistan"
      }
     }
    ]
@@ -3109,28 +3087,6 @@
        "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1947-08-15",
-   "what": "British India is partitioned into the independent dominions of India and Pakistan",
-   "source": {
-    "title": "Partition of India (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Partition_of_India"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "BGD"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Raj (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Raj"
-     },
-     "territory": "British Raj"
     }
    ]
   },
@@ -9648,7 +9604,6 @@
    "before": [
     {
      "pieces": [
-      "BGD",
       "MMR-3273",
       "MMR-3266",
       "MMR-3270",
