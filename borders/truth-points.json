@@ -15877,7 +15877,16 @@
     1898
    ],
    "realm": "Spain",
-   "why": "Spanish East Indies"
+   "why": "Spanish East Indies",
+   "heldBy": [
+    {
+     "years": [
+      1898,
+      1898
+     ],
+     "by": "Philippine Republic"
+    }
+   ]
   },
   {
    "place": "Jolo",
@@ -15913,19 +15922,6 @@
    ],
    "realm": "Sultanate of Sulu",
    "why": "Sultanate of Sulu, independent until Spain took Jolo in 1876"
-  },
-  {
-   "place": "Marawi (before 1895)",
-   "lonLat": [
-    124.3,
-    7.9
-   ],
-   "years": [
-    1860,
-    1894
-   ],
-   "realm": null,
-   "why": "Lanao sultanates, not held by Spain until 1895"
   },
   {
    "place": "Hagåtña (Spanish)",
@@ -16192,19 +16188,6 @@
    ],
    "realm": "Spain",
    "why": "Spanish from Lerena's expedition of 1843"
-  },
-  {
-   "place": "Davao (before 1848)",
-   "lonLat": [
-    125.5,
-    7.3
-   ],
-   "years": [
-    1815,
-    1847
-   ],
-   "realm": null,
-   "why": "Davao Gulf not held by Spain before 1848"
   },
   {
    "place": "Basilan (before 1848)",
@@ -38986,6 +38969,516 @@
    ],
    "realm": "Tibet",
    "why": "Given back by the Treaty of Thapathali, 1856"
+  },
+  {
+   "place": "Tawi-Tawi (Bates Treaty)",
+   "lonLat": [
+    120.0,
+    5.2
+   ],
+   "years": [
+    1899,
+    1903
+   ],
+   "realm": "Sultanate of Sulu",
+   "why": "Under the United States by the Bates Treaty of 1899"
+  },
+  {
+   "place": "Marawi",
+   "lonLat": [
+    124.29,
+    7.95
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Lanao sultanates",
+   "why": "Maranao stronghold until the Spanish expedition of March 1895"
+  },
+  {
+   "place": "Marawi (between Spain and the US)",
+   "lonLat": [
+    124.29,
+    7.95
+   ],
+   "years": [
+    1898,
+    1902
+   ],
+   "realm": "Lanao sultanates",
+   "why": "Abandoned by Spain in 1898"
+  },
+  {
+   "place": "Cotabato",
+   "lonLat": [
+    124.24,
+    7.21
+   ],
+   "years": [
+    1815,
+    1860
+   ],
+   "realm": "Sultanate of Maguindanao",
+   "why": "Seat of the sultanate before the Spanish fort of 1861"
+  },
+  {
+   "place": "Cotabato (Spanish)",
+   "lonLat": [
+    124.24,
+    7.21
+   ],
+   "years": [
+    1861,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Spanish fort from 1861"
+  },
+  {
+   "place": "Dulawan (Datu Piang)",
+   "lonLat": [
+    124.5,
+    7.0
+   ],
+   "years": [
+    1815,
+    1886
+   ],
+   "realm": "Sultanate of Buayan",
+   "why": "Capital of Buayan"
+  },
+  {
+   "place": "Ipil, Sibugay",
+   "lonLat": [
+    122.6,
+    7.8
+   ],
+   "years": [
+    1815,
+    1842
+   ],
+   "realm": "Sultanate of Maguindanao",
+   "why": "Ceded by Datu Dakula of Sibugay in 1843"
+  },
+  {
+   "place": "Pagadian",
+   "lonLat": [
+    123.43,
+    7.85
+   ],
+   "years": [
+    1815,
+    1860
+   ],
+   "realm": "Sultanate of Maguindanao",
+   "why": "Illana Bay, under Maguindanao"
+  },
+  {
+   "place": "Malaybalay",
+   "lonLat": [
+    125.13,
+    8.15
+   ],
+   "years": [
+    1815,
+    1876
+   ],
+   "realm": "Lumad peoples",
+   "why": "Before the accord with Spain of June 1877"
+  },
+  {
+   "place": "Malaybalay (Spanish)",
+   "lonLat": [
+    125.13,
+    8.15
+   ],
+   "years": [
+    1877,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Accord of June 1877"
+  },
+  {
+   "place": "Bunawan, Agusan",
+   "lonLat": [
+    125.95,
+    8.2
+   ],
+   "years": [
+    1815,
+    1876
+   ],
+   "realm": "Lumad peoples",
+   "why": "Manobo land before the Jesuit missions of 1877"
+  },
+  {
+   "place": "Koronadal",
+   "lonLat": [
+    124.85,
+    6.45
+   ],
+   "years": [
+    1815,
+    1902
+   ],
+   "realm": "Lumad peoples",
+   "why": "Blaan and Tboli highlands"
+  },
+  {
+   "place": "Tagum, Davao",
+   "lonLat": [
+    125.75,
+    7.45
+   ],
+   "years": [
+    1815,
+    1847
+   ],
+   "realm": "Lumad peoples",
+   "why": "Before the Spanish conquest of the Davao Gulf"
+  },
+  {
+   "place": "Davao (Datu Bago)",
+   "lonLat": [
+    125.45,
+    7.2
+   ],
+   "years": [
+    1815,
+    1847
+   ],
+   "realm": "Sultanate of Buayan",
+   "why": "Datu Bago, vassal of Buayan, until the Spanish conquest of 1848"
+  },
+  {
+   "place": "Baguio",
+   "lonLat": [
+    120.6,
+    16.42
+   ],
+   "years": [
+    1815,
+    1845
+   ],
+   "realm": "Igorot peoples",
+   "why": "Ibaloi land before the Spanish district of 1846"
+  },
+  {
+   "place": "Danao, Bohol",
+   "lonLat": [
+    124.2,
+    9.95
+   ],
+   "years": [
+    1815,
+    1828
+   ],
+   "realm": "Dagohoy's followers",
+   "why": "Dagohoy's headquarters"
+  },
+  {
+   "place": "Danao, Bohol (Spanish)",
+   "lonLat": [
+    124.2,
+    9.95
+   ],
+   "years": [
+    1829,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Spanish from August 1829",
+   "heldBy": [
+    {
+     "years": [
+      1898,
+      1898
+     ],
+     "by": "Philippine Republic"
+    }
+   ]
+  },
+  {
+   "place": "Puerto Princesa",
+   "lonLat": [
+    118.72,
+    9.8
+   ],
+   "years": [
+    1815,
+    1871
+   ],
+   "realm": "Peoples of Palawan",
+   "why": "Before the Spanish settlement of March 1872"
+  },
+  {
+   "place": "Brooke's Point",
+   "lonLat": [
+    117.8,
+    8.85
+   ],
+   "years": [
+    1815,
+    1877
+   ],
+   "realm": "Sultanate of Sulu",
+   "why": "Coast under Sulu until the treaty of 1878"
+  },
+  {
+   "place": "Mapun",
+   "lonLat": [
+    118.5,
+    7.0
+   ],
+   "years": [
+    1815,
+    1899
+   ],
+   "realm": "Sultanate of Sulu",
+   "why": "Island of Sulu, Spanish until November 1900",
+   "heldBy": [
+    {
+     "years": [
+      1876,
+      1899
+     ],
+     "by": "Spain"
+    }
+   ]
+  },
+  {
+   "place": "Taytay, Palawan",
+   "lonLat": [
+    119.4,
+    10.6
+   ],
+   "years": [
+    1815,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Spanish fort since the 17th century"
+  },
+  {
+   "place": "Iloilo",
+   "lonLat": [
+    122.5,
+    10.85
+   ],
+   "years": [
+    1860,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Spanish until December 1898",
+   "heldBy": [
+    {
+     "years": [
+      1898,
+      1898
+     ],
+     "by": "Philippine Republic"
+    }
+   ]
+  },
+  {
+   "place": "Bacolod",
+   "lonLat": [
+    123.0,
+    10.6
+   ],
+   "years": [
+    1815,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Spanish until November 1898",
+   "heldBy": [
+    {
+     "years": [
+      1898,
+      1898
+     ],
+     "by": "Republic of Negros"
+    }
+   ]
+  },
+  {
+   "place": "Catbalogan, Samar",
+   "lonLat": [
+    125.0,
+    11.8
+   ],
+   "years": [
+    1899,
+    1945
+   ],
+   "realm": "United States",
+   "why": "Held by the Philippine Republic until January 1900",
+   "heldBy": [
+    {
+     "years": [
+      1899,
+      1899
+     ],
+     "by": "Philippine Republic"
+    },
+    {
+     "years": [
+      1942,
+      1943
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Naga, Bicol",
+   "lonLat": [
+    123.25,
+    13.65
+   ],
+   "years": [
+    1899,
+    1945
+   ],
+   "realm": "United States",
+   "why": "Held by the Philippine Republic until February 1900",
+   "heldBy": [
+    {
+     "years": [
+      1899,
+      1899
+     ],
+     "by": "Philippine Republic"
+    },
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Imus, Cavite",
+   "lonLat": [
+    120.9,
+    14.35
+   ],
+   "years": [
+    1890,
+    1898
+   ],
+   "realm": "Spain",
+   "why": "Held by the Katipunan at the end of 1896",
+   "heldBy": [
+    {
+     "years": [
+      1896,
+      1896
+     ],
+     "by": "Katipunan"
+    },
+    {
+     "years": [
+      1898,
+      1898
+     ],
+     "by": "Philippine Republic"
+    }
+   ]
+  },
+  {
+   "place": "Vigan",
+   "lonLat": [
+    120.45,
+    17.55
+   ],
+   "years": [
+    1900,
+    1945
+   ],
+   "realm": "United States",
+   "why": "Japanese from December 1941",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Davao",
+   "lonLat": [
+    125.45,
+    7.2
+   ],
+   "years": [
+    1899,
+    1945
+   ],
+   "realm": "United States",
+   "why": "Japanese from December 1941",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Cagayan de Oro",
+   "lonLat": [
+    124.62,
+    8.4
+   ],
+   "years": [
+    1900,
+    1945
+   ],
+   "realm": "United States",
+   "why": "Japanese from May 1942",
+   "heldBy": [
+    {
+     "years": [
+      1942,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Olongapo",
+   "lonLat": [
+    120.32,
+    14.86
+   ],
+   "years": [
+    1946,
+    1970
+   ],
+   "realm": "Philippines",
+   "why": "Governed by the US Navy until December 1959",
+   "heldBy": [
+    {
+     "years": [
+      1946,
+      1958
+     ],
+     "by": "United States"
+    }
+   ]
   }
  ]
 }
