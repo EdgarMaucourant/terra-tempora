@@ -81,7 +81,6 @@
     "TZA",
     "KEN",
     "UGA",
-    "MYS",
     "SGP",
     "NGA",
     "SLE",
@@ -1838,16 +1837,6 @@
    "before": [
     {
      "pieces": [
-      "MYS"
-     ],
-     "owner": "Malaya",
-     "source": {
-      "title": "Federation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-     }
-    },
-    {
-     "pieces": [
       "SGP"
      ],
      "owner": "United Kingdom",
@@ -1856,29 +1845,6 @@
       "url": "https://en.wikipedia.org/wiki/State_of_Singapore"
      },
      "territory": "Singapore"
-    },
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Crown Colony of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Sarawak"
-     },
-     "territory": "Crown Colony of Sarawak"
-    },
-    {
-     "pieces": [
-      "MYS-1186",
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Borneo"
-     },
-     "territory": "North Borneo"
     }
    ]
   },
@@ -2441,40 +2407,6 @@
    ]
   },
   {
-   "date": "1957-08-31",
-   "what": "Malaya becomes independent",
-   "source": {
-    "title": "Federation of Malaya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1137",
-      "MYS-1139",
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1145",
-      "MYS-1143",
-      "MYS-1147",
-      "MYS-1149",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-     },
-     "territory": "Malaya"
-    }
-   ]
-  },
-  {
    "date": "1957-03-08",
    "what": "Israel withdraws from the Sinai and the Gaza Strip, handing over to UN forces",
    "source": {
@@ -2904,40 +2836,6 @@
    ]
   },
   {
-   "date": "1948-02-01",
-   "what": "The Malayan Union becomes the Federation of Malaya",
-   "source": {
-    "title": "Federation of Malaya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1137",
-      "MYS-1139",
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1145",
-      "MYS-1143",
-      "MYS-1147",
-      "MYS-1149",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Malayan Union (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Malayan_Union"
-     },
-     "territory": "Malayan Union"
-    }
-   ]
-  },
-  {
    "date": "1947-09-15",
    "what": "The peace treaty with Italy comes into force: Italy gives up Libya, Eritrea and Somalia, which Britain and France have occupied since 1941–43",
    "source": {
@@ -3165,50 +3063,6 @@
    ]
   },
   {
-   "date": "1946-07-15",
-   "what": "Labuan joins the new colony of North Borneo",
-   "source": {
-    "title": "North Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North_Borneo"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Straits Settlements (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
-     },
-     "territory": "Straits Settlements"
-    }
-   ]
-  },
-  {
-   "date": "1946-07-01",
-   "what": "The last White Rajah cedes Sarawak to the British Crown",
-   "source": {
-    "title": "Raj of Sarawak (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Raj of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-     },
-     "territory": "Raj of Sarawak"
-    }
-   ]
-  },
-  {
    "date": "1946-05-25",
    "what": "Transjordan becomes independent as the Hashemite Kingdom of Transjordan",
    "source": {
@@ -3252,9 +3106,7 @@
    "before": [
     {
      "pieces": [
-      "SGP",
-      "MYS-1139",
-      "MYS-1145"
+      "SGP"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -3262,37 +3114,6 @@
       "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
      },
      "territory": "Straits Settlements"
-    },
-    {
-     "pieces": [
-      "MYS-1137",
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1147",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-     },
-     "territory": "Federated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1143",
-      "MYS-1140",
-      "MYS-1141",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Unfederated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Unfederated_Malay_States"
-     },
-     "territory": "Unfederated Malay States"
     }
    ]
   },
@@ -3307,115 +3128,7 @@
    "before": [
     {
      "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Unfederated Malay States",
-     "hatch": {
-      "by": "Thailand",
-      "since": "1943-10-18",
-      "note": "Handed by Japan to Thailand in October 1943, until the end of the war",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Federated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-28",
-      "note": "Occupied by Japan in the Malayan campaign of December 1941 to February 1942, until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1139"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Straits Settlements",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-28",
-      "note": "Occupied by Japan in the Malayan campaign of December 1941 to February 1942, until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1147",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Federated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-02-15",
-      "note": "Occupied by Japan from the fall of Singapore on 15 February 1942 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1143"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Unfederated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-02-15",
-      "note": "Occupied by Japan from the fall of Singapore on 15 February 1942 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "SGP",
-      "MYS-1145"
+      "SGP"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -3446,26 +3159,6 @@
    "before": [
     {
      "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "Raj of Sarawak",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-24",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    },
-    {
-     "pieces": [
       "BRN"
      ],
      "owner": "United Kingdom",
@@ -3477,46 +3170,6 @@
      "hatch": {
       "by": "Japan",
       "since": "1941-12-22",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1186"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "North Borneo",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-01-19",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "Straits Settlements",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-01-03",
       "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
       "source": {
        "title": "Japanese occupation of British Borneo (Wikipedia)",
@@ -3665,40 +3318,6 @@
       "source": {
        "title": "Japanese occupation of the Gilbert Islands (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1943-10-18",
-   "what": "Japan hands Perlis, Kedah, Kelantan and Terengganu to Thailand",
-   "source": {
-    "title": "Japanese occupation of Malaya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Unfederated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-28",
-      "note": "Occupied by Japan in the Malayan campaign of December 1941 to February 1942, until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
       }
      }
     }
@@ -3929,34 +3548,7 @@
    "before": [
     {
      "pieces": [
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1147",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-     },
-     "territory": "Federated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1143"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Unfederated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Unfederated_Malay_States"
-     },
-     "territory": "Unfederated Malay States"
-    },
-    {
-     "pieces": [
-      "SGP",
-      "MYS-1145"
+      "SGP"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -4004,97 +3596,6 @@
    ]
   },
   {
-   "date": "1942-01-19",
-   "what": "Japan takes Sandakan and the rest of North Borneo",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1186"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Borneo"
-     },
-     "territory": "North Borneo"
-    }
-   ]
-  },
-  {
-   "date": "1942-01-03",
-   "what": "Japan occupies Labuan",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Straits Settlements (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
-     },
-     "territory": "Straits Settlements"
-    }
-   ]
-  },
-  {
-   "date": "1941-12-28",
-   "what": "By the end of December 1941 Japan holds northern Malaya: Kedah, Perlis, Penang, Kelantan, Terengganu and most of Perak",
-   "source": {
-    "title": "Malayan campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Malayan_campaign"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Unfederated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Unfederated_Malay_States"
-     },
-     "territory": "Unfederated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-     },
-     "territory": "Federated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1139"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Straits Settlements (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
-     },
-     "territory": "Straits Settlements"
-    }
-   ]
-  },
-  {
    "date": "1941-12-25",
    "what": "Hong Kong surrenders to Japan on Christmas Day",
    "source": {
@@ -4113,28 +3614,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Hong_Kong"
      },
      "territory": "British Hong Kong"
-    }
-   ]
-  },
-  {
-   "date": "1941-12-24",
-   "what": "Japan takes Kuching, the capital of Sarawak",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Raj of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-     },
-     "territory": "Raj of Sarawak"
     }
    ]
   },
@@ -6431,30 +5910,6 @@
    ]
   },
   {
-   "date": "1909-07-09",
-   "what": "By the Anglo-Siamese Treaty, Siam hands Kedah, Perlis, Kelantan and Terengganu to Britain",
-   "source": {
-    "title": "Anglo-Siamese Treaty of 1909 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Siamese_Treaty_of_1909"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1140",
-      "MYS-1141",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "Thailand",
-     "source": {
-      "title": "Anglo-Siamese Treaty of 1909 (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Siamese_Treaty_of_1909"
-     }
-    }
-   ]
-  },
-  {
    "date": "1908-11-15",
    "what": "Belgium annexes the Congo Free State, with the Lado Enclave",
    "source": {
@@ -6555,28 +6010,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Central_Africa_Protectorate"
      },
      "territory": "British Central Africa Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1907-01-01",
-   "what": "Labuan joins the Straits Settlements",
-   "source": {
-    "title": "Crown Colony of Labuan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Labuan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Crown Colony of Labuan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Labuan"
-     },
-     "territory": "Crown Colony of Labuan"
     }
    ]
   },
@@ -7570,63 +7003,6 @@
    ]
   },
   {
-   "date": "1895-07-01",
-   "what": "Perak, Selangor, Negeri Sembilan and Pahang form the Federated Malay States",
-   "source": {
-    "title": "Federated Malay States (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Perak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Perak"
-     },
-     "territory": "Perak"
-    },
-    {
-     "pieces": [
-      "MYS-1148",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Selangor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Selangor"
-     },
-     "territory": "Selangor"
-    },
-    {
-     "pieces": [
-      "MYS-1147"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Pahang (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Pahang"
-     },
-     "territory": "Pahang"
-    },
-    {
-     "pieces": [
-      "MYS-1146"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Negeri Sembilan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan"
-     },
-     "territory": "Negeri Sembilan"
-    }
-   ]
-  },
-  {
    "date": "1895-02-12",
    "what": "Japan takes Weihaiwei from China",
    "source": {
@@ -8110,27 +7486,6 @@
    ]
   },
   {
-   "date": "1889-06-01",
-   "what": "The states of Sri Menanti accept a British Resident: most of Negeri Sembilan comes under British protection",
-   "source": {
-    "title": "Negeri Sembilan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1146"
-     ],
-     "owner": "Negeri Sembilan",
-     "source": {
-      "title": "Negeri Sembilan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan"
-     }
-    }
-   ]
-  },
-  {
    "date": "1889-05-02",
    "what": "Italy takes the Eritrean highlands; by the Treaty of Wuchale Ethiopia recognises its hold (the colony of Eritrea is proclaimed on 1 January 1890)",
    "source": {
@@ -8274,27 +7629,6 @@
    ]
   },
   {
-   "date": "1888-10-08",
-   "what": "Pahang accepts a British Resident",
-   "source": {
-    "title": "Pahang (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Pahang"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1147"
-     ],
-     "owner": "Pahang",
-     "source": {
-      "title": "Pahang (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Pahang"
-     }
-    }
-   ]
-  },
-  {
    "date": "1888-09-17",
    "what": "Brunei becomes a British protectorate",
    "source": {
@@ -8370,27 +7704,6 @@
      "source": {
       "title": "Aden Protectorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1888-06-14",
-   "what": "Sarawak becomes a British protectorate",
-   "source": {
-    "title": "Raj of Sarawak (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "Raj of Sarawak",
-     "source": {
-      "title": "Raj of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
      }
     }
    ]
@@ -8525,27 +7838,6 @@
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
      },
      "territory": "Gold Coast"
-    }
-   ]
-  },
-  {
-   "date": "1885-12-11",
-   "what": "By a treaty with Britain, Johor puts its foreign affairs in British hands",
-   "source": {
-    "title": "Johor Sultanate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1143"
-     ],
-     "owner": "Johor Sultanate",
-     "source": {
-      "title": "Johor Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
-     }
     }
    ]
   },
@@ -8911,27 +8203,6 @@
    ]
   },
   {
-   "date": "1881-11-01",
-   "what": "The British North Borneo Company receives its royal charter",
-   "source": {
-    "title": "North Borneo Chartered Company (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North_Borneo_Chartered_Company"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1186"
-     ],
-     "owner": null,
-     "source": {
-      "title": "North Borneo Chartered Company (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Borneo_Chartered_Company"
-     }
-    }
-   ]
-  },
-  {
    "date": "1881-05-13",
    "what": "Rotuma is ceded to Britain and joins the Colony of Fiji",
    "source": {
@@ -9048,29 +8319,6 @@
    ]
   },
   {
-   "date": "1874-08-01",
-   "what": "The Sultan of Selangor accepts a British Resident",
-   "source": {
-    "title": "Selangor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Selangor"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1148",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "Selangor",
-     "source": {
-      "title": "Selangor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Selangor"
-     }
-    }
-   ]
-  },
-  {
    "date": "1874-07-24",
    "what": "Lagos is joined to the new Gold Coast Colony",
    "source": {
@@ -9089,27 +8337,6 @@
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
      },
      "territory": "Lagos Colony"
-    }
-   ]
-  },
-  {
-   "date": "1874-01-20",
-   "what": "By the Treaty of Pangkor, Perak accepts a British Resident",
-   "source": {
-    "title": "Pangkor Treaty of 1874 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Pangkor_Treaty_of_1874"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "Perak",
-     "source": {
-      "title": "Pangkor Treaty of 1874 (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Pangkor_Treaty_of_1874"
-     }
     }
    ]
   },
@@ -9497,48 +8724,6 @@
    ]
   },
   {
-   "date": "1846-12-18",
-   "what": "The Sultan of Brunei cedes Labuan to Britain",
-   "source": {
-    "title": "Labuan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Labuan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "Brunei",
-     "source": {
-      "title": "Labuan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Labuan"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1841-09-24",
-   "what": "The Sultan of Brunei makes James Brooke Rajah of Sarawak",
-   "source": {
-    "title": "Raj of Sarawak (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "Brunei",
-     "source": {
-      "title": "Brunei (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Brunei"
-     }
-    }
-   ]
-  },
-  {
    "date": "1841-01-26",
    "what": "British forces take possession of Hong Kong Island",
    "source": {
@@ -9771,8 +8956,6 @@
    "before": [
     {
      "pieces": [
-      "MYS-1139",
-      "MYS-1145",
       "SGP"
      ],
      "owner": "United Kingdom",
@@ -9781,28 +8964,6 @@
       "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
      },
      "territory": "Company rule in India"
-    }
-   ]
-  },
-  {
-   "date": "1825-03-01",
-   "what": "By the Anglo-Dutch Treaty of 1824, the Netherlands hands Malacca to Britain in exchange for Bencoolen",
-   "source": {
-    "title": "Dutch Malacca (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1145"
-     ],
-     "owner": "Netherlands",
-     "source": {
-      "title": "Dutch Malacca (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-     },
-     "territory": "Dutch Malacca"
     }
    ]
   },
@@ -9862,28 +9023,6 @@
       "title": "Johor Sultanate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
      }
-    }
-   ]
-  },
-  {
-   "date": "1818-09-21",
-   "what": "Britain hands Malacca back to the Netherlands after the Napoleonic Wars",
-   "source": {
-    "title": "Dutch Malacca (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1145"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Dutch Malacca (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-     },
-     "territory": "Company rule in India"
     }
    ]
   },

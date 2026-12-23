@@ -6528,7 +6528,42 @@
   "wikipedia": "Malaysia",
   "wikidata": "Q833",
   "fr": "Malaisie",
-  "es": "Malasia"
+  "es": "Malasia",
+  "periods": [
+   {
+    "from": "1963-09-16",
+    "name": "Malaysia",
+    "wikipedia": "Malaysia",
+    "fr": "Malaisie",
+    "es": "Malasia",
+    "detail": "Federal parliamentary monarchy",
+    "detailFr": "Monarchie parlementaire fédérale",
+    "detailEs": "Monarquía parlamentaria federal",
+    "note": "Malaya, Singapore, Sarawak and North Borneo (Sabah) joined in one federation; the Malay rulers elect one of themselves as king for five years"
+   },
+   {
+    "from": "1969-05-15",
+    "name": "Malaysia",
+    "wikipedia": "13 May incident",
+    "fr": "Malaisie",
+    "es": "Malasia",
+    "detail": "Emergency rule by the National Operations Council",
+    "detailFr": "État d'urgence, Conseil national des opérations",
+    "detailEs": "Estado de emergencia, Consejo Nacional de Operaciones",
+    "note": "After the riots of 13 May 1969 parliament is suspended and a council under Tun Abdul Razak governs"
+   },
+   {
+    "from": "1971-02-20",
+    "name": "Malaysia",
+    "wikipedia": "Malaysia",
+    "fr": "Malaisie",
+    "es": "Malasia",
+    "detail": "Federal parliamentary monarchy",
+    "detailFr": "Monarchie parlementaire fédérale",
+    "detailEs": "Monarquía parlamentaria federal",
+    "note": "Parliament sits again, and the New Economic Policy begins to favour the Malays and other indigenous peoples"
+   }
+  ]
  },
  "Maldives": {
   "wikipedia": "Maldives",
@@ -11420,7 +11455,20 @@
   "wikipedia": "Federation of Malaya",
   "wikidata": "Q1479726",
   "fr": "Malaya",
-  "es": "Malaya"
+  "es": "Malaya",
+  "periods": [
+   {
+    "from": "1948-02-01",
+    "name": "Federation of Malaya",
+    "wikipedia": "Federation of Malaya",
+    "fr": "Fédération de Malaya",
+    "es": "Federación de Malaya",
+    "detail": "Federal parliamentary monarchy",
+    "detailFr": "Monarchie parlementaire fédérale",
+    "detailEs": "Monarquía parlamentaria federal",
+    "note": "The nine Malay states with Penang and Malacca, a British protectorate and then independent from 1957"
+   }
+  ]
  },
  "Crown Colony of Sarawak": {
   "wikipedia": "Crown Colony of Sarawak",
@@ -11946,7 +11994,10 @@
   "wikipedia": "Johor Sultanate",
   "wikidata": "Q1150344",
   "fr": "Sultanat de Johor",
-  "es": "Sultanato de Johor"
+  "es": "Sultanato de Johor",
+  "group": "British Malaya",
+  "groupFrom": "1895-07-01",
+  "groupUntil": "1909-07-09"
  },
  "Khanate of Kalat": {
   "wikipedia": "Khanate of Kalat",
@@ -16016,5 +16067,92 @@
   "es": "Sip Song Chau Tai",
   "notACountry": true,
   "note": "The twelve Tai chiefdoms of the northwest around Lai Châu, Sơn La and Điện Biên, tributaries of Vietnam, China and Luang Prabang; led by Đèo Văn Trị, they stayed out of French hands until 1889"
+ },
+ "Kedah Sultanate": {
+  "wikipedia": "Kedah Sultanate",
+  "fr": "Sultanat de Kedah",
+  "es": "Sultanato de Kedah",
+  "note": "The oldest Malay sultanate, which sent golden flowers to Bangkok as tribute. Siam conquered it in 1821, put its sultan back in 1842 as a tributary, and gave it up to Britain in 1909",
+  "periods": [
+   {
+    "from": "1842-01-01",
+    "name": "Kedah (Siam)",
+    "fr": "Kedah (Siam)",
+    "es": "Kedah (Siam)",
+    "wikipedia": "Kedah Sultanate",
+    "withOwner": false,
+    "note": "A tributary state of Siam, under its own ruler"
+   }
+  ]
+ },
+ "Perlis": {
+  "wikipedia": "Perlis",
+  "fr": "Perlis",
+  "es": "Perlis",
+  "notACountry": true,
+  "note": "Split from Kedah by Siam in 1843 under Raja Syed Hussain Jamalullail, whose family still reigns",
+  "periods": [
+   {
+    "from": "1843-05-20",
+    "name": "Perlis (Siam)",
+    "fr": "Perlis (Siam)",
+    "es": "Perlis (Siam)",
+    "wikipedia": "Perlis",
+    "withOwner": false,
+    "note": "A tributary state of Siam, under its own ruler"
+   }
+  ]
+ },
+ "Kelantan": {
+  "wikipedia": "Kelantan",
+  "fr": "Kelantan",
+  "es": "Kelantan",
+  "note": "United under its own sultans around 1800; it sent tribute to Siam, which gained a real say in its affairs only with the treaty of 1902",
+  "periods": [
+   {
+    "from": "1902-12-05",
+    "name": "Kelantan (Siam)",
+    "fr": "Kelantan (Siam)",
+    "es": "Kelantan (Siam)",
+    "wikipedia": "Kelantan",
+    "withOwner": false,
+    "note": "A tributary state of Siam, under its own ruler"
+   }
+  ]
+ },
+ "Terengganu": {
+  "wikipedia": "Terengganu",
+  "fr": "Terengganu",
+  "es": "Terengganu",
+  "note": "A sultanate since the 1720s; every three years it sent golden flowers to Siam, but governed itself until the British took over in 1909"
+ },
+ "Sungai Ujong": {
+  "wikipedia": "Seremban",
+  "fr": "Sungai Ujong",
+  "es": "Sungai Ujong",
+  "notACountry": true,
+  "note": "The tin-rich chiefdom around Seremban, the first of the Negeri Sembilan to take a British Resident, in 1874"
+ },
+ "Naning": {
+  "wikipedia": "Naning",
+  "fr": "Naning",
+  "es": "Naning",
+  "notACountry": true,
+  "note": "A Minangkabau chiefdom behind Malacca that ran its own affairs, until its chief Dol Said refused to pay Britain a tenth of the harvest and lost the Naning War of 1831-32"
+ },
+ "Muar": {
+  "wikipedia": "Ali Iskandar of Johor",
+  "fr": "Muar",
+  "es": "Muar",
+  "notACountry": true,
+  "note": "The Kesang territory, all that was left to Sultan Ali when he gave Johor up to the Temenggong in 1855; it joined Johor after his death in 1877"
+ },
+ "Dusun and Murut": {
+  "wikipedia": "Kadazan-Dusun",
+  "fr": "Dusun et Murut",
+  "es": "Dusun y murut",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Dusun and Murut of the hills and valleys of inland Sabah, in villages under their own headmen, which neither Brunei nor Sulu governed; the North Borneo Company took charge around 1900"
  }
 }
