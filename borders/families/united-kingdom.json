@@ -3149,37 +3149,6 @@
    ]
   },
   {
-   "date": "1945-09-10",
-   "what": "The Japanese forces in British Borneo surrender on Labuan",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BRN"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "Brunei",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-22",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1945-08-30",
    "what": "British forces return to Hong Kong after Japan's surrender",
    "source": {
@@ -3205,6 +3174,37 @@
       "source": {
        "title": "Japanese occupation of Hong Kong (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Hong_Kong"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-06-29",
+   "what": "Australian troops, who landed at Muara on 10 June, reach Seria and complete the liberation of Brunei",
+   "source": {
+    "title": "Seria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Seria"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BRN"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Japanese occupation of British Borneo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
+     },
+     "territory": "Brunei",
+     "hatch": {
+      "by": "Japan",
+      "since": "1941-12-22",
+      "note": "Occupied by Japan from December 1941 until Australian troops freed it in June 1945",
+      "source": {
+       "title": "Japanese occupation of British Borneo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
       }
      }
     }
