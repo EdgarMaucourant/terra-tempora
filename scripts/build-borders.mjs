@@ -352,7 +352,7 @@ function addYear(year, groups) {
 const pieceArea = new Map([...pieces.values()].map((p) => [p.id, polygonsOf(p.geometry).reduce((s, poly) => s + sphereArea(poly[0]), 0)]));
 
 /** The change that explains a group of pieces at a year: the latest one up to it, else the next one after. */
-function changeFor(ids, year) {
+function changeFor(ids, year, indigenous) {
   const set = new Set(ids);
   const total = ids.reduce((s, id) => s + pieceArea.get(id), 0);
   // Only changes of owner or territory: a hatching beginning (Indonesia
@@ -361,7 +361,12 @@ function changeFor(ids, year) {
   // explain the rest of it.
   const touched = (c) => c.before.reduce((s, b) => s + b.ids.filter((id) => set.has(id)).reduce((t, id) => t + pieceArea.get(id), 0), 0);
   const touching = changes.filter((c) => !c.hatchOnly && touched(c) >= total * 0.01);
-  return touching.find((c) => c.year <= year) ?? touching.findLast((c) => c.year > year) ?? null;
+  const pick = (list) => list.find((c) => c.year <= year) ?? list.findLast((c) => c.year > year) ?? null;
+  // Indigenous land is often cut out of a province, and named again whenever
+  // the land around it changes hands: the cession of Taiwan to Japan in 1895
+  // says nothing of the Bunun mountains, so only a change that moved it counts.
+  const moved = (c) => ids.reduce((s, id) => s + (c.moved.has(id) ? pieceArea.get(id) : 0), 0) >= total * 0.01;
+  return (indigenous && pick(touching.filter(moved))) || pick(touching);
 }
 
 /**
@@ -438,7 +443,8 @@ function periodOf(name, year) {
   return periods.sort((a, b) => b.from.localeCompare(a.from))[0];
 }
 
-// Changes that only begin or end a hatching, found by walking back once.
+// The pieces whose owner or territory each change really moved, and the changes
+// that only begin or end a hatching, found by walking back once.
 {
   const walk = new Map(state);
   for (const c of changes) {
@@ -448,10 +454,16 @@ function periodOf(name, year) {
         return after && b.owner === after.owner && (b.territory ?? null) === (after.territory ?? null);
       }),
     );
+    const was = new Map();
     for (const b of c.before) {
       const value = b.owner ? { owner: b.owner, ...(b.territory && { territory: b.territory }), ...(b.hatch && { hatch: b.hatch }) } : null;
-      for (const id of b.ids) walk.set(id, value);
+      for (const id of b.ids) {
+        if (!was.has(id)) was.set(id, walk.get(id));
+        walk.set(id, value);
+      }
     }
+    const land = (v) => (v ? `${v.owner}|${v.territory ?? ""}` : null);
+    c.moved = new Set([...was].filter(([id, v]) => land(v) !== land(walk.get(id))).map(([id]) => id));
   }
 }
 
@@ -559,7 +571,7 @@ for (let year = TODAY; year >= firstReviewed; year--) {
     // (Third Republic) is shown on hover, not in the name.
     const display = g.meta.partOf ? (owner ? `${period ?? g.meta.name} (${owner})` : period) : countryName(g.meta.name, year)?.en;
     const regime = g.meta.partOf ? undefined : regimeOf(g.meta.name, year);
-    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year), year, g.ids) };
+    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year, realms[g.meta.name]?.indigenous), year, g.ids) };
     groups.set(key, g);
   }
   addYear(year, groups);
@@ -830,6 +842,9 @@ const homeColours = {};
           if (list[i].from <= list[j].to && list[j].from <= list[i].to)
             clash(list[i].holder, list[j].holder, Math.min(list[i].to, list[j].to) - Math.max(list[i].from, list[j].from) + 1);
   }
+  // Neighbours whose map names stand too far apart to be told near (China and
+  // the Atayal of Taiwan), as realms.json says.
+  for (const realm of spots.keys()) for (const other of realms[realm]?.apartFrom ?? []) clash(realm, other, TODAY);
   // For each colour, the years a realm meets realms that have it already.
   const clashing = (realm) => {
     const count = new Array(HOME_PALETTE).fill(0);

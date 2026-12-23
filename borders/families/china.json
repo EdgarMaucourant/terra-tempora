@@ -1,6 +1,6 @@
 {
  "family": "China",
- "note": "China (the Qing dynasty, the Republic of China and the People's Republic of China), Taiwan and Mongolia, with the land they held, walked back from 2026. Already drawn by other families: Hong Kong and Weihaiwei (United Kingdom), Macau (Portugal), Guangzhouwan (France), the Amur and Ussuri lands, Tuva and the Soviet-held Manchuria and Port Arthur of 1945-55 (Russia).",
+ "note": "China (the Qing dynasty, the Republic of China and the People's Republic of China), and Mongolia, with the land they held, walked back from 2026. Already drawn by other families: Taiwan with Penghu and Kinmen (Taiwan), Hong Kong and Weihaiwei (United Kingdom), Macau (Portugal), Guangzhouwan (France), the Amur and Ussuri lands, Tuva and the Soviet-held Manchuria and Port Arthur of 1945-55 (Russia).",
  "reviewed": [
   {
    "pieces": [
@@ -58,27 +58,6 @@
     "MNG-3332",
     "MNG-3333",
     "PFA+00?",
-    "TWN-1156",
-    "TWN-1158",
-    "TWN-1160",
-    "TWN-1161",
-    "TWN-1162",
-    "TWN-1163",
-    "TWN-1164",
-    "TWN-1165",
-    "TWN-1166",
-    "TWN-1167",
-    "TWN-1168",
-    "TWN-1169",
-    "TWN-1170",
-    "TWN-1171",
-    "TWN-1172",
-    "TWN-1173",
-    "TWN-1174",
-    "TWN-1176",
-    "TWN-1177",
-    "TWN-3414",
-    "TWN-3415",
     "canton",
     "chamdo",
     "dali",
@@ -98,7 +77,7 @@
     "kyirong-kuti"
    ],
    "from": 1815,
-   "why": "China (without Hong Kong and Macau), Taiwan and Mongolia, from 1815; Kiautschou and the Kwantung Leased Territory (port-arthur)"
+   "why": "China (without Hong Kong, Macau and Taiwan) and Mongolia, from 1815; Kiautschou and the Kwantung Leased Territory (port-arthur)"
   }
  ],
  "changes": [
@@ -1006,36 +985,6 @@
     },
     {
      "pieces": [
-      "TWN-1156",
-      "TWN-1158",
-      "TWN-1160",
-      "TWN-1161",
-      "TWN-1162",
-      "TWN-1163",
-      "TWN-1164",
-      "TWN-1165",
-      "TWN-1166",
-      "TWN-1167",
-      "TWN-1168",
-      "TWN-1169",
-      "TWN-1170",
-      "TWN-1171",
-      "TWN-1172",
-      "TWN-1173",
-      "TWN-1174",
-      "TWN-1176",
-      "TWN-1177",
-      "TWN-3414",
-      "TWN-3415"
-     ],
-     "owner": "China",
-     "source": {
-      "title": "Taiwan under Republic of China rule (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Taiwan_under_Republic_of_China_rule"
-     }
-    },
-    {
-     "pieces": [
       "paracel-crescent"
      ],
      "owner": "France",
@@ -1560,47 +1509,6 @@
    ]
   },
   {
-   "date": "1945-10-25",
-   "what": "Japan hands Taiwan and Penghu over to the Republic of China",
-   "source": {
-    "title": "Taiwan under Republic of China rule (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Taiwan_under_Republic_of_China_rule"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1156",
-      "TWN-1158",
-      "TWN-1160",
-      "TWN-1161",
-      "TWN-1162",
-      "TWN-1163",
-      "TWN-1164",
-      "TWN-1165",
-      "TWN-1166",
-      "TWN-1167",
-      "TWN-1168",
-      "TWN-1169",
-      "TWN-1170",
-      "TWN-1171",
-      "TWN-1172",
-      "TWN-1173",
-      "TWN-1174",
-      "TWN-1176",
-      "TWN-1177",
-      "TWN-3414"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "Taiwan under Japanese rule (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Taiwan_under_Japanese_rule"
-     },
-     "territory": "Taiwan"
-    }
-   ]
-  },
-  {
    "date": "1945-09-09",
    "what": "Japan surrenders in China at Nanjing; its army hands the land it held back to the Republic of China",
    "source": {
@@ -1888,26 +1796,6 @@
       "source": {
        "title": "Operation Ichi-Go (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go"
-      },
-      "occupied": true
-     }
-    },
-    {
-     "pieces": [
-      "TWN-3415"
-     ],
-     "owner": "China",
-     "source": {
-      "title": "Second Sino-Japanese War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
-     },
-     "hatch": {
-      "by": "Japan",
-      "since": "1937-10-26",
-      "note": "Kinmen, taken by the Japanese navy in October 1937",
-      "source": {
-       "title": "Second Sino-Japanese War (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
       },
       "occupied": true
      }
@@ -2312,27 +2200,6 @@
      "source": {
       "title": "Battle of Taiyuan (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Battle_of_Taiyuan"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1937-10-26",
-   "what": "The Japanese navy takes Kinmen",
-   "source": {
-    "title": "Second Sino-Japanese War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-3415"
-     ],
-     "owner": "China",
-     "source": {
-      "title": "China (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/China"
      }
     }
    ]
@@ -3991,265 +3858,6 @@
        "url": "https://en.wikipedia.org/wiki/Kwantung_Leased_Territory"
       },
       "occupied": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1895-10-21",
-   "what": "Japanese troops enter Tainan; the Republic of Formosa collapses",
-   "source": {
-    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1156",
-      "TWN-1158",
-      "TWN-1160",
-      "TWN-1170",
-      "TWN-1171",
-      "TWN-1172",
-      "TWN-1177"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-     },
-     "territory": "Taiwan",
-     "hatch": {
-      "by": "Republic of Formosa",
-      "since": "1895-05-25",
-      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Tainan (21 October 1895)",
-      "source": {
-       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1895-08-28",
-   "what": "Japanese troops take Changhua, opening central Taiwan",
-   "source": {
-    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1165",
-      "TWN-1169",
-      "TWN-1173",
-      "TWN-1174",
-      "TWN-1176"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-     },
-     "territory": "Taiwan",
-     "hatch": {
-      "by": "Republic of Formosa",
-      "since": "1895-05-25",
-      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Changhua (28 August 1895)",
-      "source": {
-       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1895-06-22",
-   "what": "Japanese troops take Hsinchu",
-   "source": {
-    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1161",
-      "TWN-1162"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-     },
-     "territory": "Taiwan",
-     "hatch": {
-      "by": "Republic of Formosa",
-      "since": "1895-05-25",
-      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Hsinchu (22 June 1895)",
-      "source": {
-       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1895-06-07",
-   "what": "Japanese troops enter Taipei",
-   "source": {
-    "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1163",
-      "TWN-1164",
-      "TWN-1166",
-      "TWN-1167",
-      "TWN-1168"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-     },
-     "territory": "Taiwan",
-     "hatch": {
-      "by": "Republic of Formosa",
-      "since": "1895-05-25",
-      "note": "Held by the Republic of Formosa, proclaimed by Qing officials and local gentry to resist the Japanese takeover, until the Japanese army reached Taipei (7 June 1895)",
-      "source": {
-       "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1895-05-25",
-   "what": "The Republic of Formosa is proclaimed at Taipei to resist the cession of Taiwan",
-   "source": {
-    "title": "Republic of Formosa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Republic_of_Formosa"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1163",
-      "TWN-1164",
-      "TWN-1166",
-      "TWN-1167",
-      "TWN-1168",
-      "TWN-1161",
-      "TWN-1162",
-      "TWN-1165",
-      "TWN-1169",
-      "TWN-1173",
-      "TWN-1174",
-      "TWN-1176",
-      "TWN-1156",
-      "TWN-1158",
-      "TWN-1160",
-      "TWN-1170",
-      "TWN-1171",
-      "TWN-1172",
-      "TWN-1177"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "Japanese invasion of Taiwan (1895) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Taiwan_(1895)"
-     },
-     "territory": "Taiwan"
-    }
-   ]
-  },
-  {
-   "date": "1895-05-08",
-   "what": "The Treaty of Shimonoseki is ratified: China cedes Taiwan and the Penghu Islands to Japan",
-   "source": {
-    "title": "Treaty of Shimonoseki (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TWN-1163",
-      "TWN-1164",
-      "TWN-1166",
-      "TWN-1167",
-      "TWN-1168",
-      "TWN-1161",
-      "TWN-1162",
-      "TWN-1165",
-      "TWN-1169",
-      "TWN-1173",
-      "TWN-1174",
-      "TWN-1176",
-      "TWN-1156",
-      "TWN-1158",
-      "TWN-1160",
-      "TWN-1170",
-      "TWN-1171",
-      "TWN-1172",
-      "TWN-1177"
-     ],
-     "owner": "China",
-     "source": {
-      "title": "Treaty of Shimonoseki (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
-     }
-    },
-    {
-     "pieces": [
-      "TWN-3414"
-     ],
-     "owner": "China",
-     "source": {
-      "title": "Treaty of Shimonoseki (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
-     },
-     "hatch": {
-      "by": "Japan",
-      "since": "1895-03-26",
-      "note": "Taken by Japan in the Pescadores campaign (March 1895)",
-      "source": {
-       "title": "Treaty of Shimonoseki (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
-      },
-      "occupied": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1895-03-26",
-   "what": "Japanese forces take the Penghu Islands",
-   "source": {
-    "title": "Treaty of Shimonoseki (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TWN-3414"
-     ],
-     "owner": "China",
-     "source": {
-      "title": "Qing dynasty (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Qing_dynasty"
      }
     }
    ]
