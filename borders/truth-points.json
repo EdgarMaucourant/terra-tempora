@@ -2784,6 +2784,13 @@
       1944
      ],
      "by": "Japan"
+    },
+    {
+     "years": [
+      1945,
+      1945
+     ],
+     "by": "United Kingdom"
     }
    ]
   },
@@ -2875,7 +2882,16 @@
     2026
    ],
    "realm": "Cambodia",
-   "why": "Independent since 9 November 1953"
+   "why": "Independent since 9 November 1953",
+   "heldBy": [
+    {
+     "years": [
+      1979,
+      1988
+     ],
+     "by": "Vietnam"
+    }
+   ]
   },
   {
    "place": "Battambang",
@@ -9873,8 +9889,8 @@
     1900,
     1908
    ],
-   "realm": "Thailand",
-   "why": "Kedah, a Siamese tributary until 1909"
+   "realm": "Kedah Sultanate",
+   "why": "Kedah, a Siamese tributary state from 1842 to 1909"
   },
   {
    "place": "Kota Bharu (Siam)",
@@ -9883,11 +9899,11 @@
     6.12
    ],
    "years": [
-    1900,
+    1902,
     1908
    ],
-   "realm": "Thailand",
-   "why": "Kelantan, under Siam until 1909"
+   "realm": "Kelantan",
+   "why": "Kelantan, under Siam by the treaty of 1902"
   },
   {
    "place": "Juba (Lado, Congo)",
@@ -10684,7 +10700,7 @@
    "why": "British from March 1868"
   },
   {
-   "place": "Car Nicobar (unheld)",
+   "place": "Car Nicobar",
    "lonLat": [
     92.8,
     9.17
@@ -10693,8 +10709,8 @@
     1860,
     1867
    ],
-   "realm": null,
-   "why": "Danish claim abandoned since 1848, handed to Britain in October 1868"
+   "realm": "Nicobarese",
+   "why": "Nicobarese land (the Danish claim was abandoned in 1848) until Britain took over in 1868-69"
   },
   {
    "place": "Malé (Maldives)",
@@ -10762,7 +10778,7 @@
    "why": "Annexed by Britain in December 1852"
   },
   {
-   "place": "Port Blair (before the settlement)",
+   "place": "Port Blair",
    "lonLat": [
     92.73,
     11.62
@@ -10771,8 +10787,8 @@
     1850,
     1857
    ],
-   "realm": null,
-   "why": "Penal settlement founded in March 1858"
+   "realm": "Andamanese peoples",
+   "why": "Andamanese land until the penal settlement of March 1858"
   },
   {
    "place": "Bluefields (Mosquito Coast)",
@@ -11136,7 +11152,16 @@
     1825
    ],
    "realm": "Kingdom of Burma",
-   "why": "Arakan ceded by the Treaty of Yandabo, 1826"
+   "why": "Arakan ceded by the Treaty of Yandabo, 1826",
+   "heldBy": [
+    {
+     "years": [
+      1825,
+      1825
+     ],
+     "by": "United Kingdom"
+    }
+   ]
   },
   {
    "place": "Dawei (Burma)",
@@ -11149,7 +11174,16 @@
     1825
    ],
    "realm": "Kingdom of Burma",
-   "why": "Tenasserim ceded by the Treaty of Yandabo, 1826"
+   "why": "Tenasserim ceded by the Treaty of Yandabo, 1826",
+   "heldBy": [
+    {
+     "years": [
+      1824,
+      1825
+     ],
+     "by": "United Kingdom"
+    }
+   ]
   },
   {
    "place": "Guwahati (Ahom)",
@@ -38969,6 +39003,2426 @@
    ],
    "realm": "Tibet",
    "why": "Given back by the Treaty of Thapathali, 1856"
+  },
+  {
+   "place": "Gwadar",
+   "lonLat": [
+    62.33,
+    25.13
+   ],
+   "years": [
+    1815,
+    1957
+   ],
+   "realm": "Gwadar",
+   "why": "Omani possession from 1783 until 1958"
+  },
+  {
+   "place": "Gwadar",
+   "lonLat": [
+    62.33,
+    25.13
+   ],
+   "years": [
+    1958,
+    2026
+   ],
+   "realm": "Pakistan",
+   "why": "Pakistani since September 1958"
+  },
+  {
+   "place": "Kalat",
+   "lonLat": [
+    66.59,
+    29.03
+   ],
+   "years": [
+    1947,
+    1947
+   ],
+   "realm": "Khanate of Kalat",
+   "why": "Outside Pakistan until March 1948"
+  },
+  {
+   "place": "Dir",
+   "lonLat": [
+    71.88,
+    35.2
+   ],
+   "years": [
+    1947,
+    1947
+   ],
+   "realm": "Dir",
+   "why": "Outside Pakistan until February 1948"
+  },
+  {
+   "place": "Dir",
+   "lonLat": [
+    71.88,
+    35.2
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Dir",
+   "why": "Khans of Dir until British protection in 1895"
+  },
+  {
+   "place": "Chitral",
+   "lonLat": [
+    71.79,
+    35.85
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Kingdom of Chitral",
+   "why": "Mehtars of Chitral until British protection in 1895"
+  },
+  {
+   "place": "Karimabad (Hunza)",
+   "lonLat": [
+    74.66,
+    36.32
+   ],
+   "years": [
+    1815,
+    1890
+   ],
+   "realm": "Hunza",
+   "why": "Mirs of Hunza until December 1891"
+  },
+  {
+   "place": "Skardu",
+   "lonLat": [
+    75.63,
+    35.3
+   ],
+   "years": [
+    1815,
+    1839
+   ],
+   "realm": "Baltistan",
+   "why": "Maqpon rajas until the conquest of 1840"
+  },
+  {
+   "place": "Skardu",
+   "lonLat": [
+    75.63,
+    35.3
+   ],
+   "years": [
+    1947,
+    1947
+   ],
+   "realm": "India",
+   "why": "State garrison besieged until August 1948"
+  },
+  {
+   "place": "Skardu",
+   "lonLat": [
+    75.63,
+    35.3
+   ],
+   "years": [
+    1948,
+    2026
+   ],
+   "realm": "Pakistan",
+   "why": "Pakistani from August 1948"
+  },
+  {
+   "place": "Gilgit",
+   "lonLat": [
+    74.31,
+    35.92
+   ],
+   "years": [
+    1852,
+    1859
+   ],
+   "realm": "Yasin",
+   "why": "Held by Gauhar Aman of Yasin from 1852 to 1860"
+  },
+  {
+   "place": "Gilgit",
+   "lonLat": [
+    74.31,
+    35.92
+   ],
+   "years": [
+    1947,
+    2026
+   ],
+   "realm": "Pakistan",
+   "why": "Pakistani from November 1947"
+  },
+  {
+   "place": "Muzaffarabad",
+   "lonLat": [
+    73.47,
+    34.37
+   ],
+   "years": [
+    1815,
+    1818
+   ],
+   "realm": "Afghanistan",
+   "why": "Afghan Kashmir until 1819"
+  },
+  {
+   "place": "Muzaffarabad",
+   "lonLat": [
+    73.47,
+    34.37
+   ],
+   "years": [
+    1947,
+    2026
+   ],
+   "realm": "Pakistan",
+   "why": "Azad Kashmir from October 1947"
+  },
+  {
+   "place": "Multan",
+   "lonLat": [
+    71.47,
+    30.2
+   ],
+   "years": [
+    1815,
+    1817
+   ],
+   "realm": "Afghanistan",
+   "why": "Sadozai nawabs until the Sikh conquest of June 1818"
+  },
+  {
+   "place": "Multan",
+   "lonLat": [
+    71.47,
+    30.2
+   ],
+   "years": [
+    1818,
+    1848
+   ],
+   "realm": "Sikh Empire",
+   "why": "Sikh from 1818 to 1849"
+  },
+  {
+   "place": "Peshawar",
+   "lonLat": [
+    71.57,
+    34.01
+   ],
+   "years": [
+    1824,
+    1833
+   ],
+   "realm": "Peshawar sardars",
+   "why": "Barakzai sardars, Sikh tributaries, until 1834"
+  },
+  {
+   "place": "Peshawar",
+   "lonLat": [
+    71.57,
+    34.01
+   ],
+   "years": [
+    1815,
+    1822
+   ],
+   "realm": "Afghanistan",
+   "why": "Afghan until the battle of Nowshera (1823)"
+  },
+  {
+   "place": "Bahawalpur",
+   "lonLat": [
+    71.68,
+    29.39
+   ],
+   "years": [
+    1815,
+    1832
+   ],
+   "realm": "Bahawalpur",
+   "why": "Sovereign nawabs until the treaty of 1833"
+  },
+  {
+   "place": "Shikarpur",
+   "lonLat": [
+    68.64,
+    27.96
+   ],
+   "years": [
+    1815,
+    1823
+   ],
+   "realm": "Afghanistan",
+   "why": "Afghan governors until 1824"
+  },
+  {
+   "place": "Karachi",
+   "lonLat": [
+    67.0,
+    24.86
+   ],
+   "years": [
+    1839,
+    1842
+   ],
+   "realm": "Talpur dynasty",
+   "heldBy": [
+    {
+     "years": [
+      1839,
+      1842
+     ],
+     "by": "United Kingdom"
+    }
+   ],
+   "why": "Held by British troops from February 1839"
+  },
+  {
+   "place": "Pishin",
+   "lonLat": [
+    67.0,
+    30.58
+   ],
+   "years": [
+    1856,
+    1877
+   ],
+   "realm": "Afghanistan",
+   "why": "Afghan until the Treaty of Gandamak (1879)"
+  },
+  {
+   "place": "Pishin",
+   "lonLat": [
+    67.0,
+    30.58
+   ],
+   "years": [
+    1879,
+    1946
+   ],
+   "realm": "British Raj",
+   "why": "British from 1879"
+  },
+  {
+   "place": "Zhob",
+   "lonLat": [
+    69.45,
+    31.34
+   ],
+   "years": [
+    1815,
+    1888
+   ],
+   "realm": "Pashtun tribes",
+   "why": "Kakar Pashtun land until the British occupation of 1889"
+  },
+  {
+   "place": "Parachinar (Kurram)",
+   "lonLat": [
+    70.09,
+    33.9
+   ],
+   "years": [
+    1856,
+    1877
+   ],
+   "realm": "Afghanistan",
+   "why": "Afghan until 1879"
+  },
+  {
+   "place": "Miranshah (Waziristan)",
+   "lonLat": [
+    70.07,
+    33.0
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Pashtun tribes",
+   "why": "Wazir tribal land until the Durand Line (1893)"
+  },
+  {
+   "place": "Saidu Sharif (Swat)",
+   "lonLat": [
+    72.36,
+    34.75
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Pashtun tribes",
+   "why": "Yusufzai tribal land until 1895"
+  },
+  {
+   "place": "Dalbandin (Chagai)",
+   "lonLat": [
+    64.4,
+    28.89
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Baloch tribes",
+   "why": "Baloch tribal land until 1896"
+  },
+  {
+   "place": "Nagarparkar",
+   "lonLat": [
+    70.75,
+    24.36
+   ],
+   "years": [
+    1971,
+    1971
+   ],
+   "realm": "Pakistan",
+   "heldBy": [
+    {
+     "years": [
+      1971,
+      1971
+     ],
+     "by": "India"
+    }
+   ],
+   "why": "Held by India from December 1971 to December 1972"
+  },
+  {
+   "place": "Quetta",
+   "lonLat": [
+    67.0,
+    30.18
+   ],
+   "years": [
+    1839,
+    1841
+   ],
+   "realm": "Khanate of Kalat",
+   "heldBy": [
+    {
+     "years": [
+      1839,
+      1841
+     ],
+     "by": "United Kingdom"
+    }
+   ],
+   "why": "Held by British troops from 1839 to 1842"
+  },
+  {
+   "place": "Hyderabad (Sindh)",
+   "lonLat": [
+    68.37,
+    25.39
+   ],
+   "years": [
+    1815,
+    1842
+   ],
+   "realm": "Talpur dynasty",
+   "why": "Talpur amirs until 1843"
+  },
+  {
+   "place": "Srinagar",
+   "lonLat": [
+    74.8,
+    34.08
+   ],
+   "years": [
+    1815,
+    1818
+   ],
+   "realm": "Afghanistan",
+   "why": "Afghan Kashmir until the battle of Shopian (1819)"
+  },
+  {
+   "place": "Srinagar",
+   "lonLat": [
+    74.8,
+    34.08
+   ],
+   "years": [
+    1819,
+    1845
+   ],
+   "realm": "Sikh Empire",
+   "why": "Sikh from 1819 to 1846"
+  },
+  {
+   "place": "Leh",
+   "lonLat": [
+    77.58,
+    34.16
+   ],
+   "years": [
+    1815,
+    1834
+   ],
+   "realm": "Kingdom of Ladakh",
+   "why": "Kingdom of Ladakh until the Dogra conquest"
+  },
+  {
+   "place": "Leh",
+   "lonLat": [
+    77.58,
+    34.16
+   ],
+   "years": [
+    1947,
+    2026
+   ],
+   "realm": "India",
+   "why": "Indian from the accession of October 1947"
+  },
+  {
+   "place": "Dharwad",
+   "lonLat": [
+    75.0,
+    15.46
+   ],
+   "years": [
+    1815,
+    1817
+   ],
+   "realm": "Maratha Empire",
+   "why": "Peshwa's land until 1818"
+  },
+  {
+   "place": "Tura",
+   "lonLat": [
+    90.22,
+    25.51
+   ],
+   "years": [
+    1815,
+    1872
+   ],
+   "realm": "Garo tribes",
+   "why": "Garo land until 1873"
+  },
+  {
+   "place": "Jowai",
+   "lonLat": [
+    92.2,
+    25.45
+   ],
+   "years": [
+    1815,
+    1834
+   ],
+   "realm": "Jaintia Kingdom",
+   "why": "Jaintia kingdom until 1835"
+  },
+  {
+   "place": "Shillong",
+   "lonLat": [
+    91.88,
+    25.57
+   ],
+   "years": [
+    1815,
+    1832
+   ],
+   "realm": "Khasi chiefdoms",
+   "why": "Khasi chiefs until 1833"
+  },
+  {
+   "place": "Kohima",
+   "lonLat": [
+    94.11,
+    25.67
+   ],
+   "years": [
+    1815,
+    1865
+   ],
+   "realm": "Naga tribes",
+   "why": "Naga land until 1866"
+  },
+  {
+   "place": "Aizawl",
+   "lonLat": [
+    92.72,
+    23.73
+   ],
+   "years": [
+    1815,
+    1889
+   ],
+   "realm": "Mizo chiefs",
+   "why": "Mizo chiefs until 1890"
+  },
+  {
+   "place": "Itanagar",
+   "lonLat": [
+    93.62,
+    27.08
+   ],
+   "years": [
+    1815,
+    1913
+   ],
+   "realm": "North-East Frontier tribes",
+   "why": "Hill peoples until the McMahon Line (1914)"
+  },
+  {
+   "place": "Port Blair",
+   "lonLat": [
+    92.73,
+    11.67
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Andamanese peoples",
+   "why": "Andamanese land until 1858"
+  },
+  {
+   "place": "Bomdila",
+   "lonLat": [
+    92.42,
+    27.26
+   ],
+   "years": [
+    1962,
+    1962
+   ],
+   "realm": "India",
+   "heldBy": [
+    {
+     "years": [
+      1962,
+      1962
+     ],
+     "by": "China"
+    }
+   ],
+   "why": "Held by China at the end of 1962"
+  },
+  {
+   "place": "Tawang",
+   "lonLat": [
+    91.86,
+    27.59
+   ],
+   "years": [
+    1962,
+    1962
+   ],
+   "realm": "India",
+   "heldBy": [
+    {
+     "years": [
+      1962,
+      1962
+     ],
+     "by": "China"
+    }
+   ],
+   "why": "Held by China at the end of 1962"
+  },
+  {
+   "place": "Jaintiapur",
+   "lonLat": [
+    92.12,
+    25.13
+   ],
+   "years": [
+    1815,
+    1834
+   ],
+   "realm": "Jaintia Kingdom",
+   "why": "Capital of the Jaintia kingdom's plains until 1835"
+  },
+  {
+   "place": "Thanchi",
+   "lonLat": [
+    92.43,
+    21.78
+   ],
+   "years": [
+    1815,
+    1859
+   ],
+   "realm": "Chittagong hill peoples",
+   "why": "Hill peoples' land until the hill district of 1860"
+  },
+  {
+   "place": "Hakha",
+   "lonLat": [
+    93.61,
+    22.65
+   ],
+   "years": [
+    1815,
+    1889
+   ],
+   "realm": "Chin peoples",
+   "why": "Chin land until the Chin-Lushai expedition of 1889-90"
+  },
+  {
+   "place": "Sumprabum",
+   "lonLat": [
+    97.57,
+    26.55
+   ],
+   "years": [
+    1815,
+    1913
+   ],
+   "realm": "Kachin peoples",
+   "why": "Kachin land until Fort Hertz, 1914"
+  },
+  {
+   "place": "Bhamo",
+   "lonLat": [
+    97.24,
+    24.27
+   ],
+   "years": [
+    1815,
+    1884
+   ],
+   "realm": "Kingdom of Burma",
+   "why": "Burmese until 1885"
+  },
+  {
+   "place": "Loikaw",
+   "lonLat": [
+    97.21,
+    19.68
+   ],
+   "years": [
+    1815,
+    1891
+   ],
+   "realm": "Karenni States",
+   "why": "Karenni States until 1892"
+  },
+  {
+   "place": "Thaton",
+   "lonLat": [
+    97.37,
+    16.92
+   ],
+   "years": [
+    1826,
+    1851
+   ],
+   "realm": "Kingdom of Burma",
+   "why": "West of the Salween, Burmese until 1852"
+  },
+  {
+   "place": "Mawlamyine",
+   "lonLat": [
+    97.66,
+    16.47
+   ],
+   "years": [
+    1826,
+    1851
+   ],
+   "realm": "Company rule in India",
+   "why": "East of the Salween, British from 1826"
+  },
+  {
+   "place": "Tamu",
+   "lonLat": [
+    94.31,
+    24.22
+   ],
+   "years": [
+    1826,
+    1833
+   ],
+   "realm": "Company rule in India",
+   "why": "Kabaw valley held by Manipur 1826-34"
+  },
+  {
+   "place": "Kengtung",
+   "lonLat": [
+    99.6,
+    21.29
+   ],
+   "years": [
+    1943,
+    1944
+   ],
+   "realm": "British Burma",
+   "why": "Annexed by Thailand 1943-45",
+   "heldBy": [
+    {
+     "years": [
+      1943,
+      1944
+     ],
+     "by": "Thailand"
+    }
+   ]
+  },
+  {
+   "place": "Bangkok",
+   "lonLat": [
+    100.5,
+    13.75
+   ],
+   "years": [
+    1815,
+    2026
+   ],
+   "realm": "Thailand",
+   "why": "Capital of Siam and Thailand throughout"
+  },
+  {
+   "place": "Chiang Mai",
+   "lonLat": [
+    98.99,
+    18.79
+   ],
+   "years": [
+    1815,
+    2026
+   ],
+   "realm": "Thailand",
+   "why": "Lanna, a Siamese tributary kingdom, annexed in 1899; drawn as Siam throughout"
+  },
+  {
+   "place": "Pattani",
+   "lonLat": [
+    101.25,
+    6.87
+   ],
+   "years": [
+    1815,
+    2026
+   ],
+   "realm": "Thailand",
+   "why": "Siamese since 1786, under direct rule from 1902"
+  },
+  {
+   "place": "Chanthaburi",
+   "lonLat": [
+    102.1,
+    12.61
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Thailand",
+   "why": "Siamese before the crisis of 1893"
+  },
+  {
+   "place": "Chanthaburi",
+   "lonLat": [
+    102.1,
+    12.61
+   ],
+   "years": [
+    1893,
+    1904
+   ],
+   "realm": "Thailand",
+   "heldBy": [
+    {
+     "years": [
+      1893,
+      1904
+     ],
+     "by": "France"
+    }
+   ],
+   "why": "Held by French troops under the treaty of 1893, until January 1905"
+  },
+  {
+   "place": "Chanthaburi",
+   "lonLat": [
+    102.1,
+    12.61
+   ],
+   "years": [
+    1905,
+    2026
+   ],
+   "realm": "Thailand",
+   "why": "Evacuated by France in January 1905"
+  },
+  {
+   "place": "Trat",
+   "lonLat": [
+    102.51,
+    12.24
+   ],
+   "years": [
+    1815,
+    1903
+   ],
+   "realm": "Thailand",
+   "why": "Siamese until handed to France in January 1904"
+  },
+  {
+   "place": "Trat",
+   "lonLat": [
+    102.51,
+    12.24
+   ],
+   "years": [
+    1904,
+    1906
+   ],
+   "realm": "French Cambodia",
+   "why": "French from January 1904 to July 1907"
+  },
+  {
+   "place": "Trat",
+   "lonLat": [
+    102.51,
+    12.24
+   ],
+   "years": [
+    1907,
+    2026
+   ],
+   "realm": "Thailand",
+   "why": "Returned to Siam on 6 July 1907"
+  },
+  {
+   "place": "Dan Sai",
+   "lonLat": [
+    101.15,
+    17.28
+   ],
+   "years": [
+    1904,
+    1906
+   ],
+   "realm": "French Laos",
+   "why": "Ceded to France in 1904, returned in 1907 (rough)"
+  },
+  {
+   "place": "Dan Sai",
+   "lonLat": [
+    101.15,
+    17.28
+   ],
+   "years": [
+    1907,
+    2026
+   ],
+   "realm": "Thailand",
+   "why": "Returned to Siam by the treaty of 1907"
+  },
+  {
+   "place": "Ou Neua",
+   "lonLat": [
+    101.8,
+    22.3
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "China",
+   "why": "Sipsong Panna, under China until the convention of 20 June 1895"
+  },
+  {
+   "place": "Ou Neua",
+   "lonLat": [
+    101.8,
+    22.3
+   ],
+   "years": [
+    1895,
+    1940
+   ],
+   "realm": "French Laos",
+   "why": "Ceded to France in 1895"
+  },
+  {
+   "place": "Muang Sing",
+   "lonLat": [
+    101.13,
+    21.15
+   ],
+   "years": [
+    1815,
+    1884
+   ],
+   "realm": "Kingdom of Burma",
+   "why": "Chiang Khaeng, tributary to Burma until 1885"
+  },
+  {
+   "place": "Muang Sing",
+   "lonLat": [
+    101.13,
+    21.15
+   ],
+   "years": [
+    1893,
+    1940
+   ],
+   "realm": "French Laos",
+   "why": "French from 1893, disputed with Britain until 1896",
+   "heldBy": [
+    {
+     "years": [
+      1895,
+      1895
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Muang Khoun (Xiangkhouang)",
+   "lonLat": [
+    103.37,
+    19.33
+   ],
+   "years": [
+    1832,
+    1847
+   ],
+   "realm": "Vietnam",
+   "why": "Trấn Ninh prefecture, annexed by Minh Mạng in 1832"
+  },
+  {
+   "place": "Muang Khoun (Xiangkhouang)",
+   "lonLat": [
+    103.37,
+    19.33
+   ],
+   "years": [
+    1848,
+    1892
+   ],
+   "realm": "Thailand",
+   "why": "Muang Phuan, vassal to Siam until 1893"
+  },
+  {
+   "place": "Sam Neua",
+   "lonLat": [
+    104.05,
+    20.42
+   ],
+   "years": [
+    1953,
+    1975
+   ],
+   "realm": "Laos",
+   "why": "Pathet Lao capital in the civil war",
+   "heldBy": [
+    {
+     "years": [
+      1953,
+      1956
+     ],
+     "by": "Pathet Lao"
+    },
+    {
+     "years": [
+      1961,
+      1974
+     ],
+     "by": "Pathet Lao"
+    }
+   ]
+  },
+  {
+   "place": "Tchepone",
+   "lonLat": [
+    106.23,
+    16.69
+   ],
+   "years": [
+    1953,
+    1975
+   ],
+   "realm": "Laos",
+   "why": "On the Ho Chi Minh trail",
+   "heldBy": [
+    {
+     "years": [
+      1959,
+      1974
+     ],
+     "by": "North Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Luang Prabang",
+   "lonLat": [
+    102.14,
+    19.89
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Thailand",
+   "why": "Kingdom of Luang Prabang, vassal of Siam"
+  },
+  {
+   "place": "Luang Prabang",
+   "lonLat": [
+    102.14,
+    19.89
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "Laos",
+   "why": "Royal capital, never lost by the royal side before 1975"
+  },
+  {
+   "place": "Phnom Penh",
+   "lonLat": [
+    104.92,
+    11.56
+   ],
+   "years": [
+    1815,
+    1859
+   ],
+   "realm": "Cambodia",
+   "why": "The kingdom before the French protectorate",
+   "heldBy": [
+    {
+     "years": [
+      1835,
+      1840
+     ],
+     "by": "Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Siem Reap",
+   "lonLat": [
+    103.86,
+    13.36
+   ],
+   "years": [
+    1815,
+    1899
+   ],
+   "realm": "Thailand",
+   "why": "Siamese from 1794 to 1907"
+  },
+  {
+   "place": "Sre Ambel",
+   "lonLat": [
+    103.75,
+    11.15
+   ],
+   "years": [
+    1815,
+    1862
+   ],
+   "realm": "Cambodia",
+   "why": "Kampong Som bay, Cambodian while Siam held Koh Kong",
+   "heldBy": [
+    {
+     "years": [
+      1835,
+      1840
+     ],
+     "by": "Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Rovieng",
+   "lonLat": [
+    105.1,
+    13.35
+   ],
+   "years": [
+    1863,
+    1952
+   ],
+   "realm": "French Cambodia",
+   "why": "The south of Preah Vihear, never Siamese in the protectorate",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Sen Monorom",
+   "lonLat": [
+    107.19,
+    12.45
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Bunong",
+   "why": "Bunong highlands before the first French posts"
+  },
+  {
+   "place": "Sen Monorom",
+   "lonLat": [
+    107.19,
+    12.45
+   ],
+   "years": [
+    1909,
+    1952
+   ],
+   "realm": "French Cambodia",
+   "why": "French posts from 1909",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Pailin",
+   "lonLat": [
+    102.61,
+    12.85
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "Cambodia",
+   "why": "Khmer Rouge stronghold until August 1996",
+   "heldBy": [
+    {
+     "years": [
+      1979,
+      1988
+     ],
+     "by": "Vietnam"
+    },
+    {
+     "years": [
+      1989,
+      1995
+     ],
+     "by": "Khmer Rouge"
+    }
+   ]
+  },
+  {
+   "place": "Anlong Veng",
+   "lonLat": [
+    104.09,
+    14.23
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "Cambodia",
+   "why": "Last Khmer Rouge stronghold",
+   "heldBy": [
+    {
+     "years": [
+      1973,
+      1974
+     ],
+     "by": "Khmer Rouge"
+    },
+    {
+     "years": [
+      1979,
+      1988
+     ],
+     "by": "Vietnam"
+    },
+    {
+     "years": [
+      1989,
+      1997
+     ],
+     "by": "Khmer Rouge"
+    }
+   ]
+  },
+  {
+   "place": "Kratié",
+   "lonLat": [
+    106.02,
+    12.49
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "Cambodia",
+   "why": "Communist-held in the civil war",
+   "heldBy": [
+    {
+     "years": [
+      1970,
+      1972
+     ],
+     "by": "North Vietnam"
+    },
+    {
+     "years": [
+      1973,
+      1974
+     ],
+     "by": "Khmer Rouge"
+    },
+    {
+     "years": [
+      1979,
+      1988
+     ],
+     "by": "Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Battambang",
+   "lonLat": [
+    103.2,
+    13.1
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "Cambodia",
+   "why": "In government hands to the end of the civil war",
+   "heldBy": [
+    {
+     "years": [
+      1979,
+      1988
+     ],
+     "by": "Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Phan Rang",
+   "lonLat": [
+    108.98,
+    11.57
+   ],
+   "years": [
+    1815,
+    1831
+   ],
+   "realm": "Champa",
+   "why": "The last Cham kingdom, annexed in 1832"
+  },
+  {
+   "place": "Phan Rang",
+   "lonLat": [
+    108.98,
+    11.57
+   ],
+   "years": [
+    1832,
+    1882
+   ],
+   "realm": "Vietnam",
+   "why": "Annexed by Minh Mạng"
+  },
+  {
+   "place": "Phan Thiết",
+   "lonLat": [
+    108.09,
+    10.96
+   ],
+   "years": [
+    1815,
+    1882
+   ],
+   "realm": "Vietnam",
+   "why": "Vietnamese town west of the Cham kingdom"
+  },
+  {
+   "place": "Kon Tum",
+   "lonLat": [
+    108.0,
+    14.35
+   ],
+   "years": [
+    1815,
+    1888
+   ],
+   "realm": "Bahnar and Sedang",
+   "why": "Free highland villages before the French"
+  },
+  {
+   "place": "Pleiku",
+   "lonLat": [
+    108.0,
+    13.98
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Jarai",
+   "why": "Jarai highlands before the French province of 1905"
+  },
+  {
+   "place": "An Khê",
+   "lonLat": [
+    108.65,
+    13.95
+   ],
+   "years": [
+    1815,
+    1882
+   ],
+   "realm": "Vietnam",
+   "why": "Settled by Vietnamese since the 18th century"
+  },
+  {
+   "place": "Buôn Ma Thuột",
+   "lonLat": [
+    108.04,
+    12.67
+   ],
+   "years": [
+    1815,
+    1898
+   ],
+   "realm": "Rade",
+   "why": "Rade highlands before the French post"
+  },
+  {
+   "place": "Buôn Ma Thuột",
+   "lonLat": [
+    108.04,
+    12.67
+   ],
+   "years": [
+    1899,
+    1903
+   ],
+   "realm": "French Laos",
+   "why": "Darlac belonged to Laos until November 1904"
+  },
+  {
+   "place": "Buôn Ma Thuột",
+   "lonLat": [
+    108.04,
+    12.67
+   ],
+   "years": [
+    1904,
+    1948
+   ],
+   "realm": "Annam",
+   "why": "Darlac in Annam from November 1904",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Gia Nghĩa",
+   "lonLat": [
+    107.69,
+    12.0
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Bunong",
+   "why": "Bunong highlands before the first French posts"
+  },
+  {
+   "place": "Đà Lạt",
+   "lonLat": [
+    108.44,
+    11.94
+   ],
+   "years": [
+    1815,
+    1898
+   ],
+   "realm": "Koho and Maa",
+   "why": "Koho highlands before Haut-Donnaï"
+  },
+  {
+   "place": "Lai Châu",
+   "lonLat": [
+    103.16,
+    22.07
+   ],
+   "years": [
+    1815,
+    1882
+   ],
+   "realm": "Vietnam",
+   "why": "Tai chiefdom, tributary of Vietnam"
+  },
+  {
+   "place": "Lai Châu",
+   "lonLat": [
+    103.16,
+    22.07
+   ],
+   "years": [
+    1883,
+    1888
+   ],
+   "realm": "Sip Song Chau Tai",
+   "why": "Under Đèo Văn Trị until the treaty of 1889"
+  },
+  {
+   "place": "Dulong",
+   "lonLat": [
+    104.55,
+    22.9
+   ],
+   "years": [
+    1815,
+    1882
+   ],
+   "realm": "Vietnam",
+   "why": "The Tụ Long copper mines"
+  },
+  {
+   "place": "Dulong",
+   "lonLat": [
+    104.55,
+    22.9
+   ],
+   "years": [
+    1887,
+    1911
+   ],
+   "realm": "China",
+   "why": "Given to China by the convention of 1887"
+  },
+  {
+   "place": "Lạng Sơn",
+   "lonLat": [
+    106.76,
+    21.85
+   ],
+   "years": [
+    1883,
+    1948
+   ],
+   "realm": "Tonkin",
+   "why": "Held by Chinese troops in the Sino-French War",
+   "heldBy": [
+    {
+     "years": [
+      1883,
+      1884
+     ],
+     "by": "China"
+    },
+    {
+     "years": [
+      1940,
+      1944
+     ],
+     "by": "Japan"
+    },
+    {
+     "years": [
+      1945,
+      1945
+     ],
+     "by": "China"
+    }
+   ]
+  },
+  {
+   "place": "Lạng Sơn",
+   "lonLat": [
+    106.76,
+    21.85
+   ],
+   "years": [
+    1949,
+    1953
+   ],
+   "realm": "State of Vietnam",
+   "why": "Left by the French in October 1950",
+   "heldBy": [
+    {
+     "years": [
+      1950,
+      1953
+     ],
+     "by": "Viet Minh"
+    }
+   ]
+  },
+  {
+   "place": "Vinh",
+   "lonLat": [
+    105.68,
+    18.67
+   ],
+   "years": [
+    1946,
+    1948
+   ],
+   "realm": "Annam",
+   "why": "Viet Minh land all through the war",
+   "heldBy": [
+    {
+     "years": [
+      1946,
+      1948
+     ],
+     "by": "Viet Minh"
+    }
+   ]
+  },
+  {
+   "place": "Qui Nhơn",
+   "lonLat": [
+    109.21,
+    13.78
+   ],
+   "years": [
+    1954,
+    1974
+   ],
+   "realm": "South Vietnam",
+   "why": "Viet Minh regroupment area until May 1955",
+   "heldBy": [
+    {
+     "years": [
+      1954,
+      1954
+     ],
+     "by": "North Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Hải Phòng",
+   "lonLat": [
+    106.68,
+    20.85
+   ],
+   "years": [
+    1954,
+    1975
+   ],
+   "realm": "North Vietnam",
+   "why": "Left by the last French troops in May 1955",
+   "heldBy": [
+    {
+     "years": [
+      1954,
+      1954
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Lộc Ninh",
+   "lonLat": [
+    106.59,
+    11.85
+   ],
+   "years": [
+    1954,
+    1975
+   ],
+   "realm": "South Vietnam",
+   "why": "Taken in the Easter Offensive",
+   "heldBy": [
+    {
+     "years": [
+      1972,
+      1974
+     ],
+     "by": "North Vietnam"
+    }
+   ]
+  },
+  {
+   "place": "Kon Tum",
+   "lonLat": [
+    108.0,
+    14.35
+   ],
+   "years": [
+    1954,
+    1975
+   ],
+   "realm": "South Vietnam",
+   "why": "Held out in 1972"
+  },
+  {
+   "place": "Hoàng Sa",
+   "lonLat": [
+    111.6,
+    16.53
+   ],
+   "years": [
+    1954,
+    1973
+   ],
+   "realm": "South Vietnam",
+   "why": "South Vietnamese garrison on Pattle Island"
+  },
+  {
+   "place": "Quảng Trị",
+   "lonLat": [
+    107.2,
+    16.72
+   ],
+   "years": [
+    1954,
+    1975
+   ],
+   "realm": "South Vietnam",
+   "why": "Retaken by the South in September 1972"
+  },
+  {
+   "place": "Alor Setar",
+   "lonLat": [
+    100.37,
+    6.12
+   ],
+   "years": [
+    1815,
+    1820
+   ],
+   "realm": "Kedah Sultanate",
+   "why": "Kedah before the Siamese invasion of 1821"
+  },
+  {
+   "place": "Alor Setar",
+   "lonLat": [
+    100.37,
+    6.12
+   ],
+   "years": [
+    1821,
+    1841
+   ],
+   "realm": "Thailand",
+   "why": "Siamese governor; rebels at the end of 1838",
+   "heldBy": [
+    {
+     "years": [
+      1838,
+      1838
+     ],
+     "by": "Kedah Sultanate"
+    }
+   ]
+  },
+  {
+   "place": "Alor Setar",
+   "lonLat": [
+    100.37,
+    6.12
+   ],
+   "years": [
+    1842,
+    1899
+   ],
+   "realm": "Kedah Sultanate",
+   "why": "The Sultan back as a tributary of Siam"
+  },
+  {
+   "place": "Kangar",
+   "lonLat": [
+    100.2,
+    6.44
+   ],
+   "years": [
+    1843,
+    1908
+   ],
+   "realm": "Perlis",
+   "why": "Split from Kedah in 1843"
+  },
+  {
+   "place": "Kota Bharu",
+   "lonLat": [
+    102.24,
+    6.12
+   ],
+   "years": [
+    1815,
+    1901
+   ],
+   "realm": "Kelantan",
+   "why": "Its own sultans, paying tribute to Siam"
+  },
+  {
+   "place": "Kuala Terengganu",
+   "lonLat": [
+    103.12,
+    5.31
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Terengganu",
+   "why": "Its own sultans, paying tribute to Siam"
+  },
+  {
+   "place": "Kuala Terengganu",
+   "lonLat": [
+    103.12,
+    5.31
+   ],
+   "years": [
+    1909,
+    1940
+   ],
+   "realm": "Unfederated Malay States",
+   "why": "British after the treaty of 1909"
+  },
+  {
+   "place": "Sitiawan",
+   "lonLat": [
+    100.7,
+    4.22
+   ],
+   "years": [
+    1874,
+    1934
+   ],
+   "realm": "Straits Settlements",
+   "why": "The Dindings, in the Straits Settlements until 1935"
+  },
+  {
+   "place": "Sitiawan",
+   "lonLat": [
+    100.7,
+    4.22
+   ],
+   "years": [
+    1935,
+    1945
+   ],
+   "realm": "Federated Malay States",
+   "why": "Given back to Perak in 1935",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Gerik",
+   "lonLat": [
+    101.13,
+    5.43
+   ],
+   "years": [
+    1820,
+    1898
+   ],
+   "realm": "Thailand",
+   "why": "Held by Reman, a tributary of Siam"
+  },
+  {
+   "place": "Gerik",
+   "lonLat": [
+    101.13,
+    5.43
+   ],
+   "years": [
+    1899,
+    1940
+   ],
+   "realm": "Federated Malay States",
+   "why": "Given up by Siam in 1899"
+  },
+  {
+   "place": "Pengkalan Hulu",
+   "lonLat": [
+    101.0,
+    5.71
+   ],
+   "years": [
+    1820,
+    1908
+   ],
+   "realm": "Thailand",
+   "why": "Held by Reman until the treaty of 1909"
+  },
+  {
+   "place": "Pengkalan Hulu",
+   "lonLat": [
+    101.0,
+    5.71
+   ],
+   "years": [
+    1909,
+    1940
+   ],
+   "realm": "Federated Malay States",
+   "why": "Perak from 1909"
+  },
+  {
+   "place": "Seremban",
+   "lonLat": [
+    101.94,
+    2.73
+   ],
+   "years": [
+    1874,
+    1894
+   ],
+   "realm": "Sungai Ujong",
+   "why": "British protection from 1874"
+  },
+  {
+   "place": "Kuala Pilah",
+   "lonLat": [
+    102.25,
+    2.74
+   ],
+   "years": [
+    1815,
+    1888
+   ],
+   "realm": "Negeri Sembilan",
+   "why": "Sri Menanti, independent until 1889"
+  },
+  {
+   "place": "Alor Gajah",
+   "lonLat": [
+    102.21,
+    2.38
+   ],
+   "years": [
+    1815,
+    1831
+   ],
+   "realm": "Naning",
+   "why": "Naning before the war of 1831-32"
+  },
+  {
+   "place": "Alor Gajah",
+   "lonLat": [
+    102.21,
+    2.38
+   ],
+   "years": [
+    1832,
+    1940
+   ],
+   "realm": "Straits Settlements",
+   "why": "Joined to Malacca in 1832"
+  },
+  {
+   "place": "Tangkak",
+   "lonLat": [
+    102.54,
+    2.27
+   ],
+   "years": [
+    1855,
+    1876
+   ],
+   "realm": "Muar",
+   "why": "Left to Sultan Ali in 1855"
+  },
+  {
+   "place": "Tangkak",
+   "lonLat": [
+    102.54,
+    2.27
+   ],
+   "years": [
+    1877,
+    1908
+   ],
+   "realm": "Johor Sultanate",
+   "why": "Joined to Johor in 1877"
+  },
+  {
+   "place": "Johor Bahru",
+   "lonLat": [
+    103.76,
+    1.49
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Johor Sultanate",
+   "why": "British protection from 1885"
+  },
+  {
+   "place": "Sri Aman",
+   "lonLat": [
+    111.46,
+    1.24
+   ],
+   "years": [
+    1815,
+    1852
+   ],
+   "realm": "Dayak peoples",
+   "why": "Iban land before the cession of 1853"
+  },
+  {
+   "place": "Sri Aman",
+   "lonLat": [
+    111.46,
+    1.24
+   ],
+   "years": [
+    1853,
+    1945
+   ],
+   "realm": "Raj of Sarawak",
+   "why": "Sarawak from about 1853",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Sibu",
+   "lonLat": [
+    111.85,
+    2.29
+   ],
+   "years": [
+    1815,
+    1860
+   ],
+   "realm": "Brunei",
+   "why": "Ceded by Brunei in 1861"
+  },
+  {
+   "place": "Sibu",
+   "lonLat": [
+    111.85,
+    2.29
+   ],
+   "years": [
+    1861,
+    1940
+   ],
+   "realm": "Raj of Sarawak",
+   "why": "Ceded by Brunei in 1861"
+  },
+  {
+   "place": "Belaga",
+   "lonLat": [
+    113.77,
+    2.7
+   ],
+   "years": [
+    1815,
+    1862
+   ],
+   "realm": "Dayak peoples",
+   "why": "Kayan land until 1863"
+  },
+  {
+   "place": "Belaga",
+   "lonLat": [
+    113.77,
+    2.7
+   ],
+   "years": [
+    1863,
+    1940
+   ],
+   "realm": "Raj of Sarawak",
+   "why": "Sarawak after the Great Kayan Expedition"
+  },
+  {
+   "place": "Miri",
+   "lonLat": [
+    114.02,
+    4.39
+   ],
+   "years": [
+    1815,
+    1881
+   ],
+   "realm": "Brunei",
+   "why": "Ceded by Brunei in 1882"
+  },
+  {
+   "place": "Miri",
+   "lonLat": [
+    114.02,
+    4.39
+   ],
+   "years": [
+    1882,
+    1940
+   ],
+   "realm": "Raj of Sarawak",
+   "why": "Ceded by Brunei in 1882"
+  },
+  {
+   "place": "Bario",
+   "lonLat": [
+    115.47,
+    3.74
+   ],
+   "years": [
+    1815,
+    1898
+   ],
+   "realm": "Dayak peoples",
+   "why": "Kelabit highlands"
+  },
+  {
+   "place": "Limbang",
+   "lonLat": [
+    115.0,
+    4.7
+   ],
+   "years": [
+    1815,
+    1889
+   ],
+   "realm": "Brunei",
+   "why": "Annexed by Sarawak in 1890"
+  },
+  {
+   "place": "Limbang",
+   "lonLat": [
+    115.0,
+    4.7
+   ],
+   "years": [
+    1890,
+    1940
+   ],
+   "realm": "Raj of Sarawak",
+   "why": "Annexed by Sarawak in 1890"
+  },
+  {
+   "place": "Lawas",
+   "lonLat": [
+    115.41,
+    4.82
+   ],
+   "years": [
+    1815,
+    1900
+   ],
+   "realm": "Brunei",
+   "why": "Brunei until 1901"
+  },
+  {
+   "place": "Lawas",
+   "lonLat": [
+    115.41,
+    4.82
+   ],
+   "years": [
+    1901,
+    1904
+   ],
+   "realm": "North Borneo",
+   "why": "North Borneo Company from 1901 to 1905"
+  },
+  {
+   "place": "Lawas",
+   "lonLat": [
+    115.41,
+    4.82
+   ],
+   "years": [
+    1905,
+    1940
+   ],
+   "realm": "Raj of Sarawak",
+   "why": "Sarawak from 1905"
+  },
+  {
+   "place": "Kota Kinabalu",
+   "lonLat": [
+    116.1,
+    5.95
+   ],
+   "years": [
+    1815,
+    1876
+   ],
+   "realm": "Brunei",
+   "why": "Brunei until the grant of December 1877"
+  },
+  {
+   "place": "Kota Kinabalu",
+   "lonLat": [
+    116.1,
+    5.95
+   ],
+   "years": [
+    1877,
+    1945
+   ],
+   "realm": "North Borneo",
+   "why": "North Borneo from the grant of 1877",
+   "heldBy": [
+    {
+     "years": [
+      1942,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Sandakan",
+   "lonLat": [
+    118.05,
+    5.86
+   ],
+   "years": [
+    1815,
+    1877
+   ],
+   "realm": "Sultanate of Sulu",
+   "why": "Sulu until the grant of January 1878"
+  },
+  {
+   "place": "Sandakan",
+   "lonLat": [
+    118.05,
+    5.86
+   ],
+   "years": [
+    1878,
+    1940
+   ],
+   "realm": "North Borneo",
+   "why": "North Borneo from 1878"
+  },
+  {
+   "place": "Beaufort",
+   "lonLat": [
+    115.76,
+    5.35
+   ],
+   "years": [
+    1815,
+    1883
+   ],
+   "realm": "Brunei",
+   "why": "Padas, ceded by Brunei in 1884"
+  },
+  {
+   "place": "Tambunan",
+   "lonLat": [
+    116.36,
+    5.67
+   ],
+   "years": [
+    1815,
+    1899
+   ],
+   "realm": "Dusun and Murut",
+   "why": "Interior of Sabah before Mat Salleh's defeat"
+  },
+  {
+   "place": "Tambunan",
+   "lonLat": [
+    116.36,
+    5.67
+   ],
+   "years": [
+    1900,
+    1940
+   ],
+   "realm": "North Borneo",
+   "why": "North Borneo Company from February 1900"
+  },
+  {
+   "place": "Singapore (trading post)",
+   "lonLat": [
+    103.82,
+    1.35
+   ],
+   "years": [
+    1819,
+    1823
+   ],
+   "realm": "Johor Sultanate",
+   "why": "British trading post on Johor land from 6 February 1819; ceded on 2 August 1824",
+   "heldBy": [
+    {
+     "years": [
+      1819,
+      1823
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Singapore (ceded)",
+   "lonLat": [
+    103.82,
+    1.35
+   ],
+   "years": [
+    1824,
+    1825
+   ],
+   "realm": "Company rule in India",
+   "why": "Ceded to the East India Company on 2 August 1824"
+  },
+  {
+   "place": "Singapore (Straits capital)",
+   "lonLat": [
+    103.82,
+    1.35
+   ],
+   "years": [
+    1826,
+    1938
+   ],
+   "realm": "Straits Settlements",
+   "why": "Part of the Straits Settlements from 1826, their capital from 1832"
+  },
+  {
+   "place": "Singapore (crown colony)",
+   "lonLat": [
+    103.82,
+    1.35
+   ],
+   "years": [
+    1946,
+    1959
+   ],
+   "realm": "Singapore",
+   "why": "A colony of its own from 1 April 1946"
+  },
+  {
+   "place": "Bandar Seri Begawan",
+   "lonLat": [
+    114.94,
+    4.89
+   ],
+   "years": [
+    1815,
+    1974
+   ],
+   "realm": "Brunei",
+   "why": "Seat of the Sultan of Brunei throughout; under British protection 1888-1983",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Bandar Seri Begawan (independent)",
+   "lonLat": [
+    114.94,
+    4.89
+   ],
+   "years": [
+    1984,
+    2025
+   ],
+   "realm": "Brunei",
+   "why": "Independent on 1 January 1984"
+  },
+  {
+   "place": "Seria",
+   "lonLat": [
+    114.33,
+    4.6
+   ],
+   "years": [
+    1815,
+    2025
+   ],
+   "realm": "Brunei",
+   "why": "Belait stayed with Brunei when the Baram was ceded in 1882",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Bangar, Temburong",
+   "lonLat": [
+    115.07,
+    4.71
+   ],
+   "years": [
+    1815,
+    2025
+   ],
+   "realm": "Brunei",
+   "why": "Stayed with Brunei when Sarawak took Limbang in 1890",
+   "heldBy": [
+    {
+     "years": [
+      1941,
+      1944
+     ],
+     "by": "Japan"
+    }
+   ]
   },
   {
    "place": "Tawi-Tawi (Bates Treaty)",

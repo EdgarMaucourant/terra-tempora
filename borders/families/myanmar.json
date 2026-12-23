@@ -1,0 +1,738 @@
+{
+ "family": "Myanmar",
+ "note": "Myanmar walked back from 2026 to 1815. British Burma was part of British India until 1937 (Company rule until 1858) and a colony of its own until 1948, occupied by Japan from 1942 to 1945 (Kengtung annexed by Thailand). The Burmese kingdom lost Arakan and Tenasserim in 1826 (the Salween as the line), Pegu in 1852 and the rest in 1885. The Chin and Kachin hills, the Naga hills of Sagaing and the Karenni states, which no Burmese king held, are drawn as their own peoples' land until British rule reached them. The Shan states are drawn as Burmese until 1885 and blank until the British columns of 1887; their own states and the Wa hills are left for later. Lines inside today's states and regions are rough.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MMR-2473",
+    "MMR-3266",
+    "MMR-3267",
+    "MMR-3268",
+    "MMR-3269",
+    "MMR-3270",
+    "MMR-3273",
+    "MMR-3274",
+    "MMR-3275",
+    "MMR-3276",
+    "MMR-3277",
+    "MMR-3279",
+    "MMR-3296",
+    "MMR-3302",
+    "kabaw-valley",
+    "kachin-north",
+    "kachin-valley",
+    "kayin-west-salween",
+    "kengtung",
+    "mon-west-salween",
+    "sagaing-naga",
+    "thayetmyo"
+   ],
+   "from": 1815,
+   "why": "Myanmar: today's states and regions rebuilt back to 1815, taken over from the British India rebuild, with the Chin, Kachin and Naga hills and the Karenni states as their own peoples' land before British rule"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1948-01-04",
+   "what": "Burma becomes independent",
+   "source": {
+    "title": "Burma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Burma"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MMR-2473",
+      "MMR-3266",
+      "MMR-3267",
+      "MMR-3268",
+      "MMR-3269",
+      "MMR-3270",
+      "MMR-3273",
+      "MMR-3274",
+      "MMR-3275",
+      "MMR-3276",
+      "MMR-3277",
+      "MMR-3279",
+      "MMR-3296",
+      "MMR-3302",
+      "kabaw-valley",
+      "kachin-north",
+      "kachin-valley",
+      "kayin-west-salween",
+      "kengtung",
+      "mon-west-salween",
+      "thayetmyo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Burma",
+     "source": {
+      "title": "British rule in Burma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+     }
+    },
+    {
+     "pieces": [
+      "sagaing-naga"
+     ],
+     "owner": "Naga tribes",
+     "source": {
+      "title": "Naga Self-Administered Zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Naga_Self-Administered_Zone"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-16",
+   "what": "Thailand gives up the Shan land it had annexed; Kengtung goes back to British Burma",
+   "source": {
+    "title": "Saharat Thai Doem (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saharat_Thai_Doem"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kengtung"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Burma",
+     "source": {
+      "title": "Saharat Thai Doem (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saharat_Thai_Doem"
+     },
+     "hatch": {
+      "by": "Thailand",
+      "since": "1942-05-26",
+      "occupied": true,
+      "note": "Taken by the Thai army in May 1942 and annexed by Thailand as Saharat Thai Doem in August 1943, with Japan's consent, until the end of the war",
+      "source": {
+       "title": "Saharat Thai Doem (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saharat_Thai_Doem"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-05-03",
+   "what": "British and Indian troops retake Rangoon; the Japanese army is driven out of most of Burma",
+   "source": {
+    "title": "Burma campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Burma_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-2473",
+      "MMR-3266",
+      "MMR-3267",
+      "MMR-3268",
+      "MMR-3269",
+      "MMR-3270",
+      "MMR-3273",
+      "MMR-3274",
+      "MMR-3275",
+      "MMR-3276",
+      "MMR-3277",
+      "MMR-3279",
+      "MMR-3296",
+      "MMR-3302",
+      "kabaw-valley",
+      "kachin-valley",
+      "kayin-west-salween",
+      "mon-west-salween",
+      "thayetmyo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Burma",
+     "source": {
+      "title": "British rule in Burma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-05-20",
+      "note": "Occupied by Japan from 1942; a Japanese-backed State of Burma was declared in 1943. Rangoon was retaken in May 1945",
+      "source": {
+       "title": "Japanese occupation of Burma (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Burma"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "kachin-north"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Burma",
+     "source": {
+      "title": "Fort Hertz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fort_Hertz"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-05-26",
+   "what": "The Thai Phayap Army takes Kengtung, in the Shan states east of the Salween",
+   "source": {
+    "title": "Burma campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Burma_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kengtung"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Burma",
+     "source": {
+      "title": "British rule in Burma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-05-20",
+   "what": "The British army completes its retreat from Burma to India; Japan holds Burma",
+   "source": {
+    "title": "Japanese conquest of Burma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_conquest_of_Burma"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-2473",
+      "MMR-3266",
+      "MMR-3267",
+      "MMR-3268",
+      "MMR-3269",
+      "MMR-3270",
+      "MMR-3273",
+      "MMR-3274",
+      "MMR-3275",
+      "MMR-3276",
+      "MMR-3277",
+      "MMR-3279",
+      "MMR-3296",
+      "MMR-3302",
+      "kabaw-valley",
+      "kachin-north",
+      "kachin-valley",
+      "kayin-west-salween",
+      "mon-west-salween",
+      "thayetmyo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Burma",
+     "source": {
+      "title": "British rule in Burma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-04-01",
+   "what": "Burma and Aden are separated from British India: Burma becomes a colony of its own, Aden a Crown colony",
+   "source": {
+    "title": "Government of India Act 1935 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MMR-2473",
+      "MMR-3266",
+      "MMR-3267",
+      "MMR-3268",
+      "MMR-3269",
+      "MMR-3270",
+      "MMR-3273",
+      "MMR-3274",
+      "MMR-3275",
+      "MMR-3276",
+      "MMR-3277",
+      "MMR-3279",
+      "MMR-3296",
+      "MMR-3302",
+      "kabaw-valley",
+      "kachin-north",
+      "kachin-valley",
+      "kayin-west-salween",
+      "kengtung",
+      "mon-west-salween",
+      "thayetmyo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Raj",
+     "source": {
+      "title": "British rule in Burma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-03-01",
+   "what": "A British post, later named Fort Hertz, is set up at Putao, bringing the northern Kachin hills under British rule (rough date and line)",
+   "source": {
+    "title": "Fort Hertz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fort_Hertz"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kachin-north"
+     ],
+     "owner": "Kachin peoples",
+     "source": {
+      "title": "Kachin people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kachin_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-01-23",
+   "what": "The Karenni rulers accept British protection and a yearly stipend: the Karenni States become tributary to British Burma (rough date)",
+   "source": {
+    "title": "Karenni States (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karenni_States"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MMR-2473"
+     ],
+     "owner": "Karenni States",
+     "source": {
+      "title": "Karenni States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karenni_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-04-30",
+   "what": "The Chin-Lushai expedition ends: the Chin Hills come under British rule (rough date)",
+   "source": {
+    "title": "Chin-Lushai Expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chin-Lushai_Expedition"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3274"
+     ],
+     "owner": "Chin peoples",
+     "source": {
+      "title": "Chin people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chin_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-04-29",
+   "what": "British columns bring the Kachin hills around Bhamo and Myitkyina under the rule of British Burma (rough date)",
+   "source": {
+    "title": "British rule in Burma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3296"
+     ],
+     "owner": "Kachin peoples",
+     "source": {
+      "title": "Kachin people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kachin_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-02-01",
+   "what": "British columns occupy the Shan states",
+   "source": {
+    "title": "British rule in Burma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3277",
+      "kengtung"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Shan States (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shan_States"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-11-28",
+   "what": "British troops take Mandalay and depose King Thibaw: Upper Burma is annexed on 1 January 1886",
+   "source": {
+    "title": "Third Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Third_Anglo-Burmese_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3267",
+      "MMR-3276",
+      "MMR-3277",
+      "MMR-3302",
+      "kabaw-valley",
+      "kachin-valley",
+      "kengtung"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Konbaung dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Konbaung_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-11-01",
+   "what": "Queen Victoria’s proclamation: the Crown takes over the East India Company’s rule in India",
+   "source": {
+    "title": "Company rule in India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3266",
+      "MMR-3268",
+      "MMR-3269",
+      "MMR-3270",
+      "MMR-3273",
+      "MMR-3275",
+      "MMR-3279",
+      "kayin-west-salween",
+      "mon-west-salween",
+      "thayetmyo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1852-12-20",
+   "what": "After the Second Anglo-Burmese War, Britain annexes the province of Pegu",
+   "source": {
+    "title": "Second Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Burmese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3268",
+      "MMR-3269",
+      "MMR-3275",
+      "kayin-west-salween",
+      "mon-west-salween",
+      "thayetmyo"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Second Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Anglo-Burmese_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-01-09",
+   "what": "Britain hands the Kabaw valley back to Burma, paying Manipur for its loss",
+   "source": {
+    "title": "Kabaw Valley (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kabaw_Valley"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kabaw-valley"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Kabaw Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kabaw_Valley"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-12-09",
+   "what": "The British army leaves Rangoon once Burma has paid the second instalment of the Yandabo indemnity",
+   "source": {
+    "title": "First Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3269"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1824-05-11",
+      "occupied": true,
+      "note": "Held by the British army from May 1824 until the Yandabo indemnity was paid in December 1826",
+      "source": {
+       "title": "First Anglo-Burmese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-02-24",
+   "what": "By the Treaty of Yandabo, after the First Anglo-Burmese War, Burma cedes Arakan and Tenasserim, gives up Assam and recognises Manipur",
+   "source": {
+    "title": "Treaty of Yandabo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3273"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Treaty of Yandabo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1825-04-01",
+      "occupied": true,
+      "note": "Arakan was taken by a British army in March and April 1825",
+      "source": {
+       "title": "First Anglo-Burmese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MMR-3279"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Treaty of Yandabo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1824-09-09",
+      "occupied": true,
+      "note": "Tavoy and Mergui were taken by British troops in September and October 1824",
+      "source": {
+       "title": "First Anglo-Burmese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MMR-3266",
+      "MMR-3270"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Treaty of Yandabo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1824-10-30",
+      "occupied": true,
+      "note": "Martaban and the coast south of the Salween were taken by British troops in October 1824",
+      "source": {
+       "title": "First Anglo-Burmese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MMR-3268",
+      "MMR-3275"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1825-04-25",
+      "occupied": true,
+      "note": "Prome and the Irrawaddy delta were held by the British army from April 1825 until the peace of Yandabo",
+      "source": {
+       "title": "First Anglo-Burmese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "kabaw-valley"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Kabaw Valley (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kabaw_Valley"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1825-04-25",
+   "what": "The British army takes Prome, deep in the Irrawaddy valley, after the death of the Burmese general Maha Bandula",
+   "source": {
+    "title": "First Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3268",
+      "MMR-3275"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1825-04-01",
+   "what": "A British army takes Mrauk U, the old capital of Arakan",
+   "source": {
+    "title": "First Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3273"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-10-30",
+   "what": "British troops take Martaban",
+   "source": {
+    "title": "First Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3266",
+      "MMR-3270"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-09-09",
+   "what": "British troops take Tavoy, then Mergui, on the Tenasserim coast",
+   "source": {
+    "title": "First Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3279"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-05-11",
+   "what": "A British fleet lands at Rangoon and takes the city, opening the First Anglo-Burmese War on Burmese soil",
+   "source": {
+    "title": "First Anglo-Burmese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MMR-3269"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "First Anglo-Burmese War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+     }
+    }
+   ]
+  }
+ ]
+}

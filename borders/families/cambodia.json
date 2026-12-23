@@ -1,0 +1,905 @@
+{
+ "family": "Cambodia",
+ "note": "Cambodia walked back from 2026 to 1815, taken over from the France rebuild. Independent since 1953; the land held by the North Vietnamese army and the Khmer Rouge in 1970-75, by Vietnam in 1979-89, by the last Khmer Rouge until 1998 and by Thai troops since December 2025 is hatched, mostly with rough lines. A French protectorate from 1863, Cambodia got Stung Treng, Mlu Prey and Koh Kong in 1904 and Battambang and Siem Reap in 1907, part of it Thai again in 1941-46. Before the French the kingdom paid tribute to both Siam and Vietnam, which ruled it directly from 1835 to 1841. The Bunong highlands of Mondulkiri are drawn as their own land until the first French posts. Not drawn: the armies of Siam (1841-45) and Vietnam (1845-47) in the kingdom, the border camps of the 1980s, and Khmer land in the Mekong delta, which belongs to Vietnam's rebuild.",
+ "reviewed": [
+  {
+   "pieces": [
+    "KHM-1777",
+    "KHM-1778",
+    "KHM-1779",
+    "KHM-1780",
+    "KHM-1781",
+    "KHM-1782",
+    "KHM-1783",
+    "KHM-1784",
+    "KHM-1785",
+    "KHM-1786",
+    "KHM-1787",
+    "KHM-1788",
+    "KHM-1789",
+    "KHM-1790",
+    "KHM-1791",
+    "KHM-1792",
+    "KHM-1793",
+    "KHM-1794",
+    "KHM-1795",
+    "KHM-1797",
+    "KHM-1798",
+    "KHM-1800",
+    "KHM-1801",
+    "KHM-1802",
+    "angkor",
+    "anlong-veng",
+    "anlong-veng-west",
+    "koh-kong-east",
+    "malai",
+    "preah-vihear-south",
+    "samlaut",
+    "stung-treng-west",
+    "th-2025-banteay",
+    "th-2025-oddar",
+    "th-2025-preah",
+    "th-2025-pursat"
+   ],
+   "from": 1815,
+   "why": "Cambodia: today's provinces rebuilt back to 1815, taken over from the French Indochina rebuild, with the civil war zones, the last Khmer Rouge strongholds, the strips held by Thai troops since 2025, Vietnamese rule in 1835-41 and the Bunong highlands"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2025-12-10",
+   "what": "After new fighting on the border, Thai troops hold several places inside Cambodia, which the ceasefire of 27 December 2025 leaves in their hands (rough lines)",
+   "source": {
+    "title": "2025 Cambodian–Thai border crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2025_Cambodian–Thai_border_crisis"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "th-2025-banteay",
+      "th-2025-oddar",
+      "th-2025-preah",
+      "th-2025-pursat"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-03-29",
+   "what": "Government troops enter Anlong Veng, the last stronghold of the Khmer Rouge",
+   "source": {
+    "title": "Khmer Rouge insurgency (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khmer_Rouge_insurgency"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "anlong-veng",
+      "anlong-veng-west"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cambodia"
+     },
+     "hatch": {
+      "by": "Khmer Rouge",
+      "since": "1989-10-24",
+      "occupied": true,
+      "note": "Held by the Khmer Rouge, who fought on after the Vietnamese army left and boycotted the elections of 1993; Pol Pot died here in April 1998, just after the town fell",
+      "source": {
+       "title": "Khmer Rouge insurgency (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Khmer_Rouge_insurgency"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1996-08-08",
+   "what": "Ieng Sary breaks with Pol Pot; the Khmer Rouge of Pailin and Phnom Malai go over to the government",
+   "source": {
+    "title": "Ieng Sary (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ieng_Sary"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1783",
+      "malai",
+      "samlaut"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cambodia"
+     },
+     "hatch": {
+      "by": "Khmer Rouge",
+      "since": "1989-10-24",
+      "occupied": true,
+      "note": "Held by the Khmer Rouge, who fought on after the Vietnamese army left and boycotted the elections of 1993; gems and timber from here paid for their war",
+      "source": {
+       "title": "Battle of Pailin (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Pailin"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-10-24",
+   "what": "A month after the last Vietnamese troops leave, the Khmer Rouge take Pailin and settle along the Thai border (rough lines and dates)",
+   "source": {
+    "title": "Battle of Pailin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Pailin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1783",
+      "anlong-veng",
+      "anlong-veng-west",
+      "malai",
+      "samlaut"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-09-26",
+   "what": "The last Vietnamese troops leave Cambodia",
+   "source": {
+    "title": "Cambodian–Vietnamese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1777",
+      "KHM-1778",
+      "KHM-1779",
+      "KHM-1780",
+      "KHM-1781",
+      "KHM-1782",
+      "KHM-1783",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1791",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "angkor",
+      "anlong-veng",
+      "anlong-veng-west",
+      "koh-kong-east",
+      "malai",
+      "preah-vihear-south",
+      "samlaut",
+      "stung-treng-west",
+      "th-2025-banteay",
+      "th-2025-oddar",
+      "th-2025-preah",
+      "th-2025-pursat"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "People's Republic of Kampuchea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/People's_Republic_of_Kampuchea"
+     },
+     "hatch": {
+      "by": "Vietnam",
+      "since": "1979-01-07",
+      "occupied": true,
+      "note": "Held by the Vietnamese army, which overthrew the Khmer Rouge and set up the People's Republic of Kampuchea; Khmer Rouge, royalist and republican fighters held camps along the Thai border",
+      "source": {
+       "title": "Cambodian–Vietnamese War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-01-07",
+   "what": "The Vietnamese army takes Phnom Penh and drives the Khmer Rouge to the Thai border",
+   "source": {
+    "title": "Cambodian–Vietnamese War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambodian–Vietnamese_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1777",
+      "KHM-1778",
+      "KHM-1779",
+      "KHM-1780",
+      "KHM-1781",
+      "KHM-1782",
+      "KHM-1783",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1791",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "angkor",
+      "anlong-veng",
+      "anlong-veng-west",
+      "koh-kong-east",
+      "malai",
+      "preah-vihear-south",
+      "samlaut",
+      "stung-treng-west",
+      "th-2025-banteay",
+      "th-2025-oddar",
+      "th-2025-preah",
+      "th-2025-pursat"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Democratic Kampuchea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Democratic_Kampuchea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1975-04-17",
+   "what": "The Khmer Rouge take Phnom Penh and rule the whole country; the civil war zones end",
+   "source": {
+    "title": "Fall of Phnom Penh (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Phnom_Penh"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1791",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "preah-vihear-south",
+      "stung-treng-west",
+      "th-2025-preah"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Khmer Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khmer_Republic"
+     },
+     "hatch": {
+      "by": "Khmer Rouge",
+      "since": "1973-01-27",
+      "occupied": true,
+      "note": "Taken by the North Vietnamese army in 1970 and run by the Khmer Rouge until their victory in April 1975",
+      "source": {
+       "title": "Cambodian Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "KHM-1779",
+      "KHM-1781",
+      "KHM-1784",
+      "KHM-1788",
+      "KHM-1790",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1801",
+      "KHM-1802",
+      "anlong-veng",
+      "koh-kong-east"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Khmer Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khmer_Republic"
+     },
+     "hatch": {
+      "by": "Khmer Rouge",
+      "since": "1973-08-15",
+      "occupied": true,
+      "note": "Countryside held by the Khmer Rouge; besieged provincial towns such as Kampong Cham, Kampong Thom, Siem Reap, Prey Veng and Svay Rieng stayed in government hands",
+      "source": {
+       "title": "Cambodian Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1973-08-15",
+   "what": "American bombing ends; the Khmer Rouge hold most of the countryside, and the government little more than the towns, Battambang and the land around the capital (rough lines and date)",
+   "source": {
+    "title": "Cambodian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1779",
+      "KHM-1781",
+      "KHM-1784",
+      "KHM-1788",
+      "KHM-1790",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1801",
+      "KHM-1802",
+      "anlong-veng",
+      "koh-kong-east"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Khmer Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khmer_Republic"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1973-01-27",
+   "what": "After the Paris Peace Accords on Vietnam most North Vietnamese troops stop fighting in Cambodia, and the northeast is left to the Khmer Rouge (rough date)",
+   "source": {
+    "title": "Cambodian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1791",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "preah-vihear-south",
+      "stung-treng-west",
+      "th-2025-preah"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Khmer Republic (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khmer_Republic"
+     },
+     "hatch": {
+      "by": "North Vietnam",
+      "with": "Khmer Rouge",
+      "since": "1970-06-30",
+      "occupied": true,
+      "note": "Taken from the government by the North Vietnamese army between March and June 1970 and shared with the Khmer Rouge",
+      "source": {
+       "title": "Cambodian Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1970-06-30",
+   "what": "The North Vietnamese army has swept government troops from the northeastern third of the country (rough lines)",
+   "source": {
+    "title": "Cambodian Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambodian_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1791",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "preah-vihear-south",
+      "stung-treng-west",
+      "th-2025-preah"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1953-11-09",
+   "what": "Cambodia becomes independent",
+   "source": {
+    "title": "Cambodia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cambodia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1777",
+      "KHM-1778",
+      "KHM-1779",
+      "KHM-1780",
+      "KHM-1781",
+      "KHM-1782",
+      "KHM-1783",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1791",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "angkor",
+      "anlong-veng",
+      "anlong-veng-west",
+      "koh-kong-east",
+      "malai",
+      "preah-vihear-south",
+      "samlaut",
+      "stung-treng-west",
+      "th-2025-banteay",
+      "th-2025-oddar",
+      "th-2025-preah",
+      "th-2025-pursat"
+     ],
+     "owner": "France",
+     "territory": "French Cambodia",
+     "source": {
+      "title": "French protectorate of Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-11-17",
+   "what": "By the Washington Accord, Thailand gives back Battambang, most of Siem Reap and Mlu Prey, annexed in 1941",
+   "source": {
+    "title": "Franco-Thai War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1777",
+      "KHM-1778",
+      "KHM-1781",
+      "KHM-1782",
+      "KHM-1783",
+      "KHM-1791",
+      "anlong-veng",
+      "anlong-veng-west",
+      "malai",
+      "samlaut",
+      "stung-treng-west",
+      "th-2025-banteay",
+      "th-2025-oddar",
+      "th-2025-preah"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Franco-Thai War (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-02",
+   "what": "Japan surrenders; its troops leave the government of French Indochina",
+   "source": {
+    "title": "French Indochina in World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1779",
+      "KHM-1780",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "angkor",
+      "koh-kong-east",
+      "preah-vihear-south",
+      "th-2025-pursat"
+     ],
+     "owner": "France",
+     "territory": "French Cambodia",
+     "source": {
+      "title": "French protectorate of Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1941-07-28",
+      "note": "Japanese troops stationed in all of French Indochina from July 1941, under the French administration; Japan takes full control on 9 March 1945",
+      "source": {
+       "title": "French Indochina in World War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-07-28",
+   "what": "Japanese troops enter southern Indochina",
+   "source": {
+    "title": "French Indochina in World War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Indochina_in_World_War_II"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1779",
+      "KHM-1780",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1792",
+      "KHM-1793",
+      "KHM-1794",
+      "KHM-1795",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "angkor",
+      "koh-kong-east",
+      "preah-vihear-south",
+      "th-2025-pursat"
+     ],
+     "owner": "France",
+     "territory": "French Cambodia",
+     "source": {
+      "title": "French protectorate of Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-05-09",
+   "what": "By the Treaty of Tokyo, France cedes to Thailand Battambang, most of Siem Reap (without Angkor) and the north of today's Preah Vihear",
+   "source": {
+    "title": "Franco-Thai War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Thai_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1777",
+      "KHM-1778",
+      "KHM-1781",
+      "KHM-1782",
+      "KHM-1783",
+      "KHM-1791",
+      "anlong-veng",
+      "anlong-veng-west",
+      "malai",
+      "samlaut",
+      "stung-treng-west",
+      "th-2025-banteay",
+      "th-2025-oddar",
+      "th-2025-preah"
+     ],
+     "owner": "France",
+     "territory": "French Cambodia",
+     "source": {
+      "title": "French protectorate of Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-01-01",
+   "what": "France sets up its first posts in the Bunong highlands, today's Mondulkiri (rough date); the Bunong rise against them from 1912 to 1935",
+   "source": {
+    "title": "1912-1935 Ethnic Rebellion of Cambodia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1912-1935_Ethnic_Rebellion_of_Cambodia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1794"
+     ],
+     "owner": "Bunong",
+     "source": {
+      "title": "Mnong people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mnong_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1907-03-23",
+   "what": "By the Franco-Siamese Treaty of 1907, Siam cedes Battambang, Siem Reap and Sisophon to Cambodia",
+   "source": {
+    "title": "Franco-Siamese Treaty of 1907 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1907"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1777",
+      "KHM-1778",
+      "KHM-1781",
+      "KHM-1782",
+      "KHM-1783",
+      "angkor",
+      "anlong-veng",
+      "anlong-veng-west",
+      "malai",
+      "samlaut",
+      "th-2025-banteay",
+      "th-2025-oddar"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Inner Cambodia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Inner_Cambodia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-02-13",
+   "what": "By the Franco-Siamese Treaty of 1904, Siam cedes Mlu Prey and Koh Kong to Cambodia; Stung Treng, with today's Ratanakiri, passes from Laos to Cambodia",
+   "source": {
+    "title": "Franco-Siamese Treaty of 1904 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_Treaty_of_1904"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1779",
+      "KHM-1791",
+      "stung-treng-west",
+      "th-2025-preah"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Rattanakosin Kingdom (1782–1932) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782–1932)"
+     }
+    },
+    {
+     "pieces": [
+      "KHM-1792",
+      "KHM-1795"
+     ],
+     "owner": "France",
+     "territory": "French Laos",
+     "source": {
+      "title": "French protectorate of Laos (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Laos"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-10-03",
+   "what": "By the Franco-Siamese Treaty, after the Paknam incident, Siam cedes the land east of the Mekong, which becomes French Laos",
+   "source": {
+    "title": "Franco-Siamese crisis of 1893 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Franco-Siamese_crisis_of_1893"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1792",
+      "KHM-1795"
+     ],
+     "owner": "Thailand",
+     "source": {
+      "title": "Rattanakosin Kingdom (1782–1932) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rattanakosin_Kingdom_(1782–1932)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-08-11",
+   "what": "King Norodom places Cambodia under French protection",
+   "source": {
+    "title": "French protectorate of Cambodia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Cambodia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1780",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1793",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "koh-kong-east",
+      "preah-vihear-south",
+      "th-2025-pursat"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Post-Angkor Period (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Post-Angkor_Period"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1841-11-01",
+   "what": "After a Cambodian revolt and a Siamese invasion, Emperor Thiệu Trị orders the Vietnamese army back to An Giang",
+   "source": {
+    "title": "Tây Thành province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tây_Thành_province"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1780",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1793",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "koh-kong-east",
+      "preah-vihear-south",
+      "th-2025-pursat"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Post-Angkor Period (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Post-Angkor_Period"
+     },
+     "hatch": {
+      "by": "Vietnam",
+      "since": "1835-01-01",
+      "occupied": true,
+      "note": "Ruled by Vietnamese officials as Trấn Tây, the \"western command\", and annexed by Emperor Minh Mạng; Siam never accepted it and Queen Ang Mey kept her title",
+      "source": {
+       "title": "Tây Thành province (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tây_Thành_province"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-01-01",
+   "what": "King Ang Chan dies; Vietnam puts his daughter Ang Mey on the throne and rules the kingdom through its own officials, then annexes it as Trấn Tây (rough date)",
+   "source": {
+    "title": "Tây Thành province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tây_Thành_province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "KHM-1780",
+      "KHM-1784",
+      "KHM-1785",
+      "KHM-1786",
+      "KHM-1787",
+      "KHM-1788",
+      "KHM-1789",
+      "KHM-1790",
+      "KHM-1793",
+      "KHM-1797",
+      "KHM-1798",
+      "KHM-1800",
+      "KHM-1801",
+      "KHM-1802",
+      "koh-kong-east",
+      "preah-vihear-south",
+      "th-2025-pursat"
+     ],
+     "owner": "Cambodia",
+     "source": {
+      "title": "Post-Angkor Period (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Post-Angkor_Period"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -81,7 +81,6 @@
     "TZA",
     "KEN",
     "UGA",
-    "MYS",
     "SGP",
     "NGA",
     "SLE",
@@ -115,65 +114,8 @@
   },
   {
    "pieces": [
-    "IND-20011",
-    "IND-20012",
-    "IND-2427",
-    "IND-2428",
-    "IND-2429",
-    "IND-2430",
-    "IND-2431",
-    "IND-2441",
-    "IND-2442",
-    "IND-2443",
-    "IND-2444",
-    "IND-2446",
-    "IND-2447",
-    "IND-2474",
-    "IND-2477",
-    "IND-2478",
-    "IND-2479",
-    "IND-2489",
-    "IND-3249",
-    "IND-3250",
-    "IND-3253",
-    "IND-3254",
-    "IND-3256",
-    "IND-3257",
-    "IND-3258",
-    "IND-3259",
-    "IND-3260",
-    "IND-3261",
-    "IND-3263",
-    "IND-3264",
-    "IND-3299",
-    "IND-3300",
-    "IND-3301",
-    "PAK",
-    "BGD",
-    "MMR",
     "LKA",
-    "CAN-686",
-    "hyd-marathwada",
-    "hyd-karnataka",
-    "bhadrachalam",
-    "bengal-duars",
-    "nicobar-islands",
-    "majha",
-    "jullundur-doab",
-    "sikkim-morang",
-    "kangra-kullu",
-    "darjeeling-hills",
-    "coorg",
-    "goalpara",
-    "goalpara-duars",
-    "assam-duars",
-    "cachar",
-    "bombay-salsette",
-    "berar",
-    "tawang",
-    "naga-tribal-area",
-    "tranquebar",
-    "serampore"
+    "CAN-686"
    ],
    "from": 1815,
    "why": "British India (with the princely states, drawn as part of it), Burma and Ceylon, with today's borders, from British rule to today, and Newfoundland until it joined Canada. French and Portuguese India stay with their own families"
@@ -971,28 +913,6 @@
    ]
   },
   {
-   "date": "1975-05-16",
-   "what": "Sikkim, an Indian protectorate since 1950, becomes a state of India",
-   "source": {
-    "title": "Kingdom of Sikkim (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IND-3259"
-     ],
-     "owner": "India",
-     "source": {
-      "title": "Kingdom of Sikkim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
-     },
-     "territory": "Kingdom of Sikkim"
-    }
-   ]
-  },
-  {
    "date": "1975-02-13",
    "what": "The Turkish Cypriot leadership proclaims the Turkish Federated State of Cyprus in the north held by the Turkish army",
    "source": {
@@ -1144,27 +1064,6 @@
      "source": {
       "title": "Emirate of Ras Al Khaimah (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1971-12-16",
-   "what": "East Pakistan becomes independent as Bangladesh after the Liberation War",
-   "source": {
-    "title": "Bangladesh Liberation War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BGD"
-     ],
-     "owner": "Pakistan",
-     "source": {
-      "title": "East Pakistan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_Pakistan"
      }
     }
    ]
@@ -1938,16 +1837,6 @@
    "before": [
     {
      "pieces": [
-      "MYS"
-     ],
-     "owner": "Malaya",
-     "source": {
-      "title": "Federation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-     }
-    },
-    {
-     "pieces": [
       "SGP"
      ],
      "owner": "United Kingdom",
@@ -1956,29 +1845,6 @@
       "url": "https://en.wikipedia.org/wiki/State_of_Singapore"
      },
      "territory": "Singapore"
-    },
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Crown Colony of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Sarawak"
-     },
-     "territory": "Crown Colony of Sarawak"
-    },
-    {
-     "pieces": [
-      "MYS-1186",
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Borneo"
-     },
-     "territory": "North Borneo"
     }
    ]
   },
@@ -2541,40 +2407,6 @@
    ]
   },
   {
-   "date": "1957-08-31",
-   "what": "Malaya becomes independent",
-   "source": {
-    "title": "Federation of Malaya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1137",
-      "MYS-1139",
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1145",
-      "MYS-1143",
-      "MYS-1147",
-      "MYS-1149",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-     },
-     "territory": "Malaya"
-    }
-   ]
-  },
-  {
    "date": "1957-03-08",
    "what": "Israel withdraws from the Sinai and the Gaza Strip, handing over to UN forces",
    "source": {
@@ -2898,27 +2730,6 @@
    ]
   },
   {
-   "date": "1951-02-12",
-   "what": "An Indian column takes over Tawang from the Tibetan officials, south of the McMahon Line",
-   "source": {
-    "title": "Tawang district (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tawang_district"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "tawang"
-     ],
-     "owner": "Tibet",
-     "source": {
-      "title": "Ganden Phodrang (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ganden_Phodrang"
-     }
-    }
-   ]
-  },
-  {
    "date": "1950-04-01",
    "what": "Britain hands Somalia to Italy as a UN trust territory",
    "source": {
@@ -2957,29 +2768,6 @@
      "source": {
       "title": "Dominion of Newfoundland (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Dominion_of_Newfoundland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1948-09-17",
-   "what": "India annexes Hyderabad after a short military operation",
-   "source": {
-    "title": "Indian annexation of Hyderabad (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Indian_annexation_of_Hyderabad"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-20011",
-      "hyd-marathwada",
-      "hyd-karnataka"
-     ],
-     "owner": "Hyderabad State",
-     "source": {
-      "title": "Hyderabad State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Hyderabad_State"
      }
     }
    ]
@@ -3044,62 +2832,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Ceylon"
      },
      "territory": "British Ceylon"
-    }
-   ]
-  },
-  {
-   "date": "1948-02-01",
-   "what": "The Malayan Union becomes the Federation of Malaya",
-   "source": {
-    "title": "Federation of Malaya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_Malaya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1137",
-      "MYS-1139",
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1145",
-      "MYS-1143",
-      "MYS-1147",
-      "MYS-1149",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Malayan Union (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Malayan_Union"
-     },
-     "territory": "Malayan Union"
-    }
-   ]
-  },
-  {
-   "date": "1948-01-04",
-   "what": "Burma becomes independent",
-   "source": {
-    "title": "Burma (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Burma"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MMR"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British rule in Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-     },
-     "territory": "British Burma"
     }
    ]
   },
@@ -3234,101 +2966,6 @@
    ]
   },
   {
-   "date": "1947-08-15",
-   "what": "British India is partitioned into the independent dominions of India and Pakistan",
-   "source": {
-    "title": "Partition of India (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Partition_of_India"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IND-20011",
-      "IND-20012",
-      "IND-2427",
-      "IND-2428",
-      "IND-2429",
-      "IND-2430",
-      "IND-2431",
-      "IND-2441",
-      "IND-2442",
-      "IND-2443",
-      "IND-2444",
-      "IND-2446",
-      "IND-2447",
-      "IND-2474",
-      "IND-2477",
-      "IND-2478",
-      "IND-2479",
-      "IND-2489",
-      "IND-3249",
-      "IND-3250",
-      "IND-3253",
-      "IND-3254",
-      "IND-3256",
-      "IND-3257",
-      "IND-3258",
-      "IND-3260",
-      "IND-3261",
-      "IND-3263",
-      "IND-3264",
-      "IND-3299",
-      "IND-3300",
-      "IND-3301",
-      "PAK",
-      "BGD",
-      "hyd-marathwada",
-      "hyd-karnataka",
-      "bhadrachalam",
-      "bengal-duars",
-      "nicobar-islands",
-      "majha",
-      "jullundur-doab",
-      "sikkim-morang",
-      "kangra-kullu",
-      "darjeeling-hills",
-      "coorg",
-      "goalpara",
-      "goalpara-duars",
-      "assam-duars",
-      "cachar",
-      "bombay-salsette",
-      "berar",
-      "tranquebar",
-      "serampore"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Raj (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Raj"
-     },
-     "territory": "British Raj"
-    },
-    {
-     "pieces": [
-      "IND-3259"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Kingdom of Sikkim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
-     },
-     "territory": "Kingdom of Sikkim"
-    },
-    {
-     "pieces": [
-      "naga-tribal-area"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Tuensang district (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tuensang_district"
-     }
-    }
-   ]
-  },
-  {
    "date": "1946-12-13",
    "what": "Tanganyika, the Cameroons and Togoland under British rule become UN trust territories instead of League of Nations mandates",
    "source": {
@@ -3426,50 +3063,6 @@
    ]
   },
   {
-   "date": "1946-07-15",
-   "what": "Labuan joins the new colony of North Borneo",
-   "source": {
-    "title": "North Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North_Borneo"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Straits Settlements (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
-     },
-     "territory": "Straits Settlements"
-    }
-   ]
-  },
-  {
-   "date": "1946-07-01",
-   "what": "The last White Rajah cedes Sarawak to the British Crown",
-   "source": {
-    "title": "Raj of Sarawak (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Raj of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-     },
-     "territory": "Raj of Sarawak"
-    }
-   ]
-  },
-  {
    "date": "1946-05-25",
    "what": "Transjordan becomes independent as the Hashemite Kingdom of Transjordan",
    "source": {
@@ -3513,9 +3106,7 @@
    "before": [
     {
      "pieces": [
-      "SGP",
-      "MYS-1139",
-      "MYS-1145"
+      "SGP"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -3523,69 +3114,6 @@
       "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
      },
      "territory": "Straits Settlements"
-    },
-    {
-     "pieces": [
-      "MYS-1137",
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1147",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-     },
-     "territory": "Federated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1143",
-      "MYS-1140",
-      "MYS-1141",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Unfederated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Unfederated_Malay_States"
-     },
-     "territory": "Unfederated Malay States"
-    }
-   ]
-  },
-  {
-   "date": "1945-10-07",
-   "what": "The Japanese garrison of the Andaman and Nicobar Islands surrenders",
-   "source": {
-    "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IND-2474",
-      "nicobar-islands"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
-     },
-     "territory": "British Raj",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-03-23",
-      "note": "Occupied by Japan from March 1942 until October 1945",
-      "source": {
-       "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
-      }
-     }
     }
    ]
   },
@@ -3600,115 +3128,7 @@
    "before": [
     {
      "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Unfederated Malay States",
-     "hatch": {
-      "by": "Thailand",
-      "since": "1943-10-18",
-      "note": "Handed by Japan to Thailand in October 1943, until the end of the war",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Federated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-28",
-      "note": "Occupied by Japan in the Malayan campaign of December 1941 to February 1942, until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1139"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Straits Settlements",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-28",
-      "note": "Occupied by Japan in the Malayan campaign of December 1941 to February 1942, until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1147",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Federated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-02-15",
-      "note": "Occupied by Japan from the fall of Singapore on 15 February 1942 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1143"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Unfederated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-02-15",
-      "note": "Occupied by Japan from the fall of Singapore on 15 February 1942 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "SGP",
-      "MYS-1145"
+      "SGP"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -3723,97 +3143,6 @@
       "source": {
        "title": "Japanese occupation of Singapore (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Singapore"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1945-09-10",
-   "what": "The Japanese forces in British Borneo surrender on Labuan",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "Raj of Sarawak",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-24",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "BRN"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "Brunei",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-22",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-1186"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "North Borneo",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-01-19",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of British Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-     },
-     "territory": "Straits Settlements",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-01-03",
-      "note": "Occupied by Japan from the winter of 1941–42 until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of British Borneo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
       }
      }
     }
@@ -3845,6 +3174,37 @@
       "source": {
        "title": "Japanese occupation of Hong Kong (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Hong_Kong"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-06-29",
+   "what": "Australian troops, who landed at Muara on 10 June, reach Seria and complete the liberation of Brunei",
+   "source": {
+    "title": "Seria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Seria"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BRN"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Japanese occupation of British Borneo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
+     },
+     "territory": "Brunei",
+     "hatch": {
+      "by": "Japan",
+      "since": "1941-12-22",
+      "note": "Occupied by Japan from December 1941 until Australian troops freed it in June 1945",
+      "source": {
+       "title": "Japanese occupation of British Borneo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
       }
      }
     }
@@ -3896,37 +3256,6 @@
       "source": {
        "title": "German occupation of the Channel Islands (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/German_occupation_of_the_Channel_Islands"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1945-05-03",
-   "what": "British and Indian troops retake Rangoon; the Japanese army is driven out of most of Burma",
-   "source": {
-    "title": "Burma campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Burma_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MMR"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Burma"
-     },
-     "territory": "British Burma",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-05-20",
-      "note": "Occupied by Japan from 1942; a Japanese-backed State of Burma was declared in 1943. Rangoon was retaken in May 1945",
-      "source": {
-       "title": "Japanese occupation of Burma (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Burma"
       }
      }
     }
@@ -3989,40 +3318,6 @@
       "source": {
        "title": "Japanese occupation of the Gilbert Islands (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1943-10-18",
-   "what": "Japan hands Perlis, Kedah, Kelantan and Terengganu to Thailand",
-   "source": {
-    "title": "Japanese occupation of Malaya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of Malaya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
-     },
-     "territory": "Unfederated Malay States",
-     "hatch": {
-      "by": "Japan",
-      "since": "1941-12-28",
-      "note": "Occupied by Japan in the Malayan campaign of December 1941 to February 1942, until the surrender of September 1945",
-      "source": {
-       "title": "Japanese occupation of Malaya (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Malaya"
       }
      }
     }
@@ -4219,28 +3514,6 @@
    ]
   },
   {
-   "date": "1942-05-20",
-   "what": "The British army completes its retreat from Burma to India; Japan holds Burma",
-   "source": {
-    "title": "Japanese conquest of Burma (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_conquest_of_Burma"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MMR"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British rule in Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-     },
-     "territory": "British Burma"
-    }
-   ]
-  },
-  {
    "date": "1942-05-03",
    "what": "Japan lands on Tulagi and takes the western and central Solomon Islands",
    "source": {
@@ -4265,29 +3538,6 @@
    ]
   },
   {
-   "date": "1942-03-23",
-   "what": "Japan occupies the Andaman and Nicobar Islands",
-   "source": {
-    "title": "Japanese occupation of the Andaman and Nicobar Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Andaman_and_Nicobar_Islands"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IND-2474",
-      "nicobar-islands"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Raj (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Raj"
-     },
-     "territory": "British Raj"
-    }
-   ]
-  },
-  {
    "date": "1942-02-15",
    "what": "Singapore surrenders to Japan; all of Malaya is occupied",
    "source": {
@@ -4298,34 +3548,7 @@
    "before": [
     {
      "pieces": [
-      "MYS-1148",
-      "MYS-1146",
-      "MYS-1147",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-     },
-     "territory": "Federated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1143"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Unfederated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Unfederated_Malay_States"
-     },
-     "territory": "Unfederated Malay States"
-    },
-    {
-     "pieces": [
-      "SGP",
-      "MYS-1145"
+      "SGP"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -4373,97 +3596,6 @@
    ]
   },
   {
-   "date": "1942-01-19",
-   "what": "Japan takes Sandakan and the rest of North Borneo",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1186"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North Borneo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Borneo"
-     },
-     "territory": "North Borneo"
-    }
-   ]
-  },
-  {
-   "date": "1942-01-03",
-   "what": "Japan occupies Labuan",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Straits Settlements (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
-     },
-     "territory": "Straits Settlements"
-    }
-   ]
-  },
-  {
-   "date": "1941-12-28",
-   "what": "By the end of December 1941 Japan holds northern Malaya: Kedah, Perlis, Penang, Kelantan, Terengganu and most of Perak",
-   "source": {
-    "title": "Malayan campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Malayan_campaign"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1141",
-      "MYS-1140",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Unfederated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Unfederated_Malay_States"
-     },
-     "territory": "Unfederated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federated Malay States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-     },
-     "territory": "Federated Malay States"
-    },
-    {
-     "pieces": [
-      "MYS-1139"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Straits Settlements (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
-     },
-     "territory": "Straits Settlements"
-    }
-   ]
-  },
-  {
    "date": "1941-12-25",
    "what": "Hong Kong surrenders to Japan on Christmas Day",
    "source": {
@@ -4482,28 +3614,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Hong_Kong"
      },
      "territory": "British Hong Kong"
-    }
-   ]
-  },
-  {
-   "date": "1941-12-24",
-   "what": "Japan takes Kuching, the capital of Sarawak",
-   "source": {
-    "title": "Japanese occupation of British Borneo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_British_Borneo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Raj of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-     },
-     "territory": "Raj of Sarawak"
     }
    ]
   },
@@ -4826,17 +3936,6 @@
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "MMR"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British rule in Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-     },
-     "territory": "British Raj"
-    },
     {
      "pieces": [
       "YEM-3510"
@@ -6557,27 +5656,6 @@
    ]
   },
   {
-   "date": "1914-03-24",
-   "what": "Britain and Tibet agree the McMahon Line, and the hills north of Assam become the North-East Frontier Tracts",
-   "source": {
-    "title": "McMahon Line (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/McMahon_Line"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-3299"
-     ],
-     "owner": null,
-     "source": {
-      "title": "McMahon Line (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/McMahon_Line"
-     }
-    }
-   ]
-  },
-  {
    "date": "1914-03-01",
    "what": "The West Nile district passes from the Sudan to the Uganda Protectorate (1914)",
    "source": {
@@ -6832,30 +5910,6 @@
    ]
   },
   {
-   "date": "1909-07-09",
-   "what": "By the Anglo-Siamese Treaty, Siam hands Kedah, Perlis, Kelantan and Terengganu to Britain",
-   "source": {
-    "title": "Anglo-Siamese Treaty of 1909 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Siamese_Treaty_of_1909"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1140",
-      "MYS-1141",
-      "MYS-1144",
-      "MYS-1149"
-     ],
-     "owner": "Thailand",
-     "source": {
-      "title": "Anglo-Siamese Treaty of 1909 (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Siamese_Treaty_of_1909"
-     }
-    }
-   ]
-  },
-  {
    "date": "1908-11-15",
    "what": "Belgium annexes the Congo Free State, with the Lado Enclave",
    "source": {
@@ -6956,28 +6010,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Central_Africa_Protectorate"
      },
      "territory": "British Central Africa Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1907-01-01",
-   "what": "Labuan joins the Straits Settlements",
-   "source": {
-    "title": "Crown Colony of Labuan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Labuan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Crown Colony of Labuan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_Labuan"
-     },
-     "territory": "Crown Colony of Labuan"
     }
    ]
   },
@@ -7971,63 +7003,6 @@
    ]
   },
   {
-   "date": "1895-07-01",
-   "what": "Perak, Selangor, Negeri Sembilan and Pahang form the Federated Malay States",
-   "source": {
-    "title": "Federated Malay States (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federated_Malay_States"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Perak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Perak"
-     },
-     "territory": "Perak"
-    },
-    {
-     "pieces": [
-      "MYS-1148",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Selangor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Selangor"
-     },
-     "territory": "Selangor"
-    },
-    {
-     "pieces": [
-      "MYS-1147"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Pahang (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Pahang"
-     },
-     "territory": "Pahang"
-    },
-    {
-     "pieces": [
-      "MYS-1146"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Negeri Sembilan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan"
-     },
-     "territory": "Negeri Sembilan"
-    }
-   ]
-  },
-  {
    "date": "1895-02-12",
    "what": "Japan takes Weihaiwei from China",
    "source": {
@@ -8478,49 +7453,6 @@
    ]
   },
   {
-   "date": "1890-04-30",
-   "what": "The Chin-Lushai Expedition ends: the Chin Hills and the Lushai Hills come under British rule",
-   "source": {
-    "title": "Chin-Lushai Expedition (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Chin-Lushai_Expedition"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MMR-3274",
-      "IND-3300"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Chin-Lushai Expedition (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Chin-Lushai_Expedition"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1890-04-29",
-   "what": "British columns bring the Kachin hills under the rule of British Burma",
-   "source": {
-    "title": "British rule in Burma (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MMR-3296"
-     ],
-     "owner": null,
-     "source": {
-      "title": "British rule in Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-     }
-    }
-   ]
-  },
-  {
    "date": "1889-09-21",
    "what": "Britain declares a protectorate over the Shire Highlands, the start of British Central Africa",
    "source": {
@@ -8549,27 +7481,6 @@
      "source": {
       "title": "British Central Africa Protectorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/British_Central_Africa_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1889-06-01",
-   "what": "The states of Sri Menanti accept a British Resident: most of Negeri Sembilan comes under British protection",
-   "source": {
-    "title": "Negeri Sembilan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1146"
-     ],
-     "owner": "Negeri Sembilan",
-     "source": {
-      "title": "Negeri Sembilan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Negeri_Sembilan"
      }
     }
    ]
@@ -8718,27 +7629,6 @@
    ]
   },
   {
-   "date": "1888-10-08",
-   "what": "Pahang accepts a British Resident",
-   "source": {
-    "title": "Pahang (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Pahang"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1147"
-     ],
-     "owner": "Pahang",
-     "source": {
-      "title": "Pahang (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Pahang"
-     }
-    }
-   ]
-  },
-  {
    "date": "1888-09-17",
    "what": "Brunei becomes a British protectorate",
    "source": {
@@ -8819,27 +7709,6 @@
    ]
   },
   {
-   "date": "1888-06-14",
-   "what": "Sarawak becomes a British protectorate",
-   "source": {
-    "title": "Raj of Sarawak (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "Raj of Sarawak",
-     "source": {
-      "title": "Raj of Sarawak (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-     }
-    }
-   ]
-  },
-  {
    "date": "1888-05-01",
    "what": "The Qu’aiti and Kathiri sultans of the Hadhramaut accept British protection",
    "source": {
@@ -8877,28 +7746,6 @@
      "source": {
       "title": "Maldives (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Maldives"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1887-02-01",
-   "what": "British columns occupy the Shan states",
-   "source": {
-    "title": "British rule in Burma (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MMR-3277",
-      "MMR-2473"
-     ],
-     "owner": null,
-     "source": {
-      "title": "British rule in Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
      }
     }
    ]
@@ -8991,63 +7838,6 @@
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
      },
      "territory": "Gold Coast"
-    }
-   ]
-  },
-  {
-   "date": "1885-12-11",
-   "what": "By a treaty with Britain, Johor puts its foreign affairs in British hands",
-   "source": {
-    "title": "Johor Sultanate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1143"
-     ],
-     "owner": "Johor Sultanate",
-     "source": {
-      "title": "Johor Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-11-28",
-   "what": "British troops take Mandalay and depose King Thibaw: Upper Burma is annexed on 1 January 1886",
-   "source": {
-    "title": "Third Anglo-Burmese War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Third_Anglo-Burmese_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MMR-3302",
-      "MMR-3276",
-      "MMR-3267",
-      "MMR-3277"
-     ],
-     "owner": "Kingdom of Burma",
-     "source": {
-      "title": "Konbaung dynasty (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Konbaung_dynasty"
-     }
-    },
-    {
-     "pieces": [
-      "MMR-2473",
-      "MMR-3296",
-      "MMR-3274"
-     ],
-     "owner": null,
-     "source": {
-      "title": "British rule in Burma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
-     }
     }
    ]
   },
@@ -9413,27 +8203,6 @@
    ]
   },
   {
-   "date": "1881-11-01",
-   "what": "The British North Borneo Company receives its royal charter",
-   "source": {
-    "title": "North Borneo Chartered Company (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North_Borneo_Chartered_Company"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1186"
-     ],
-     "owner": null,
-     "source": {
-      "title": "North Borneo Chartered Company (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Borneo_Chartered_Company"
-     }
-    }
-   ]
-  },
-  {
    "date": "1881-05-13",
    "what": "Rotuma is ceded to Britain and joins the Colony of Fiji",
    "source": {
@@ -9501,27 +8270,6 @@
    ]
   },
   {
-   "date": "1876-12-08",
-   "what": "By the Treaty of Jacobabad the Khan of Kalat accepts British protection; Quetta is leased to Britain",
-   "source": {
-    "title": "Khanate of Kalat (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "PAK-1108"
-     ],
-     "owner": "Khanate of Kalat",
-     "source": {
-      "title": "Khanate of Kalat (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khanate_of_Kalat"
-     }
-    }
-   ]
-  },
-  {
    "date": "1874-11-02",
    "what": "Al-Zubayr Rahma Mansur takes El Fasher: Darfur is annexed to the Egyptian Sudan",
    "source": {
@@ -9571,29 +8319,6 @@
    ]
   },
   {
-   "date": "1874-08-01",
-   "what": "The Sultan of Selangor accepts a British Resident",
-   "source": {
-    "title": "Selangor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Selangor"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1148",
-      "MYS-4831",
-      "MYS-4832"
-     ],
-     "owner": "Selangor",
-     "source": {
-      "title": "Selangor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Selangor"
-     }
-    }
-   ]
-  },
-  {
    "date": "1874-07-24",
    "what": "Lagos is joined to the new Gold Coast Colony",
    "source": {
@@ -9612,27 +8337,6 @@
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
      },
      "territory": "Lagos Colony"
-    }
-   ]
-  },
-  {
-   "date": "1874-01-20",
-   "what": "By the Treaty of Pangkor, Perak accepts a British Resident",
-   "source": {
-    "title": "Pangkor Treaty of 1874 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Pangkor_Treaty_of_1874"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1137"
-     ],
-     "owner": "Perak",
-     "source": {
-      "title": "Pangkor Treaty of 1874 (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Pangkor_Treaty_of_1874"
-     }
     }
    ]
   },
@@ -9775,27 +8479,6 @@
    ]
   },
   {
-   "date": "1868-10-16",
-   "what": "Denmark hands its rights over the Nicobar Islands, abandoned since 1848, to Britain",
-   "source": {
-    "title": "Nicobar Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Nicobar_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "nicobar-islands"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Nicobar Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nicobar_Islands"
-     }
-    }
-   ]
-  },
-  {
    "date": "1868-03-12",
    "what": "Moshoeshoe’s Basotho kingdom is taken under British rule as Basutoland",
    "source": {
@@ -9812,49 +8495,6 @@
      "source": {
       "title": "Free State–Basotho Wars (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Free_State–Basotho_Wars"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1866-01-01",
-   "what": "Britain sets up the Naga Hills district, pushing into the hills from Samaguting; Kohima follows in 1878",
-   "source": {
-    "title": "Nagaland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Nagaland"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-2479"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Nagaland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nagaland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1865-11-11",
-   "what": "By the Treaty of Sinchula, after the Duar War, Bhutan cedes the Bengal and Eastern Duars and Kalimpong to Britain",
-   "source": {
-    "title": "Duar War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Duar_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "bengal-duars",
-      "goalpara-duars"
-     ],
-     "owner": "Bhutan",
-     "source": {
-      "title": "Duar War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Duar_War"
      }
     }
    ]
@@ -9947,27 +8587,6 @@
    ]
   },
   {
-   "date": "1861-03-28",
-   "what": "By the Treaty of Tumlong, Sikkim becomes a British protectorate",
-   "source": {
-    "title": "Kingdom of Sikkim (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IND-3259"
-     ],
-     "owner": "Kingdom of Sikkim",
-     "source": {
-      "title": "Kingdom of Sikkim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
-     }
-    }
-   ]
-  },
-  {
    "date": "1860-11-01",
    "what": "Britain gives Naya Muluk, the western Terai, back to Nepal for its help in 1857",
    "source": {
@@ -10025,71 +8644,10 @@
    "before": [
     {
      "pieces": [
-      "IND-2474",
-      "IND-20011",
-      "IND-20012",
-      "IND-2427",
-      "IND-2428",
-      "IND-2429",
-      "IND-2430",
-      "IND-2431",
-      "IND-2441",
-      "IND-2442",
-      "IND-2443",
-      "IND-2444",
-      "IND-2446",
-      "IND-2447",
-      "IND-2477",
-      "IND-2478",
-      "IND-2489",
-      "IND-3249",
-      "IND-3250",
-      "IND-3253",
-      "IND-3254",
-      "IND-3256",
-      "IND-3257",
-      "IND-3258",
-      "IND-3260",
-      "IND-3261",
-      "IND-3263",
-      "IND-3264",
-      "IND-3301",
-      "hyd-marathwada",
-      "hyd-karnataka",
-      "bhadrachalam",
-      "PAK-1111",
-      "PAK-1123",
-      "PAK-1112",
-      "PAK-1113",
-      "PAK-1114",
-      "PAK-1109",
-      "PAK-1110",
-      "BGD",
-      "MMR-3273",
-      "MMR-3266",
-      "MMR-3270",
-      "MMR-3279",
-      "MMR-3275",
-      "MMR-3269",
-      "MMR-3268",
       "YEM-3510",
-      "majha",
-      "jullundur-doab",
-      "bahawalpur",
-      "sikkim-morang",
-      "kangra-kullu",
-      "darjeeling-hills",
-      "coorg",
-      "goalpara",
-      "assam-duars",
-      "cachar",
-      "bombay-salsette",
-      "berar",
       "naya-muluk-bheri",
       "naya-muluk-seti",
-      "naya-muluk-mahakali",
-      "tranquebar",
-      "serampore"
+      "naya-muluk-mahakali"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -10097,27 +8655,6 @@
       "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
      },
      "territory": "Company rule in India"
-    }
-   ]
-  },
-  {
-   "date": "1858-03-10",
-   "what": "The penal settlement of Port Blair is founded on the Andaman Islands",
-   "source": {
-    "title": "Andaman Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Andaman_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IND-2474"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Andaman Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Andaman_Islands"
-     }
     }
    ]
   },
@@ -10164,85 +8701,6 @@
    ]
   },
   {
-   "date": "1852-12-20",
-   "what": "After the Second Anglo-Burmese War, Britain annexes the province of Pegu",
-   "source": {
-    "title": "Second Anglo-Burmese War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Burmese_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MMR-3275",
-      "MMR-3269",
-      "MMR-3268"
-     ],
-     "owner": "Kingdom of Burma",
-     "source": {
-      "title": "Second Anglo-Burmese War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Second_Anglo-Burmese_War"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1850-02-01",
-   "what": "Britain annexes the Sikkim Terai and the rest of the Darjeeling hills after the Raja of Sikkim had two British travellers seized",
-   "source": {
-    "title": "Darjeeling district (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Darjeeling_district"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "sikkim-morang",
-      "darjeeling-hills"
-     ],
-     "owner": "Kingdom of Sikkim",
-     "source": {
-      "title": "Kingdom of Sikkim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sikkim"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1849-03-29",
-   "what": "After the Second Anglo-Sikh War, the East India Company annexes the Punjab",
-   "source": {
-    "title": "Second Anglo-Sikh War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Anglo-Sikh_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "PAK-1113",
-      "PAK-1110",
-      "PAK-1123",
-      "majha"
-     ],
-     "owner": "Sikh Empire",
-     "source": {
-      "title": "Sikh Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
-     }
-    },
-    {
-     "pieces": [
-      "PAK-1112"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Federally Administered Tribal Areas (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federally_Administered_Tribal_Areas"
-     }
-    }
-   ]
-  },
-  {
    "date": "1848-12-25",
    "what": "The Turks and Caicos Islands leave the Bahamas and become a separate colony under a council president, watched over by the governor of Jamaica",
    "source": {
@@ -10262,136 +8720,6 @@
      },
      "territory": "British Bahamas",
      "note": "Part of the colony of the Bahamas since 1799, with a seat in its House of Assembly"
-    }
-   ]
-  },
-  {
-   "date": "1846-12-18",
-   "what": "The Sultan of Brunei cedes Labuan to Britain",
-   "source": {
-    "title": "Labuan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Labuan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-4833"
-     ],
-     "owner": "Brunei",
-     "source": {
-      "title": "Labuan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Labuan"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1846-03-16",
-   "what": "By the Treaty of Amritsar, Britain sells Kashmir to Gulab Singh, who rules Jammu and Kashmir as a princely state under British protection",
-   "source": {
-    "title": "Treaty of Amritsar (1846) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Amritsar_(1846)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IND-2431",
-      "IND-20012",
-      "PAK-1109",
-      "PAK-1111"
-     ],
-     "owner": "Sikh Empire",
-     "source": {
-      "title": "Sikh Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1846-03-09",
-   "what": "By the Treaty of Lahore, after the First Anglo-Sikh War, the Sikhs cede the Jullundur Doab and the hill country between the Beas and the Sutlej (Kangra, Kullu) to the East India Company",
-   "source": {
-    "title": "Treaty of Lahore (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Lahore"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "jullundur-doab",
-      "kangra-kullu"
-     ],
-     "owner": "Sikh Empire",
-     "source": {
-      "title": "Sikh Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1843-03-24",
-   "what": "Charles Napier defeats the Talpur amirs at Miani and Dubba: Sindh is annexed",
-   "source": {
-    "title": "Talpur dynasty (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "PAK-1114"
-     ],
-     "owner": "Talpur dynasty",
-     "source": {
-      "title": "Talpur dynasty (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Talpur_dynasty"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1841-09-24",
-   "what": "The Sultan of Brunei makes James Brooke Rajah of Sarawak",
-   "source": {
-    "title": "Raj of Sarawak (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1187"
-     ],
-     "owner": "Brunei",
-     "source": {
-      "title": "Brunei (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Brunei"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1841-06-01",
-   "what": "Britain annexes the Assam Duars, the foothill passes of Kamrup and Darrang held by Bhutan",
-   "source": {
-    "title": "Duars (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Duars"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "assam-duars"
-     ],
-     "owner": "Bhutan",
-     "source": {
-      "title": "Duars (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Duars"
-     }
     }
    ]
   },
@@ -10485,27 +8813,6 @@
    ]
   },
   {
-   "date": "1834-05-07",
-   "what": "After the Coorg War, the East India Company annexes Coorg",
-   "source": {
-    "title": "Coorg War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Coorg_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "coorg"
-     ],
-     "owner": "Kingdom of Coorg",
-     "source": {
-      "title": "Kingdom of Coorg (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Coorg"
-     }
-    }
-   ]
-  },
-  {
    "date": "1833-01-03",
    "what": "Two British warships reassert British sovereignty over the Falkland Islands and the Buenos Aires garrison leaves",
    "source": {
@@ -10543,27 +8850,6 @@
      "source": {
       "title": "Falkland Islands (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Falkland_Islands"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1833-01-01",
-   "what": "The Anglo-Khasi War ends and the Khasi and Jaintia hill chiefs submit to the Company",
-   "source": {
-    "title": "Anglo-Khasi War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Khasi_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-2489"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Anglo-Khasi War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Khasi_War"
      }
     }
    ]
@@ -10670,8 +8956,6 @@
    "before": [
     {
      "pieces": [
-      "MYS-1139",
-      "MYS-1145",
       "SGP"
      ],
      "owner": "United Kingdom",
@@ -10684,91 +8968,31 @@
    ]
   },
   {
-   "date": "1826-02-24",
-   "what": "By the Treaty of Yandabo, after the First Anglo-Burmese War, Burma cedes Arakan and Tenasserim, gives up Assam and recognises Manipur",
+   "date": "1824-08-02",
+   "what": "By the Treaty of Friendship and Alliance, Sultan Hussein and the Temenggong of Johor cede the whole island of Singapore to the East India Company",
    "source": {
-    "title": "Treaty of Yandabo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    "title": "John Crawfurd (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/John_Crawfurd"
    },
    "confidence": "exact",
    "before": [
     {
      "pieces": [
-      "MMR-3273",
-      "MMR-3279",
-      "MMR-3270",
-      "MMR-3266",
-      "IND-2477",
-      "IND-2478"
+      "SGP"
      ],
-     "owner": "Kingdom of Burma",
+     "owner": "Johor Sultanate",
      "source": {
-      "title": "Treaty of Yandabo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1825-03-01",
-   "what": "By the Anglo-Dutch Treaty of 1824, the Netherlands hands Malacca to Britain in exchange for Bencoolen",
-   "source": {
-    "title": "Dutch Malacca (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1145"
-     ],
-     "owner": "Netherlands",
-     "source": {
-      "title": "Dutch Malacca (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
+      "title": "Johor Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
      },
-     "territory": "Dutch Malacca"
-    }
-   ]
-  },
-  {
-   "date": "1824-03-06",
-   "what": "The raja of Cachar, driven out by the Burmese, puts his kingdom under British protection",
-   "source": {
-    "title": "Dimasa Kingdom (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "cachar"
-     ],
-     "owner": "Dimasa Kingdom",
-     "source": {
-      "title": "Dimasa Kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1821-03-01",
-   "what": "Burmese armies invade Assam for the third time and rule the Ahom kingdom themselves",
-   "source": {
-    "title": "Burmese invasions of Assam (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-2477"
-     ],
-     "owner": "Ahom kingdom",
-     "source": {
-      "title": "Ahom kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1819-02-06",
+      "note": "A trading post of the East India Company on land of the Sultan of Johor, who ruled the island with the Temenggong and the British Resident until he ceded it in 1824",
+      "source": {
+       "title": "Temenggung Abdul Rahman (National Library Board, Singapore)",
+       "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2019-08-14_191122.html"
+      }
      }
     }
    ]
@@ -10812,27 +9036,6 @@
    ]
   },
   {
-   "date": "1819-06-01",
-   "what": "Burma conquers Manipur and holds it for seven years",
-   "source": {
-    "title": "Manipur (princely state) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Manipur_(princely_state)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-2478"
-     ],
-     "owner": "Kingdom of Manipur",
-     "source": {
-      "title": "Manipur (princely state) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Manipur_(princely_state)"
-     }
-    }
-   ]
-  },
-  {
    "date": "1819-02-06",
    "what": "By a treaty with the Sultan of Johor, Stamford Raffles founds a British trading post at Singapore",
    "source": {
@@ -10850,95 +9053,6 @@
       "title": "Johor Sultanate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Johor_Sultanate"
      }
-    }
-   ]
-  },
-  {
-   "date": "1818-09-21",
-   "what": "Britain hands Malacca back to the Netherlands after the Napoleonic Wars",
-   "source": {
-    "title": "Dutch Malacca (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MYS-1145"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Dutch Malacca (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dutch_Malacca"
-     },
-     "territory": "Company rule in India"
-    }
-   ]
-  },
-  {
-   "date": "1818-06-03",
-   "what": "The Peshwa surrenders, ending the Third Anglo-Maratha War: his lands are annexed and the other Maratha states come under British protection",
-   "source": {
-    "title": "Third Anglo-Maratha War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Third_Anglo-Maratha_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-3261",
-      "IND-3260",
-      "IND-2447"
-     ],
-     "owner": "Maratha Empire",
-     "source": {
-      "title": "Maratha Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Maratha_Empire"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1818-01-06",
-   "what": "The Rajput states of Rajputana sign treaties of protection with the East India Company (1817-1818)",
-   "source": {
-    "title": "Rajputana (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Rajputana"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "IND-3250"
-     ],
-     "owner": "Rajputana",
-     "source": {
-      "title": "Rajputana (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rajputana"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1817-02-10",
-   "what": "By the Treaty of Titalia, the Company gives the land between the Mechi and the Teesta back to Sikkim",
-   "source": {
-    "title": "Treaty of Titalia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Titalia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "sikkim-morang",
-      "darjeeling-hills"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Treaty of Titalia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Treaty_of_Titalia"
-     },
-     "territory": "Company rule in India"
     }
    ]
   },
@@ -10997,9 +9111,7 @@
      "pieces": [
       "naya-muluk-bheri",
       "naya-muluk-seti",
-      "naya-muluk-mahakali",
-      "sikkim-morang",
-      "darjeeling-hills"
+      "naya-muluk-mahakali"
      ],
      "owner": "Nepal",
      "source": {
@@ -11070,28 +9182,6 @@
      "source": {
       "title": "Ascension Island (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ascension_Island"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1815-05-15",
-   "what": "The Gorkha armies surrender Kumaon, Garhwal and the hill states west of the Kali to the East India Company",
-   "source": {
-    "title": "Anglo-Nepalese War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IND-3254",
-      "IND-2429"
-     ],
-     "owner": "Nepal",
-     "source": {
-      "title": "Anglo-Nepalese War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Nepalese_War"
      }
     }
    ]
