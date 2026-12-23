@@ -99,7 +99,9 @@
     "kupang",
     "east-borneo-interior",
     "seram-interior",
-    "kapuas-hulu"
+    "kapuas-hulu",
+    "noimuti",
+    "atapupu"
    ],
    "from": 1815,
    "why": "The Netherlands, its colonies, Belgium and Luxembourg since 1815"
@@ -588,7 +590,9 @@
      "pieces": [
       "IDN-1235",
       "east-flores",
-      "kupang"
+      "kupang",
+      "noimuti",
+      "atapupu"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1094,7 +1098,9 @@
      "pieces": [
       "IDN-1235",
       "east-flores",
-      "kupang"
+      "kupang",
+      "noimuti",
+      "atapupu"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2136,7 +2142,9 @@
      "pieces": [
       "IDN-1235",
       "east-flores",
-      "kupang"
+      "kupang",
+      "noimuti",
+      "atapupu"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2882,6 +2890,28 @@
    ]
   },
   {
+   "date": "1916-11-21",
+   "what": "Portugal and the Netherlands exchange their enclaves on Timor under the treaty of 17 August 1916: Noimuti becomes Dutch (rough line)",
+   "source": {
+    "title": "Indonesia–Timor-Leste border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indonesia–Timor-Leste_border"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "noimuti"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Timor",
+     "source": {
+      "title": "Portuguese Timor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
+     }
+    }
+   ]
+  },
+  {
    "date": "1914-10-15",
    "what": "German forces take Ostend and the Flemish coast up to the Yser",
    "source": {
@@ -3156,6 +3186,28 @@
      "source": {
       "title": "Lesser Sunda Islands (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Lesser_Sunda_Islands"
+     }
+    },
+    {
+     "pieces": [
+      "noimuti"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Timor",
+     "source": {
+      "title": "Portuguese Timor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
+     }
+    },
+    {
+     "pieces": [
+      "atapupu"
+     ],
+     "owner": "Netherlands",
+     "territory": "Dutch East Indies",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
      }
     }
    ]
@@ -3872,6 +3924,28 @@
    ]
   },
   {
+   "date": "1818-04-20",
+   "what": "Thirty Dutch soldiers from Kupang seize the port of Atapupu from Portugal",
+   "source": {
+    "title": "Geschichte Osttimors (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Geschichte_Osttimors"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "atapupu"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Timor",
+     "source": {
+      "title": "Portuguese Timor (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
+     }
+    }
+   ]
+  },
+  {
    "date": "1817-03-25",
    "what": "Britain hands the Moluccas back to the Netherlands",
    "source": {
@@ -3932,6 +4006,37 @@
        "url": "https://en.wikipedia.org/wiki/Bangka_Island"
       },
       "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-10-07",
+   "what": "Britain hands the Dutch posts on Timor back to the Netherlands",
+   "source": {
+    "title": "Geschichte Osttimors (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Geschichte_Osttimors"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kupang"
+     ],
+     "owner": "Netherlands",
+     "territory": "Dutch East Indies",
+     "source": {
+      "title": "Dutch East Indies (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dutch_East_Indies"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1811-09-18",
+      "note": "Held by Britain with the rest of the Dutch East Indies from 1811 until the Dutch took their posts on Timor back on 7 October 1816",
+      "source": {
+       "title": "Geschichte Osttimors (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Geschichte_Osttimors"
+      }
      }
     }
    ]

@@ -41,35 +41,10 @@
   },
   {
    "pieces": [
-    "TLS-541",
-    "TLS-543",
-    "TLS-544",
-    "TLS-545",
-    "TLS-546",
-    "TLS-547",
-    "TLS-548",
-    "TLS-549",
-    "TLS-550",
-    "TLS-551",
-    "TLS-552",
-    "TLS-553"
-   ],
-   "from": 1822,
-   "why": "Portuguese Timor: the east of the island and Oecusse, with today's border (rough before the 1914 award)"
-  },
-  {
-   "pieces": [
     "AGO-1893"
    ],
    "from": 1840,
    "why": "Moçâmedes, founded in 1840"
-  },
-  {
-   "pieces": [
-    "TLS-542"
-   ],
-   "from": 1860,
-   "why": "Maubara (Liquiçá), Dutch until the 1859 Treaty of Lisbon"
   },
   {
    "pieces": [
@@ -124,29 +99,6 @@
  ],
  "changes": [
   {
-   "date": "2002-05-20",
-   "what": "East Timor becomes independent as Timor-Leste",
-   "source": {
-    "title": "Timor-Leste (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Timor-Leste"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:East_Timor_(orthographic_projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TLS"
-     ],
-     "owner": "East Timor under UN administration",
-     "source": {
-      "title": "United Nations Transitional Administration in East Timor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_Nations_Transitional_Administration_in_East_Timor"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:TimorEast.png"
-    }
-   ]
-  },
-  {
    "date": "1999-12-20",
    "what": "Macau handed over to China",
    "source": {
@@ -167,64 +119,6 @@
       "url": "https://en.wikipedia.org/wiki/Portuguese_Macau"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Macau_on_the_globe_(Macau_centered_with_inset).svg"
-    }
-   ]
-  },
-  {
-   "date": "1999-10-25",
-   "what": "Indonesia leaves East Timor, which passes to a UN transitional administration (UN Security Council resolution 1272)",
-   "source": {
-    "title": "United Nations Transitional Administration in East Timor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Nations_Transitional_Administration_in_East_Timor"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:TimorEast.png",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TLS"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Timor",
-     "source": {
-      "title": "Portuguese Timor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Timor_-_Indonesian_Invasion.png",
-     "hatch": {
-      "by": "Indonesia",
-      "since": "1975-12-07",
-      "note": "Invaded by Indonesia in December 1975 and annexed in 1976; the UN went on listing it as a territory under Portuguese administration (UN Security Council resolution 384)",
-      "source": {
-       "title": "Indonesian occupation of East Timor (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor"
-      },
-      "map": "https://commons.wikimedia.org/wiki/File:Timor_-_Indonesian_Invasion.png"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1975-12-07",
-   "what": "Indonesia invades Portuguese Timor (annexation in 1976 recognised by almost no state)",
-   "source": {
-    "title": "Indonesian invasion of East Timor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Indonesian_invasion_of_East_Timor"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Timor_-_Indonesian_Invasion.png",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TLS"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Timor",
-     "source": {
-      "title": "Portuguese Timor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
    ]
   },
@@ -425,61 +319,6 @@
      "source": {
       "title": "Portuguese India (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Portuguese_India"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
-    }
-   ]
-  },
-  {
-   "date": "1945-09-05",
-   "what": "The Japanese commander hands power in Portuguese Timor back to the Portuguese governor",
-   "source": {
-    "title": "Battle of Timor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Timor"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TLS"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Timor",
-     "source": {
-      "title": "Portuguese Timor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-02-20",
-      "note": "Occupied by Japan from February 1942 to September 1945, although Portugal stayed neutral; the Portuguese governor stayed in Dili",
-      "source": {
-       "title": "Japanese occupation of Portuguese Timor (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Portuguese_Timor"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1942-02-20",
-   "what": "Japan invades Portuguese Timor",
-   "source": {
-    "title": "Battle of Timor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Timor"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TLS"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Timor",
-     "source": {
-      "title": "Portuguese Timor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
@@ -927,47 +766,6 @@
     {
      "pieces": [
       "GNB-770"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1860-08-18",
-   "what": "The Treaty of Lisbon (1859) comes into force: the Netherlands give Maubara, Ambeno and Ataúro on Timor to Portugal, which gives up its posts on Flores and Solor",
-   "source": {
-    "title": "Portuguese Timor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Oecusse_1859.jpg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TLS-541",
-      "TLS-543",
-      "TLS-544",
-      "TLS-545",
-      "TLS-546",
-      "TLS-547",
-      "TLS-548",
-      "TLS-549",
-      "TLS-550",
-      "TLS-551",
-      "TLS-552",
-      "TLS-553"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Timor",
-     "source": {
-      "title": "Portuguese Timor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Timor"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "TLS-542"
      ],
      "owner": null
     }
