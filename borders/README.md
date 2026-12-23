@@ -70,7 +70,9 @@ Russia).
   its Wikipedia article, Wikidata item and French and Spanish names.
   `periods` name a realm differently from a date (one realm per state, its
   name following the period). `notACountry` keeps it off the list of
-  countries (Western Sahara).
+  countries (Western Sahara). `apartFrom` lists realms whose colour it must
+  not take, when their map names stand too far apart for the build to see
+  they are neighbours (China and the Atayal of Taiwan).
 - `truth-points.json`: places whose owner was checked against a source, for
   a span of years, and the years they are drawn hatched. Each change adds at
   least one.
