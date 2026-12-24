@@ -80,7 +80,7 @@ function encodeRing(ring) {
     pts.push([x, y]);
   }
   const out = [];
-  withoutSlits(pts).forEach(([x, y], i, a) => out.push(i === 0 ? x : x - a[i - 1][0], i === 0 ? y : y - a[i - 1][1]));
+  withoutSlitsAnywhere(pts).forEach(([x, y], i, a) => out.push(i === 0 ? x : x - a[i - 1][0], i === 0 ? y : y - a[i - 1][1]));
   return out;
 }
 
@@ -132,6 +132,14 @@ function withoutSlits(pts) {
     }
   }
   return pts;
+}
+
+/** The same for a slit the ring starts in, which only shows from another start. */
+function withoutSlitsAnywhere(pts) {
+  const once = withoutSlits(pts);
+  const half = once.length >> 1;
+  const turned = withoutSlits([...once.slice(half), ...once.slice(0, half)]);
+  return turned.length < once.length ? turned : once;
 }
 
 function labelPoint(ring, holes = []) {

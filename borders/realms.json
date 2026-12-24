@@ -6602,7 +6602,64 @@
   "wikipedia": "Lebanon",
   "wikidata": "Q822",
   "fr": "Liban",
-  "es": "Líbano"
+  "es": "Líbano",
+  "periods": [
+   {
+    "from": "1943-11-22",
+    "name": "Lebanon",
+    "wikipedia": "Lebanon",
+    "fr": "Liban",
+    "es": "Líbano",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "By an unwritten pact of 1943 the president is a Maronite Christian, the prime minister a Sunni Muslim and the speaker of parliament a Shia Muslim"
+   },
+   {
+    "from": "1975-04-13",
+    "name": "Lebanon",
+    "wikipedia": "Lebanese Civil War",
+    "fr": "Liban",
+    "es": "Líbano",
+    "detail": "Parliamentary republic, in civil war",
+    "detailFr": "République parlementaire, en guerre civile",
+    "detailEs": "República parlamentaria, en guerra civil",
+    "note": "The government keeps little more than its offices; Syria, Israel, the PLO and the militias share out the country"
+   },
+   {
+    "from": "1988-09-22",
+    "name": "Lebanon",
+    "wikipedia": "Lebanese Civil War",
+    "fr": "Liban",
+    "es": "Líbano",
+    "detail": "Republic with two rival governments (Michel Aoun and Selim el-Hoss)",
+    "detailFr": "République à deux gouvernements rivaux (Michel Aoun et Selim el-Hoss)",
+    "detailEs": "República con dos gobiernos rivales (Michel Aoun y Selim el-Hoss)",
+    "note": "President Gemayel leaves without a successor: General Aoun governs in the east of Beirut, Selim el-Hoss in the west"
+   },
+   {
+    "from": "1990-10-13",
+    "name": "Lebanon",
+    "wikipedia": "Syrian occupation of Lebanon",
+    "fr": "Liban",
+    "es": "Líbano",
+    "detail": "Parliamentary republic, under Syrian control",
+    "detailFr": "République parlementaire, sous tutelle syrienne",
+    "detailEs": "República parlamentaria, bajo tutela siria",
+    "note": "The Taif Agreement of 1989 shares power equally between Christians and Muslims; Syria decides who governs"
+   },
+   {
+    "from": "2005-04-26",
+    "name": "Lebanon",
+    "wikipedia": "Lebanon",
+    "fr": "Liban",
+    "es": "Líbano",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Syria has left; Hezbollah keeps its own army. Joseph Aoun is president from 9 January 2025"
+   }
+  ]
  },
  "Lesotho": {
   "wikipedia": "Lesotho",
@@ -17517,5 +17574,96 @@
    "France",
    "Syria"
   ]
+ },
+ "Palestine Liberation Organization": {
+  "wikipedia": "Palestine Liberation Organization",
+  "fr": "Organisation de libération de la Palestine",
+  "es": "Organización para la Liberación de Palestina",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The union of Palestinian armed groups led by Yasser Arafat, based in Lebanon from 1970 to 1982",
+  "apartFrom": [
+   "Lebanon",
+   "Syria",
+   "Israel",
+   "Amal Movement",
+   "Lebanese Forces",
+   "Progressive Socialist Party",
+   "State of Free Lebanon"
+  ]
+ },
+ "Amal Movement": {
+  "wikipedia": "Amal Movement",
+  "fr": "Mouvement Amal",
+  "es": "Movimiento Amal",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Shia party and militia founded by Musa al-Sadr and led by Nabih Berri from 1980",
+  "apartFrom": [
+   "Lebanon",
+   "Syria",
+   "Israel",
+   "Palestine Liberation Organization",
+   "Lebanese Forces",
+   "Progressive Socialist Party",
+   "State of Free Lebanon"
+  ]
+ },
+ "Lebanese Forces": {
+  "wikipedia": "Lebanese Forces (militia)",
+  "fr": "Forces libanaises",
+  "es": "Fuerzas Libanesas",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Christian militia formed by Bachir Gemayel in 1976, led by Samir Geagea from 1986",
+  "apartFrom": [
+   "Lebanon",
+   "Syria",
+   "Israel",
+   "Palestine Liberation Organization",
+   "Amal Movement",
+   "Progressive Socialist Party",
+   "State of Free Lebanon"
+  ]
+ },
+ "Progressive Socialist Party": {
+  "wikipedia": "Progressive Socialist Party",
+  "fr": "Parti socialiste progressiste",
+  "es": "Partido Socialista Progresista",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The mostly Druze party of Kamal Jumblatt, then of his son Walid; its militia held the Chouf from 1983 to 1990",
+  "apartFrom": [
+   "Lebanon",
+   "Syria",
+   "Israel",
+   "Palestine Liberation Organization",
+   "Amal Movement",
+   "Lebanese Forces",
+   "State of Free Lebanon"
+  ]
+ },
+ "State of Free Lebanon": {
+  "wikipedia": "State of Free Lebanon",
+  "fr": "État du Liban libre",
+  "es": "Estado del Líbano Libre",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The border strip run by Major Saad Haddad with Israeli support. No country recognised it",
+  "apartFrom": [
+   "Lebanon",
+   "Syria",
+   "Israel",
+   "Palestine Liberation Organization",
+   "Amal Movement",
+   "Lebanese Forces",
+   "Progressive Socialist Party"
+  ]
+ },
+ "Mount Lebanon Mutasarrifate": {
+  "wikipedia": "Mount Lebanon Mutasarrifate",
+  "fr": "Moutassarifat du Mont-Liban",
+  "es": "Mutasarrifato del Monte Líbano",
+  "note": "A self-governing district of the Ottoman Empire under a Christian governor named with the consent of the European powers"
  }
 }
