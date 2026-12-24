@@ -1,7 +1,9 @@
+import homePalette from "./home-palette.json";
+
 // Fill colours for the highlighted realms. The chosen realm takes the accent;
 // the realms related to it take hues distinct from it and from each other.
 const ACCENT = "#e2742f";
-const RELATED = ["#e6bc3f", "#3fa7a4", "#d2483c", "#8bb158", "#6d9fd8", "#b07cc6", "#c98a5a", "#6f9a48", "#d0668f", "#b9655a"];
+const RELATED = ["#e6bc3f", "#3fa7a4", "#d2483c", "#8bb158", "#6d9fd8", "#b07cc6", "#c98a5a", "#6f9a48", "#d0668f", "#b9655a", "#2f6b3f", "#3b3a96"];
 
 // The Mongol khanates keep the colours they had in the first prototype, by civilization id.
 const NAMED: Record<string, string> = {
@@ -46,10 +48,11 @@ export function highlightColors(chosen: Realm, related: Realm[]): Map<string, st
 
 /**
  * Colours for the countries of today on the home view, told apart from their
- * neighbours. The first goes to the largest country (Russia), so it is a soft
- * clay rather than the accent: across that much land a strong colour shouts.
+ * neighbours by the build (scripts/home-colours.mjs), which reads the same
+ * file. The first goes to the largest country (Russia), so it is a soft clay
+ * rather than the accent: across that much land a strong colour shouts.
  */
-export const TODAY_COLOURS = ["#b59782", "#3fa7a4", "#e6bc3f", "#6d9fd8", "#b07cc6", "#8bb158", "#d0668f", "#c98a5a"];
+export const TODAY_COLOURS: string[] = homePalette;
 
 /** The warning over an active war zone whose lines are rough, and the least area that gets one (km²). */
 export const ROUGH_COLOR = "#ffc857";
