@@ -1,6 +1,6 @@
 {
  "family": "Myanmar",
- "note": "Myanmar walked back from 2026 to 1815. British Burma was part of British India until 1937 (Company rule until 1858) and a colony of its own until 1948, occupied by Japan from 1942 to 1945 (Kengtung annexed by Thailand). The Burmese kingdom lost Arakan and Tenasserim in 1826 (the Salween as the line), Pegu in 1852 and the rest in 1885. The Chin and Kachin hills, the Naga hills of Sagaing and the Karenni states, which no Burmese king held, are drawn as their own peoples' land until British rule reached them. The Shan states are drawn as Burmese until 1885 and blank until the British columns of 1887; their own states and the Wa hills are left for later. Lines inside today's states and regions are rough.",
+ "note": "Myanmar walked back from 2026 to 1815. British Burma was part of British India until 1937 (Company rule until 1858) and a colony of its own until 1948, occupied by Japan from 1942 to 1945 (Kengtung annexed by Thailand). The Burmese kingdom lost Arakan and Tenasserim in 1826 (the Salween as the line), Pegu in 1852 and the rest in 1885. The Chin and Kachin hills, the Naga hills of Sagaing and the Karenni states, which no Burmese king held, are drawn as their own peoples' land until British rule reached them. The Shan states are drawn as Burmese until 1885 (Kengtung until 1882), then as the Shan States, ruled by their own sawbwas, until the British columns of 1887 (Kengtung until 1890); each state on its own, and the Wa hills, are left for later. Lines inside today's states and regions are rough.",
  "reviewed": [
   {
    "pieces": [
@@ -366,8 +366,29 @@
    ]
   },
   {
+   "date": "1890-04-01",
+   "what": "Kengtung, beyond the Salween, submits to British rule on the first visit of a British officer, James George Scott (rough date)",
+   "source": {
+    "title": "Kengtung State (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kengtung_State"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kengtung"
+     ],
+     "owner": "Shan States",
+     "source": {
+      "title": "Kengtung State (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kengtung_State"
+     }
+    }
+   ]
+  },
+  {
    "date": "1887-02-01",
-   "what": "British columns occupy the Shan states",
+   "what": "British columns march onto the Shan plateau and the sawbwas of the southern and northern Shan states submit, one by one (rough date)",
    "source": {
     "title": "British rule in Burma (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/British_rule_in_Burma"
@@ -376,10 +397,9 @@
    "before": [
     {
      "pieces": [
-      "MMR-3277",
-      "kengtung"
+      "MMR-3277"
      ],
-     "owner": null,
+     "owner": "Shan States",
      "source": {
       "title": "Shan States (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Shan_States"
@@ -403,7 +423,27 @@
       "MMR-3277",
       "MMR-3302",
       "kabaw-valley",
-      "kachin-valley",
+      "kachin-valley"
+     ],
+     "owner": "Kingdom of Burma",
+     "source": {
+      "title": "Konbaung dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Konbaung_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-01-01",
+   "what": "Burmese authority over Kengtung lapses as the Shan states turn against King Thibaw (rough date)",
+   "source": {
+    "title": "Kengtung State (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kengtung_State"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
       "kengtung"
      ],
      "owner": "Kingdom of Burma",
