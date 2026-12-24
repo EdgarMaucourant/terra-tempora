@@ -317,7 +317,8 @@ for (const c of changes) {
   if (!c.what || !c.source?.title || !/^https:\/\//.test(c.source?.url ?? "")) problems.push(`${where}: needs what, and a source with a title and an https url`);
   if (!["exact", "close", "rough"].includes(c.confidence)) problems.push(`${where}: confidence must be exact, close or rough`);
   for (const b of c.before) {
-    if (b.owner && (!b.source?.title || !/^https:\/\//.test(b.source?.url ?? ""))) {
+    if (b.sea && b.owner) problems.push(`${where}: "sea" has no owner`);
+    if ((b.owner || b.sea) && (!b.source?.title || !/^https:\/\//.test(b.source?.url ?? ""))) {
       problems.push(`${where}: each "before" needs a source about the land as it was, with a title and an https url`);
     }
     if (b.owner) knownRealm(b.owner, where);
@@ -332,6 +333,14 @@ if (problems.length) {
 }
 
 // ---------------------------------------------------------------- years
+
+/** Land that was still sea (the Dutch polders before they were drained): drawn as nothing at all. */
+const SEA = { sea: true };
+/** What a "before" entry says of its pieces: their owner, sea, or null for land no state held. */
+function stateBefore(b) {
+  if (b.sea) return SEA;
+  return b.owner ? { owner: b.owner, ...(b.territory && { territory: b.territory }), ...(b.hatch && { hatch: b.hatch }) } : null;
+}
 
 /**
  * What each year draws, as keyed groups of pieces: a realm's own land, a
@@ -359,9 +368,10 @@ function changeFor(ids, year, indigenous) {
   // Only changes of owner or territory: a hatching beginning (Indonesia
   // invading Portuguese Timor) leaves the land's own border as it was. A
   // change to a sliver of the group (Mayotte joining France in 2011) does not
-  // explain the rest of it.
+  // explain the rest of it. Nor does land won from the sea say anything of
+  // the borders with the neighbours.
   const touched = (c) => c.before.reduce((s, b) => s + b.ids.filter((id) => set.has(id)).reduce((t, id) => t + pieceArea.get(id), 0), 0);
-  const touching = changes.filter((c) => !c.hatchOnly && touched(c) >= total * 0.01);
+  const touching = changes.filter((c) => !c.hatchOnly && !c.seaOnly && touched(c) >= total * 0.01);
   const pick = (list) => list.find((c) => c.year <= year) ?? list.findLast((c) => c.year > year) ?? null;
   // Indigenous land is often cut out of a province, and named again whenever
   // the land around it changes hands: the cession of Taiwan to Japan in 1895
@@ -455,15 +465,16 @@ function periodOf(name, year) {
         return after && b.owner === after.owner && (b.territory ?? null) === (after.territory ?? null);
       }),
     );
+    c.seaOnly = c.before.every((b) => b.sea);
     const was = new Map();
     for (const b of c.before) {
-      const value = b.owner ? { owner: b.owner, ...(b.territory && { territory: b.territory }), ...(b.hatch && { hatch: b.hatch }) } : null;
+      const value = stateBefore(b);
       for (const id of b.ids) {
         if (!was.has(id)) was.set(id, walk.get(id));
         walk.set(id, value);
       }
     }
-    const land = (v) => (v ? `${v.owner}|${v.territory ?? ""}` : null);
+    const land = (v) => (v?.sea ? "sea" : v ? `${v.owner}|${v.territory ?? ""}` : null);
     c.moved = new Set([...was].filter(([id, v]) => land(v) !== land(walk.get(id))).map(([id]) => id));
   }
 }
@@ -479,13 +490,14 @@ for (let year = TODAY; year >= firstReviewed; year--) {
   while (pendingChanges.length && pendingChanges[0].year > year) {
     const c = pendingChanges.shift();
     for (const b of c.before) {
-      const value = b.owner ? { owner: b.owner, ...(b.territory && { territory: b.territory }), ...(b.hatch && { hatch: b.hatch }) } : null;
+      const value = stateBefore(b);
       for (const id of b.ids) current.set(id, value);
     }
   }
   const groups = new Map();
   const add = (key, id, meta) => (groups.get(key) ?? groups.set(key, { ids: [], meta }).get(key)).ids.push(id);
   for (const [id, s] of current) {
+    if (s?.sea) continue;
     // Unreviewed land goes by today's country: one shape for all of it would
     // be too large for the globe to draw.
     if (reviewedFrom.get(id) > year) add(`unreviewed|${state.get(id).owner}`, id, { kind: "unreviewed" });
@@ -547,7 +559,7 @@ for (let year = TODAY; year >= firstReviewed; year--) {
     }
   }
   for (const [id, s] of current) {
-    if (!s || reviewedFrom.get(id) > year) continue;
+    if (!s || s.sea || reviewedFrom.get(id) > year) continue;
     const name = s.territory ?? s.owner;
     const seen = heldBy.get(id) ?? heldBy.set(id, new Map()).get(id);
     const span = seen.get(name);

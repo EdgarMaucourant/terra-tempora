@@ -2,8 +2,9 @@
 // Input:  Natural Earth 1:10m lakes and historic lakes (public domain),
 //         downloaded into data-raw/ on the first run; borders/lakes.json,
 //         the years each lake is shown; borders/lakes.geojson, outlines of
-//         the shrinking Aral Sea.
-// Output: public/data/lakes.json, { lakes: [{ name, from?, to?, rings, holes? }] },
+//         the shrinking Aral Sea and of the Zuiderzee as its polders were
+//         drained.
+// Output: public/data/lakes.json, { lakes: [{ name, from?, to?, sea?, rings, holes? }] },
 //         rings as in the border windows (0.01° steps, delta-encoded).
 //
 // The borders are not touched: states own their share of a lake.
@@ -90,7 +91,7 @@ for (const o of config.outlines) {
   const from = { today, historic, traced }[set];
   const f = from.find((x) => (set === "traced" ? x.properties.id : x.properties.name) === name);
   if (!f) throw new Error(`borders/lakes.json: no outline ${o.of}`);
-  lakes.push({ name: o.name, ...(o.from && { from: o.from }), ...(o.to && { to: o.to }), ...outline(f.geometry) });
+  lakes.push({ name: o.name, ...(o.from && { from: o.from }), ...(o.to && { to: o.to }), ...(o.sea && { sea: true }), ...outline(f.geometry) });
 }
 const unknown = [...years.keys(), ...config.natural, ...Object.keys(config.leftOut)].filter((k) => !used.has(k));
 if (unknown.length) throw new Error(`borders/lakes.json: no lake of that size named ${unknown.join(", ")}`);

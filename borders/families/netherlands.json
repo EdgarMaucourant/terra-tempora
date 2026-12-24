@@ -13,6 +13,9 @@
     "NLD-895",
     "NLD-897",
     "NLD-902",
+    "zuiderzee-holland",
+    "zuiderzee-friesland",
+    "wieringermeer",
     "NLD-898",
     "NLD-3483",
     "NLD-903",
@@ -1343,7 +1346,9 @@
     },
     {
      "pieces": [
-      "NLD-3486"
+      "NLD-3486",
+      "zuiderzee-holland",
+      "wieringermeer"
      ],
      "owner": "Netherlands",
      "source": {
@@ -1487,7 +1492,8 @@
    "before": [
     {
      "pieces": [
-      "NLD-895"
+      "NLD-895",
+      "zuiderzee-friesland"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2507,7 +2513,9 @@
     },
     {
      "pieces": [
-      "NLD-3486"
+      "NLD-3486",
+      "zuiderzee-holland",
+      "wieringermeer"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2557,7 +2565,8 @@
     },
     {
      "pieces": [
-      "NLD-895"
+      "NLD-895",
+      "zuiderzee-friesland"
      ],
      "owner": "Netherlands",
      "source": {
@@ -2658,6 +2667,50 @@
      "source": {
       "title": "Paniai Lakes (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Paniai_Lakes"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-05-28",
+   "what": "The Afsluitdijk closes the Zuiderzee, which becomes a lake, the IJsselmeer",
+   "source": {
+    "title": "Afsluitdijk (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Afsluitdijk"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NLD-902",
+      "zuiderzee-holland",
+      "zuiderzee-friesland"
+     ],
+     "sea": true,
+     "source": {
+      "title": "Zuiderzee (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zuiderzee"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-08-31",
+   "what": "The Wieringermeer, the first polder of the Zuiderzee Works, is drained",
+   "source": {
+    "title": "Zuiderzee Works (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zuiderzee_Works"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "wieringermeer"
+     ],
+     "sea": true,
+     "source": {
+      "title": "Zuiderzee (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zuiderzee"
      }
     }
    ]

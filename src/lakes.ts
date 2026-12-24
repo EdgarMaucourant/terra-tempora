@@ -7,6 +7,8 @@ export interface Lake {
   name: string;
   from?: number;
   to?: number;
+  /** Sea where there is land today (the Zuiderzee): drawn under the realms, in the sea's colour. */
+  sea?: true;
   rings: number[][];
   holes?: number[][][];
 }
@@ -17,8 +19,11 @@ export const LAKE_ALPHA = 0.8;
 // The globe mixes see-through colours, so there a stronger blue gives the same look.
 const GLOBE_COLOR = Color.fromCssColorString("#2468ab");
 const GLOBE_ALPHA = 0.97;
+// The colour of the North Sea in the globe's picture.
+const GLOBE_SEA = Color.fromCssColorString("#4373a5");
 // Above the realms and their hatching, under the groups' outlines and the names.
 const LAKE_HEIGHT = 5700;
+const SEA_HEIGHT = 1000;
 
 // Years no timeline reaches: the fade's sums need real numbers.
 const spanOf = (lake: Lake) => ({ from: lake.from ?? -1e6, to: lake.to ?? 1e6 });
@@ -41,7 +46,7 @@ export async function loadLakes(): Promise<Lake[]> {
   }
 }
 
-/** The lakes on the globe, drawn over the realms. Clicks go through to the land's owner. */
+/** The lakes on the globe, drawn over the realms (land that was sea, under them). Clicks go through to the land's owner. */
 export class LakeLayer {
   /** Lakes of the same years, drawn together; built the first time they show. */
   private groups: { lakes: Lake[]; fill?: Primitive; material?: Material }[] = [];
@@ -51,7 +56,7 @@ export class LakeLayer {
   setLakes(lakes: Lake[]) {
     const bySpan = new Map<string, Lake[]>();
     for (const lake of lakes) {
-      const key = `${lake.from},${lake.to}`;
+      const key = `${lake.from},${lake.to},${lake.sea}`;
       (bySpan.get(key) ?? bySpan.set(key, []).get(key)!).push(lake);
     }
     this.groups = [...bySpan.values()].map((group) => ({ lakes: group }));
@@ -68,7 +73,7 @@ export class LakeLayer {
       group.fill.show = show;
       if (!show) continue;
       if (!group.fill.ready) pending = true;
-      group.material.uniforms.color = GLOBE_COLOR.withAlpha(GLOBE_ALPHA * opacity);
+      group.material.uniforms.color = group.lakes[0].sea ? GLOBE_SEA.withAlpha(opacity) : GLOBE_COLOR.withAlpha(GLOBE_ALPHA * opacity);
     }
     return pending;
   }
@@ -86,7 +91,7 @@ export class LakeLayer {
                     Cartesian3.fromDegreesArray(ring),
                     (lake.holes?.[i] ?? []).map((hole) => new PolygonHierarchy(Cartesian3.fromDegreesArray(hole))),
                   ),
-                  height: LAKE_HEIGHT,
+                  height: lake.sea ? SEA_HEIGHT : LAKE_HEIGHT,
                   granularity: CesiumMath.RADIANS_PER_DEGREE,
                   vertexFormat: MaterialAppearance.MaterialSupport.BASIC.vertexFormat,
                 }),

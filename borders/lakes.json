@@ -150,8 +150,8 @@
     },
     {
       "lake": "IJsselmeer",
-      "from": 1932,
-      "source": "https://en.wikipedia.org/wiki/Zuiderzee"
+      "from": 1968,
+      "source": "https://en.wikipedia.org/wiki/Zuiderzee_Works"
     }
   ],
   "outlines": [
@@ -212,6 +212,42 @@
       "from": 1973,
       "of": "today:Lake Chad",
       "source": "https://en.wikipedia.org/wiki/Lake_Chad"
+    },
+    {
+      "name": "Zuiderzee",
+      "sea": true,
+      "to": 1929,
+      "of": "zuiderzee-1929",
+      "source": "https://en.wikipedia.org/wiki/Zuiderzee"
+    },
+    {
+      "name": "Zuiderzee",
+      "sea": true,
+      "from": 1930,
+      "to": 1931,
+      "of": "zuiderzee-1931",
+      "source": "https://en.wikipedia.org/wiki/Zuiderzee_Works"
+    },
+    {
+      "name": "IJsselmeer",
+      "from": 1932,
+      "to": 1941,
+      "of": "ijsselmeer-1941",
+      "source": "https://en.wikipedia.org/wiki/Zuiderzee_Works"
+    },
+    {
+      "name": "IJsselmeer",
+      "from": 1942,
+      "to": 1956,
+      "of": "ijsselmeer-1956",
+      "source": "https://en.wikipedia.org/wiki/Zuiderzee_Works"
+    },
+    {
+      "name": "IJsselmeer",
+      "from": 1957,
+      "to": 1967,
+      "of": "ijsselmeer-1967",
+      "source": "https://en.wikipedia.org/wiki/Zuiderzee_Works"
     }
   ]
 }

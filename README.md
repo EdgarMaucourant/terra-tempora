@@ -95,7 +95,9 @@ shared as a whole under CC BY-SA 4.0.
   lakes and historic lakes (public domain), each shown in the years it existed
   (`borders/lakes.json`). The shrinking Aral Sea is traced from the
   [JRC Global Surface Water](https://global-surface-water.appspot.com/) map
-  (source: EC JRC/Google).
+  (source: EC JRC/Google). The Dutch polders are cut along Natural Earth's lines,
+  the Wieringermeer along its municipal border of 2011 (CBS and Kadaster, CC BY
+  4.0, via [cartomap](https://github.com/cartomap/nl)).
 - Imagery: Natural Earth II (public domain), as packaged with CesiumJS. Map
   coastlines: Natural Earth 1:50m (public domain) via `world-atlas` (ISC).
 - Libraries: CesiumJS (Apache 2.0), `d3-geo` and `d3-geo-projection` (ISC);

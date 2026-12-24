@@ -9,7 +9,8 @@ builds the globe's border files from these files and from nothing else
 The land is cut once into **pieces**: Natural Earth's 1:10m provinces and
 states (public domain, about 4,600 of them), downloaded into `data-raw/` on the
 first build. Each year's map only says who owns each piece, so two neighbours
-always share the same line and the coastline is the same in every year.
+always share the same line. The coastline is the same in every year, except where
+land was won from the sea (see `sea` below).
 
 A year shows the map as it stood on **31 December** of that year.
 
@@ -60,6 +61,10 @@ Russia).
   `close` (traced from a map) or `rough` (an estimate). `map` is the map the
   line was drawn from, when there is one.
 
+  Land that was still sea says `"sea": true` instead of an owner, with its
+  `source`: it is then drawn as nothing at all, not as land with no border (the
+  Dutch Zuiderzee before 1932). `lakes.json` draws the water over it.
+
   **A border's source is about the realm drawn.** The change's `source` and
   `map` are about the land as it is after the change (Angola, from 1975); each
   `before` entry has its own `source` and `map` about the land as it was
@@ -79,9 +84,11 @@ Russia).
   start in the year Natural Earth gives, unless `years` says otherwise or
   `natural` says it was a lake before its dam. `leftOut` names those not drawn
   (dry salt pans), and `outlines` the lakes whose outline changes (the Aral
-  Sea, Lake Chad). `from` and `to` are both included.
-- `lakes.geojson`: outlines of the shrinking Aral Sea, traced from satellite
-  data, for `outlines`.
+  Sea, Lake Chad, and the Zuiderzee, which became the IJsselmeer in 1932 and shrank
+  with each polder). `sea` draws one as sea, under the realms. `from` and `to`
+  are both included.
+- `lakes.geojson`: outlines for `outlines`: the shrinking Aral Sea, traced from
+  satellite data, and the Zuiderzee and IJsselmeer before each polder.
 - `truth-points.json`: places whose owner was checked against a source, for
   a span of years, and the years they are drawn hatched. Each change adds at
   least one.
