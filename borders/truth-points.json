@@ -43358,45 +43358,6 @@
    "why": "South of the 38th parallel"
   },
   {
-   "place": "Kaesong",
-   "lonLat": [
-    126.5,
-    37.95
-   ],
-   "years": [
-    1950,
-    2026
-   ],
-   "realm": "North Korea",
-   "why": "Left by UN forces in December 1950"
-  },
-  {
-   "place": "Sokcho (northern)",
-   "lonLat": [
-    128.45,
-    38.15
-   ],
-   "years": [
-    1948,
-    1950
-   ],
-   "realm": "North Korea",
-   "why": "North of the 38th parallel"
-  },
-  {
-   "place": "Sokcho",
-   "lonLat": [
-    128.45,
-    38.15
-   ],
-   "years": [
-    1951,
-    2026
-   ],
-   "realm": "South Korea",
-   "why": "Held by the South since the Korean War"
-  },
-  {
    "place": "Taunggyi (Shan States)",
    "lonLat": [
     97.04,
@@ -43421,6 +43382,265 @@
    ],
    "realm": "Shan States",
    "why": "Free of Burmese rule from 1882, submits to Britain in 1890"
+  },
+  {
+   "place": "Kaesong (taken in the war)",
+   "lonLat": [
+    126.5,
+    37.95
+   ],
+   "years": [
+    1950,
+    1952
+   ],
+   "realm": "South Korea",
+   "why": "Left by UN forces in December 1950",
+   "heldBy": [
+    {
+     "years": [
+      1950,
+      1952
+     ],
+     "by": "North Korea"
+    }
+   ]
+  },
+  {
+   "place": "Kaesong",
+   "lonLat": [
+    126.5,
+    37.95
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "North Korea",
+   "why": "Left to the North by the armistice"
+  },
+  {
+   "place": "Sokcho (northern)",
+   "lonLat": [
+    128.45,
+    38.15
+   ],
+   "years": [
+    1948,
+    1952
+   ],
+   "realm": "North Korea",
+   "why": "North of the 38th parallel; held by UN forces from 1951",
+   "heldBy": [
+    {
+     "years": [
+      1951,
+      1952
+     ],
+     "by": "South Korea"
+    }
+   ]
+  },
+  {
+   "place": "Sokcho",
+   "lonLat": [
+    128.45,
+    38.15
+   ],
+   "years": [
+    1953,
+    2026
+   ],
+   "realm": "South Korea",
+   "why": "Left to the South by the armistice"
+  },
+  {
+   "place": "Kumsong salient",
+   "lonLat": [
+    127.65,
+    38.35
+   ],
+   "years": [
+    1948,
+    2026
+   ],
+   "realm": "North Korea",
+   "why": "Held by UN forces from October 1951 to July 1953",
+   "heldBy": [
+    {
+     "years": [
+      1951,
+      1952
+     ],
+     "by": "South Korea"
+    }
+   ]
+  },
+  {
+   "place": "Geomundo (Port Hamilton)",
+   "lonLat": [
+    127.28,
+    34.04
+   ],
+   "years": [
+    1815,
+    1893
+   ],
+   "realm": "Korea",
+   "why": "British navy, 1885-87",
+   "heldBy": [
+    {
+     "years": [
+      1885,
+      1886
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Seoul (Joseon and Korean Empire)",
+   "lonLat": [
+    127.0,
+    37.55
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Korea",
+   "why": "Kingdom of Joseon, then Korean Empire from 1897",
+   "heldBy": [
+    {
+     "years": [
+      1894,
+      1894
+     ],
+     "by": "Japan"
+    },
+    {
+     "years": [
+      1904,
+      1904
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Pyongyang (Joseon and Korean Empire)",
+   "lonLat": [
+    125.8,
+    39.0
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Korea",
+   "why": "Kingdom of Joseon, then Korean Empire from 1897",
+   "heldBy": [
+    {
+     "years": [
+      1894,
+      1894
+     ],
+     "by": "Japan"
+    },
+    {
+     "years": [
+      1904,
+      1904
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Jeju (Joseon and Korean Empire)",
+   "lonLat": [
+    126.55,
+    33.4
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Korea",
+   "why": "Kingdom of Joseon, then Korean Empire from 1897",
+   "heldBy": [
+    {
+     "years": [
+      1894,
+      1894
+     ],
+     "by": "Japan"
+    },
+    {
+     "years": [
+      1904,
+      1904
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Hoeryong (Joseon and Korean Empire)",
+   "lonLat": [
+    129.75,
+    42.4
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Korea",
+   "why": "Kingdom of Joseon, then Korean Empire from 1897",
+   "heldBy": [
+    {
+     "years": [
+      1894,
+      1894
+     ],
+     "by": "Japan"
+    },
+    {
+     "years": [
+      1904,
+      1904
+     ],
+     "by": "Japan"
+    }
+   ]
+  },
+  {
+   "place": "Busan (Joseon and Korean Empire)",
+   "lonLat": [
+    129.05,
+    35.2
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Korea",
+   "why": "Kingdom of Joseon, then Korean Empire from 1897",
+   "heldBy": [
+    {
+     "years": [
+      1894,
+      1894
+     ],
+     "by": "Japan"
+    },
+    {
+     "years": [
+      1904,
+      1904
+     ],
+     "by": "Japan"
+    }
+   ]
   }
  ]
 }

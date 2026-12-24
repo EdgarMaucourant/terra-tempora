@@ -1,0 +1,812 @@
+{
+ "family": "South Korea",
+ "note": "South Korea walked back from 2026 to 1815, with the whole of Korea before 1948 and the front lines of the Korean War. A year shows the front as it stood on 31 December, so the North's advance to the Pusan Perimeter (August 1950) and the UN advance to the Yalu (November 1950) do not show. Until 1953 land taken in the war stays with its owner of 1948, hatched for the side that held it. Korea paid tribute to China until 1894 but governed itself, so it is not hatched for China. Not drawn: the clashes along the 38th parallel in 1949, the smaller islands held by UN partisans off North Korea in 1951-53, the UN Command's administration of the land north of the 38th parallel in 1953-54 (drawn as South Korean from the armistice), the rebel towns of the Donghak rising of 1894, the Chinese garrison in Seoul in 1882-85, the foreign concessions in the treaty ports, Noktundo at the mouth of the Tumen (Russian from 1860) and the Liancourt Rocks (Dokdo), too small for the map. Left to the rebuild of North Korea: the border with China at Mount Paektu before 1962.",
+ "reviewed": [
+  {
+   "pieces": [
+    "KOR-2494",
+    "KOR-2495",
+    "KOR-2496",
+    "KOR-2497",
+    "KOR-2498",
+    "KOR-2499",
+    "KOR-2500",
+    "KOR-2502",
+    "KOR-2503",
+    "KOR-2504",
+    "KOR-2505",
+    "KOR-2506",
+    "KOR-2507",
+    "KOR-2508",
+    "KOR-2509",
+    "KOR-2510",
+    "KOR-5129",
+    "gangwon-north-38",
+    "geomundo",
+    "gyeonggi-north-38"
+   ],
+   "from": 1815,
+   "why": "South Korea: rebuilt by province back to 1815, with the kingdom of Joseon, the Korean Empire, Japanese rule, the American zone and the fronts of the Korean War"
+  },
+  {
+   "pieces": [
+    "PRK-3303",
+    "PRK-3304",
+    "PRK-3305",
+    "PRK-3307",
+    "PRK-3308",
+    "PRK-3310",
+    "PRK-3311",
+    "PRK-3312",
+    "PRK-3313",
+    "PRK-3314",
+    "PRK-5495",
+    "cho-do",
+    "kaesong",
+    "kumsong-salient",
+    "ongjin-yonan"
+   ],
+   "from": 1815,
+   "why": "North Korea, drawn with the South since both were one country until 1945"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1953-07-27",
+   "what": "The Korean Armistice Agreement draws the Military Demarcation Line: Kaesong and Ongjin stay in the North, Sokcho, Cheorwon and Yeoncheon in the South",
+   "source": {
+    "title": "Korean Armistice Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "cho-do"
+     ],
+     "owner": "North Korea",
+     "source": {
+      "title": "North Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Korea"
+     },
+     "hatch": {
+      "by": "South Korea",
+      "since": "1951-06-15",
+      "note": "Cho-do, held by UN forces and Korean partisans as a base for radar and rescue flights behind the front; the armistice made them leave the islands north of the line",
+      "source": {
+       "title": "Korean Armistice Agreement (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement"
+      },
+      "occupied": true,
+      "rough": true
+     }
+    },
+    {
+     "pieces": [
+      "gangwon-north-38",
+      "gyeonggi-north-38"
+     ],
+     "owner": "North Korea",
+     "source": {
+      "title": "North Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Korea"
+     },
+     "hatch": {
+      "by": "South Korea",
+      "since": "1951-06-15",
+      "note": "Held by South Korean and other UN troops, who pushed the front north of the 38th parallel in the spring of 1951. The UN Command ran it until it was handed to South Korea in November 1954",
+      "source": {
+       "title": "Reclaimed areas north of the 38th parallel (Korean Wikipedia)",
+       "url": "https://ko.wikipedia.org/wiki/수복지구"
+      },
+      "occupied": true,
+      "rough": true
+     }
+    },
+    {
+     "pieces": [
+      "kaesong",
+      "ongjin-yonan"
+     ],
+     "owner": "South Korea",
+     "source": {
+      "title": "South Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Korea"
+     },
+     "hatch": {
+      "by": "North Korea",
+      "since": "1950-12-16",
+      "note": "Taken by North Korea in June 1950, retaken by UN forces in October, and given up in December when Chinese and North Korean troops pushed them back; the armistice left it to North Korea",
+      "source": {
+       "title": "Kaesong (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kaesong"
+      },
+      "occupied": true,
+      "rough": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1953-07-20",
+   "what": "The last Chinese offensive of the Korean War takes the Kumsong salient",
+   "source": {
+    "title": "Battle of Kumsong (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kumsong"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kumsong-salient"
+     ],
+     "owner": "North Korea",
+     "source": {
+      "title": "North Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Korea"
+     },
+     "hatch": {
+      "by": "South Korea",
+      "since": "1951-10-21",
+      "note": "The Kumsong salient, held by UN and South Korean troops until the last great Chinese offensive of the war took it in July 1953",
+      "source": {
+       "title": "Battle of Kumsong (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Kumsong"
+      },
+      "occupied": true,
+      "rough": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1951-10-21",
+   "what": "UN forces push the front to the heights south of Kumsong (rough line and date)",
+   "source": {
+    "title": "Battle of Kumsong (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kumsong"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kumsong-salient"
+     ],
+     "owner": "North Korea",
+     "source": {
+      "title": "North Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Korea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1951-06-15",
+   "what": "The front of the Korean War settles near its final line, with Sokcho, Cheorwon and Yeoncheon, north of the 38th parallel, in the hands of UN forces (rough date)",
+   "source": {
+    "title": "Korean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Korean_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "cho-do",
+      "gangwon-north-38",
+      "gyeonggi-north-38"
+     ],
+     "owner": "North Korea",
+     "source": {
+      "title": "North Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Korea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1950-12-16",
+   "what": "UN forces leave Kaesong and the land west of it, south of the 38th parallel, for good (rough date outside Kaesong)",
+   "source": {
+    "title": "Kaesong (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kaesong"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kaesong",
+      "ongjin-yonan"
+     ],
+     "owner": "South Korea",
+     "source": {
+      "title": "South Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Korea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-09-09",
+   "what": "The Democratic People's Republic of Korea is founded in the Soviet zone",
+   "source": {
+    "title": "Division of Korea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "gyeonggi-north-38",
+      "kumsong-salient"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Division of Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-08-24",
+      "note": "The Soviet zone of Korea, north of the 38th parallel, from the arrival of the Red Army in August 1945 to the founding of North Korea",
+      "source": {
+       "title": "Soviet Civil Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soviet_Civil_Administration"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "kaesong",
+      "ongjin-yonan"
+     ],
+     "owner": "South Korea",
+     "source": {
+      "title": "South Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Korea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-08-15",
+   "what": "The Republic of Korea is founded in the American zone",
+   "source": {
+    "title": "South Korea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Korea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "geomundo",
+      "kaesong",
+      "ongjin-yonan"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Division of Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-09",
+      "note": "The American zone of Korea, south of the 38th parallel, under a US military government from September 1945 to the founding of the Republic of Korea",
+      "source": {
+       "title": "United States Army Military Government in Korea (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_States_Army_Military_Government_in_Korea"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "gangwon-north-38",
+      "gyeonggi-north-38"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Division of Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-08-24",
+      "note": "The Soviet zone of Korea, north of the 38th parallel, from the arrival of the Red Army in August 1945 to the founding of North Korea",
+      "source": {
+       "title": "Soviet Civil Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soviet_Civil_Administration"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-09",
+   "what": "Japanese forces in southern Korea surrender to the United States in Seoul",
+   "source": {
+    "title": "Division of Korea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "geomundo",
+      "kaesong",
+      "ongjin-yonan"
+     ],
+     "owner": "Japan",
+     "territory": "Korea",
+     "source": {
+      "title": "Korea under Japanese rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule"
+     }
+    },
+    {
+     "pieces": [
+      "gangwon-north-38",
+      "gyeonggi-north-38"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Division of Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-08-24",
+      "note": "The Soviet zone of Korea, north of the 38th parallel, from the arrival of the Red Army in August 1945 to the founding of North Korea",
+      "source": {
+       "title": "Soviet Civil Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soviet_Civil_Administration"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-24",
+   "what": "Soviet troops enter Pyongyang and hold Korea north of the 38th parallel",
+   "source": {
+    "title": "Division of Korea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Division_of_Korea"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "gyeonggi-north-38",
+      "kaesong",
+      "kumsong-salient",
+      "ongjin-yonan"
+     ],
+     "owner": "Japan",
+     "territory": "Korea",
+     "source": {
+      "title": "Korea under Japanese rule (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1910-08-29",
+   "what": "The Japan–Korea Treaty of 1910 comes into force: Japan annexes Korea",
+   "source": {
+    "title": "Japan–Korea Treaty of 1910 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japan–Korea_Treaty_of_1910"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "geomundo",
+      "gyeonggi-north-38",
+      "kaesong",
+      "kumsong-salient",
+      "ongjin-yonan"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1905-11-17",
+      "note": "A Japanese protectorate under the treaty of 17 November 1905: a Japanese resident-general ran its foreign affairs and, from 1907, its government",
+      "source": {
+       "title": "Japan–Korea Treaty of 1905 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japan–Korea_Treaty_of_1905"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-11-17",
+   "what": "Japan makes Korea a protectorate",
+   "source": {
+    "title": "Japan–Korea Treaty of 1905 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japan–Korea_Treaty_of_1905"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "geomundo",
+      "gyeonggi-north-38",
+      "kaesong",
+      "kumsong-salient",
+      "ongjin-yonan"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1904-02-23",
+      "note": "Occupied by Japan during its war with Russia, although Korea had declared itself neutral; the agreement of 23 February 1904 let the Japanese army use any place it needed",
+      "source": {
+       "title": "Japan–Korea Treaty of February 1904 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japan–Korea_Treaty_of_February_1904"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-02-23",
+   "what": "Japanese troops, in Seoul since 9 February, occupy Korea at the start of the war with Russia",
+   "source": {
+    "title": "Japan–Korea Treaty of February 1904 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japan–Korea_Treaty_of_February_1904"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "geomundo",
+      "gyeonggi-north-38",
+      "kaesong",
+      "kumsong-salient",
+      "ongjin-yonan"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-04-17",
+   "what": "The Treaty of Shimonoseki ends the war between China and Japan and recognises Korea's independence",
+   "source": {
+    "title": "Treaty of Shimonoseki (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Shimonoseki"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "geomundo",
+      "gyeonggi-north-38",
+      "kaesong",
+      "kumsong-salient",
+      "ongjin-yonan"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1894-07-23",
+      "note": "Occupied by Japan during its war with China: on 23 July 1894 Japanese troops seized the royal palace in Seoul and set up a government of their choice, which stayed in office under King Gojong",
+      "source": {
+       "title": "Japanese occupation of Gyeongbokgung (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Gyeongbokgung"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-07-23",
+   "what": "Japanese troops seize the royal palace in Seoul and occupy the country at the start of the war with China",
+   "source": {
+    "title": "Japanese occupation of Gyeongbokgung (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Gyeongbokgung"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KOR-2494",
+      "KOR-2495",
+      "KOR-2496",
+      "KOR-2497",
+      "KOR-2498",
+      "KOR-2499",
+      "KOR-2500",
+      "KOR-2502",
+      "KOR-2503",
+      "KOR-2504",
+      "KOR-2505",
+      "KOR-2506",
+      "KOR-2507",
+      "KOR-2508",
+      "KOR-2509",
+      "KOR-2510",
+      "KOR-5129",
+      "PRK-3303",
+      "PRK-3304",
+      "PRK-3305",
+      "PRK-3307",
+      "PRK-3308",
+      "PRK-3310",
+      "PRK-3311",
+      "PRK-3312",
+      "PRK-3313",
+      "PRK-3314",
+      "PRK-5495",
+      "cho-do",
+      "gangwon-north-38",
+      "geomundo",
+      "gyeonggi-north-38",
+      "kaesong",
+      "kumsong-salient",
+      "ongjin-yonan"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-02-27",
+   "what": "The British navy leaves Geomundo (Port Hamilton)",
+   "source": {
+    "title": "Port Hamilton incident (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Port_Hamilton_incident"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "geomundo"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1885-04-15",
+      "note": "Taken by the British navy, which called it Port Hamilton, to forestall Russia; Korea protested. The British left once Russia promised not to take any Korean land",
+      "source": {
+       "title": "Port Hamilton incident (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Port_Hamilton_incident"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-04-15",
+   "what": "The British navy occupies Geomundo (Port Hamilton)",
+   "source": {
+    "title": "Port Hamilton incident (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Port_Hamilton_incident"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "geomundo"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     }
+    }
+   ]
+  }
+ ]
+}
