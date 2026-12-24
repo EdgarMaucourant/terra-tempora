@@ -201,6 +201,21 @@ a.crumb:focus-visible {
   color: var(--ink);
 }
 
+.tooltip .tooltip-lake {
+  display: grid;
+  gap: 1px;
+}
+
+.tooltip .tooltip-lake:not(:last-child) {
+  margin-bottom: 4px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tooltip .tooltip-lake strong {
+  color: #8fc1ec;
+}
+
 .tooltip .tooltip-warning {
   color: #ffc857;
   font-size: 18px;

@@ -308,6 +308,8 @@ for (const [i, lake] of (read(`${DATA}/lakes.json`)?.lakes ?? []).entries()) {
   if (lake.holes && lake.holes.length !== lake.rings.length) fail(where, "needs a list of islands for each outline");
   for (const y of [lake.from, lake.to]) if (y !== undefined && !isYear(y)) fail(where, `${y} is not a valid year`);
   if (lake.from !== undefined && lake.to !== undefined && lake.to < lake.from) fail(where, "ends before it starts");
+  for (const name of [lake.name, lake.fr ?? "", lake.es ?? ""]) if (typeof name !== "string" || name !== name.trim()) fail(where, "has a bad name");
+  if (lake.kind !== undefined && !["sea", "lagoon"].includes(lake.kind)) fail(where, `"${lake.kind}" is not a kind of lake`);
 }
 
 // Markup is only for the messages index.html shows as markup (data-i18n-html),
