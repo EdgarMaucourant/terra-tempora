@@ -46,6 +46,7 @@ import { articleMedia, renderGallery } from "./media";
 import { Overview } from "./overview";
 import { Picker } from "./picker";
 import { parsePin, PinLayer } from "./pin";
+import { LakeLayer, loadLakes } from "./lakes";
 import { PolityLayer } from "./polityLayer";
 import { Timeline, type Lane, type LaneLink } from "./timeline";
 import { attachTimelineEdges } from "./timelineEdges";
@@ -292,6 +293,7 @@ const realmList = new RealmList({
   color: (p) => layer.colorOf(p),
   onPick: (p) => pickRealm(p),
 });
+const lakeLayer = new LakeLayer(scene);
 const eventLayer = new EventLayer(scene);
 const pinLayer = new PinLayer(scene);
 
@@ -562,14 +564,21 @@ function render() {
   // Shapes are triangulated in the background; keep drawing until they are in.
   const tick = () => {
     const state = layer.update(year);
+    const lakesPending = lakeLayer.update(year);
     visible = state.visible;
     updateHint();
     scene.requestRender();
-    if (state.pending) requestAnimationFrame(tick);
+    if (state.pending || lakesPending) requestAnimationFrame(tick);
     else drawing = false;
   };
   requestAnimationFrame(tick);
 }
+
+void loadLakes().then((lakes) => {
+  lakeLayer.setLakes(lakes);
+  map.setLakes(lakes);
+  render();
+});
 
 /** Builds shapes about ¾ of a second of playback ahead, so they are ready in time. */
 function updateLookahead() {

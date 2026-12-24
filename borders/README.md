@@ -73,6 +73,15 @@ Russia).
   countries (Western Sahara). `apartFrom` lists realms whose colour it must
   not take, when their map names stand too far apart for the build to see
   they are neighbours (China and the Atayal of Taiwan).
+- `lakes.json`: the years each lake is shown. The borders leave lakes alone, as
+  states own their share of one: `npm run lakes` draws them over the realms.
+  Natural Earth's lakes of at least `smallest` km² are used; its reservoirs
+  start in the year Natural Earth gives, unless `years` says otherwise or
+  `natural` says it was a lake before its dam. `leftOut` names those not drawn
+  (dry salt pans), and `outlines` the lakes whose outline changes (the Aral
+  Sea, Lake Chad). `from` and `to` are both included.
+- `lakes.geojson`: outlines of the shrinking Aral Sea, traced from satellite
+  data, for `outlines`.
 - `truth-points.json`: places whose owner was checked against a source, for
   a span of years, and the years they are drawn hatched. Each change adds at
   least one.

@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "data": "node scripts/build-borders.mjs && node scripts/build-civilizations.mjs && node scripts/build-countries.mjs",
+    "lakes": "node scripts/build-lakes.mjs",
     "civs": "node scripts/build-civilizations.mjs",
     "countries": "node scripts/build-countries.mjs",
     "dev": "vite",

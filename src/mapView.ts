@@ -4,6 +4,7 @@ import type { Feature, MultiLineString, MultiPolygon, Polygon } from "geojson";
 import { feature } from "topojson-client";
 import landUrl from "world-atlas/land-50m.json?url";
 import { BLANK_COLOR, BLANK_FILL_ALPHA, JOINT_DARK, JOINT_LIGHT, MUTED, LABEL_OUTLINE, ROUGH_COLOR, ROUGH_LABEL_AREA } from "./colors";
+import { LAKE_ALPHA, LAKE_COLOR, lakeOpacity, type Lake } from "./lakes";
 import { dashRuns, NATIVE_DASH, NATIVE_DASH_COARSE } from "./dashes";
 import { foldedInGroup, highlightOf, withClosedGroups, type Polity } from "./data";
 import { shapeOpacity } from "./polityLayer";
@@ -51,7 +52,7 @@ const FOV = Math.PI / 3;
 type Shape = Feature<Polygon | MultiPolygon, null>;
 
 /** A shape as GeoJSON, each ring wound the way d3 expects. */
-function toFeature(p: Polity): Shape {
+function toFeature(p: Pick<Polity, "rings" | "holes">): Shape {
   const toRing = (flat: number[], hole: boolean) => {
     const ring: [number, number][] = [];
     for (let i = 0; i < flat.length; i += 2) ring.push([flat[i], flat[i + 1]]);
@@ -93,6 +94,7 @@ export class MapView {
   private dashes = new Map<number, Feature<MultiLineString, null>>();
   private land: GeoPermissibleObjects | null = null;
   private landLoading: Promise<void> | null = null;
+  private lakes: { lake: Lake; shape: Shape }[] = [];
   private highlight = new Map<string, string>();
   /** The colours asked for, before closed groups take one colour. */
   private chosen = new Map<string, string>();
@@ -199,6 +201,12 @@ export class MapView {
       this.pinImage.onload = () => this.draw();
       this.pinImage.src = PIN_URL;
     }
+    this.draw();
+  }
+
+  /** The lakes, drawn over the realms in the years they existed. */
+  setLakes(lakes: Lake[]) {
+    this.lakes = lakes.map((lake) => ({ lake, shape: toFeature(lake) }));
     this.draw();
   }
 
@@ -616,6 +624,18 @@ export class MapView {
       ctx.globalAlpha = 1;
       if (opacity > 0.5) this.drawn.push({ p, shape });
     }
+
+    // Lakes over the realms, a border crossing one still showing through.
+    ctx.fillStyle = LAKE_COLOR;
+    for (const { lake, shape } of this.lakes) {
+      const opacity = lakeOpacity(lake, this.year);
+      if (opacity <= 0.002) continue;
+      ctx.beginPath();
+      path(shape);
+      ctx.globalAlpha = LAKE_ALPHA * opacity;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
 
     // Groups of territories (French West Africa): an outline over their
     // members, which clicks pass through.

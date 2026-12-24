@@ -14,6 +14,8 @@ The border data in `public/data/` is already committed, so the app runs without
 rebuilding it. `npm run data` rebuilds it from the rebuilt borders in
 `borders/` (see [borders/README.md](../borders/README.md)): the first run
 downloads Natural Earth's 1:10m provinces (about 40 MB) into `data-raw/`.
+`npm run lakes` rebuilds the lakes (`lakes.json`) from Natural Earth and
+`borders/lakes.json`.
 `npm run civs` rebuilds only the civilization list from the border files.
 
 ## Data files
@@ -126,6 +128,7 @@ again.
 | Path | What it is |
 | --- | --- |
 | `scripts/build-borders.mjs` | Builds the border windows from `borders/`: regroups Natural Earth's provinces by owner year by year, cuts them where needed, keeps holes, picks label points |
+| `scripts/build-lakes.mjs` | Builds the lakes, each with the years it existed (`npm run lakes`) |
 | `scripts/export-geojson.mjs` | Writes the built borders as GeoJSON (`npm run geojson`) |
 | `scripts/border-files.mjs` | Reads and writes the border window files: each distinct ring once, file names hashed so browsers keep them for good, and a coarse copy of each window |
 | `scripts/build-civilizations.mjs` | One entry per civilization: dates, largest extent, outline, family. |
@@ -145,6 +148,7 @@ again.
 | `src/wikidata.ts` | Pictures, key figures and predecessor/successor links from Wikimedia |
 | `src/data.ts` | Downloads and decodes the time windows on demand |
 | `src/polityLayer.ts` | Builds, fades and frees the border shapes and labels on the globe |
+| `src/lakes.ts` | The lakes, drawn over the realms on the globe and the flat map |
 | `src/timeline.ts` | The zoomable time axis: eras, lanes, ticks, playhead and gestures |
 | `src/timelineGrip.ts` | Resizing the timeline panel from its top edge |
 | `src/mapView.ts` | The flat map: projections, drawing, pan, zoom and hit testing |
