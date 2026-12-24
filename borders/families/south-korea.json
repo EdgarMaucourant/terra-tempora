@@ -1,6 +1,6 @@
 {
  "family": "South Korea",
- "note": "South Korea walked back from 2026 to 1815, with the whole of Korea before 1948 and the front lines of the Korean War. A year shows the front as it stood on 31 December, so the North's advance to the Pusan Perimeter (August 1950) and the UN advance to the Yalu (November 1950) do not show. Until 1953 land taken in the war stays with its owner of 1948, hatched for the side that held it. Korea paid tribute to China until 1894 but governed itself, so it is not hatched for China. Not drawn: the clashes along the 38th parallel in 1949, the smaller islands held by UN partisans off North Korea in 1951-53, the UN Command's administration of the land north of the 38th parallel in 1953-54 (drawn as South Korean from the armistice), the rebel towns of the Donghak rising of 1894, the Chinese garrison in Seoul in 1882-85, the foreign concessions in the treaty ports, Noktundo at the mouth of the Tumen (Russian from 1860) and the Liancourt Rocks (Dokdo), too small for the map. Left to the rebuild of North Korea: the border with China at Mount Paektu before 1962.",
+ "note": "South Korea and North Korea walked back from 2026 to 1815, with the whole of Korea before 1948 and the front lines of the Korean War. A year shows the front as it stood on 31 December, so the North's advance to the Pusan Perimeter (August 1950) and the UN advance to the Yalu (November 1950) do not show. Until 1953 land taken in the war stays with its owner of 1948, hatched for the side that held it. Korea paid tribute to China until 1894 but governed itself, so it is not hatched for China. Not drawn: the clashes along the 38th parallel in 1949, the smaller islands held by UN partisans off North Korea in 1951-53, the UN Command's administration of the land north of the 38th parallel in 1953-54 (drawn as South Korean from the armistice), the rebel towns of the Donghak rising of 1894, the Chinese garrison in Seoul in 1882-85, the foreign concessions in the treaty ports, the Liancourt Rocks (Dokdo), too small for the map. South-east of Mount Paektu the border was unclear: the earth mounds of 1712 led to the Hongtu river, the Gando Convention of 1909 chose the Shiyi further south, and the secret treaty of 1962 went back to the Hongtu. The line of 1909 to 1962 is rough, and who really held the forest between the two rivers in 1945-62 is not known, so the treaties are followed. Also not drawn: the division of the crater lake and of the islands in the Yalu and the Tumen (1962-64), and the Chinese troops who stayed in North Korea as allies until 1958. Noktundo, Korean until 1860, is in the Russian family.",
  "reviewed": [
   {
    "pieces": [
@@ -44,13 +44,36 @@
     "cho-do",
     "kaesong",
     "kumsong-salient",
-    "ongjin-yonan"
+    "ongjin-yonan",
+    "paektu-south-east",
+    "yongampo"
    ],
    "from": 1815,
    "why": "North Korea, drawn with the South since both were one country until 1945"
   }
  ],
  "changes": [
+  {
+   "date": "1962-10-12",
+   "what": "China and North Korea sign a border treaty in Pyongyang: the line now follows the Hongtu river, and the land between it and the Shiyi, south-east of Mount Paektu, becomes North Korean (rough line)",
+   "source": {
+    "title": "Sino-Korean Border Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sino-Korean_Border_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+     }
+    }
+   ]
+  },
   {
    "date": "1953-07-27",
    "what": "The Korean Armistice Agreement draws the Military Demarcation Line: Kaesong and Ongjin stay in the North, Sokcho, Cheorwon and Yeoncheon in the South",
@@ -226,6 +249,36 @@
    ]
   },
   {
+   "date": "1949-10-01",
+   "what": "Mao Zedong proclaims the People's Republic of China in Beijing; the Republic of China keeps Taiwan, where its government moves in December",
+   "source": {
+    "title": "Proclamation of the People's Republic of China (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Proclamation_of_the_People's_Republic_of_China"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+     },
+     "hatch": {
+      "by": "Chinese Communists",
+      "since": "1948-03-09",
+      "note": "Held by the Communists during the Civil War: most of Jilin, held by the Communists from the fall of Jilin city (March 1948); besieged Changchun held out until October",
+      "source": {
+       "title": "Chinese Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Chinese_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1948-09-09",
    "what": "The Democratic People's Republic of Korea is founded in the Soviet zone",
    "source": {
@@ -250,7 +303,8 @@
       "cho-do",
       "gangwon-north-38",
       "gyeonggi-north-38",
-      "kumsong-salient"
+      "kumsong-salient",
+      "yongampo"
      ],
      "owner": "Korea",
      "source": {
@@ -353,6 +407,58 @@
    ]
   },
   {
+   "date": "1948-03-09",
+   "what": "The Nationalists give up Jilin city; only Changchun holds out in the province",
+   "source": {
+    "title": "Siege of Changchun (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Changchun"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-05-03",
+   "what": "The last Soviet troops leave Manchuria, which they took from Japan in August 1945",
+   "source": {
+    "title": "Soviet invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+     },
+     "hatch": {
+      "by": "Soviet Union",
+      "since": "1945-08-09",
+      "note": "Taken from Japan and its Manchukuo state by the Soviet invasion of August 1945; held by Soviet forces until May 1946",
+      "source": {
+       "title": "Soviet invasion of Manchuria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-09-09",
    "what": "Japanese forces in southern Korea surrender to the United States in Seoul",
    "source": {
@@ -441,13 +547,96 @@
       "gyeonggi-north-38",
       "kaesong",
       "kumsong-salient",
-      "ongjin-yonan"
+      "ongjin-yonan",
+      "yongampo"
      ],
      "owner": "Japan",
      "territory": "Korea",
      "source": {
       "title": "Korea under Japanese rule (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-09",
+   "what": "The Soviet Union invades Manchuria",
+   "source": {
+    "title": "Soviet invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Manchuria"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+     },
+     "hatch": {
+      "by": "Manchukuo",
+      "since": "1932-03-01",
+      "note": "Part of Manchukuo, the state set up by Japan in Manchuria in March 1932 under the last Qing emperor, Puyi; occupied by the Japanese army since 1931",
+      "source": {
+       "title": "Manchukuo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Manchukuo"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-03-01",
+   "what": "Japan sets up the state of Manchukuo in Manchuria",
+   "source": {
+    "title": "Manchukuo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Manchukuo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1931-09-21",
+      "note": "Held by the Japanese army during the Second Sino-Japanese War: Jilin, occupied by the Japanese Kwantung Army in September 1931",
+      "source": {
+       "title": "Japanese invasion of Manchuria (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-09-21",
+   "what": "The Japanese army takes Jilin",
+   "source": {
+    "title": "Japanese invasion of Manchuria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Japanese_invasion_of_Manchuria"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
+     ],
+     "owner": "China",
+     "source": {
+      "title": "Gando Convention (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gando_Convention"
      }
     }
    ]
@@ -497,7 +686,38 @@
       "gyeonggi-north-38",
       "kaesong",
       "kumsong-salient",
-      "ongjin-yonan"
+      "ongjin-yonan",
+      "yongampo"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     },
+     "hatch": {
+      "by": "Japan",
+      "since": "1905-11-17",
+      "note": "A Japanese protectorate under the treaty of 17 November 1905: a Japanese resident-general ran its foreign affairs and, from 1907, its government",
+      "source": {
+       "title": "Japan–Korea Treaty of 1905 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Japan–Korea_Treaty_of_1905"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-09-04",
+   "what": "The Gando Convention: Japan, acting for Korea, accepts the Shiyi river as the border with China south-east of Mount Paektu (rough line)",
+   "source": {
+    "title": "Gando Convention (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gando_Convention"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "paektu-south-east"
      ],
      "owner": "Korea",
      "source": {
@@ -561,7 +781,9 @@
       "gyeonggi-north-38",
       "kaesong",
       "kumsong-salient",
-      "ongjin-yonan"
+      "ongjin-yonan",
+      "paektu-south-east",
+      "yongampo"
      ],
      "owner": "Korea",
      "source": {
@@ -626,7 +848,49 @@
       "gyeonggi-north-38",
       "kaesong",
       "kumsong-salient",
-      "ongjin-yonan"
+      "ongjin-yonan",
+      "paektu-south-east"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     }
+    },
+    {
+     "pieces": [
+      "yongampo"
+     ],
+     "owner": "Korea",
+     "source": {
+      "title": "Korea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Korea"
+     },
+     "hatch": {
+      "by": "Russia",
+      "since": "1903-05-01",
+      "note": "Held by Russian troops, who came down from Manchuria in the spring of 1903, bought land under Korean names for a timber company and built a fort. Korea refused them a lease after Japan and Britain protested",
+      "source": {
+       "title": "Yongampo incident (Encyclopedia of Korean Culture, in Korean)",
+       "url": "https://encykorea.aks.ac.kr/Article/E0039596"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-05-01",
+   "what": "Russian troops settle at Yongampo, at the mouth of the Yalu (rough date)",
+   "source": {
+    "title": "Yongampo incident (Encyclopedia of Korean Culture, in Korean)",
+    "url": "https://encykorea.aks.ac.kr/Article/E0039596"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yongampo"
      ],
      "owner": "Korea",
      "source": {
@@ -681,7 +945,9 @@
       "gyeonggi-north-38",
       "kaesong",
       "kumsong-salient",
-      "ongjin-yonan"
+      "ongjin-yonan",
+      "paektu-south-east",
+      "yongampo"
      ],
      "owner": "Korea",
      "source": {
@@ -746,7 +1012,9 @@
       "gyeonggi-north-38",
       "kaesong",
       "kumsong-salient",
-      "ongjin-yonan"
+      "ongjin-yonan",
+      "paektu-south-east",
+      "yongampo"
      ],
      "owner": "Korea",
      "source": {

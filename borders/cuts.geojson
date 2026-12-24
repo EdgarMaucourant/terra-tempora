@@ -94413,6 +94413,147 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "paektu-south-east",
+    "from": "PRK-3314",
+    "note": "The land south-east of Mount Paektu between the Shiyi and Hongtu rivers, China’s from the Gando Convention of 1909 to the border treaty of 1962 (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       128.0,
+       42.1
+      ],
+      [
+       128.5,
+       42.1
+      ],
+      [
+       128.454,
+       42.01
+      ],
+      [
+       128.4,
+       41.975
+      ],
+      [
+       128.3,
+       41.935
+      ],
+      [
+       128.2,
+       41.925
+      ],
+      [
+       128.11,
+       41.955
+      ],
+      [
+       128.03,
+       41.93
+      ],
+      [
+       128.0,
+       42.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "yongampo",
+    "from": "PRK-3312",
+    "note": "Yongampo at the mouth of the Yalu, held by Russian troops from 1903 to 1904 (rough outline)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       124.42,
+       39.88
+      ],
+      [
+       124.3,
+       39.88
+      ],
+      [
+       124.3,
+       39.97
+      ],
+      [
+       124.42,
+       39.97
+      ],
+      [
+       124.42,
+       39.88
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "noktundo",
+    "from": "RUS-2611",
+    "note": "Noktundo, once an island in the mouth of the Tumen, Korean until 1860 (rough outline)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       130.6,
+       42.43
+      ],
+      [
+       130.65,
+       42.4
+      ],
+      [
+       130.68,
+       42.375
+      ],
+      [
+       130.71,
+       42.34
+      ],
+      [
+       130.71,
+       42.28
+      ],
+      [
+       130.6,
+       42.28
+      ],
+      [
+       130.6,
+       42.43
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
