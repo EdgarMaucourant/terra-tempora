@@ -1,0 +1,1127 @@
+{
+ "family": "Sri Lanka",
+ "note": "Sri Lanka walked back from 2026 to 1815, taken over from the United Kingdom rebuild. Independent as Ceylon since 1948 and a British colony before; the kingdom of Kandy in the hills was annexed in March 1815. The land held by the Tamil Tigers in the civil war (1986-2009), by the Indian Peace Keeping Force (1987-90) and by the Kandyan rebels of 1817-18 is hatched, with rough lines. Not drawn: army bases inside Tiger land (Elephant Pass, Mullaitivu, Pooneryn), Tiger camps in the forests of Ampara and north of Trincomalee, the JVP risings of 1971 and 1987-89, the Matale rebellion of 1848, and Kachchativu, which is too small for the map.",
+ "reviewed": [
+  {
+   "pieces": [
+    "LKA-2448",
+    "LKA-2449",
+    "LKA-2450",
+    "LKA-2451",
+    "LKA-2452",
+    "LKA-2453",
+    "LKA-2454",
+    "LKA-2455",
+    "LKA-2456",
+    "LKA-2457",
+    "LKA-2458",
+    "LKA-2459",
+    "LKA-2460",
+    "LKA-2461",
+    "LKA-2462",
+    "LKA-2463",
+    "LKA-2464",
+    "LKA-2465",
+    "LKA-2466",
+    "LKA-2467",
+    "LKA-2468",
+    "LKA-2469",
+    "LKA-2470",
+    "LKA-2471",
+    "LKA-2472",
+    "jaffna-islands",
+    "kilinochchi-town",
+    "mannar-north",
+    "mannar-south",
+    "oddusuddan",
+    "pachchilaipalli",
+    "palaly",
+    "pooneryn",
+    "sampur",
+    "thoppigala",
+    "thunukkai",
+    "vakarai",
+    "valikamam",
+    "vavuniya-north",
+    "weli-oya"
+   ],
+   "from": 1815,
+   "why": "Sri Lanka: today's districts rebuilt back to 1815, taken over from the United Kingdom rebuild, with the land held by the Tamil Tigers and by Indian troops in the civil war and the rebellion of 1817-18"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2009-05-18",
+   "what": "The army takes the last strip of coast held by the Tamil Tigers near Mullaitivu and kills their leaders; the civil war ends",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2458"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left; the army held a base at Mullaitivu until July 1996",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2009-01-14",
+   "what": "The army takes the last Tamil Tiger positions at Elephant Pass and on the Jaffna peninsula (rough lines)",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2460"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "pachchilaipalli"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "2000-04-22",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken by the Tamil Tigers with the great base of Elephant Pass; the front then stood still at Muhamalai for eight years",
+      "source": {
+       "title": "Second Battle of Elephant Pass (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Elephant_Pass"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2009-01-05",
+   "what": "The army takes Oddusuddan (rough line and date)",
+   "source": {
+    "title": "2008–2009 Sri Lankan Army Northern offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2008–2009_Sri_Lankan_Army_Northern_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "oddusuddan"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1999-11-02",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken back by the Tamil Tigers in a few days in November 1999, in the operation they called Unceasing Waves III",
+      "source": {
+       "title": "Oddusuddan offensive (1999) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Oddusuddan_offensive_(1999)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2009-01-02",
+   "what": "The army takes Kilinochchi, the capital of the Tamil Tigers",
+   "source": {
+    "title": "Battle of Kilinochchi (2008–2009) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kilinochchi_(2008–2009)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kilinochchi-town"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1998-09-29",
+      "occupied": true,
+      "rough": true,
+      "note": "Kilinochchi, taken back by the Tamil Tigers, was their capital until January 2009",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2008-11-17",
+   "what": "The army takes Mankulam and holds the west of the Vanni (rough lines)",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "thunukkai"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "vavuniya-north"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1999-11-02",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken back by the Tamil Tigers in a few days in November 1999, in the operation they called Unceasing Waves III",
+      "source": {
+       "title": "Oddusuddan offensive (1999) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Oddusuddan_offensive_(1999)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2008-11-15",
+   "what": "The army takes Pooneryn (rough line)",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pooneryn"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left; the army had a base at Pooneryn from 1991 to 1993",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2008-08-02",
+   "what": "The army takes Vellankulam, the last Tamil Tiger town in Mannar district (rough line)",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mannar-north"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left; the army held Madhu for part of 1999",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2007-09-02",
+   "what": "The army takes Silavathurai and the coast south of Mannar (rough line)",
+   "source": {
+    "title": "Northern Theatre of Eelam War IV (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Northern_Theatre_of_Eelam_War_IV"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mannar-south"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Countryside held by the Tamil Tigers; the army held the towns and main roads, and a camp at Silavathurai in the early 1990s",
+      "source": {
+       "title": "Northern Theatre of Eelam War IV (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Northern_Theatre_of_Eelam_War_IV"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2007-07-11",
+   "what": "The army takes Thoppigala, the last Tamil Tiger base in the Eastern Province (rough line)",
+   "source": {
+    "title": "Battle of Thoppigala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Thoppigala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "thoppigala"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1995-04-19",
+      "occupied": true,
+      "rough": true,
+      "note": "Countryside held by the Tamil Tigers; the army held the towns and main roads",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2007-01-19",
+   "what": "The army takes Vakarai (rough line)",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "vakarai"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1995-04-19",
+      "occupied": true,
+      "rough": true,
+      "note": "Countryside held by the Tamil Tigers; the army held the towns and main roads",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2006-09-04",
+   "what": "The army takes Sampur, on the south side of Trincomalee bay (rough line)",
+   "source": {
+    "title": "Battle of Sampur (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sampur"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sampur"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1995-04-19",
+      "occupied": true,
+      "rough": true,
+      "note": "Countryside held by the Tamil Tigers; the army held the towns and main roads",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2000-04-22",
+   "what": "The Tamil Tigers take the army base of Elephant Pass and the neck of the Jaffna peninsula (rough line)",
+   "source": {
+    "title": "Second Battle of Elephant Pass (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Elephant_Pass"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "pachchilaipalli"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1999-11-02",
+   "what": "The Tamil Tigers take Oddusuddan, Mankulam and the road down to Omanthai in a few days (rough lines)",
+   "source": {
+    "title": "Oddusuddan offensive (1999) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oddusuddan_offensive_(1999)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "oddusuddan",
+      "vavuniya-north"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-12-04",
+   "what": "The army, which took Mankulam in September, takes Oddusuddan (rough line and date)",
+   "source": {
+    "title": "Operation Jayasikurui (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Jayasikurui"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "oddusuddan"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left; the army camp at Mankulam held out until November 1990",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-09-29",
+   "what": "The Tamil Tigers take back Kilinochchi (rough line)",
+   "source": {
+    "title": "Sri Lankan civil war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kilinochchi-town"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1997-11-15",
+   "what": "The army takes Puliyankulam on the A9 road (rough line and date)",
+   "source": {
+    "title": "Operation Jayasikurui (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Jayasikurui"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "vavuniya-north"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1996-09-26",
+   "what": "The army takes Kilinochchi; sources give dates from 26 September to 3 October (rough line)",
+   "source": {
+    "title": "Eelam War III (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eelam_War_III"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kilinochchi-town"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left",
+      "source": {
+       "title": "Sri Lankan civil war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1996-05-16",
+   "what": "The army holds the whole Jaffna peninsula (rough line and date)",
+   "source": {
+    "title": "Eelam War III (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eelam_War_III"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2459",
+      "pachchilaipalli"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left; the army kept its base at Elephant Pass",
+      "source": {
+       "title": "Eelam War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eelam_War_II"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1995-12-02",
+   "what": "The army takes the city of Jaffna (rough line)",
+   "source": {
+    "title": "Operation Riviresa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Riviresa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "valikamam"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by the Tamil Tigers as a state of their own, with police, courts and taxes, after the Indian troops left; the army kept the fort of Jaffna until September 1990 and the base of Palaly",
+      "source": {
+       "title": "Eelam War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eelam_War_II"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1995-04-19",
+   "what": "The Tamil Tigers break the truce; as the army moves its troops north, they return to the countryside of the east (rough lines and date)",
+   "source": {
+    "title": "Eelam War III (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eelam_War_III"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sampur",
+      "thoppigala",
+      "vakarai"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-03-12",
+   "what": "The army drives the Tamil Tigers from their bases around Thoppigala and holds the east until 1995 (rough lines and date)",
+   "source": {
+    "title": "Battle of Thoppigala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Thoppigala"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "thoppigala",
+      "vakarai"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1989-11-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Countryside held by the Tamil Tigers; the army held the towns and main roads",
+      "source": {
+       "title": "Eelam War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eelam_War_II"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "sampur"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1990-03-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Countryside held by the Tamil Tigers; the army held the towns and main roads",
+      "source": {
+       "title": "Eelam War II (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eelam_War_II"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-06-30",
+   "what": "War starts again between the army and the Tamil Tigers; the army takes the towns and the coast of Batticaloa (rough line and date)",
+   "source": {
+    "title": "Eelam War II (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eelam_War_II"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2452"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1989-11-30",
+      "occupied": true,
+      "rough": true,
+      "note": "In the hands of the Tamil Tigers, who drove out rival Tamil groups when the Indian troops left; the army took the towns and the coast in the summer of 1990",
+      "source": {
+       "title": "Indian Peace Keeping Force (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-03-24",
+   "what": "The last Indian troops leave; the Tamil Tigers take over the north and the countryside of the east (rough lines)",
+   "source": {
+    "title": "Indian Peace Keeping Force (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2454",
+      "LKA-2456",
+      "LKA-2457",
+      "LKA-2458",
+      "LKA-2459",
+      "LKA-2460",
+      "jaffna-islands",
+      "kilinochchi-town",
+      "mannar-north",
+      "mannar-south",
+      "oddusuddan",
+      "pachchilaipalli",
+      "palaly",
+      "pooneryn",
+      "sampur",
+      "thunukkai",
+      "valikamam",
+      "vavuniya-north"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "India",
+      "since": "1987-07-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Indian Peace Keeping Force, sent under the accord of July 1987 at the request of Sri Lanka's president; Sri Lankan troops stayed in their barracks while the Indians fought the Tamil Tigers",
+      "source": {
+       "title": "Indian Peace Keeping Force (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-11-30",
+   "what": "The Indian troops leave Batticaloa district, where the Tamil Tigers drive out the groups that worked with them (rough date)",
+   "source": {
+    "title": "Indian Peace Keeping Force (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2452",
+      "thoppigala",
+      "vakarai"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "India",
+      "since": "1987-07-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Indian Peace Keeping Force, sent under the accord of July 1987 at the request of Sri Lanka's president; Sri Lankan troops stayed in their barracks while the Indians fought the Tamil Tigers",
+      "source": {
+       "title": "Indian Peace Keeping Force (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-10-31",
+   "what": "The Indian troops leave Ampara district (rough date)",
+   "source": {
+    "title": "Indian Peace Keeping Force (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2451"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "India",
+      "since": "1987-07-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Indian Peace Keeping Force, sent under the accord of July 1987 at the request of Sri Lanka's president; Sri Lankan troops stayed in their barracks while the Indians fought the Tamil Tigers",
+      "source": {
+       "title": "Indian Peace Keeping Force (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Indian_Peace_Keeping_Force"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1987-07-30",
+   "what": "Under the Indo-Lanka Accord, an Indian Peace Keeping Force takes over the north and the east",
+   "source": {
+    "title": "Indo-Lanka Accord (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Indo-Lanka_Accord"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2451",
+      "LKA-2452",
+      "LKA-2454",
+      "LKA-2456",
+      "LKA-2457",
+      "LKA-2458",
+      "LKA-2460",
+      "jaffna-islands",
+      "kilinochchi-town",
+      "mannar-north",
+      "mannar-south",
+      "oddusuddan",
+      "pachchilaipalli",
+      "palaly",
+      "pooneryn",
+      "sampur",
+      "thoppigala",
+      "thunukkai",
+      "vakarai",
+      "vavuniya-north"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     }
+    },
+    {
+     "pieces": [
+      "LKA-2459",
+      "valikamam"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     },
+     "hatch": {
+      "by": "Tamil Tigers",
+      "since": "1986-05-20",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Tamil Tigers and other Tamil groups while the army was shut up in its bases at Palaly, Point Pedro and Jaffna fort",
+      "source": {
+       "title": "Vadamarachchi Operation (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Vadamarachchi_Operation"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1986-05-20",
+   "what": "An army offensive on the Jaffna peninsula fails; the troops go back to their bases and leave the rest to the Tamil Tigers (rough line)",
+   "source": {
+    "title": "Eelam War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eelam_War_I"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2459",
+      "valikamam"
+     ],
+     "owner": "Sri Lanka",
+     "source": {
+      "title": "Sri Lankan civil war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-02-04",
+   "what": "Ceylon becomes independent",
+   "source": {
+    "title": "Dominion of Ceylon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dominion_of_Ceylon"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2448",
+      "LKA-2449",
+      "LKA-2450",
+      "LKA-2451",
+      "LKA-2452",
+      "LKA-2453",
+      "LKA-2454",
+      "LKA-2455",
+      "LKA-2456",
+      "LKA-2457",
+      "LKA-2458",
+      "LKA-2459",
+      "LKA-2460",
+      "LKA-2461",
+      "LKA-2462",
+      "LKA-2463",
+      "LKA-2464",
+      "LKA-2465",
+      "LKA-2466",
+      "LKA-2467",
+      "LKA-2468",
+      "LKA-2469",
+      "LKA-2470",
+      "LKA-2471",
+      "LKA-2472",
+      "jaffna-islands",
+      "kilinochchi-town",
+      "mannar-north",
+      "mannar-south",
+      "oddusuddan",
+      "pachchilaipalli",
+      "palaly",
+      "pooneryn",
+      "sampur",
+      "thoppigala",
+      "thunukkai",
+      "vakarai",
+      "valikamam",
+      "vavuniya-north",
+      "weli-oya"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Ceylon",
+     "source": {
+      "title": "British Ceylon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Ceylon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-10-28",
+   "what": "The British capture Keppetipola Disawe, leader of the rebellion in Uva and Wellassa (rough line)",
+   "source": {
+    "title": "Great Rebellion of 1817–18 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Great_Rebellion_of_1817–18"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2468"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Ceylon",
+     "source": {
+      "title": "British Ceylon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Ceylon"
+     },
+     "hatch": {
+      "by": "Kandyan rebels",
+      "since": "1817-10-16",
+      "occupied": true,
+      "rough": true,
+      "note": "In revolt against British rule under Keppetipola Disawe, with a pretender crowned king of Kandy; the British kept a few forts and the road through Badulla",
+      "source": {
+       "title": "Great Rebellion of 1817–18 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Great_Rebellion_of_1817–18"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1817-10-16",
+   "what": "Rebels kill the British agent of Badulla near Bibile; Uva and Wellassa rise against British rule (rough line)",
+   "source": {
+    "title": "Great Rebellion of 1817–18 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Great_Rebellion_of_1817–18"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2468"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Ceylon",
+     "source": {
+      "title": "British Ceylon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Ceylon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1815-03-02",
+   "what": "By the Kandyan Convention, the chiefs of Kandy depose their king and accept British rule",
+   "source": {
+    "title": "Kandyan Convention (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kandyan_Convention"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LKA-2448",
+      "LKA-2449",
+      "LKA-2450",
+      "LKA-2453",
+      "LKA-2455",
+      "LKA-2461",
+      "LKA-2463",
+      "LKA-2467",
+      "LKA-2468",
+      "LKA-2469"
+     ],
+     "owner": "Kingdom of Kandy",
+     "source": {
+      "title": "Kingdom of Kandy (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kandy"
+     }
+    }
+   ]
+  }
+ ]
+}
