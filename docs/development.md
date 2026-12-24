@@ -163,4 +163,5 @@ again.
 | `scripts/audit.mjs`, `scripts/who.mjs`, `scripts/shapes.mjs` | The data audit (`npm run audit`), what the map draws at a place, and the shape reader they share |
 | `scripts/fetch-wikidata-facts.mjs` | Saves the Wikidata facts the audit compares the realms with |
 | `src/colors.ts` | Highlight colours and the grey for other realms |
+| `src/home-palette.json` | The colours of the home globe, given out by `scripts/home-colours.mjs` |
 

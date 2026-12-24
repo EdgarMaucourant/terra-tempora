@@ -18,6 +18,7 @@ import { topology } from "topojson-server";
 import { presimplify, simplify } from "topojson-simplify";
 import { merge } from "topojson-client";
 import { coarsen, writeWindow } from "./border-files.mjs";
+import { homeColoursOf } from "./home-colours.mjs";
 
 const PIECES_FILE = "data-raw/ne_10m_admin_1_states_provinces.geojson";
 const PIECES_URL =
@@ -775,138 +776,8 @@ for (const ids of landByOwner.values()) {
 
 // ---------------------------------------------------------------- home colours
 
-/**
- * The colour each realm takes on the home globe ("Today's world"), as a
- * position in its palette (TODAY_COLOURS in src/colors.ts, HOME_PALETTE
- * colours long). Worked out once here, so it is the same on every visit
- * whatever years are looked at first. A realm is coloured as a whole: its
- * territories (British Hong Kong is drawn in the colour of the United
- * Kingdom) and the members of a group (French West Africa) count as its own
- * places. Today's realms go first, largest first, then the others; each
- * takes the colour least used by the realms nearest to any of its places in
- * the same years, and, where land changed hands, never the colour of the
- * realm that held the same place just before or just after it if another
- * colour is free.
- */
-const HOME_PALETTE = 8;
-const homeRealmOf = (s) => s.groups?.[0] ?? s.partOf ?? s.name;
-const homeColours = {};
-{
-  const spots = new Map(); // realm -> [{ at, from, to }]
-  const sizes = new Map(); // realm -> largest area in one year
-  const yearArea = new Map();
-  for (const s of shapes) {
-    if (s.kind || !s.name || !s.label) continue;
-    const realm = homeRealmOf(s);
-    (spots.get(realm) ?? spots.set(realm, []).get(realm)).push({ at: s.label, from: s.from, to: s.to });
-    for (let y = s.from; y <= s.to; y += Math.max(1, Math.ceil((s.to - s.from) / 50))) {
-      const key = `${realm}|${y}`;
-      yearArea.set(key, (yearArea.get(key) ?? 0) + s.area);
-      sizes.set(realm, Math.max(sizes.get(realm) ?? 0, yearArea.get(key)));
-    }
-  }
-  const standsToday = (realm) => spots.get(realm).some((p) => p.to >= TODAY);
-  const order = [...spots.keys()].sort(
-    (a, b) => Number(standsToday(b)) - Number(standsToday(a)) || sizes.get(b) - sizes.get(a) || a.localeCompare(b),
-  );
-  const distance = ([a, b], [c, d]) => Math.hypot((a - c) * Math.cos((((b + d) / 2) * Math.PI) / 180), b - d);
-  // Realms whose colours must differ because they meet on the same land in
-  // the same years: two states holding parts of one country (Germany and the
-  // Soviet Union in Poland, 1939-41), the rulers of a land held jointly, and
-  // a holder and the owner of the land it holds.
-  // Each pair is weighed by the years they meet, so that when no colour is
-  // free the longest meetings keep theirs apart.
-  const clashes = new Map(); // realm -> Map of realm -> years
-  const clash = (a, b, years) => {
-    if (!a || !b || a === b) return;
-    for (const [x, y] of [[a, b], [b, a]]) {
-      const m = clashes.get(x) ?? clashes.set(x, new Map()).get(x);
-      m.set(y, (m.get(y) ?? 0) + years);
-    }
-  };
-  {
-    const held = new Map(); // owner -> [{ holder, from, to }]
-    for (const s of shapes) {
-      if (s.kind !== "hatch" || !s.by || !s.name) continue;
-      const owner = homeRealmOf(s);
-      const list = held.get(owner) ?? held.set(owner, []).get(owner);
-      for (const holder of [s.by, s.with].filter(Boolean)) {
-        clash(holder, owner, s.to - s.from + 1);
-        list.push({ holder, from: s.from, to: s.to });
-      }
-      clash(s.by, s.with, s.to - s.from + 1);
-    }
-    for (const list of held.values())
-      for (let i = 0; i < list.length; i++)
-        for (let j = i + 1; j < list.length; j++)
-          if (list[i].from <= list[j].to && list[j].from <= list[i].to)
-            clash(list[i].holder, list[j].holder, Math.min(list[i].to, list[j].to) - Math.max(list[i].from, list[j].from) + 1);
-  }
-  // Neighbours whose map names stand too far apart to be told near (China and
-  // the Atayal of Taiwan), as realms.json says.
-  for (const realm of spots.keys()) for (const other of realms[realm]?.apartFrom ?? []) clash(realm, other, TODAY);
-  // For each colour, the years a realm meets realms that have it already.
-  const clashing = (realm) => {
-    const count = new Array(HOME_PALETTE).fill(0);
-    for (const [o, years] of clashes.get(realm) ?? []) if (homeColours[o] !== undefined) count[homeColours[o]] += years;
-    return count;
-  };
-  // The colours least shared with the realms met (none, when one is free).
-  const leastMet = (count, among) => among.filter((c) => count[c] === Math.min(...among.map((d) => count[d])));
-  const placed = []; // { at, from, to, colour }
-  // Places this close (in degrees) are the same land, for the hand-over rule.
-  const SAME_PLACE = 1.5;
-  for (const realm of order) {
-    const score = new Array(HOME_PALETTE).fill(0);
-    const handedOver = new Set();
-    for (const spot of spots.get(realm)) {
-      const near = placed
-        .filter((x) => x.from <= spot.to && x.to >= spot.from)
-        .map((x) => ({ colour: x.colour, d: distance(spot.at, x.at) }))
-        .sort((a, b) => a.d - b.d)
-        .slice(0, 8);
-      near.forEach((n, i) => (score[n.colour] += 8 - i));
-      for (const x of placed) {
-        const touching = x.to === spot.from - 1 || x.from === spot.to + 1 || (x.from <= spot.to && x.to >= spot.from);
-        if (touching && distance(spot.at, x.at) < SAME_PLACE) handedOver.add(x.colour);
-      }
-    }
-    // Meeting on the same land matters most, then the hand-over rule.
-    const least = leastMet(clashing(realm), [...Array(HOME_PALETTE).keys()]);
-    const free = least.filter((c) => !handedOver.has(c));
-    const choices = free.length ? free : least;
-    const colour = choices.reduce((best, c) => (score[c] < score[best] ? c : best), choices[0]);
-    homeColours[realm] = colour;
-    for (const spot of spots.get(realm)) placed.push({ ...spot, colour });
-  }
-  // A holder with no land of its own (the Chinese Communists, Nationalist
-  // Spain) gets a colour too, so its hatching is told apart from other
-  // holders'; never the colour of the land it holds, nor of its nearest realms.
-  const holders = new Map(); // holder -> { spots, owners }
-  for (const s of shapes) {
-    if (s.kind !== "hatch" || !s.by || !s.label || homeColours[s.by] !== undefined) continue;
-    const h = holders.get(s.by) ?? holders.set(s.by, { spots: [], owners: new Set() }).get(s.by);
-    h.spots.push({ at: s.label, from: s.from, to: s.to });
-    h.owners.add(homeRealmOf(s));
-  }
-  for (const [holder, { spots: at, owners }] of [...holders].sort(([a], [b]) => a.localeCompare(b))) {
-    const score = new Array(HOME_PALETTE).fill(0);
-    for (const spot of at) {
-      placed
-        .filter((x) => x.from <= spot.to && x.to >= spot.from)
-        .map((x) => ({ colour: x.colour, d: distance(spot.at, x.at) }))
-        .sort((a, b) => a.d - b.d)
-        .slice(0, 8)
-        .forEach((n, i) => (score[n.colour] += 8 - i));
-    }
-    const taken = new Set([...owners].map((o) => homeColours[o]).filter((c) => c !== undefined));
-    const free = [...Array(HOME_PALETTE).keys()].filter((c) => !taken.has(c));
-    const choices = leastMet(clashing(holder), free.length ? free : [...Array(HOME_PALETTE).keys()]);
-    homeColours[holder] = choices.reduce((best, c) => (score[c] < score[best] ? c : best), choices[0]);
-    // Neighbouring holders (Manchukuo and Mengjiang) take different colours.
-    for (const spot of at) placed.push({ ...spot, colour: homeColours[holder] });
-  }
-}
+// Neighbours in different colours (see scripts/home-colours.mjs).
+const homeColours = homeColoursOf(shapes, realms, TODAY);
 
 // ---------------------------------------------------------------- windows
 
