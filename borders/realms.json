@@ -6131,7 +6131,75 @@
   "wikipedia": "Japan",
   "wikidata": "Q17",
   "fr": "Japon",
-  "es": "Japón"
+  "es": "Japón",
+  "periods": [
+   {
+    "from": "1603-03-24",
+    "name": "Japan",
+    "wikipedia": "Tokugawa shogunate",
+    "fr": "Japon",
+    "es": "Japón",
+    "detail": "Tokugawa shogunate",
+    "detailFr": "Shogunat Tokugawa",
+    "detailEs": "Shogunato Tokugawa",
+    "note": "The shogun rules from Edo over some 260 domains, each with its own lord, while the emperor reigns in Kyoto without power"
+   },
+   {
+    "from": "1868-01-03",
+    "name": "Japan",
+    "wikipedia": "Meiji era",
+    "fr": "Japon",
+    "es": "Japón",
+    "detail": "Imperial government",
+    "detailFr": "Gouvernement impérial",
+    "detailEs": "Gobierno imperial",
+    "note": "Power returns to the emperor, and leaders from Satsuma and Choshu govern in his name; the domains are abolished in 1871"
+   },
+   {
+    "from": "1890-11-29",
+    "name": "Japan",
+    "wikipedia": "Empire of Japan",
+    "fr": "Japon",
+    "es": "Japón",
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "The Meiji Constitution, proclaimed in 1889, creates an elected parliament, but the emperor keeps wide powers and the army answers to him alone"
+   },
+   {
+    "from": "1932-05-26",
+    "name": "Japan",
+    "wikipedia": "Statism in Shōwa Japan",
+    "fr": "Japon",
+    "es": "Japón",
+    "detail": "Governments led by the military",
+    "detailFr": "Gouvernements dominés par les militaires",
+    "detailEs": "Gobiernos dominados por los militares",
+    "note": "After officers murder Prime Minister Inukai, governments of admirals, generals and nobles replace those of the parties, which are dissolved in 1940"
+   },
+   {
+    "from": "1945-09-02",
+    "name": "Japan",
+    "wikipedia": "Occupation of Japan",
+    "fr": "Japon",
+    "es": "Japón",
+    "detail": "Allied occupation",
+    "detailFr": "Occupation alliée",
+    "detailEs": "Ocupación aliada",
+    "note": "The Japanese government works under the orders of General MacArthur; the new constitution of May 1947 gives power to parliament"
+   },
+   {
+    "from": "1952-04-28",
+    "name": "Japan",
+    "wikipedia": "Japan",
+    "fr": "Japon",
+    "es": "Japón",
+    "detail": "Parliamentary democracy with an emperor",
+    "detailFr": "Démocratie parlementaire avec un empereur",
+    "detailEs": "Democracia parlamentaria con un emperador",
+    "note": "Sovereign again under the constitution of 1947, in which the emperor is only a symbol"
+   }
+  ]
  },
  "Jersey": {
   "wikipedia": "Jersey",
@@ -16603,6 +16671,131 @@
   "apartFrom": [
    "China",
    "Japan"
+  ]
+ },
+ "Ainu": {
+  "wikipedia": "Ainu people",
+  "fr": "Aïnous",
+  "es": "Ainus",
+  "notACountry": true,
+  "indigenous": true,
+  "apartFrom": [
+   "Japan",
+   "Russia"
+  ],
+  "note": "The Ainu of Hokkaido, southern Sakhalin and the southern Kurils, who lived in many independent villages. Japanese merchants and officials controlled their trade and made many of them work in the coastal fisheries; Japan annexed Hokkaido in 1869"
+ },
+ "Nivkh": {
+  "wikipedia": "Nivkh people",
+  "fr": "Nivkhes",
+  "es": "Nivejí",
+  "notACountry": true,
+  "indigenous": true,
+  "apartFrom": [
+   "Russia",
+   "China"
+  ],
+  "note": "The Nivkh of northern Sakhalin, with the Uilta reindeer herders. Some of them still took tribute to the Qing posts on the lower Amur in the early 19th century"
+ },
+ "Ryukyu Kingdom": {
+  "wikipedia": "Ryukyu Kingdom",
+  "fr": "Royaume de Ryūkyū",
+  "es": "Reino de Ryukyu",
+  "notACountry": true,
+  "apartFrom": [
+   "Japan"
+  ],
+  "periods": [
+   {
+    "from": "1429-01-01",
+    "name": "Ryukyu Kingdom",
+    "wikipedia": "Ryukyu Kingdom",
+    "fr": "Royaume de Ryūkyū",
+    "es": "Reino de Ryukyu",
+    "note": "Ruled from Shuri by the Sho kings, a vassal of Satsuma since 1609 and a tributary of China at the same time"
+   },
+   {
+    "from": "1872-10-16",
+    "name": "Ryukyu Domain",
+    "wikipedia": "Ryukyu Domain",
+    "fr": "Domaine de Ryūkyū",
+    "es": "Dominio de Ryukyu",
+    "label": "Ryukyu Domain",
+    "labelFr": "Domaine de Ryūkyū",
+    "labelEs": "Dominio de Ryukyu",
+    "note": "Japan names King Sho Tai the lord of a domain and in 1875 orders him to end the tribute to China"
+   }
+  ]
+ },
+ "Sakhalin": {
+  "wikipedia": "Treaty of Shimoda",
+  "fr": "Sakhaline",
+  "es": "Sajalín",
+  "notACountry": true,
+  "periods": [
+   {
+    "from": "1855-02-07",
+    "name": "Sakhalin",
+    "fr": "Sakhaline",
+    "es": "Sajalín",
+    "detail": "Russia and Japan",
+    "detailFr": "Russie et Japon",
+    "detailEs": "Rusia y Japón",
+    "jointly": true,
+    "note": "Left undivided between Russia and Japan by the Treaty of Shimoda, until Japan gave up its share in 1875"
+   }
+  ]
+ },
+ "Karafuto": {
+  "wikipedia": "Karafuto Prefecture",
+  "fr": "Karafuto",
+  "es": "Karafuto",
+  "note": "Sakhalin south of the 50th parallel, Japanese from 1905 to 1945"
+ },
+ "Republic of Ezo": {
+  "wikipedia": "Republic of Ezo",
+  "fr": "République d’Ezo",
+  "es": "República de Ezo",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The government of the last followers of the shogun in Hakodate, known today as the Republic of Ezo"
+ },
+ "Korea": {
+  "wikipedia": "Korea",
+  "fr": "Corée",
+  "es": "Corea",
+  "notACountry": true,
+  "periods": [
+   {
+    "from": "1897-10-12",
+    "name": "Korean Empire",
+    "wikipedia": "Korean Empire",
+    "fr": "Empire de Corée",
+    "es": "Imperio coreano",
+    "label": "Korean Empire",
+    "labelFr": "Empire de Corée",
+    "labelEs": "Imperio coreano",
+    "note": "King Gojong proclaimed the empire in 1897; Japan made it a protectorate in November 1905 and forced him to abdicate in 1907"
+   },
+   {
+    "from": "1910-08-29",
+    "name": "Korea",
+    "wikipedia": "Korea under Japanese rule",
+    "fr": "Corée",
+    "es": "Corea",
+    "note": "Ruled by a Japanese governor-general in Seoul (Keijo) from 1910 to 1945"
+   },
+   {
+    "from": "1945-08-24",
+    "name": "Korea",
+    "wikipedia": "Division of Korea",
+    "fr": "Corée",
+    "es": "Corea",
+    "detail": "Soviet and American occupation",
+    "detailFr": "Occupation soviétique et américaine",
+    "detailEs": "Ocupación soviética y estadounidense",
+    "note": "Divided at the 38th parallel into a Soviet and an American zone, until two states were founded in 1948"
+   }
   ]
  },
  "Shan States": {

@@ -26258,7 +26258,7 @@
    "type": "Feature",
    "properties": {
     "id": "amami",
-    "from": "JPN-3501",
+    "from": "JPN-3502",
     "note": "The Amami Islands of Kagoshima prefecture, under US rule from 1945 to 1953",
     "source": {
      "title": "Amami Islands (Wikipedia)",
@@ -93908,6 +93908,377 @@
       [
        120.9,
        23.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wajinchi",
+    "from": "JPN-1847",
+    "note": "The south of the Oshima peninsula, from Kumaishi to Yamakoshi: the Japanese part of Hokkaido under the Matsumae domain (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       139.2,
+       41.2
+      ],
+      [
+       139.2,
+       42.0
+      ],
+      [
+       139.8,
+       42.0
+      ],
+      [
+       139.95,
+       42.135
+      ],
+      [
+       140.1,
+       42.17
+      ],
+      [
+       140.34,
+       42.25
+      ],
+      [
+       140.6,
+       42.32
+      ],
+      [
+       141.3,
+       42.1
+      ],
+      [
+       141.3,
+       41.2
+      ],
+      [
+       139.2,
+       41.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "daito-islands",
+    "from": "JPN-3502",
+    "note": "The Daito Islands, uninhabited until Japan claimed them in 1885",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       131.6,
+       24.3
+      ],
+      [
+       130.8,
+       24.3
+      ],
+      [
+       130.8,
+       26.2
+      ],
+      [
+       131.6,
+       26.2
+      ],
+      [
+       131.6,
+       24.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "senkaku-islands",
+    "from": "JPN-3502",
+    "note": "The Senkaku (Diaoyu) Islands, uninhabited, placed under Okinawa by Japan in 1895 and claimed by China and Taiwan",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       124.8,
+       25.6
+      ],
+      [
+       123.3,
+       25.6
+      ],
+      [
+       123.3,
+       26.1
+      ],
+      [
+       124.8,
+       26.1
+      ],
+      [
+       124.8,
+       25.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "volcano-islands",
+    "from": "bonin-islands",
+    "note": "The Volcano Islands with Iwo Jima, Japanese from 1891",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       141.9,
+       24.0
+      ],
+      [
+       140.8,
+       24.0
+      ],
+      [
+       140.8,
+       25.7
+      ],
+      [
+       141.9,
+       25.7
+      ],
+      [
+       141.9,
+       24.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "minamitorishima",
+    "from": "bonin-islands",
+    "note": "Minamitorishima (Marcus Island), Japanese from 1898",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       154.5,
+       24.0
+      ],
+      [
+       153.5,
+       24.0
+      ],
+      [
+       153.5,
+       24.6
+      ],
+      [
+       154.5,
+       24.6
+      ],
+      [
+       154.5,
+       24.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gangwon-north-38",
+    "from": "KOR-2496",
+    "note": "The part of Gangwon north of the 38th parallel, in North Korea until the Korean War",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       129.6,
+       38.0
+      ],
+      [
+       126.5,
+       38.0
+      ],
+      [
+       126.5,
+       39.0
+      ],
+      [
+       129.6,
+       39.0
+      ],
+      [
+       129.6,
+       38.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gyeonggi-north-38",
+    "from": "KOR-2498",
+    "note": "The part of Gyeonggi north of the 38th parallel, in North Korea until the Korean War",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       129.6,
+       38.0
+      ],
+      [
+       126.5,
+       38.0
+      ],
+      [
+       126.5,
+       39.0
+      ],
+      [
+       129.6,
+       39.0
+      ],
+      [
+       129.6,
+       38.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kaesong",
+    "from": "PRK-3303",
+    "note": "Kaesong and its surroundings south of the 38th parallel, in South Korea until the Korean War",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       127.6,
+       37.4
+      ],
+      [
+       125.0,
+       37.4
+      ],
+      [
+       125.0,
+       38.0
+      ],
+      [
+       127.6,
+       38.0
+      ],
+      [
+       127.6,
+       37.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "ongjin-yonan",
+    "from": "PRK-3304",
+    "note": "Ongjin and Yonan, south of the 38th parallel, in South Korea until the Korean War",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       126.9,
+       37.4
+      ],
+      [
+       124.0,
+       37.4
+      ],
+      [
+       124.0,
+       38.0
+      ],
+      [
+       126.9,
+       38.0
+      ],
+      [
+       126.9,
+       37.4
       ]
      ]
     ]
