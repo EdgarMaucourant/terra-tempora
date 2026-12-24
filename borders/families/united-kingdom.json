@@ -134,11 +134,10 @@
     "EGY-1558",
     "EGY-1557",
     "JOR",
-    "IRQ",
     "EGY"
    ],
    "from": 1815,
-   "why": "Mandatory Palestine and Transjordan, and what became of them: Israel, the West Bank, the Gaza Strip, Jordan, and the Sinai occupied by Israel; Iraq, a British mandate until 1932, and Kuwait, occupied by Iraq in 1990-91; Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
+   "why": "Mandatory Palestine and Transjordan, and what became of them: Israel, the West Bank, the Gaza Strip, Jordan, and the Sinai occupied by Israel; Kuwait, occupied by Iraq in 1990-91; Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
   },
   {
    "pieces": [
@@ -183,59 +182,6 @@
      "source": {
       "title": "Sudan (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sudan"
-     }
-    }
-   ]
-  },
-  {
-   "date": "2004-06-28",
-   "what": "The Coalition Provisional Authority hands sovereignty to the Iraqi Interim Government",
-   "source": {
-    "title": "Coalition Provisional Authority (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Coalition_Provisional_Authority"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ"
-     ],
-     "owner": "Iraq",
-     "source": {
-      "title": "Coalition Provisional Authority (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Coalition_Provisional_Authority"
-     },
-     "hatch": {
-      "by": "United States",
-      "since": "2003-04-09",
-      "note": "Occupied from the fall of Baghdad on 9 April 2003 by the US-led coalition. The United States and the United Kingdom were the occupying powers recognised by UN Security Council Resolution 1483 and ran Iraq through the Coalition Provisional Authority until sovereignty passed to the Iraqi Interim Government on 28 June 2004",
-      "source": {
-       "title": "Coalition Provisional Authority (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Coalition_Provisional_Authority"
-      },
-      "with": "United Kingdom",
-      "occupied": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "2003-04-09",
-   "what": "American forces take Baghdad; Iraq comes under US-led occupation",
-   "source": {
-    "title": "Fall of Baghdad (2003) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Fall_of_Baghdad_(2003)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ"
-     ],
-     "owner": "Iraq",
-     "source": {
-      "title": "Iraq (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Iraq"
      }
     }
    ]
@@ -4153,38 +4099,6 @@
    ]
   },
   {
-   "date": "1932-10-03",
-   "what": "Iraq becomes independent and joins the League of Nations, ending the British mandate",
-   "source": {
-    "title": "Mandatory Iraq (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Mandatory Iraq (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
-     },
-     "territory": "Mandatory Iraq",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-04-25",
-      "note": "Assigned to the United Kingdom as a League of Nations mandate at San Remo in April 1920; Faisal I was made king in 1921 and the mandate ended with independence in 1932",
-      "source": {
-       "title": "Mandatory Iraq (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
-      },
-      "trust": true
-     }
-    }
-   ]
-  },
-  {
    "date": "1931-01-20",
    "what": "Italian troops take the Kufra oases, the last stronghold of the Senussi resistance in Libya",
    "source": {
@@ -4668,143 +4582,6 @@
    ]
   },
   {
-   "date": "1920-04-25",
-   "what": "At San Remo the Allies give the United Kingdom the mandates for Mesopotamia and Palestine",
-   "source": {
-    "title": "San Remo conference (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/San_Remo_conference"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3222"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1914-11-22",
-      "note": "Taken from the Ottoman Empire by British and Indian forces (Basra, 22 November 1914), until the mandate",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "IRQ-3226"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1915-06-03",
-      "note": "Taken from the Ottoman Empire by British and Indian forces (Amarah, 3 June 1915), until the mandate",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "IRQ-3225"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1915-07-24",
-      "note": "Taken from the Ottoman Empire by British and Indian forces (Nasiriyah, 24 July 1915), until the mandate",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "IRQ-3227"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-02-24",
-      "note": "Taken back from the Ottoman Empire by British and Indian forces (Kut, 24 February 1917), until the mandate",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "IRQ-3063",
-      "IRQ-3472",
-      "IRQ-3062",
-      "IRQ-3061",
-      "IRQ-3224",
-      "IRQ-3223",
-      "IRQ-3243",
-      "IRQ-3471",
-      "IRQ-3052"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-03-11",
-      "note": "Taken from the Ottoman Empire by British and Indian forces (Baghdad, 11 March 1917; Ramadi and Tikrit later in 1917), until the mandate",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "IRQ-3051",
-      "IRQ-3046",
-      "IRQ-3050",
-      "IRQ-3049",
-      "IRQ-3242"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1918-11-01",
-      "note": "Taken from the Ottoman Empire by British forces at the end of the war (Kirkuk, October 1918; Mosul, November 1918), until the mandate",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1920-02-09",
    "what": "British air and ground forces take Taleh, the Dervish capital: the Dervish State in the Somaliland interior falls",
    "source": {
@@ -4988,31 +4765,6 @@
      "source": {
       "title": "Yemen Vilayet (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-11-01",
-   "what": "British troops take Kirkuk and Mosul as the war with the Ottoman Empire ends",
-   "source": {
-    "title": "Mesopotamian campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3051",
-      "IRQ-3046",
-      "IRQ-3050",
-      "IRQ-3049",
-      "IRQ-3242"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
      }
     }
    ]
@@ -5308,56 +5060,6 @@
    ]
   },
   {
-   "date": "1917-03-11",
-   "what": "British and Indian forces take Baghdad",
-   "source": {
-    "title": "Fall of Baghdad (1917) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Fall_of_Baghdad_(1917)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3063",
-      "IRQ-3472",
-      "IRQ-3062",
-      "IRQ-3061",
-      "IRQ-3224",
-      "IRQ-3223",
-      "IRQ-3243",
-      "IRQ-3471",
-      "IRQ-3052"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Fall of Baghdad (1917) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Fall_of_Baghdad_(1917)"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1917-02-24",
-   "what": "British and Indian forces take Kut back",
-   "source": {
-    "title": "Second Battle of Kut (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Kut"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3227"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Second Battle of Kut (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Kut"
-     }
-    }
-   ]
-  },
-  {
    "date": "1916-12-21",
    "what": "British forces enter El Arish and clear the Ottoman army from Sinai",
    "source": {
@@ -5478,36 +5180,6 @@
    ]
   },
   {
-   "date": "1916-04-29",
-   "what": "The British and Indian garrison of Kut surrenders to the Ottoman army",
-   "source": {
-    "title": "Siege of Kut (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Siege_of_Kut"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3227"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Siege of Kut (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Siege_of_Kut"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1915-09-28",
-      "note": "Taken by British and Indian forces (Kut, 28 September 1915); besieged from December and lost in April 1916",
-      "source": {
-       "title": "Mesopotamian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1916-02-18",
    "what": "The last German garrison in Kamerun, at Mora, surrenders",
    "source": {
@@ -5533,27 +5205,6 @@
    ]
   },
   {
-   "date": "1915-09-28",
-   "what": "British and Indian forces take Kut",
-   "source": {
-    "title": "Battle of Es Sinn (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Es_Sinn"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3227"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Es Sinn (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Es_Sinn"
-     }
-    }
-   ]
-  },
-  {
    "date": "1915-08-20",
    "what": "The Ottoman garrison leaves Doha; Qatar is on its own",
    "source": {
@@ -5570,27 +5221,6 @@
      "source": {
       "title": "Ottoman Qatar (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Qatar"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1915-07-24",
-   "what": "British and Indian forces take Nasiriyah",
-   "source": {
-    "title": "Battle of Nasiriyah (1915) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Nasiriyah_(1915)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3225"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Nasiriyah (1915) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Nasiriyah_(1915)"
      }
     }
    ]
@@ -5634,27 +5264,6 @@
      "source": {
       "title": "Kamaran (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kamaran"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1915-06-03",
-   "what": "British and Indian forces take Amarah",
-   "source": {
-    "title": "Mesopotamian campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3226"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Mesopotamian campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
      }
     }
    ]
@@ -5715,27 +5324,6 @@
        "title": "British occupation of Egypt (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/British_occupation_of_Egypt"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1914-11-22",
-   "what": "British and Indian forces take Basra",
-   "source": {
-    "title": "Capture of Basra (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Capture_of_Basra"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "IRQ-3222"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Capture of Basra (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Capture_of_Basra"
      }
     }
    ]
