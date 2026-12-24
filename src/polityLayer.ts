@@ -117,7 +117,7 @@ function smoothstep(edge0: number, edge1: number, x: number): number {
  * year before its first year to half a year after its last, and fades across
  * each edge so consecutive snapshots blend into each other.
  */
-export function shapeOpacity(p: Polity, year: number): number {
+export function shapeOpacity(p: { from: number; to: number }, year: number): number {
   const start = p.from - 0.5;
   const end = p.to + 0.5;
   return smoothstep(start - FADE / 2, start + FADE / 2, year) * (1 - smoothstep(end - FADE / 2, end + FADE / 2, year));

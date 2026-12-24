@@ -153,7 +153,7 @@ interface WindowFile {
 }
 
 /** Turns a delta-encoded ring of 0.01° steps back into degrees. */
-function decodeRing(encoded: number[]): number[] {
+export function decodeRing(encoded: number[]): number[] {
   const out = new Array<number>(encoded.length);
   let x = 0;
   let y = 0;

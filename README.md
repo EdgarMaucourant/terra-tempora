@@ -91,6 +91,11 @@ shared as a whole under CC BY-SA 4.0.
   Wikipedia's opening paragraphs (CC BY-SA).
 - Pictures: Wikimedia Commons, each under its own free licence, credited with
   its author and licence where shown.
+- Lakes: [Natural Earth 1:10m](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/)
+  lakes and historic lakes (public domain), each shown in the years it existed
+  (`borders/lakes.json`). The shrinking Aral Sea is traced from the
+  [JRC Global Surface Water](https://global-surface-water.appspot.com/) map
+  (source: EC JRC/Google).
 - Imagery: Natural Earth II (public domain), as packaged with CesiumJS. Map
   coastlines: Natural Earth 1:50m (public domain) via `world-atlas` (ISC).
 - Libraries: CesiumJS (Apache 2.0), `d3-geo` and `d3-geo-projection` (ISC);

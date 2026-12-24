@@ -301,6 +301,15 @@ for (const [, key] of html.matchAll(/data-i18n(?:-\w+)?="([^"]+)"/g)) {
   if (!(key in en)) fail("index.html", `"${key}" is not a message in src/locales/en.json`);
 }
 
+// Lakes: outlines of at least three points, in years that make sense.
+for (const [i, lake] of (read(`${DATA}/lakes.json`)?.lakes ?? []).entries()) {
+  const where = `lakes.json: ${lake.name || `lake ${i}`}`;
+  if (!lake.rings?.length || lake.rings.some((r) => r.length < 6 || r.length % 2 || !r.every(Number.isInteger))) fail(where, "has a bad outline");
+  if (lake.holes && lake.holes.length !== lake.rings.length) fail(where, "needs a list of islands for each outline");
+  for (const y of [lake.from, lake.to]) if (y !== undefined && !isYear(y)) fail(where, `${y} is not a valid year`);
+  if (lake.from !== undefined && lake.to !== undefined && lake.to < lake.from) fail(where, "ends before it starts");
+}
+
 // Markup is only for the messages index.html shows as markup (data-i18n-html),
 // and only simple tags and links to https pages, email addresses or the site's
 // own static pages (privacy.html, privacy-fr.html): everything else is shown as
