@@ -99,11 +99,10 @@
   },
   {
    "pieces": [
-    "LBN",
     "TUR-2289"
    ],
    "from": 1815,
-   "why": "Lebanon and the Sanjak of Alexandretta (Hatay): French mandates under the League of Nations, with today's borders; Hatay State in 1938, Turkish from June 1939 (Syria has its own rebuild)"
+   "why": "The Sanjak of Alexandretta (Hatay): French mandate under the League of Nations, with today's borders; Hatay State in 1938, Turkish from June 1939 (Syria and Lebanon have their own rebuilds)"
   },
   {
    "pieces": [
@@ -1623,39 +1622,6 @@
    ]
   },
   {
-   "date": "1943-11-22",
-   "what": "Lebanon becomes independent",
-   "source": {
-    "title": "Lebanon (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lebanon"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "LBN"
-     ],
-     "owner": "France",
-     "territory": "Mandatory Lebanon",
-     "source": {
-      "title": "Greater Lebanon (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Greater_Lebanon"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-09-01",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920",
-      "source": {
-       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
    "date": "1943-10-04",
    "what": "Corsica is liberated",
    "source": {
@@ -2481,30 +2447,6 @@
    "before": [
     {
      "pieces": [
-      "LBN-3022"
-     ],
-     "owner": "Arab Kingdom of Syria",
-     "source": {
-      "title": "Arab Kingdom of Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
-     },
-     "hatch": {
-      "by": "France",
-      "since": "1920-07-24",
-      "note": "Occupied by France after the Battle of Maysalun",
-      "source": {
-       "title": "Battle of Maysalun (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Battle_of_Maysalun"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "LBN-3059",
-      "LBN-3060",
-      "LBN-3023",
-      "LBN-3025",
-      "LBN-3024",
       "TUR-2289"
      ],
      "owner": "Turkey",
@@ -2520,27 +2462,6 @@
        "title": "Occupied Enemy Territory Administration (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1920-07-24",
-   "what": "France defeats the Arab Kingdom of Syria at Maysalun and takes Damascus",
-   "source": {
-    "title": "Battle of Maysalun (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Maysalun"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "LBN-3022"
-     ],
-     "owner": "Arab Kingdom of Syria",
-     "source": {
-      "title": "Arab Kingdom of Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
      }
     }
    ]
@@ -2917,12 +2838,6 @@
    "before": [
     {
      "pieces": [
-      "LBN-3022",
-      "LBN-3059",
-      "LBN-3060",
-      "LBN-3023",
-      "LBN-3025",
-      "LBN-3024",
       "TUR-2289"
      ],
      "owner": "Turkey",
@@ -5906,7 +5821,6 @@
    "before": [
     {
      "pieces": [
-      "LBN",
       "TUR-2289"
      ],
      "owner": "Turkey",
@@ -6247,7 +6161,6 @@
    "before": [
     {
      "pieces": [
-      "LBN",
       "TUR-2289"
      ],
      "owner": "Turkey",

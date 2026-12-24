@@ -1,0 +1,1559 @@
+{
+ "family": "Lebanon",
+ "note": "Lebanon walked back from 2026 to 1815, taken over from the France rebuild: independent from November 1943, under French mandate from 1920, Ottoman before, with the self-governing Mount Lebanon Mutasarrifate from 1861 to 1915, French troops on the coast and the Arab government of Faisal in the Beqaa in 1918-20, and Egyptian rule in 1831-40. Hatched, with rough lines: the land held by Israel, Syria, the PLO and the main militias in the civil war and after it, by Syrian rebels and the Islamic State in 2014-17, and by Israel in 1948-49, 2024-25 and since 2026",
+ "reviewed": [
+  {
+   "pieces": [
+    "LBN-3022",
+    "LBN-3023",
+    "LBN-3024",
+    "LBN-3025",
+    "LBN-3059",
+    "LBN-3060",
+    "arsal-barrens",
+    "beaufort",
+    "beirut-suburbs",
+    "bint-jbeil",
+    "bint-jbeil-strip",
+    "chouf-aley",
+    "damour",
+    "hasbaya",
+    "hermel",
+    "houla-strip",
+    "jezzine",
+    "marjayoun",
+    "naqoura",
+    "north-mountain",
+    "ras-baalbek-barrens",
+    "rashaya",
+    "shebaa",
+    "taybeh",
+    "tibnin",
+    "tyre",
+    "tyre-hinterland",
+    "upper-metn",
+    "west-beirut",
+    "zahle"
+   ],
+   "from": 1815,
+   "why": "Lebanon: today's governorates rebuilt back to 1815, taken over from the France rebuild"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-03-16",
+   "what": "Israel invades the south again in the war with Hezbollah, and keeps a strip behind a \"yellow line\" after the ceasefire of April (rough line)",
+   "source": {
+    "title": "Israeli occupation of Southern Lebanon (2026) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(2026)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beaufort",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "houla-strip",
+      "marjayoun",
+      "naqoura",
+      "shebaa",
+      "taybeh"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2025-02-18",
+   "what": "Israeli troops leave the border villages, except five hilltops",
+   "source": {
+    "title": "2024 Israel–Lebanon ceasefire agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2024_Israel–Lebanon_ceasefire_agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bint-jbeil-strip",
+      "houla-strip",
+      "naqoura"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "2024-10-01",
+      "occupied": true,
+      "note": "Border villages held by Israeli troops from the invasion of October 2024. They kept five hilltops after February 2025",
+      "source": {
+       "title": "2024 Lebanon war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2024_Lebanon_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2024-10-01",
+   "what": "Israel invades the south of Lebanon in the war with Hezbollah (rough line)",
+   "source": {
+    "title": "2024 Lebanon war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2024_Lebanon_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bint-jbeil-strip",
+      "houla-strip",
+      "naqoura"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-08-27",
+   "what": "The Lebanese army ends the Islamic State's hold on the mountains east of Ras Baalbek (rough line)",
+   "source": {
+    "title": "Qalamoun offensive (2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qalamoun_offensive_(2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ras-baalbek-barrens"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-08-02",
+      "occupied": true,
+      "note": "Held by the Islamic State, until the Lebanese army drove it out",
+      "source": {
+       "title": "Qalamoun offensive (2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Qalamoun_offensive_(2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-07-28",
+   "what": "The Syrian rebels in the mountains east of Arsal give up after an attack by Hezbollah (rough line)",
+   "source": {
+    "title": "Qalamoun offensive (2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qalamoun_offensive_(2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "arsal-barrens"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syrian opposition",
+      "since": "2014-04-26",
+      "occupied": true,
+      "note": "Held by Syrian rebels, mostly the al-Nusra Front, who had been pushed over the border",
+      "source": {
+       "title": "Qalamoun offensive (2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Qalamoun_offensive_(2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-08-02",
+   "what": "Fighters of the Islamic State and the al-Nusra Front attack Arsal, then keep the mountains behind it (rough line)",
+   "source": {
+    "title": "Battle of Arsal (2014) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Arsal_(2014)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ras-baalbek-barrens"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-04-26",
+   "what": "Syrian rebels driven from the Qalamoun mountains settle on the Lebanese side, east of Arsal (rough date and line)",
+   "source": {
+    "title": "Battle of Qalamoun (2013–2014) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Qalamoun_(2013–2014)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "arsal-barrens"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2005-04-26",
+   "what": "The last Syrian troops leave Lebanon after 29 years",
+   "source": {
+    "title": "Cedar Revolution (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cedar_Revolution"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "LBN-3023",
+      "arsal-barrens",
+      "hermel",
+      "north-mountain",
+      "ras-baalbek-barrens",
+      "upper-metn",
+      "zahle"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1976-11-15",
+      "occupied": true,
+      "note": "Held by Syrian troops, who came in 1976 to stop the civil war and stayed until April 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "rashaya"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1985-04-29",
+      "occupied": true,
+      "note": "Held by Syrian troops, who came in 1976 to stop the civil war and stayed until April 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "chouf-aley"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1990-10-13",
+      "occupied": true,
+      "note": "Held by Syrian troops, who came in 1976 to stop the civil war and stayed until April 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2001-06-14",
+   "what": "Syrian troops leave Beirut and its surroundings for the Beqaa (rough date and line)",
+   "source": {
+    "title": "Syrian occupation of Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "beirut-suburbs",
+      "west-beirut"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1987-02-22",
+      "occupied": true,
+      "note": "Held by Syrian troops, who left Beirut and its surroundings in June 2001 but kept the last word in Lebanon until 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBN-3024",
+      "LBN-3025"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1990-10-13",
+      "occupied": true,
+      "note": "Held by Syrian troops, who left Beirut and its surroundings in June 2001 but kept the last word in Lebanon until 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2000-05-24",
+   "what": "Israel leaves the south of Lebanon, and the South Lebanon Army falls apart",
+   "source": {
+    "title": "Israeli occupation of Southern Lebanon (1982–2000) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(1982–2000)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "beaufort",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "hasbaya",
+      "houla-strip",
+      "marjayoun",
+      "naqoura",
+      "shebaa",
+      "taybeh"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1982-06-14",
+      "occupied": true,
+      "note": "Israel's \"security zone\", held with its ally the South Lebanon Army until May 2000",
+      "source": {
+       "title": "Israeli occupation of Southern Lebanon (1982–2000) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(1982–2000)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1999-06-03",
+   "what": "The South Lebanon Army leaves Jezzine (rough date and line)",
+   "source": {
+    "title": "Jezzine (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jezzine"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jezzine"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1982-06-14",
+      "occupied": true,
+      "note": "Held for Israel by its ally the South Lebanon Army until June 1999",
+      "source": {
+       "title": "Jezzine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Jezzine"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-07-06",
+   "what": "The army takes over the south from the militias, outside the land held by Israel (rough date and lines)",
+   "source": {
+    "title": "Taif Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taif_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3059",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Amal Movement",
+      "since": "1985-04-29",
+      "occupied": true,
+      "note": "Held by the Shia militia Amal of Nabih Berri; from 1988 it fought its rival Hezbollah here",
+      "source": {
+       "title": "Amal Movement (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Amal_Movement"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-10-13",
+   "what": "Syrian troops storm the presidential palace at Baabda and drive out General Aoun: the civil war ends",
+   "source": {
+    "title": "Lebanese Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lebanese_Civil_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3024",
+      "LBN-3025"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Lebanese Forces",
+      "since": "1978-10-07",
+      "occupied": true,
+      "note": "Run by the Christian militia the Lebanese Forces. President Amine Gemayel (1982-88) and General Aoun (1988-90) also governed from here",
+      "source": {
+       "title": "East Beirut canton (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_Beirut_canton"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "chouf-aley"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Progressive Socialist Party",
+      "since": "1983-09-03",
+      "occupied": true,
+      "note": "Run by the Druze militia of Walid Jumblatt's Progressive Socialist Party, as the Civil Administration of the Mountain",
+      "source": {
+       "title": "Civil Administration of the Mountain (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Civil_Administration_of_the_Mountain"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1987-02-22",
+   "what": "Syrian troops come back to West Beirut to stop the fighting between Amal and its former allies (rough line)",
+   "source": {
+    "title": "Syrian occupation of Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beirut-suburbs",
+      "west-beirut"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Amal Movement",
+      "since": "1984-02-06",
+      "occupied": true,
+      "note": "Held by the Shia militia Amal with Druze and other allies, after the army split",
+      "source": {
+       "title": "February 6 Intifada (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/February_6_Intifada"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1985-04-29",
+   "what": "Israel leaves Tyre and the Beqaa, and stays in a \"security zone\" along the border (rough lines)",
+   "source": {
+    "title": "Israeli occupation of Southern Lebanon (1982–2000) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(1982–2000)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3059",
+      "rashaya",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1982-06-14",
+      "occupied": true,
+      "note": "Occupied by Israel in the war of June 1982",
+      "source": {
+       "title": "Israeli occupation of Southern Lebanon (1982–2000) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(1982–2000)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1985-02-16",
+   "what": "Israel hands Sidon to the Lebanese army (rough line)",
+   "source": {
+    "title": "Israeli occupation of Southern Lebanon (1982–2000) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(1982–2000)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3060"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1982-06-14",
+      "occupied": true,
+      "note": "Occupied by Israel in the war of June 1982",
+      "source": {
+       "title": "Israeli occupation of Southern Lebanon (1982–2000) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(1982–2000)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1984-02-06",
+   "what": "The Shia militia Amal and its allies take West Beirut from the army (rough line)",
+   "source": {
+    "title": "February 6 Intifada (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/February_6_Intifada"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beirut-suburbs",
+      "west-beirut"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1983-09-03",
+   "what": "Israel leaves the Chouf mountains for the line of the Awali river, and Druze fighters take most of them (rough lines)",
+   "source": {
+    "title": "Mountain War (Lebanon) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mountain_War_(Lebanon)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "chouf-aley",
+      "damour"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1982-06-14",
+      "occupied": true,
+      "note": "Occupied by Israel in the war of June 1982",
+      "source": {
+       "title": "1982 Lebanon War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1982_Lebanon_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1982-08-30",
+   "what": "The PLO and the Syrian troops leave West Beirut after a siege of ten weeks",
+   "source": {
+    "title": "Siege of Beirut (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Beirut"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beirut-suburbs",
+      "west-beirut"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1976-11-15",
+      "occupied": true,
+      "note": "Held by Syrian troops, beside the headquarters and fighters of the Palestine Liberation Organization",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1982-06-14",
+   "what": "Israel invades Lebanon on 6 June and reaches Beirut (rough lines)",
+   "source": {
+    "title": "1982 Lebanon War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1982_Lebanon_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tibnin",
+      "tyre-hinterland"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    },
+    {
+     "pieces": [
+      "hasbaya",
+      "shebaa"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Palestine Liberation Organization",
+      "since": "1969-11-02",
+      "occupied": true,
+      "note": "A base of Palestinian fighters, nicknamed Fatahland, accepted by Lebanon in the Cairo Agreement of November 1969",
+      "source": {
+       "title": "Cairo Agreement (1969) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Cairo_Agreement_(1969)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBN-3059",
+      "LBN-3060",
+      "beaufort",
+      "tyre"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Palestine Liberation Organization",
+      "since": "1976-01-21",
+      "occupied": true,
+      "note": "Held by the Palestine Liberation Organization and its Lebanese allies, a \"state within a state\"",
+      "source": {
+       "title": "Palestinian insurgency in South Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Palestinian_insurgency_in_South_Lebanon"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "damour"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Palestine Liberation Organization",
+      "since": "1980-01-31",
+      "occupied": true,
+      "note": "Handed by Syria to the Palestine Liberation Organization in January 1980",
+      "source": {
+       "title": "Palestinian insurgency in South Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Palestinian_insurgency_in_South_Lebanon"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "houla-strip",
+      "marjayoun",
+      "naqoura",
+      "taybeh"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "State of Free Lebanon",
+      "since": "1978-06-13",
+      "occupied": true,
+      "note": "Held by Major Saad Haddad's militia, armed and paid by Israel, which proclaimed a \"Free Lebanon\" in April 1979",
+      "source": {
+       "title": "State of Free Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/State_of_Free_Lebanon"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "chouf-aley",
+      "jezzine",
+      "rashaya"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1976-11-15",
+      "occupied": true,
+      "note": "Held by Syrian troops, who came in 1976 to stop the civil war and stayed until April 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1980-01-31",
+   "what": "Syria hands the coast between Beirut and Sidon to the PLO (rough date and line)",
+   "source": {
+    "title": "Palestinian insurgency in South Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Palestinian_insurgency_in_South_Lebanon"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "damour"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1976-11-15",
+      "occupied": true,
+      "note": "Held by Syrian troops, who came in 1976 to stop the civil war and stayed until April 2005",
+      "source": {
+       "title": "Syrian occupation of Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-10-07",
+   "what": "Syrian troops leave East Beirut and the Christian heartland to the Lebanese Forces (rough date and line)",
+   "source": {
+    "title": "Hundred Days' War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hundred_Days'_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3024",
+      "LBN-3025"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1976-11-15",
+      "occupied": true,
+      "note": "Held by Syrian troops until the Hundred Days' War with the Christian militias",
+      "source": {
+       "title": "Hundred Days' War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hundred_Days'_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-06-13",
+   "what": "Israel leaves the south: Saad Haddad's militia keeps the border strip, and United Nations troops the land behind it (rough lines)",
+   "source": {
+    "title": "1978 South Lebanon conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1978_South_Lebanon_conflict"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "houla-strip",
+      "marjayoun",
+      "naqoura",
+      "taybeh",
+      "tibnin",
+      "tyre-hinterland"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1978-03-19",
+      "occupied": true,
+      "note": "Occupied by Israel in Operation Litani",
+      "source": {
+       "title": "1978 South Lebanon conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1978_South_Lebanon_conflict"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-03-19",
+   "what": "Israel occupies the land south of the Litani, except Tyre (rough line)",
+   "source": {
+    "title": "1978 South Lebanon conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1978_South_Lebanon_conflict"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bint-jbeil-strip",
+      "houla-strip",
+      "marjayoun"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    },
+    {
+     "pieces": [
+      "bint-jbeil",
+      "naqoura",
+      "taybeh",
+      "tibnin",
+      "tyre-hinterland"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Palestine Liberation Organization",
+      "since": "1976-01-21",
+      "occupied": true,
+      "note": "Held by the Palestine Liberation Organization and its Lebanese allies, a \"state within a state\"",
+      "source": {
+       "title": "Palestinian insurgency in South Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Palestinian_insurgency_in_South_Lebanon"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1976-11-15",
+   "what": "Syrian troops, now the bulk of an Arab League force, enter Beirut and hold most of the country (rough lines)",
+   "source": {
+    "title": "Syrian occupation of Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syrian_occupation_of_Lebanon"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "LBN-3023",
+      "LBN-3024",
+      "LBN-3025",
+      "arsal-barrens",
+      "beirut-suburbs",
+      "chouf-aley",
+      "damour",
+      "hermel",
+      "jezzine",
+      "north-mountain",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "upper-metn",
+      "west-beirut",
+      "zahle"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1976-01-21",
+   "what": "In the civil war, Palestinian fighters and their Lebanese allies take over the south (rough date and lines)",
+   "source": {
+    "title": "Lebanese Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lebanese_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3059",
+      "LBN-3060",
+      "beaufort",
+      "bint-jbeil",
+      "naqoura",
+      "taybeh",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1969-11-02",
+   "what": "In the Cairo Agreement, Lebanon lets the PLO keep bases on the slopes of Mount Hermon (rough line)",
+   "source": {
+    "title": "Cairo Agreement (1969) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cairo_Agreement_(1969)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hasbaya",
+      "shebaa"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-03-23",
+   "what": "Lebanon and Israel sign an armistice, and Israel leaves the Lebanese villages it holds (rough line)",
+   "source": {
+    "title": "1949 Armistice Agreements (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1949_Armistice_Agreements"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "houla-strip",
+      "taybeh"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1948-10-31",
+      "occupied": true,
+      "note": "Lebanese villages occupied by Israel at the end of Operation Hiram and given back by the armistice of March 1949",
+      "source": {
+       "title": "Operation Hiram (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Hiram"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-10-31",
+   "what": "Israel takes Lebanese border villages at the end of Operation Hiram (rough line)",
+   "source": {
+    "title": "Operation Hiram (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Hiram"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "houla-strip",
+      "taybeh"
+     ],
+     "owner": "Lebanon",
+     "source": {
+      "title": "Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lebanon"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-11-22",
+   "what": "Lebanon becomes independent",
+   "source": {
+    "title": "Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lebanon"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "LBN-3023",
+      "LBN-3024",
+      "LBN-3025",
+      "LBN-3059",
+      "LBN-3060",
+      "arsal-barrens",
+      "beaufort",
+      "beirut-suburbs",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "chouf-aley",
+      "damour",
+      "hasbaya",
+      "hermel",
+      "houla-strip",
+      "jezzine",
+      "marjayoun",
+      "naqoura",
+      "north-mountain",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "shebaa",
+      "taybeh",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland",
+      "upper-metn",
+      "west-beirut",
+      "zahle"
+     ],
+     "owner": "France",
+     "territory": "Mandatory Lebanon",
+     "source": {
+      "title": "Greater Lebanon (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Greater_Lebanon"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-09-01",
+      "trust": true,
+      "note": "Administered by France under a League of Nations mandate from 1920",
+      "source": {
+       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
+      },
+      "confirmed": "1923-09-29"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-09-01",
+   "what": "France divides its mandate into the states of Greater Lebanon, Damascus, Aleppo and the Alawites",
+   "source": {
+    "title": "Mandate for Syria and the Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "arsal-barrens",
+      "hasbaya",
+      "hermel",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "shebaa",
+      "zahle"
+     ],
+     "owner": "Arab Kingdom of Syria",
+     "source": {
+      "title": "Arab Kingdom of Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1920-07-24",
+      "note": "Occupied by France after the Battle of Maysalun",
+      "source": {
+       "title": "Battle of Maysalun (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Maysalun"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBN-3023",
+      "LBN-3024",
+      "LBN-3025",
+      "LBN-3059",
+      "LBN-3060",
+      "beaufort",
+      "beirut-suburbs",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "chouf-aley",
+      "damour",
+      "houla-strip",
+      "jezzine",
+      "marjayoun",
+      "naqoura",
+      "north-mountain",
+      "taybeh",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland",
+      "upper-metn",
+      "west-beirut"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Occupied Enemy Territory Administration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1918-10-08",
+      "note": "Occupied Enemy Territory Administration, under French control",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-24",
+   "what": "France defeats the Arab Kingdom of Syria at Maysalun and takes Damascus",
+   "source": {
+    "title": "Battle of Maysalun (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Maysalun"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "arsal-barrens",
+      "hasbaya",
+      "hermel",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "shebaa",
+      "zahle"
+     ],
+     "owner": "Arab Kingdom of Syria",
+     "source": {
+      "title": "Arab Kingdom of Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-30",
+   "what": "By the Armistice of Mudros the Ottoman Empire leaves the war: the Arab government of Faisal holds the interior of Syria, France the coast",
+   "source": {
+    "title": "Arab Kingdom of Syria (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "LBN-3023",
+      "LBN-3024",
+      "LBN-3025",
+      "LBN-3059",
+      "LBN-3060",
+      "arsal-barrens",
+      "beaufort",
+      "beirut-suburbs",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "chouf-aley",
+      "damour",
+      "hasbaya",
+      "hermel",
+      "houla-strip",
+      "jezzine",
+      "marjayoun",
+      "naqoura",
+      "north-mountain",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "shebaa",
+      "taybeh",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland",
+      "upper-metn",
+      "west-beirut",
+      "zahle"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-09-25",
+   "what": "Djemal Pasha's military rule ends the self-government of Mount Lebanon: a Turkish governor is named (rough date)",
+   "source": {
+    "title": "Mount Lebanon Mutasarrifate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mount_Lebanon_Mutasarrifate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3025",
+      "beirut-suburbs",
+      "chouf-aley",
+      "damour",
+      "hermel",
+      "jezzine",
+      "north-mountain",
+      "upper-metn",
+      "zahle"
+     ],
+     "owner": "Turkey",
+     "territory": "Mount Lebanon Mutasarrifate",
+     "source": {
+      "title": "Mount Lebanon Mutasarrifate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mount_Lebanon_Mutasarrifate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-06-09",
+   "what": "The Ottoman Empire and the European powers give Mount Lebanon its own government under a Christian governor (rough line)",
+   "source": {
+    "title": "Mount Lebanon Mutasarrifate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mount_Lebanon_Mutasarrifate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3025",
+      "beirut-suburbs",
+      "chouf-aley",
+      "damour",
+      "hermel",
+      "jezzine",
+      "north-mountain",
+      "upper-metn",
+      "zahle"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-12-29",
+   "what": "Ibrahim Pasha's army leaves Damascus and withdraws from Syria, which goes back to the Ottoman Sultan",
+   "source": {
+    "title": "Oriental Crisis of 1840 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "arsal-barrens",
+      "hasbaya",
+      "hermel",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "shebaa",
+      "zahle"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1832-06-15",
+      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, with the help of Emir Bashir Shihab II, and held until 1840",
+      "source": {
+       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-10-10",
+   "what": "British, Austrian and Ottoman troops take Beirut and the coast from the Egyptians",
+   "source": {
+    "title": "Oriental Crisis of 1840 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3023",
+      "LBN-3024",
+      "LBN-3025",
+      "LBN-3059",
+      "LBN-3060",
+      "beaufort",
+      "beirut-suburbs",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "chouf-aley",
+      "damour",
+      "houla-strip",
+      "jezzine",
+      "marjayoun",
+      "naqoura",
+      "north-mountain",
+      "taybeh",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland",
+      "upper-metn",
+      "west-beirut"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1831-11-30",
+      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, with the help of Emir Bashir Shihab II, and held until 1840",
+      "source": {
+       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-06-15",
+   "what": "Damascus and the Beqaa go over to Ibrahim Pasha of Egypt",
+   "source": {
+    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3022",
+      "arsal-barrens",
+      "hasbaya",
+      "hermel",
+      "ras-baalbek-barrens",
+      "rashaya",
+      "shebaa",
+      "zahle"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-11-30",
+   "what": "Ibrahim Pasha of Egypt takes the coast on his way to Acre, and Emir Bashir of Mount Lebanon joins him (rough date)",
+   "source": {
+    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBN-3023",
+      "LBN-3024",
+      "LBN-3025",
+      "LBN-3059",
+      "LBN-3060",
+      "beaufort",
+      "beirut-suburbs",
+      "bint-jbeil",
+      "bint-jbeil-strip",
+      "chouf-aley",
+      "damour",
+      "houla-strip",
+      "jezzine",
+      "marjayoun",
+      "naqoura",
+      "north-mountain",
+      "taybeh",
+      "tibnin",
+      "tyre",
+      "tyre-hinterland",
+      "upper-metn",
+      "west-beirut"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  }
+ ]
+}
