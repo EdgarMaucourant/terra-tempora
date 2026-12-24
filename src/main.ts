@@ -46,7 +46,7 @@ import { articleMedia, renderGallery } from "./media";
 import { Overview } from "./overview";
 import { Picker } from "./picker";
 import { parsePin, PinLayer } from "./pin";
-import { LakeLayer, loadLakes } from "./lakes";
+import { lakeAt, LakeLayer, loadLakes, type Lake } from "./lakes";
 import { PolityLayer } from "./polityLayer";
 import { Timeline, type Lane, type LaneLink } from "./timeline";
 import { attachTimelineEdges } from "./timelineEdges";
@@ -294,6 +294,7 @@ const realmList = new RealmList({
   onPick: (p) => pickRealm(p),
 });
 const lakeLayer = new LakeLayer(scene);
+let lakes: Lake[] = [];
 const eventLayer = new EventLayer(scene);
 const pinLayer = new PinLayer(scene);
 
@@ -389,7 +390,14 @@ scene.postRender.addEventListener(() => {
 const map = new MapView(mapCanvas, {
   onHover: (p, x, y) => {
     cancelAnimationFrame(mapHover);
-    mapHover = requestAnimationFrame(() => (map.signAt(x, y) ? hoverSign(x, y) : p ? hoverRealm(p, x, y) : hoverEmpty(map.lonLatAt(x, y), x, y)));
+    mapHover = requestAnimationFrame(() => {
+      if (map.signAt(x, y)) return hoverSign(x, y);
+      const at = map.lonLatAt(x, y);
+      if (p) hoverRealm(p, x, y);
+      else hoverEmpty(at, x, y);
+      // The pointer leaving the map comes as a hover over nothing at 0, 0.
+      if (p || x || y) addLake(at, x, y);
+    });
   },
   onClick: (p, x, y) => {
     tapRealm(p, map.lonLatAt(x, y));
@@ -574,7 +582,8 @@ function render() {
   requestAnimationFrame(tick);
 }
 
-void loadLakes().then((lakes) => {
+void loadLakes().then((loaded) => {
+  lakes = loaded;
   lakeLayer.setLakes(lakes);
   map.setLakes(lakes);
   render();
@@ -1235,6 +1244,24 @@ function hoverEmpty(lonLat: [number, number] | null, x: number, y: number) {
   render();
 }
 
+/**
+ * Over a lake, its name comes first in the tooltip, above the country that
+ * holds that part of it; alone where no country is drawn.
+ */
+function addLake(lonLat: [number, number] | null, x: number, y: number) {
+  const lake = lonLat && lakeAt(lakes, lonLat, year);
+  if (!lake) return;
+  const name = (lang === "fr" && lake.fr) || (lang === "es" && lake.es) || lake.name;
+  const type = lake.kind === "sea" ? t("tooltip.lakeSea") : lake.kind === "lagoon" ? t("tooltip.lakeLagoon") : lake.made ? t("tooltip.lakeArtificial", { year: String(lake.made) }) : t("tooltip.lakeNatural");
+  const block = Object.assign(document.createElement("span"), { className: "tooltip-lake" });
+  if (name) block.append(Object.assign(document.createElement("strong"), { textContent: name }));
+  block.append(Object.assign(document.createElement("span"), { textContent: type }));
+  if (tooltip.hidden) tooltip.replaceChildren(block);
+  else tooltip.prepend(block);
+  tooltip.hidden = false;
+  placeTooltip(x, y);
+}
+
 const blankNote = $("blank-note");
 let blankPlace: [number, number] | null = null;
 /** A click on empty land shows a note there asking for a source, with a button to share one. */
@@ -1302,8 +1329,12 @@ handler.setInputAction((event: ScreenSpaceEventHandler.MotionEvent) => {
     else {
       const p = polityAt(hoverPosition);
       if (layer.signAt(hoverPosition.x, hoverPosition.y)) hoverSign(hoverPosition.x, hoverPosition.y);
-      else if (p) hoverRealm(p, hoverPosition.x, hoverPosition.y);
-      else hoverEmpty(globeLonLat(hoverPosition), hoverPosition.x, hoverPosition.y);
+      else {
+        const at = globeLonLat(hoverPosition);
+        if (p) hoverRealm(p, hoverPosition.x, hoverPosition.y);
+        else hoverEmpty(at, hoverPosition.x, hoverPosition.y);
+        addLake(at, hoverPosition.x, hoverPosition.y);
+      }
     }
   });
 }, ScreenSpaceEventType.MOUSE_MOVE);

@@ -479,7 +479,7 @@ export class MapView {
   private drawLakes(ctx: CanvasRenderingContext2D, path: GeoPath, sea: boolean) {
     ctx.fillStyle = sea ? SEA_COLOR : LAKE_COLOR;
     for (const { lake, shape } of this.lakes) {
-      const opacity = !!lake.sea === sea ? lakeOpacity(lake, this.year) : 0;
+      const opacity = (lake.kind === "sea") === sea ? lakeOpacity(lake, this.year) : 0;
       if (opacity <= 0.002) continue;
       ctx.beginPath();
       path(shape);

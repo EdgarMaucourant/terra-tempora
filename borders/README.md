@@ -87,6 +87,10 @@ Russia).
   Sea, Lake Chad, and the Zuiderzee, which became the IJsselmeer in 1932 and shrank
   with each polder). `sea` draws one as sea, under the realms. `from` and `to`
   are both included.
+- `lake-names.json`: each lake's name in English, French and Spanish, by its
+  Natural Earth name or `ne_id`. `unnamed` lists those whose name was not found.
+  A reservoir is shown as artificial from its first year, or from `made` in
+  `lakes.json` when the outline drawn starts later.
 - `lakes.geojson`: outlines for `outlines`: the shrinking Aral Sea, traced from
   satellite data, and the Zuiderzee and IJsselmeer before each polder.
 - `truth-points.json`: places whose owner was checked against a source, for

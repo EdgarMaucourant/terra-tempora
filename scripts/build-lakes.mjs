@@ -3,8 +3,9 @@
 //         downloaded into data-raw/ on the first run; borders/lakes.json,
 //         the years each lake is shown; borders/lakes.geojson, outlines of
 //         the shrinking Aral Sea and of the Zuiderzee as its polders were
-//         drained.
-// Output: public/data/lakes.json, { lakes: [{ name, from?, to?, sea?, rings, holes? }] },
+//         drained; borders/lake-names.json, their names in English, French
+//         and Spanish.
+// Output: public/data/lakes.json, { lakes: [{ name, fr?, es?, from?, to?, made?, kind?, rings, holes? }] },
 //         rings as in the border windows (0.01° steps, delta-encoded).
 //
 // The borders are not touched: states own their share of a lake.
@@ -63,6 +64,22 @@ const config = JSON.parse(readFileSync("borders/lakes.json", "utf8"));
 const traced = JSON.parse(readFileSync("borders/lakes.geojson", "utf8")).features;
 const [today, historic] = await Promise.all([load("ne_10m_lakes"), load("ne_10m_lakes_historic")]);
 
+const names = JSON.parse(readFileSync("borders/lake-names.json", "utf8"));
+const named = new Set();
+const nameless = [];
+/** A lake's name in English, with the French and Spanish ones where they differ, and `kind` for a lagoon. */
+function nameOf(key) {
+  named.add(key);
+  if (names.unnamed.includes(key)) return { name: "" };
+  const found = names.names[key];
+  if (!found) {
+    nameless.push(key);
+    return { name: "" };
+  }
+  const [name, fr, es] = found;
+  return { name, ...(fr !== name && { fr }), ...(es !== name && { es }), ...(names.lagoons.includes(key) && { kind: "lagoon" }) };
+}
+
 // A lake goes by its Natural Earth name, or its ne_id when it has none.
 const keyOf = (f) => f.properties.name || String(f.properties.ne_id);
 const used = new Set();
@@ -84,17 +101,21 @@ for (const f of today) {
     from = f.properties.year > 0 ? f.properties.year : undefined;
     if (!from) undated.push(key);
   }
-  lakes.push({ name: f.properties.name || "", ...(from && { from }), ...(dated?.to && { to: dated.to }), ...outline(f.geometry) });
+  // Only artificial lakes have a first year here: `made` is when, whatever the outline drawn starts in.
+  lakes.push({ ...nameOf(key), ...(from && { from, made: dated?.made ?? from }), ...(dated?.to && { to: dated.to }), ...outline(f.geometry) });
 }
 for (const o of config.outlines) {
   const [set, name] = o.of.includes(":") ? o.of.split(":") : ["traced", o.of];
   const from = { today, historic, traced }[set];
   const f = from.find((x) => (set === "traced" ? x.properties.id : x.properties.name) === name);
   if (!f) throw new Error(`borders/lakes.json: no outline ${o.of}`);
-  lakes.push({ name: o.name, ...(o.from && { from: o.from }), ...(o.to && { to: o.to }), ...(o.sea && { sea: true }), ...outline(f.geometry) });
+  lakes.push({ ...nameOf(o.name), ...(o.from && { from: o.from }), ...(o.to && { to: o.to }), ...(o.made && { made: o.made }), ...(o.sea && { kind: "sea" }), ...outline(f.geometry) });
 }
 const unknown = [...years.keys(), ...config.natural, ...Object.keys(config.leftOut)].filter((k) => !used.has(k));
 if (unknown.length) throw new Error(`borders/lakes.json: no lake of that size named ${unknown.join(", ")}`);
+const unusedNames = [...Object.keys(names.names), ...names.unnamed].filter((k) => !named.has(k));
+if (nameless.length) throw new Error(`borders/lake-names.json: no name for ${nameless.join(", ")}`);
+if (unusedNames.length) throw new Error(`borders/lake-names.json: no lake drawn is called ${unusedNames.join(", ")}`);
 if (undated.length) throw new Error(`borders/lakes.json: reservoirs without a year: ${undated.join(", ")}`);
 
 const json = JSON.stringify({ lakes });
