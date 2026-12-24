@@ -9965,16 +9965,39 @@
     "es": "Dominio de Ceilán",
     "label": "Ceylon",
     "labelFr": "Ceylan",
-    "labelEs": "Ceilán"
+    "labelEs": "Ceilán",
+    "detail": "Parliamentary monarchy under the British crown",
+    "detailFr": "Monarchie parlementaire sous la couronne britannique",
+    "detailEs": "Monarquía parlamentaria bajo la corona británica",
+    "note": "Independent from 4 February 1948, with the British king or queen as head of state"
    },
    {
     "from": "1972-05-22",
     "name": "Sri Lanka",
     "wikipedia": "Sri Lanka",
+    "fr": "Sri Lanka",
+    "es": "Sri Lanka",
     "label": "Sri Lanka",
     "labelFr": "Sri Lanka",
     "labelEs": "Sri Lanka",
-    "note": "A republic named Sri Lanka from 1972"
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "A republic named Sri Lanka from 1972, governed by the prime minister"
+   },
+   {
+    "from": "1978-02-04",
+    "name": "Sri Lanka",
+    "wikipedia": "Sri Lanka",
+    "fr": "Sri Lanka",
+    "es": "Sri Lanka",
+    "label": "Sri Lanka",
+    "labelFr": "Sri Lanka",
+    "labelEs": "Sri Lanka",
+    "detail": "Republic led by an elected president",
+    "detailFr": "République dirigée par un président élu",
+    "detailEs": "República dirigida por un presidente electo",
+    "note": "J. R. Jayewardene becomes the first executive president; the constitution of September 1978 is still in force"
    }
   ]
  },
@@ -12072,7 +12095,42 @@
   "wikipedia": "British Ceylon",
   "wikidata": "Q918153",
   "fr": "Ceylan britannique",
-  "es": "Ceilán británico"
+  "es": "Ceilán británico",
+  "periods": [
+   {
+    "from": "1802-01-01",
+    "name": "British Ceylon",
+    "wikipedia": "British Ceylon",
+    "fr": "Ceylan britannique",
+    "es": "Ceilán británico",
+    "detail": "Colony ruled by a governor",
+    "detailFr": "Colonie dirigée par un gouverneur",
+    "detailEs": "Colonia dirigida por un gobernador",
+    "note": "A crown colony from 1802; the Kandyan provinces, annexed in 1815, are run separately"
+   },
+   {
+    "from": "1833-03-19",
+    "name": "British Ceylon",
+    "wikipedia": "British Ceylon",
+    "fr": "Ceylan britannique",
+    "es": "Ceilán británico",
+    "detail": "Colony with an appointed legislative council",
+    "detailFr": "Colonie dotée d'un conseil législatif nommé",
+    "detailEs": "Colonia con un consejo legislativo nombrado",
+    "note": "After the Colebrooke report the whole island has one administration, with an executive and a legislative council; some members are elected from 1912"
+   },
+   {
+    "from": "1931-07-07",
+    "name": "British Ceylon",
+    "wikipedia": "British Ceylon",
+    "fr": "Ceylan britannique",
+    "es": "Ceilán británico",
+    "detail": "Colony with an elected State Council",
+    "detailFr": "Colonie dotée d'un Conseil d'État élu",
+    "detailEs": "Colonia con un Consejo de Estado electo",
+    "note": "The Donoughmore constitution gives the vote to all men and women over 21 and ministries to elected members"
+   }
+  ]
  },
  "Dominion of Newfoundland": {
   "wikipedia": "Dominion of Newfoundland",
@@ -16970,5 +17028,19 @@
   "fr": "États shan",
   "es": "Estados shan",
   "note": "The Shan principalities under their own sawbwas, free of Burmese rule after the fall of King Thibaw (Kengtung from 1882) and before they submitted to Britain in 1887 (Kengtung in 1890); drawn as one realm, each state on its own is left for later"
+ },
+ "Tamil Tigers": {
+  "wikipedia": "Liberation Tigers of Tamil Eelam",
+  "fr": "Tigres tamouls",
+  "es": "Tigres tamiles",
+  "notACountry": true,
+  "note": "The Liberation Tigers of Tamil Eelam (LTTE), led by Velupillai Prabhakaran, who fought for a separate Tamil state in the north and east of Sri Lanka until their defeat in May 2009"
+ },
+ "Kandyan rebels": {
+  "wikipedia": "Great Rebellion of 1817–18",
+  "fr": "Rebelles kandyens",
+  "es": "Rebeldes de Kandy",
+  "notACountry": true,
+  "note": "Chiefs and villagers of Uva and Wellassa who rose against British rule in 1817-18, led by Keppetipola Disawe"
  }
 }
