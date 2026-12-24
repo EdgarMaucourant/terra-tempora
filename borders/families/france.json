@@ -99,13 +99,11 @@
   },
   {
    "pieces": [
-    "SYR",
-    "golan",
     "LBN",
     "TUR-2289"
    ],
    "from": 1815,
-   "why": "Syria (with the Golan Heights), Lebanon and the Sanjak of Alexandretta (Hatay): French mandates under the League of Nations, with the states France set up in Syria (Aleppo, Damascus, the Alawites, Jabal Druze) until their union, with today's borders; Hatay State in 1938, Turkish from June 1939"
+   "why": "Lebanon and the Sanjak of Alexandretta (Hatay): French mandates under the League of Nations, with today's borders; Hatay State in 1938, Turkish from June 1939 (Syria has its own rebuild)"
   },
   {
    "pieces": [
@@ -270,27 +268,6 @@
    ]
   },
   {
-   "date": "1967-06-10",
-   "what": "Israel occupies the Golan Heights",
-   "source": {
-    "title": "Golan Heights (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Golan_Heights"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "golan"
-     ],
-     "owner": "Syria",
-     "source": {
-      "title": "Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Syria"
-     }
-    }
-   ]
-  },
-  {
    "date": "1962-07-05",
    "what": "Algeria becomes independent after the Évian Accords and the referendum of 1 July 1962",
    "source": {
@@ -344,28 +321,6 @@
        "title": "United Nations Trust Territories (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1961-09-28",
-   "what": "Syria leaves the United Arab Republic",
-   "source": {
-    "title": "United Arab Republic (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SYR",
-      "golan"
-     ],
-     "owner": "United Arab Republic",
-     "source": {
-      "title": "United Arab Republic (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
      }
     }
    ]
@@ -817,28 +772,6 @@
       "url": "https://en.wikipedia.org/wiki/Cape_Juby"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Protectorado español en Marruecos.svg"
-    }
-   ]
-  },
-  {
-   "date": "1958-02-22",
-   "what": "Syria and Egypt unite as the United Arab Republic",
-   "source": {
-    "title": "United Arab Republic (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SYR",
-      "golan"
-     ],
-     "owner": "Syria",
-     "source": {
-      "title": "Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Syria"
-     }
     }
    ]
   },
@@ -1690,40 +1623,6 @@
    ]
   },
   {
-   "date": "1944-01-01",
-   "what": "France hands its powers to the Syrian government: Syria is independent",
-   "source": {
-    "title": "Syria (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Syria"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SYR",
-      "golan"
-     ],
-     "owner": "France",
-     "territory": "Mandatory Syria",
-     "source": {
-      "title": "First Syrian Republic (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/First_Syrian_Republic"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-09-01",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920",
-      "source": {
-       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
    "date": "1943-11-22",
    "what": "Lebanon becomes independent",
    "source": {
@@ -2304,73 +2203,6 @@
    ]
   },
   {
-   "date": "1936-12-05",
-   "what": "The Alawite State is joined to Syria after the Franco-Syrian Treaty of 1936",
-   "source": {
-    "title": "Alawite State (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Alawite_State"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SYR-134",
-      "SYR-135"
-     ],
-     "owner": "France",
-     "territory": "Alawite State",
-     "source": {
-      "title": "Alawite State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Alawite_State"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-09-01",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920",
-      "source": {
-       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1936-12-02",
-   "what": "Jabal Druze is joined to Syria after the Franco-Syrian Treaty of 1936",
-   "source": {
-    "title": "Jabal Druze State (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Jabal_Druze_State"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SYR-143"
-     ],
-     "owner": "France",
-     "territory": "Jabal Druze State",
-     "source": {
-      "title": "Jabal Druze State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Jabal_Druze_State"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-09-01",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920",
-      "source": {
-       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
    "date": "1935-03-01",
    "what": "The Saar returns to Germany after the plebiscite of 13 January 1935",
    "source": {
@@ -2529,11 +2361,6 @@
    "before": [
     {
      "pieces": [
-      "SYR-137",
-      "SYR-140",
-      "SYR-136",
-      "SYR-141",
-      "SYR-142",
       "TUR-2289"
      ],
      "owner": "France",
@@ -2541,35 +2368,6 @@
      "source": {
       "title": "State of Aleppo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/State_of_Aleppo"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-09-01",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920",
-      "source": {
-       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
-      },
-      "confirmed": "1923-09-29"
-     }
-    },
-    {
-     "pieces": [
-      "SYR-4843",
-      "SYR-144",
-      "SYR-139",
-      "SYR-138",
-      "SYR-146",
-      "SYR-145",
-      "SYR-5261",
-      "golan"
-     ],
-     "owner": "France",
-     "territory": "State of Damascus",
-     "source": {
-      "title": "State of Damascus (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/State_of_Damascus"
      },
      "hatch": {
       "by": "League of Nations",
@@ -2603,39 +2401,6 @@
      "source": {
       "title": "Haut-Ogooué Province (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Haut-Ogooué_Province"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1921-05-01",
-   "what": "The Druze state is formed out of the State of Damascus",
-   "source": {
-    "title": "Jabal Druze State (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Jabal_Druze_State"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SYR-143"
-     ],
-     "owner": "France",
-     "territory": "State of Damascus",
-     "source": {
-      "title": "State of Damascus (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/State_of_Damascus"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-09-01",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920",
-      "source": {
-       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
-      },
-      "confirmed": "1923-09-29"
      }
     }
    ]
@@ -2716,20 +2481,6 @@
    "before": [
     {
      "pieces": [
-      "SYR-137",
-      "SYR-140",
-      "SYR-136",
-      "SYR-141",
-      "SYR-142",
-      "SYR-4843",
-      "SYR-144",
-      "SYR-139",
-      "SYR-138",
-      "SYR-146",
-      "SYR-145",
-      "SYR-5261",
-      "golan",
-      "SYR-143",
       "LBN-3022"
      ],
      "owner": "Arab Kingdom of Syria",
@@ -2749,8 +2500,6 @@
     },
     {
      "pieces": [
-      "SYR-134",
-      "SYR-135",
       "LBN-3059",
       "LBN-3060",
       "LBN-3023",
@@ -2786,20 +2535,6 @@
    "before": [
     {
      "pieces": [
-      "SYR-137",
-      "SYR-140",
-      "SYR-136",
-      "SYR-141",
-      "SYR-142",
-      "SYR-4843",
-      "SYR-144",
-      "SYR-139",
-      "SYR-138",
-      "SYR-146",
-      "SYR-145",
-      "SYR-5261",
-      "golan",
-      "SYR-143",
       "LBN-3022"
      ],
      "owner": "Arab Kingdom of Syria",
@@ -3182,23 +2917,7 @@
    "before": [
     {
      "pieces": [
-      "SYR-137",
-      "SYR-140",
-      "SYR-136",
-      "SYR-141",
-      "SYR-142",
-      "SYR-4843",
-      "SYR-144",
-      "SYR-139",
-      "SYR-138",
-      "SYR-146",
-      "SYR-145",
-      "SYR-5261",
-      "golan",
-      "SYR-143",
       "LBN-3022",
-      "SYR-134",
-      "SYR-135",
       "LBN-3059",
       "LBN-3060",
       "LBN-3023",
@@ -6187,8 +5906,6 @@
    "before": [
     {
      "pieces": [
-      "SYR",
-      "golan",
       "LBN",
       "TUR-2289"
      ],
@@ -6205,18 +5922,6 @@
        "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Ottoman_War_(1831%E2%80%931833)"
       }
-     }
-    },
-    {
-     "pieces": [
-      "SYR-136",
-      "SYR-141",
-      "SYR-142"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Oriental Crisis of 1840 (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
      }
     }
    ]
@@ -6542,8 +6247,6 @@
    "before": [
     {
      "pieces": [
-      "SYR",
-      "golan",
       "LBN",
       "TUR-2289"
      ],
