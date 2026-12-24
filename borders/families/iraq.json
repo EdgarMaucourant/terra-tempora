@@ -1,0 +1,2660 @@
+{
+ "family": "Iraq",
+ "note": "Iraq walked back from 2026 to 1815, taken over from the United Kingdom rebuild: a British mandate from 1920 to 1932, Ottoman before, with the Mamluk pashas of Baghdad ruling on their own until 1831. Hatched, all with rough lines: land held by Turkey since 2019, by the Islamic State and Kurdish forces in 2014-17, by the Kurds since 1991 and in their risings of 1961-75 and 1985-88, by Iran in 1983-88, by British troops in 1941-47 and 1914-20, by Sheikh Mahmud and by Turkish irregulars in 1922-24, and by the emirate of Soran until 1836. The neutral zone shared with Saudi Arabia (1922-81) is drawn whole. Not drawn: the Kurdish principalities of Baban and Bahdinan and the Muntafiq and other tribal confederations, which lived under the Ottoman governors; the desert tribes, as in Syria and Jordan next door; the Persian garrisons in Sulaymaniyah before 1847; the PKK camps in the mountains; and what began and ended within a year, such as the revolts of 1920 and March 1991.",
+ "reviewed": [
+  {
+   "pieces": [
+    "IRQ-3046",
+    "IRQ-3049",
+    "IRQ-3050",
+    "IRQ-3051",
+    "IRQ-3052",
+    "IRQ-3061",
+    "IRQ-3062",
+    "IRQ-3063",
+    "IRQ-3222",
+    "IRQ-3223",
+    "IRQ-3224",
+    "IRQ-3225",
+    "IRQ-3226",
+    "IRQ-3227",
+    "IRQ-3242",
+    "IRQ-3243",
+    "IRQ-3471",
+    "IRQ-3472",
+    "akre-shekhan",
+    "amadiya",
+    "anbar-west",
+    "baiji",
+    "choman",
+    "fallujah",
+    "faw",
+    "haj-omran",
+    "hawija",
+    "hit",
+    "khanaqin",
+    "majnoon",
+    "makhmur",
+    "neutral-zone-north",
+    "nineveh-plains",
+    "penjwin",
+    "rabia-alqosh",
+    "rawanduz-mountains",
+    "rutba",
+    "shalamcheh",
+    "sharbazher",
+    "shirqat",
+    "sinjar",
+    "tikrit",
+    "tr-haftanin",
+    "tr-hakurk",
+    "tr-zap",
+    "transferred-territory"
+   ],
+   "from": 1815,
+   "why": "Iraq: today's governorates rebuilt back to 1815, taken over from the United Kingdom rebuild"
+  },
+  {
+   "pieces": [
+    "neutral-zone-south"
+   ],
+   "from": 1922,
+   "why": "The southern half of the Saudi–Iraqi neutral zone, Saudi since 1981; before 1922 it is left to the Saudi rebuild"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2022-04-18",
+   "what": "Turkish troops take the border strip from Metina to the Zap and Avashin valleys (rough line)",
+   "source": {
+    "title": "Turkish occupation of Iraqi Kurdistan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkish_occupation_of_Iraqi_Kurdistan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-06-17",
+   "what": "Turkish troops take Haftanin, north of Zakho (rough line)",
+   "source": {
+    "title": "Turkish occupation of Iraqi Kurdistan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turkish_occupation_of_Iraqi_Kurdistan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tr-haftanin"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-05-28",
+   "what": "Turkish troops take the border mountains of Hakurk (rough line)",
+   "source": {
+    "title": "Operation Claw (2019–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Claw_(2019–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tr-hakurk"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-11-17",
+   "what": "The Iraqi army takes Rawa, the last town held by the Islamic State; al-Qaim fell on 3 November (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "anbar-west"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-21",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-10-17",
+   "what": "Kurdish forces leave Sinjar, Rabia, the Mosul Dam, Makhmur and Khanaqin to the Iraqi government (rough lines)",
+   "source": {
+    "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "khanaqin"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdistan Region",
+      "since": "2014-06-12",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken over by the peshmerga of the Kurdistan Region when the Iraqi army collapsed in 2014; the government took it back in October 2017, after the Kurdish vote for independence",
+      "source": {
+       "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "makhmur"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdistan Region",
+      "since": "2014-08-10",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken over by the peshmerga of the Kurdistan Region when the Iraqi army collapsed in 2014; the government took it back in October 2017, after the Kurdish vote for independence",
+      "source": {
+       "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "rabia-alqosh"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdistan Region",
+      "since": "2014-10-25",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken over by the peshmerga of the Kurdistan Region when the Iraqi army collapsed in 2014; the government took it back in October 2017, after the Kurdish vote for independence",
+      "source": {
+       "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "sinjar"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdistan Region",
+      "since": "2015-11-13",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken over by the peshmerga of the Kurdistan Region when the Iraqi army collapsed in 2014; the government took it back in October 2017, after the Kurdish vote for independence",
+      "source": {
+       "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-10-16",
+   "what": "The Iraqi army takes Kirkuk from Kurdish forces, three weeks after the vote for Kurdish independence",
+   "source": {
+    "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3049"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdistan Region",
+      "since": "2014-06-12",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken over by the peshmerga of the Kurdistan Region when the Iraqi army collapsed in 2014; the government took it back in October 2017, after the Kurdish vote for independence",
+      "source": {
+       "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-10-05",
+   "what": "The Iraqi army takes Hawija from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hawija"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-10",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-08-31",
+   "what": "The Iraqi army takes Tal Afar from the Islamic State, after Mosul in July (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3051"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-10",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-11-07",
+   "what": "Iraqi and Kurdish forces take Bashiqa and Qaraqosh, on the way to Mosul (rough line)",
+   "source": {
+    "title": "Battle of Mosul (2016–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mosul_(2016–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "nineveh-plains"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-08-06",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-09-22",
+   "what": "The Iraqi army takes Shirqat from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "shirqat"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-11",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-06-26",
+   "what": "The Iraqi army takes Fallujah from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fallujah"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-01-04",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-05-17",
+   "what": "The Iraqi army takes Rutba, on the road to Jordan, from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "rutba"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-22",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-04-14",
+   "what": "The Iraqi army takes Hit from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hit"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-10-02",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-11-13",
+   "what": "Kurdish forces take Sinjar from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sinjar"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-08-03",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-10-20",
+   "what": "The Iraqi army and allied militias take Baiji and its refinery from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "baiji"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-11",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-03-31",
+   "what": "The Iraqi army and allied militias take Tikrit from the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tikrit"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-06-11",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Islamic State, the armed group that proclaimed a caliphate in Mosul in June 2014",
+      "source": {
+       "title": "War in Iraq (2013–2017) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-10-25",
+   "what": "Kurdish forces take Zummar and hold the north-west from Rabia to Alqosh (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "rabia-alqosh"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-10-02",
+   "what": "The Islamic State takes Hit (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hit"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-08-10",
+   "what": "Kurdish forces retake Makhmur from the Islamic State and stay there (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "makhmur"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-08-06",
+   "what": "The Islamic State takes Qaraqosh and the Nineveh plains (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "nineveh-plains"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-08-03",
+   "what": "The Islamic State takes Sinjar and starts killing and enslaving the Yazidis (rough line)",
+   "source": {
+    "title": "Yazidi genocide (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yazidi_genocide"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sinjar"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-06-22",
+   "what": "The Islamic State takes Rutba and the border posts with Jordan and Syria (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "rutba"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-06-21",
+   "what": "The Islamic State takes al-Qaim, Ana and Rawa on the Euphrates (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "anbar-west"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-06-12",
+   "what": "The Iraqi army flees Kirkuk and Khanaqin, and Kurdish forces move in (rough lines)",
+   "source": {
+    "title": "2017 Iraqi–Kurdish conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2017_Iraqi–Kurdish_conflict"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3049",
+      "khanaqin"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-06-11",
+   "what": "The Islamic State takes Tikrit, Baiji and Shirqat (rough lines)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "baiji",
+      "shirqat",
+      "tikrit"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-06-10",
+   "what": "The Islamic State takes Mosul and Hawija (rough lines)",
+   "source": {
+    "title": "Fall of Mosul (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Mosul"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3051",
+      "hawija"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-01-04",
+   "what": "Fallujah falls to the group that becomes the Islamic State (rough line)",
+   "source": {
+    "title": "War in Iraq (2013–2017) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/War_in_Iraq_(2013–2017)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fallujah"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2004-06-28",
+   "what": "The Coalition Provisional Authority hands sovereignty to the Iraqi Interim Government",
+   "source": {
+    "title": "Coalition Provisional Authority (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Coalition_Provisional_Authority"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3049",
+      "IRQ-3050",
+      "IRQ-3051",
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3222",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3225",
+      "IRQ-3226",
+      "IRQ-3227",
+      "IRQ-3242",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "akre-shekhan",
+      "amadiya",
+      "anbar-west",
+      "baiji",
+      "choman",
+      "fallujah",
+      "faw",
+      "haj-omran",
+      "hawija",
+      "hit",
+      "khanaqin",
+      "majnoon",
+      "makhmur",
+      "neutral-zone-north",
+      "nineveh-plains",
+      "penjwin",
+      "rabia-alqosh",
+      "rawanduz-mountains",
+      "rutba",
+      "shalamcheh",
+      "sharbazher",
+      "shirqat",
+      "sinjar",
+      "tikrit",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap",
+      "transferred-territory"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "2003-04-09",
+      "occupied": true,
+      "with": "United Kingdom",
+      "note": "Occupied from the fall of Baghdad on 9 April 2003 by the US-led coalition. The United States and the United Kingdom were the occupying powers recognised by UN Security Council Resolution 1483 and ran Iraq through the Coalition Provisional Authority until sovereignty passed to the Iraqi Interim Government on 28 June 2004",
+      "source": {
+       "title": "Coalition Provisional Authority (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Coalition_Provisional_Authority"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2003-04-09",
+   "what": "American forces take Baghdad; Iraq comes under US-led occupation",
+   "source": {
+    "title": "Fall of Baghdad (2003) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Baghdad_(2003)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3049",
+      "IRQ-3051",
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3222",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3225",
+      "IRQ-3226",
+      "IRQ-3227",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "anbar-west",
+      "baiji",
+      "fallujah",
+      "faw",
+      "hawija",
+      "hit",
+      "khanaqin",
+      "majnoon",
+      "makhmur",
+      "neutral-zone-north",
+      "nineveh-plains",
+      "rabia-alqosh",
+      "rutba",
+      "shalamcheh",
+      "shirqat",
+      "sinjar",
+      "tikrit",
+      "transferred-territory"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3050",
+      "IRQ-3242",
+      "akre-shekhan",
+      "amadiya",
+      "choman",
+      "haj-omran",
+      "penjwin",
+      "rawanduz-mountains",
+      "sharbazher",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdistan Region",
+      "since": "1991-10-20",
+      "occupied": true,
+      "note": "Out of the government's control since the Iraqi army left in October 1991, under the protection of an American, British and French no-fly zone. It elected its own parliament in 1992; from 1994 the KDP ran the west from Erbil and the PUK the east from Sulaymaniyah",
+      "source": {
+       "title": "Kurdistan Region (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kurdistan_Region"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-10-20",
+   "what": "The Iraqi army leaves the three Kurdish governorates, which begin to govern themselves (rough date and line)",
+   "source": {
+    "title": "1991 Iraqi uprisings (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1991_Iraqi_uprisings"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3050",
+      "IRQ-3242",
+      "akre-shekhan",
+      "amadiya",
+      "choman",
+      "haj-omran",
+      "penjwin",
+      "rawanduz-mountains",
+      "sharbazher",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-09-06",
+   "what": "The army finishes the Anfal campaign in the mountains of Dohuk, and Kurdish rebels hold no more land (rough line)",
+   "source": {
+    "title": "Anfal campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anfal_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amadiya",
+      "tr-haftanin",
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdish rebels",
+      "since": "1985-01-15",
+      "occupied": true,
+      "rough": true,
+      "note": "Mountain country held by the peshmerga of the KDP and the PUK during the war with Iran; the army kept the towns and main roads",
+      "source": {
+       "title": "1983–1986 Kurdish rebellions in Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1983–1986_Kurdish_rebellions_in_Iraq"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-08-26",
+   "what": "The army takes the mountains of Rawanduz from Kurdish rebels (rough date and line)",
+   "source": {
+    "title": "Anfal campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anfal_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "choman",
+      "rawanduz-mountains",
+      "tr-hakurk"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdish rebels",
+      "since": "1985-01-15",
+      "occupied": true,
+      "rough": true,
+      "note": "Mountain country held by the peshmerga of the KDP and the PUK during the war with Iran; the army kept the towns and main roads",
+      "source": {
+       "title": "1983–1986 Kurdish rebellions in Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1983–1986_Kurdish_rebellions_in_Iraq"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-07-12",
+   "what": "Iran pulls out of Haj Omran and Penjwin before the ceasefire (rough date and line)",
+   "source": {
+    "title": "Iran–Iraq War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran–Iraq_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "haj-omran"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1983-07-22",
+      "occupied": true,
+      "rough": true,
+      "note": "Border heights taken by Iran with the help of the Kurdistan Democratic Party; some of them changed hands again before Iran left in 1988",
+      "source": {
+       "title": "Operation Dawn 2 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Dawn_2"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "penjwin"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1983-10-19",
+      "occupied": true,
+      "rough": true,
+      "note": "Valley taken by Iran in October and November 1983",
+      "source": {
+       "title": "Operation Dawn-4 (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Dawn-4"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-06-25",
+   "what": "Iraq retakes the Majnoon islands (rough line)",
+   "source": {
+    "title": "Tawakalna ala Allah Operations (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tawakalna_ala_Allah_Operations"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "majnoon"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1984-02-24",
+      "occupied": true,
+      "rough": true,
+      "note": "Oil islands in the Hawizeh marshes, taken by Iran in February 1984",
+      "source": {
+       "title": "Operation Kheibar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Kheibar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-05-25",
+   "what": "Iraq retakes Shalamcheh (rough line)",
+   "source": {
+    "title": "Tawakalna ala Allah Operations (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tawakalna_ala_Allah_Operations"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "shalamcheh"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1987-01-09",
+      "occupied": true,
+      "rough": true,
+      "note": "The strip kept by Iran after its failed attack on Basra in the winter of 1987",
+      "source": {
+       "title": "Siege of Basra (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Basra"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-04-18",
+   "what": "Iraq retakes the al-Faw peninsula in under two days (rough line)",
+   "source": {
+    "title": "Second Battle of al-Faw (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_al-Faw"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "faw"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Iran",
+      "since": "1986-02-11",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken by Iran in a night crossing of the Shatt al-Arab in February 1986",
+      "source": {
+       "title": "First Battle of al-Faw (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Battle_of_al-Faw"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-03-19",
+   "what": "The army takes the Jafati valley, headquarters of the PUK, in the first Anfal campaign (rough line)",
+   "source": {
+    "title": "Anfal campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anfal_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sharbazher"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdish rebels",
+      "since": "1985-01-15",
+      "occupied": true,
+      "rough": true,
+      "note": "Mountain country held by the peshmerga of the KDP and the PUK during the war with Iran; the army kept the towns and main roads",
+      "source": {
+       "title": "1983–1986 Kurdish rebellions in Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1983–1986_Kurdish_rebellions_in_Iraq"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1987-01-09",
+   "what": "Iran attacks towards Basra and keeps a strip around Shalamcheh (rough line)",
+   "source": {
+    "title": "Siege of Basra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Basra"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "shalamcheh"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1986-02-11",
+   "what": "Iran crosses the Shatt al-Arab and takes al-Faw (rough line)",
+   "source": {
+    "title": "First Battle of al-Faw (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Battle_of_al-Faw"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "faw"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1985-01-15",
+   "what": "Talks between the PUK and the government break down; the Kurdish parties hold most of the mountains (rough date and lines)",
+   "source": {
+    "title": "1983–1986 Kurdish rebellions in Iraq (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1983–1986_Kurdish_rebellions_in_Iraq"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amadiya",
+      "choman",
+      "rawanduz-mountains",
+      "sharbazher",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1984-02-24",
+   "what": "Iran takes the Majnoon islands (rough line)",
+   "source": {
+    "title": "Operation Kheibar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Kheibar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "majnoon"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1983-10-19",
+   "what": "Iran attacks Penjwin and takes its valley (rough line)",
+   "source": {
+    "title": "Operation Dawn-4 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Dawn-4"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "penjwin"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1983-07-22",
+   "what": "Iran takes Haj Omran with the help of the Kurdistan Democratic Party (rough line)",
+   "source": {
+    "title": "Operation Dawn 2 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Dawn_2"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "haj-omran"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1981-12-26",
+   "what": "Iraq and Saudi Arabia agree to split the neutral zone down the middle; the treaty is approved in 1982 and published in 1991",
+   "source": {
+    "title": "Saudi Arabian–Iraqi neutral zone (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Iraqi_neutral_zone"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "neutral-zone-north",
+      "neutral-zone-south"
+     ],
+     "owner": "Saudi–Iraqi neutral zone",
+     "source": {
+      "title": "Saudi Arabian–Iraqi neutral zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Iraqi_neutral_zone"
+     },
+     "hatch": {
+      "by": "Iraq",
+      "since": "1932-10-03",
+      "with": "Saudi Arabia",
+      "note": "A neutral zone where neither side could build forts and the nomads of both countries could use the wells and pastures",
+      "source": {
+       "title": "Saudi Arabian–Iraqi neutral zone (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Iraqi_neutral_zone"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1975-03-23",
+   "what": "Iran drops the Kurdish rebels after the Algiers Agreement, and they give up the Choman valley (rough line and date)",
+   "source": {
+    "title": "Second Iraqi–Kurdish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Iraqi–Kurdish_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "choman",
+      "haj-omran"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdish rebels",
+      "since": "1961-09-11",
+      "occupied": true,
+      "rough": true,
+      "note": "Mountain country held by Mustafa Barzani's Kurdistan Democratic Party, at war with Baghdad from 1961 to 1970 and self-governing under the agreement of March 1970; the army kept some of the towns. In the winter of 1974-75 this was the last land they held",
+      "source": {
+       "title": "First Iraqi–Kurdish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Iraqi–Kurdish_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1974-10-01",
+   "what": "The army takes most of the Kurdish-held mountains, up to the gorges near Choman (rough date and lines)",
+   "source": {
+    "title": "Second Iraqi–Kurdish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Iraqi–Kurdish_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amadiya",
+      "rawanduz-mountains",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdish rebels",
+      "since": "1961-09-11",
+      "occupied": true,
+      "rough": true,
+      "note": "Mountain country held by Mustafa Barzani's Kurdistan Democratic Party, at war with Baghdad from 1961 to 1970 and self-governing under the agreement of March 1970; the army kept some of the towns",
+      "source": {
+       "title": "First Iraqi–Kurdish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Iraqi–Kurdish_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "penjwin",
+      "sharbazher"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "Kurdish rebels",
+      "since": "1962-03-01",
+      "occupied": true,
+      "rough": true,
+      "note": "Mountain country held by Mustafa Barzani's Kurdistan Democratic Party, at war with Baghdad from 1961 to 1970 and self-governing under the agreement of March 1970; the army kept some of the towns",
+      "source": {
+       "title": "First Iraqi–Kurdish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Iraqi–Kurdish_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-03-01",
+   "what": "Barzani's rebellion spreads to the mountains of Sulaymaniyah (rough date and line)",
+   "source": {
+    "title": "First Iraqi–Kurdish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Iraqi–Kurdish_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "penjwin",
+      "sharbazher"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1961-09-11",
+   "what": "War starts between the government and Mustafa Barzani's Kurds, who hold the northern mountains (rough lines)",
+   "source": {
+    "title": "First Iraqi–Kurdish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Iraqi–Kurdish_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amadiya",
+      "choman",
+      "haj-omran",
+      "rawanduz-mountains",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-10-26",
+   "what": "The last British occupation troops leave Iraq; Britain keeps two air bases",
+   "source": {
+    "title": "Anglo-Iraqi War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Iraqi_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3049",
+      "IRQ-3050",
+      "IRQ-3051",
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3222",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3225",
+      "IRQ-3226",
+      "IRQ-3227",
+      "IRQ-3242",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "akre-shekhan",
+      "amadiya",
+      "anbar-west",
+      "baiji",
+      "choman",
+      "fallujah",
+      "faw",
+      "haj-omran",
+      "hawija",
+      "hit",
+      "khanaqin",
+      "majnoon",
+      "makhmur",
+      "nineveh-plains",
+      "penjwin",
+      "rabia-alqosh",
+      "rawanduz-mountains",
+      "rutba",
+      "shalamcheh",
+      "sharbazher",
+      "shirqat",
+      "sinjar",
+      "tikrit",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap",
+      "transferred-territory"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-05-31",
+      "occupied": true,
+      "note": "Occupied by British troops after the war of May 1941 against Rashid Ali al-Gaylani's government; the king's government stayed in office, under British control, until the last troops left in October 1947",
+      "source": {
+       "title": "Anglo-Iraqi War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Iraqi_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-05-31",
+   "what": "An armistice ends the Anglo-Iraqi War, and British troops occupy the country",
+   "source": {
+    "title": "Anglo-Iraqi War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Iraqi_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3049",
+      "IRQ-3050",
+      "IRQ-3051",
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3222",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3225",
+      "IRQ-3226",
+      "IRQ-3227",
+      "IRQ-3242",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "akre-shekhan",
+      "amadiya",
+      "anbar-west",
+      "baiji",
+      "choman",
+      "fallujah",
+      "faw",
+      "haj-omran",
+      "hawija",
+      "hit",
+      "khanaqin",
+      "majnoon",
+      "makhmur",
+      "nineveh-plains",
+      "penjwin",
+      "rabia-alqosh",
+      "rawanduz-mountains",
+      "rutba",
+      "shalamcheh",
+      "sharbazher",
+      "shirqat",
+      "sinjar",
+      "tikrit",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap",
+      "transferred-territory"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-10-03",
+   "what": "Iraq becomes independent and joins the League of Nations, ending the British mandate",
+   "source": {
+    "title": "Mandatory Iraq (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "neutral-zone-north",
+      "neutral-zone-south"
+     ],
+     "owner": "Saudi–Iraqi neutral zone",
+     "source": {
+      "title": "Saudi Arabian–Iraqi neutral zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Iraqi_neutral_zone"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1922-12-02",
+      "with": "Saudi Arabia",
+      "note": "A neutral zone between Iraq, under British mandate, and Ibn Saud's Nejd: neither side could build forts, and the nomads of both could use the wells and pastures",
+      "source": {
+       "title": "Saudi Arabian–Iraqi neutral zone (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Iraqi_neutral_zone"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3049",
+      "IRQ-3050",
+      "IRQ-3051",
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3222",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3225",
+      "IRQ-3226",
+      "IRQ-3227",
+      "IRQ-3242",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "akre-shekhan",
+      "amadiya",
+      "anbar-west",
+      "baiji",
+      "choman",
+      "fallujah",
+      "faw",
+      "haj-omran",
+      "hawija",
+      "hit",
+      "khanaqin",
+      "majnoon",
+      "makhmur",
+      "nineveh-plains",
+      "penjwin",
+      "rabia-alqosh",
+      "rawanduz-mountains",
+      "rutba",
+      "shalamcheh",
+      "sharbazher",
+      "shirqat",
+      "sinjar",
+      "tikrit",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap",
+      "transferred-territory"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Iraq",
+     "source": {
+      "title": "Mandatory Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-04-25",
+      "note": "Assigned to the United Kingdom as a League of Nations mandate at San Remo in April 1920; Faisal I was made king in 1921 and the mandate ended with independence in 1932",
+      "source": {
+       "title": "Mandatory Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-07-19",
+   "what": "British-led troops take Sulaymaniyah and end Sheikh Mahmud's Kingdom of Kurdistan",
+   "source": {
+    "title": "Mahmud Barzanji revolts (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mahmud_Barzanji_revolts"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3242",
+      "penjwin",
+      "sharbazher"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Iraq",
+     "source": {
+      "title": "Mandatory Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+     },
+     "hatch": {
+      "by": "Kingdom of Kurdistan",
+      "since": "1922-11-18",
+      "occupied": true,
+      "note": "Sheikh Mahmud Barzanji, sent back by the British as governor of Sulaymaniyah, proclaimed himself king of Kurdistan in November 1922. British troops drove him out for a few weeks in 1923 and for good in July 1924",
+      "source": {
+       "title": "Kingdom of Kurdistan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kurdistan"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-04-22",
+   "what": "British troops take Rawanduz from the Turkish irregulars (rough line)",
+   "source": {
+    "title": "Rawandiz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rawandiz"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "choman",
+      "haj-omran",
+      "rawanduz-mountains",
+      "tr-hakurk"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Iraq",
+     "source": {
+      "title": "Mandatory Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1922-06-15",
+      "occupied": true,
+      "note": "Held by Turkish irregulars under Özdemir Bey, sent by Ankara to win back the province of Mosul",
+      "source": {
+       "title": "Rawandiz (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Rawandiz"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-12-02",
+   "what": "The Uqair Protocol draws the border of Iraq with Nejd and leaves a neutral zone between them",
+   "source": {
+    "title": "Uqair Protocol of 1922 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uqair_Protocol_of_1922"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "neutral-zone-north"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Iraq",
+     "source": {
+      "title": "Mandatory Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-04-25",
+      "note": "Assigned to the United Kingdom as a League of Nations mandate at San Remo in April 1920; Faisal I was made king in 1921 and the mandate ended with independence in 1932",
+      "source": {
+       "title": "Mandatory Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-11-18",
+   "what": "Sheikh Mahmud proclaims himself king of Kurdistan in Sulaymaniyah (rough date and line)",
+   "source": {
+    "title": "Kingdom of Kurdistan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kurdistan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3242",
+      "penjwin",
+      "sharbazher"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Iraq",
+     "source": {
+      "title": "Mandatory Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-04-25",
+      "note": "Assigned to the United Kingdom as a League of Nations mandate at San Remo in April 1920; Faisal I was made king in 1921 and the mandate ended with independence in 1932",
+      "source": {
+       "title": "Mandatory Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-06-15",
+   "what": "Turkish irregulars under Özdemir Bey settle in Rawanduz (rough date and line)",
+   "source": {
+    "title": "Rawandiz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rawandiz"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "choman",
+      "haj-omran",
+      "rawanduz-mountains",
+      "tr-hakurk"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Iraq",
+     "source": {
+      "title": "Mandatory Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-04-25",
+      "note": "Assigned to the United Kingdom as a League of Nations mandate at San Remo in April 1920; Faisal I was made king in 1921 and the mandate ended with independence in 1932",
+      "source": {
+       "title": "Mandatory Iraq (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-04-25",
+   "what": "At San Remo the Allies give the United Kingdom the mandates for Mesopotamia and Palestine",
+   "source": {
+    "title": "San Remo conference (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/San_Remo_conference"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3222",
+      "faw",
+      "majnoon",
+      "shalamcheh"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1914-11-22",
+      "note": "Taken from the Ottoman Empire by British and Indian forces (Basra, 22 November 1914), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3226"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1915-06-03",
+      "note": "Taken from the Ottoman Empire by British and Indian forces (Amarah, 3 June 1915), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3225"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1915-07-24",
+      "note": "Taken from the Ottoman Empire by British and Indian forces (Nasiriyah, 24 July 1915), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3227"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1917-02-24",
+      "note": "Taken back from the Ottoman Empire by British and Indian forces (Kut, 24 February 1917), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "baiji",
+      "fallujah",
+      "khanaqin",
+      "neutral-zone-north",
+      "tikrit",
+      "transferred-territory"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1917-03-11",
+      "note": "Taken from the Ottoman Empire by British and Indian forces (Baghdad, 11 March 1917; Ramadi and Tikrit later in 1917), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "anbar-west",
+      "hit",
+      "rutba"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1918-03-28",
+      "note": "Taken from the Ottoman Empire by British and Indian forces (Hit, Khan Baghdadi and Ana, March 1918), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3049",
+      "IRQ-3050",
+      "IRQ-3051",
+      "IRQ-3242",
+      "akre-shekhan",
+      "amadiya",
+      "choman",
+      "haj-omran",
+      "hawija",
+      "makhmur",
+      "nineveh-plains",
+      "penjwin",
+      "rabia-alqosh",
+      "rawanduz-mountains",
+      "sharbazher",
+      "shirqat",
+      "sinjar",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1918-11-01",
+      "note": "Taken from the Ottoman Empire by British and Indian forces (Kirkuk and Shirqat, October 1918; Mosul, November 1918), until the mandate",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-01",
+   "what": "British troops take Kirkuk and Mosul as the war with the Ottoman Empire ends",
+   "source": {
+    "title": "Mesopotamian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3046",
+      "IRQ-3049",
+      "IRQ-3050",
+      "IRQ-3051",
+      "IRQ-3242",
+      "akre-shekhan",
+      "amadiya",
+      "choman",
+      "haj-omran",
+      "hawija",
+      "makhmur",
+      "nineveh-plains",
+      "penjwin",
+      "rabia-alqosh",
+      "rawanduz-mountains",
+      "sharbazher",
+      "shirqat",
+      "sinjar",
+      "tr-haftanin",
+      "tr-hakurk",
+      "tr-zap"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-03-28",
+   "what": "British troops take Khan Baghdadi and Ana on the Euphrates (rough line)",
+   "source": {
+    "title": "Mesopotamian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "anbar-west",
+      "hit",
+      "rutba"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-03-11",
+   "what": "British and Indian forces take Baghdad",
+   "source": {
+    "title": "Fall of Baghdad (1917) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Baghdad_(1917)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "baiji",
+      "fallujah",
+      "khanaqin",
+      "neutral-zone-north",
+      "tikrit",
+      "transferred-territory"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-02-24",
+   "what": "British and Indian forces take Kut back",
+   "source": {
+    "title": "Second Battle of Kut (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Kut"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3227"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-04-29",
+   "what": "The British and Indian garrison of Kut surrenders to the Ottoman army",
+   "source": {
+    "title": "Siege of Kut (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Kut"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3227"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1915-09-28",
+      "note": "Taken by British and Indian forces (Kut, 28 September 1915); besieged from December and lost in April 1916",
+      "source": {
+       "title": "Mesopotamian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-09-28",
+   "what": "British and Indian forces take Kut",
+   "source": {
+    "title": "Battle of Es Sinn (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Es_Sinn"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3227"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-07-24",
+   "what": "British and Indian forces take Nasiriyah",
+   "source": {
+    "title": "Battle of Nasiriyah (1915) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Nasiriyah_(1915)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3225"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-06-03",
+   "what": "British and Indian forces take Amarah",
+   "source": {
+    "title": "Mesopotamian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3226"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-11-22",
+   "what": "British and Indian forces take Basra",
+   "source": {
+    "title": "Battle of Basra (1914) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Basra_(1914)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3222",
+      "faw",
+      "majnoon",
+      "shalamcheh"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-06-30",
+   "what": "The boundary commission hands the district of Naft Khana, south of Khanaqin, from Persia to the Ottoman Empire, under the protocol of November 1913 (rough date and line)",
+   "source": {
+    "title": "Iran–Iraq border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iran–Iraq_border"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "transferred-territory"
+     ],
+     "owner": "Iran",
+     "source": {
+      "title": "Iran–Iraq border (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iran–Iraq_border"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-08-31",
+   "what": "An Ottoman army takes Rawanduz, and Mir Muhammad of Soran gives himself up (rough date and lines)",
+   "source": {
+    "title": "Soran Emirate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "choman",
+      "haj-omran",
+      "rawanduz-mountains",
+      "tr-hakurk"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "Soran Emirate",
+      "since": "1813-01-01",
+      "occupied": true,
+      "note": "Held by Mir Muhammad of Rawanduz, \"the blind pasha\", whose Kurdish emirate of Soran no longer obeyed the Ottoman governors",
+      "source": {
+       "title": "Soran Emirate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3050",
+      "makhmur"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "Soran Emirate",
+      "since": "1823-06-30",
+      "occupied": true,
+      "note": "Held by Mir Muhammad of Rawanduz, \"the blind pasha\", whose Kurdish emirate of Soran no longer obeyed the Ottoman governors",
+      "source": {
+       "title": "Soran Emirate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3046",
+      "akre-shekhan",
+      "amadiya",
+      "tr-haftanin",
+      "tr-zap"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     },
+     "hatch": {
+      "by": "Soran Emirate",
+      "since": "1833-06-30",
+      "occupied": true,
+      "note": "Held by Mir Muhammad of Rawanduz, \"the blind pasha\", whose Kurdish emirate of Soran no longer obeyed the Ottoman governors",
+      "source": {
+       "title": "Soran Emirate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1833-06-30",
+   "what": "Mir Muhammad of Soran takes Akre, Amadiya, Dohuk and Zakho from the emirs of Bahdinan (rough date and lines)",
+   "source": {
+    "title": "Bahdinan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahdinan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3046",
+      "akre-shekhan",
+      "amadiya",
+      "tr-haftanin",
+      "tr-zap"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Iraq"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-09-14",
+   "what": "An Ottoman army takes plague-stricken Baghdad from Dawud Pasha, the last Mamluk ruler (rough date)",
+   "source": {
+    "title": "Mamluk dynasty of Iraq (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_of_Iraq"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3049",
+      "IRQ-3052",
+      "IRQ-3061",
+      "IRQ-3062",
+      "IRQ-3063",
+      "IRQ-3222",
+      "IRQ-3223",
+      "IRQ-3224",
+      "IRQ-3225",
+      "IRQ-3226",
+      "IRQ-3227",
+      "IRQ-3242",
+      "IRQ-3243",
+      "IRQ-3471",
+      "IRQ-3472",
+      "anbar-west",
+      "baiji",
+      "fallujah",
+      "faw",
+      "hawija",
+      "hit",
+      "khanaqin",
+      "majnoon",
+      "neutral-zone-north",
+      "penjwin",
+      "rutba",
+      "shalamcheh",
+      "sharbazher",
+      "shirqat",
+      "tikrit"
+     ],
+     "owner": "Mamluk Iraq",
+     "source": {
+      "title": "Mamluk dynasty of Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_of_Iraq"
+     }
+    },
+    {
+     "pieces": [
+      "choman",
+      "haj-omran",
+      "rawanduz-mountains",
+      "tr-hakurk"
+     ],
+     "owner": "Mamluk Iraq",
+     "source": {
+      "title": "Mamluk dynasty of Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_of_Iraq"
+     },
+     "hatch": {
+      "by": "Soran Emirate",
+      "since": "1813-01-01",
+      "occupied": true,
+      "note": "Held by Mir Muhammad of Rawanduz, \"the blind pasha\", whose Kurdish emirate of Soran no longer obeyed the Ottoman governors",
+      "source": {
+       "title": "Soran Emirate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "IRQ-3050",
+      "makhmur"
+     ],
+     "owner": "Mamluk Iraq",
+     "source": {
+      "title": "Mamluk dynasty of Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_of_Iraq"
+     },
+     "hatch": {
+      "by": "Soran Emirate",
+      "since": "1823-06-30",
+      "occupied": true,
+      "note": "Held by Mir Muhammad of Rawanduz, \"the blind pasha\", whose Kurdish emirate of Soran no longer obeyed the Ottoman governors",
+      "source": {
+       "title": "Soran Emirate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-06-30",
+   "what": "Mir Muhammad of Soran takes Erbil, Koy Sanjaq and Altun Kupri (rough date and lines)",
+   "source": {
+    "title": "Soran Emirate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soran_Emirate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "IRQ-3050",
+      "makhmur"
+     ],
+     "owner": "Mamluk Iraq",
+     "source": {
+      "title": "Mamluk dynasty of Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_of_Iraq"
+     }
+    }
+   ]
+  }
+ ]
+}
