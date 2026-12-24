@@ -75,6 +75,7 @@
    "pieces": [
     "GMB",
     "MDV",
+    "fuvahmulah",
     "MLT",
     "ZMB",
     "MWI",
@@ -1826,6 +1827,70 @@
    ]
   },
   {
+   "date": "1963-11-01",
+   "what": "Fuvahmulah, the last atoll of the United Suvadive Republic, submits to the Maldivian government",
+   "source": {
+    "title": "United Suvadive Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Suvadive_Republic"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fuvahmulah"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Maldives (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maldives"
+     },
+     "territory": "Maldives",
+     "hatch": {
+      "by": "United Suvadive Republic",
+      "since": "1961-06-18",
+      "occupied": true,
+      "note": "Part of the United Suvadive Republic, retaken by Malé in 1959, rose again in June 1961",
+      "source": {
+       "title": "United Suvadive Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Suvadive_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1963-09-23",
+   "what": "Britain drops the United Suvadive Republic and Addu Atoll returns to the Maldivian government",
+   "source": {
+    "title": "Abdullah Afeef (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Abdullah_Afeef"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MDV-5243"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Maldives (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maldives"
+     },
+     "territory": "Maldives",
+     "hatch": {
+      "by": "United Suvadive Republic",
+      "since": "1959-01-03",
+      "occupied": true,
+      "note": "Broke away from Malé on 3 January 1959 as the heart of the United Suvadive Republic, which no country recognised",
+      "source": {
+       "title": "United Suvadive Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/United_Suvadive_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1963-09-16",
    "what": "Malaya joins with Singapore, Sarawak and North Borneo (Sabah) to form Malaysia",
    "source": {
@@ -1992,6 +2057,39 @@
    ]
   },
   {
+   "date": "1962-02-04",
+   "what": "Prime Minister Ibrahim Nasir retakes Huvadhu Atoll and empties the island of Thinadhoo",
+   "source": {
+    "title": "Depopulation of Havaru Thinadhoo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Depopulation_of_Havaru_Thinadhoo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MDV-5240",
+      "MDV-5241"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Maldives (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maldives"
+     },
+     "territory": "Maldives",
+     "hatch": {
+      "by": "United Suvadive Republic",
+      "since": "1961-06-14",
+      "occupied": true,
+      "note": "Part of the United Suvadive Republic, retaken by Malé in July 1959, rose again in June 1961",
+      "source": {
+       "title": "Depopulation of Havaru Thinadhoo (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Depopulation_of_Havaru_Thinadhoo"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1961-12-09",
    "what": "Tanganyika, a UN trust territory under British administration, becomes independent",
    "source": {
@@ -2078,6 +2176,51 @@
       "url": "https://en.wikipedia.org/wiki/Kuwait"
      },
      "territory": "Kuwait"
+    }
+   ]
+  },
+  {
+   "date": "1961-06-18",
+   "what": "Fuvahmulah rises against Malé again and rejoins the United Suvadive Republic",
+   "source": {
+    "title": "United Suvadive Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Suvadive_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fuvahmulah"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Maldives (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maldives"
+     },
+     "territory": "Maldives"
+    }
+   ]
+  },
+  {
+   "date": "1961-06-14",
+   "what": "Huvadhu Atoll rises against Malé again and rejoins the United Suvadive Republic",
+   "source": {
+    "title": "Depopulation of Havaru Thinadhoo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Depopulation_of_Havaru_Thinadhoo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MDV-5240",
+      "MDV-5241"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Maldives (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maldives"
+     },
+     "territory": "Maldives"
     }
    ]
   },
@@ -2285,6 +2428,28 @@
       "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
      },
      "territory": "Protectorate of South Arabia"
+    }
+   ]
+  },
+  {
+   "date": "1959-01-03",
+   "what": "Addu Atoll breaks away from the Maldives; Huvadhu and Fuvahmulah join it in the United Suvadive Republic until July 1959",
+   "source": {
+    "title": "1959 Maldivian revolt referendum (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1959_Maldivian_revolt_referendum"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MDV-5243"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Maldives (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maldives"
+     },
+     "territory": "Maldives"
     }
    ]
   },
@@ -7710,8 +7875,8 @@
    "date": "1887-12-16",
    "what": "The Sultan of the Maldives accepts British protection",
    "source": {
-    "title": "Maldives (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Maldives"
+    "title": "Sultanate of the Maldive Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_the_Maldive_Islands"
    },
    "confidence": "exact",
    "before": [
@@ -7721,8 +7886,8 @@
      ],
      "owner": "Maldives",
      "source": {
-      "title": "Maldives (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Maldives"
+      "title": "Sultanate of the Maldive Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_the_Maldive_Islands"
      }
     }
    ]

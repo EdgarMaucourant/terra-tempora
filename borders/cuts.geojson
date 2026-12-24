@@ -95335,6 +95335,46 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fuvahmulah",
+    "from": "MDV-5242",
+    "keep": true,
+    "note": "Fuvahmulah, the whole one-island atoll, cut out only so that it is drawn however small",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       73.3,
+       -0.4
+      ],
+      [
+       73.6,
+       -0.4
+      ],
+      [
+       73.6,
+       -0.2
+      ],
+      [
+       73.3,
+       -0.2
+      ],
+      [
+       73.3,
+       -0.4
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
