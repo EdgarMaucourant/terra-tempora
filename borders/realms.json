@@ -194,7 +194,33 @@
   "fr": "État des Alaouites",
   "es": "Estado alauita",
   "group": "Mandate for Syria and the Lebanon",
-  "groupUntil": "1936-12-05"
+  "groupUntil": "1942-02-01",
+  "periods": [
+   {
+    "from": "1920-09-01",
+    "name": "Territory of the Alawites",
+    "wikipedia": "Alawite State",
+    "fr": "Territoire des Alaouites",
+    "es": "Territorio de los alauitas",
+    "note": "The Territory of the Alawites, set up by France on 2 September 1920"
+   },
+   {
+    "from": "1922-07-01",
+    "name": "Alawite State",
+    "wikipedia": "Alawite State",
+    "fr": "État des Alaouites",
+    "es": "Estado alauita",
+    "note": "A state, in a federation with Damascus and Aleppo until the end of 1924"
+   },
+   {
+    "from": "1930-05-14",
+    "name": "Government of Latakia",
+    "wikipedia": "Alawite State",
+    "fr": "Gouvernement de Lattaquié",
+    "es": "Gobierno de Latakia",
+    "note": "Called the Government of Latakia from 1930; part of Syria from 1936 to 1939 and again from 1942"
+   }
+  ]
  },
  "Albania": {
   "wikipedia": "Albania",
@@ -6136,7 +6162,25 @@
   "fr": "État du Djebel druze",
   "es": "Estado de Yábal al-Druz",
   "group": "Mandate for Syria and the Lebanon",
-  "groupUntil": "1936-12-02"
+  "groupUntil": "1942-02-01",
+  "periods": [
+   {
+    "from": "1921-05-01",
+    "name": "State of Suwayda",
+    "wikipedia": "Jabal Druze State",
+    "fr": "État de Soueïda",
+    "es": "Estado de Sueida",
+    "note": "Called the State of Suwayda from 1922"
+   },
+   {
+    "from": "1927-06-01",
+    "name": "Jabal Druze",
+    "wikipedia": "Jabal Druze State",
+    "fr": "Djebel druze",
+    "es": "Yábal al-Druz",
+    "note": "Renamed in 1927; part of Syria from 1936 to 1939 and again from 1942"
+   }
+  ]
  },
  "Jamaica": {
   "wikipedia": "Jamaica",
@@ -10255,7 +10299,97 @@
   "wikipedia": "Syria",
   "wikidata": "Q858",
   "fr": "Syrie",
-  "es": "Siria"
+  "es": "Siria",
+  "periods": [
+   {
+    "from": "1944-01-01",
+    "name": "Syria",
+    "wikipedia": "First Syrian Republic",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Governed by President Shukri al-Quwatli; the last French and British troops left on 17 April 1946"
+   },
+   {
+    "from": "1949-03-30",
+    "name": "Syria",
+    "wikipedia": "Second Syrian Republic",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "Republic, military rule",
+    "detailFr": "République, régime militaire",
+    "detailEs": "República, régimen militar",
+    "note": "Three coups in 1949; Adib Shishakli held power from the third one, in December 1949, until February 1954"
+   },
+   {
+    "from": "1954-02-25",
+    "name": "Syria",
+    "wikipedia": "Second Syrian Republic",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Shishakli flees in February 1954 and parliament returns, until the union with Egypt in 1958"
+   },
+   {
+    "from": "1961-09-28",
+    "name": "Syria",
+    "wikipedia": "Second Syrian Republic",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "The Syrian Arab Republic, out of the union with Egypt"
+   },
+   {
+    "from": "1963-03-08",
+    "name": "Syria",
+    "wikipedia": "Ba'athist Syria",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "One-party republic (Ba'ath, military rule)",
+    "detailFr": "République à parti unique (Baas, régime militaire)",
+    "detailEs": "República de partido único (Baaz, régimen militar)",
+    "note": "Ba'athist officers take power on 8 March 1963; Salah Jadid leads from the coup of February 1966"
+   },
+   {
+    "from": "1970-11-13",
+    "name": "Syria",
+    "wikipedia": "Ba'athist Syria",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "One-party republic, dictatorship of Hafez al-Assad",
+    "detailFr": "République à parti unique, dictature de Hafez el-Assad",
+    "detailEs": "República de partido único, dictadura de Háfez al-Ásad",
+    "note": "Hafez al-Assad takes power on 13 November 1970 and rules until his death on 10 June 2000"
+   },
+   {
+    "from": "2000-07-17",
+    "name": "Syria",
+    "wikipedia": "Ba'athist Syria",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "One-party republic, dictatorship of Bashar al-Assad",
+    "detailFr": "République à parti unique, dictature de Bachar el-Assad",
+    "detailEs": "República de partido único, dictadura de Bashar al-Ásad",
+    "note": "Bashar al-Assad follows his father; in the civil war from 2011 his government lost up to three quarters of the country"
+   },
+   {
+    "from": "2024-12-08",
+    "name": "Syria",
+    "wikipedia": "Syrian transitional government",
+    "fr": "Syrie",
+    "es": "Siria",
+    "detail": "Republic, transitional government (Ahmed al-Sharaa)",
+    "detailFr": "République, gouvernement de transition (Ahmed al-Charaa)",
+    "detailEs": "República, gobierno de transición (Ahmed al-Sharaa)",
+    "note": "The former rebels govern; Ahmed al-Sharaa is president from 29 January 2025, for a transition of five years set in March 2025"
+   }
+  ]
  },
  "São Tomé and Príncipe": {
   "wikipedia": "São Tomé and Príncipe",
@@ -17270,7 +17404,7 @@
   "es": "Estado Islámico",
   "notACountry": true,
   "hatchOnly": true,
-  "note": "The jihadist group led by Abu Bakr al-Baghdadi, which held up to a third of Iraq and much of Syria from 2014 to 2017"
+  "note": "The jihadist group led by Abu Bakr al-Baghdadi, which held up to a third of Iraq and nearly half of Syria. It lost its last town in Iraq in 2017 and its last village in Syria in March 2019"
  },
  "Saudi–Iraqi neutral zone": {
   "wikipedia": "Saudi Arabian–Iraqi neutral zone",
@@ -17298,5 +17432,90 @@
    }
   ],
   "note": "The kite-shaped desert between Iraq and Saudi Arabia left without a border from 1922 to 1981"
+ },
+ "Syrian opposition": {
+  "wikipedia": "Syrian opposition",
+  "fr": "Opposition syrienne",
+  "es": "Oposición siria",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The armed groups that fought the government of Bashar al-Assad from 2011: the Free Syrian Army, Islamist groups and, from 2017, mostly Hayat Tahrir al-Sham in Idlib. They took Damascus in December 2024",
+  "apartFrom": [
+   "Syria",
+   "Turkey",
+   "Islamic State"
+  ]
+ },
+ "Syrian Democratic Forces": {
+  "wikipedia": "Syrian Democratic Forces",
+  "fr": "Forces démocratiques syriennes",
+  "es": "Fuerzas Democráticas Sirias",
+  "notACountry": true,
+  "hatchOnly": true,
+  "periods": [
+   {
+    "from": "2012-07-19",
+    "name": "Kurdish forces (YPG)",
+    "wikipedia": "People's Defense Units",
+    "fr": "Forces kurdes (YPG)",
+    "es": "Fuerzas kurdas (YPG)",
+    "label": "Kurdish forces (YPG)",
+    "labelFr": "Forces kurdes (YPG)",
+    "labelEs": "Fuerzas kurdas (YPG)",
+    "note": "The People's Defense Units, the army of the main Kurdish party, the PYD"
+   },
+   {
+    "from": "2015-10-10",
+    "name": "Syrian Democratic Forces",
+    "wikipedia": "Syrian Democratic Forces",
+    "fr": "Forces démocratiques syriennes",
+    "es": "Fuerzas Democráticas Sirias",
+    "note": "The YPG with allied Arab and Assyrian groups"
+   }
+  ],
+  "note": "The Kurdish-led army of north-east Syria, called the YPG before October 2015. It fought the Islamic State with American help, held up to a third of Syria and dissolved itself in August 2026",
+  "apartFrom": [
+   "Syria",
+   "Turkey",
+   "Islamic State",
+   "Syrian opposition",
+   "Iraq"
+  ]
+ },
+ "Druze National Guard": {
+  "wikipedia": "National Guard (Suwayda)",
+  "fr": "Garde nationale druze",
+  "es": "Guardia Nacional drusa",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Druze armed groups that hold most of Suwayda governorate, under Sheikh Hikmat al-Hijri",
+  "apartFrom": [
+   "Syria",
+   "Israel"
+  ]
+ },
+ "Alawite rebels": {
+  "wikipedia": "Alawite revolt of 1919",
+  "fr": "Rebelles alaouites",
+  "es": "Rebeldes alauitas",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The fighters of Sheikh Saleh al-Ali, at war with the French from 1919 to 1921",
+  "apartFrom": [
+   "France",
+   "Syria"
+  ]
+ },
+ "Druze rebels": {
+  "wikipedia": "Great Syrian Revolt",
+  "fr": "Rebelles druzes",
+  "es": "Rebeldes drusos",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The fighters of Sultan al-Atrash, who began the Great Syrian Revolt against the French in July 1925",
+  "apartFrom": [
+   "France",
+   "Syria"
+  ]
  }
 }
