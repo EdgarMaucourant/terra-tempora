@@ -94283,6 +94283,136 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "geomundo",
+    "from": "KOR-2506",
+    "keep": true,
+    "note": "Geomundo (Port Hamilton), held by the British navy in 1885-87",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       127.4,
+       33.95
+      ],
+      [
+       127.2,
+       33.95
+      ],
+      [
+       127.2,
+       34.1
+      ],
+      [
+       127.4,
+       34.1
+      ],
+      [
+       127.4,
+       33.95
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kumsong-salient",
+    "from": "PRK-3308",
+    "note": "The land south of Kumsong, held by the UN side from October 1951 until the Chinese offensive of July 1953 (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       127.5,
+       38.2
+      ],
+      [
+       127.51,
+       38.32
+      ],
+      [
+       127.57,
+       38.375
+      ],
+      [
+       127.66,
+       38.385
+      ],
+      [
+       127.76,
+       38.365
+      ],
+      [
+       127.84,
+       38.33
+      ],
+      [
+       127.87,
+       38.2
+      ],
+      [
+       127.5,
+       38.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cho-do",
+    "from": "PRK-3304",
+    "note": "Cho-do, off the coast of Hwanghae, held by the UN side until the armistice of 1953",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       124.95,
+       38.4
+      ],
+      [
+       124.75,
+       38.4
+      ],
+      [
+       124.75,
+       38.62
+      ],
+      [
+       124.95,
+       38.62
+      ],
+      [
+       124.95,
+       38.4
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
