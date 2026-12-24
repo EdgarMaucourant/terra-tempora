@@ -1,4 +1,4 @@
-import { geoArea, geoContains, geoEqualEarth, geoEquirectangular, geoGraticule10, geoMercator, geoNaturalEarth1, geoPath, type GeoPermissibleObjects, type GeoProjection } from "d3-geo";
+import { geoArea, geoContains, geoEqualEarth, geoEquirectangular, geoGraticule10, geoMercator, geoNaturalEarth1, geoPath, type GeoPath, type GeoPermissibleObjects, type GeoProjection } from "d3-geo";
 import { geoCylindricalEqualArea, geoEckert4, geoMiller, geoMollweide, geoRobinson, geoWinkel3 } from "d3-geo-projection";
 import type { Feature, MultiLineString, MultiPolygon, Polygon } from "geojson";
 import { feature } from "topojson-client";
@@ -40,6 +40,7 @@ const HOVER_FILL_ALPHA = 0.62;
 /** The least area (km²) of a realm named at the starting zoom (see PolityLayer). */
 const CONTEXT_LABEL_AREA = 150_000;
 /** The outline and name of a group of territories (French West Africa). */
+const SEA_COLOR = "#0f2131";
 const GROUP_COLOR = "#f2d48a";
 const MIN_ZOOM = 0.8;
 // Close enough to see Macau or Gibraltar on the flat map, as on the globe.
@@ -474,6 +475,20 @@ export class MapView {
     if (bottom < mid) this.ty += mid - bottom;
   }
 
+  /** The lakes of the year, a border crossing one still showing through; or the land that was still sea. */
+  private drawLakes(ctx: CanvasRenderingContext2D, path: GeoPath, sea: boolean) {
+    ctx.fillStyle = sea ? SEA_COLOR : LAKE_COLOR;
+    for (const { lake, shape } of this.lakes) {
+      const opacity = !!lake.sea === sea ? lakeOpacity(lake, this.year) : 0;
+      if (opacity <= 0.002) continue;
+      ctx.beginPath();
+      path(shape);
+      ctx.globalAlpha = (sea ? 1 : LAKE_ALPHA) * opacity;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+
   private drawNow() {
     if (!this.active || !this.width) return;
     this.clampPan();
@@ -486,7 +501,7 @@ export class MapView {
     // Sea, graticule and land.
     ctx.beginPath();
     path({ type: "Sphere" });
-    ctx.fillStyle = "#0f2131";
+    ctx.fillStyle = SEA_COLOR;
     ctx.fill();
     ctx.beginPath();
     path(geoGraticule10());
@@ -502,6 +517,8 @@ export class MapView {
       ctx.lineWidth = 0.6;
       ctx.stroke();
     }
+    // Land of today that was still sea (the Zuiderzee).
+    this.drawLakes(ctx, path, true);
 
     // Land not reviewed yet, then the realms (greyed ones first, highlighted
     // on top), then the hatching of land held by another state than its owner.
@@ -625,17 +642,7 @@ export class MapView {
       if (opacity > 0.5) this.drawn.push({ p, shape });
     }
 
-    // Lakes over the realms, a border crossing one still showing through.
-    ctx.fillStyle = LAKE_COLOR;
-    for (const { lake, shape } of this.lakes) {
-      const opacity = lakeOpacity(lake, this.year);
-      if (opacity <= 0.002) continue;
-      ctx.beginPath();
-      path(shape);
-      ctx.globalAlpha = LAKE_ALPHA * opacity;
-      ctx.fill();
-    }
-    ctx.globalAlpha = 1;
+    this.drawLakes(ctx, path, false);
 
     // Groups of territories (French West Africa): an outline over their
     // members, which clicks pass through.
