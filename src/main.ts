@@ -1130,7 +1130,8 @@ function hoverRealm(p: Polity | null | undefined, x: number, y: number) {
   // Federation stood from 1958 to 1962, whatever the United Kingdom did.
   const own = (under && civs?.ofRealm(under.name)) || (p.partOf ? civs?.ofRealm(p.name) : undefined);
   // Jamaica as a British colony gives its colonial years; as a country, its own (1962 on).
-  const span = own ? (p.partOf && own.partOfYears ? own.partOfYears : civYears(own)) : civYears(civ);
+  const other = p.partOf ? own?.partOfOthers?.find((o) => o.name === p.partOf) : undefined;
+  const span = other ? [other.from, other.to] : own ? (p.partOf && own.partOfYears ? own.partOfYears : civYears(own)) : civYears(civ);
   const years = formatRange(span[0], span[1]);
   // A member of a group says so: the Kingdom of Spain in 1530 is part of the Spanish Empire.
   // The owner is not repeated: the name already says it, "Jersey (United Kingdom)".
@@ -1980,17 +1981,26 @@ const laneName = (c: Civilization) =>
 /**
  * The names along a lane: the realm's periods, and for a realm that was a
  * territory before it stood alone, "Bahrain (part of United Kingdom)" over
- * those years only.
+ * those years only. Qatar had two such owners, Bahrain and then the United
+ * Kingdom, each over its own years.
  */
 function lanePeriods(c: Civilization): Lane["periods"] {
   const periods = c.periods?.map((p) => ({ ...p, name: placeName(p.name) }));
-  const span = c.partOfYears;
-  if (!c.partOf || !span) return periods;
-  const owner = placeName(c.partOf);
+  if (!c.partOf || !c.partOfYears) return periods;
+  const [first, last] = c.partOfYears;
+  return [...(c.partOfOthers ?? []), { from: first, to: last, name: c.partOf }].reduce(
+    (lane, owner) => partOfOver(lane, owner),
+    periods ?? [{ from: c.from, to: c.to, name: placeName(c.name) }],
+  );
+}
+
+/** The periods of a lane with "part of" its owner written over the owner's years. */
+function partOfOver(periods: NonNullable<Lane["periods"]>, span: { from: number; to: number; name: string }) {
+  const owner = placeName(span.name);
   const out: NonNullable<Lane["periods"]> = [];
-  for (const p of periods ?? [{ from: c.from, to: c.to, name: placeName(c.name) }]) {
-    const from = Math.max(p.from, span[0]);
-    const to = Math.min(p.to, span[1]);
+  for (const p of periods) {
+    const from = Math.max(p.from, span.from);
+    const to = Math.min(p.to, span.to);
     if (from > to) {
       out.push(p);
       continue;
