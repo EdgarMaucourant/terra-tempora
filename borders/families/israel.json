@@ -1,0 +1,1173 @@
+{
+ "family": "Israel",
+ "note": "Israel walked back from 2026 to 1815, taken over from the United Kingdom rebuild: independent from May 1948, under British mandate from 1920 (Metula and the Huleh valley under French administration until 1924), Ottoman before, with British troops from 1917 and Egyptian rule in 1831-40. The end of 1948 is drawn along the front lines. Also the land Israel held outside its borders: the Sinai in 1948-49, 1956-57 and, given back in steps, 1967-82, the west bank of the Suez Canal in 1973-74, and a strip of the Araba valley until 1995. The Golan Heights are in the Syrian rebuild, the south of Lebanon in the Lebanese one, and the West Bank and Gaza are not rebuilt yet",
+ "reviewed": [
+  {
+   "pieces": [
+    "EGY-1557",
+    "EGY-1558",
+    "ISR-3053",
+    "ISR-3054",
+    "ISR-3055",
+    "ISR-3056",
+    "ISR-3057",
+    "ISR-3058",
+    "abu-ageila",
+    "abu-rudeis",
+    "adabiya",
+    "araba-aqaba",
+    "araba-tafilah",
+    "canal-east",
+    "ein-gedi",
+    "el-arish",
+    "faluja",
+    "fayid",
+    "huleh-finger",
+    "little-triangle",
+    "mishmar-hayarden",
+    "negev-south",
+    "sharon",
+    "sinai-centre",
+    "sinai-passes",
+    "sinai-south-west",
+    "suez-east",
+    "wadi-ara",
+    "wadi-ara-north"
+   ],
+   "from": 1815,
+   "why": "Israel: today's districts rebuilt back to 1815, and the parts of Egypt and Jordan held by Israel at some time"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1995-02-09",
+   "what": "Israel gives Jordan back the land it had fenced in along the Araba valley, under the peace treaty (rough line)",
+   "source": {
+    "title": "Israel, Jordan mark border in Arava in official ceremony (Jewish Telegraphic Agency)",
+    "url": "https://www.jta.org/archive/israel-jordan-mark-border-in-arava-in-official-ceremony"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "araba-aqaba",
+      "araba-tafilah"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Jordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jordan"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1968-07-01",
+      "occupied": true,
+      "note": "Jordanian land fenced in and farmed by Israel from the years after the Six-Day War, some 300 square kilometres along the valley, given back under the peace treaty of 1994",
+      "source": {
+       "title": "Israel, Jordan mark border in Arava in official ceremony (Jewish Telegraphic Agency)",
+       "url": "https://www.jta.org/archive/israel-jordan-mark-border-in-arava-in-official-ceremony"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1982-04-25",
+   "what": "Israel hands the last of the Sinai back to Egypt under the 1979 peace treaty",
+   "source": {
+    "title": "Egypt–Israel peace treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egypt–Israel_peace_treaty"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "EGY-1557",
+      "EGY-1558",
+      "abu-ageila"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until April 1982, the last step of the peace treaty with Egypt. The beach of Taba followed in 1989",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1980-01-25",
+   "what": "Israel falls back to a line from El Arish to Ras Mohammed: Egypt has two thirds of the Sinai (rough line)",
+   "source": {
+    "title": "Egypt–Israel peace treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egypt–Israel_peace_treaty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sinai-centre"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until January 1980, under the peace treaty with Egypt",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-11-15",
+   "what": "Israel gives back the south-west of the Sinai with Saint Catherine's Monastery and the Alma oilfield, in steps since July (rough line)",
+   "source": {
+    "title": "Egypt–Israel peace treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egypt–Israel_peace_treaty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sinai-south-west"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until November 1979, under the peace treaty with Egypt",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-05-25",
+   "what": "Israel gives El Arish and the north coast of the Sinai back to Egypt (rough line)",
+   "source": {
+    "title": "Egypt–Israel peace treaty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egypt–Israel_peace_treaty"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "el-arish"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until May 1979, the first step of the peace treaty with Egypt",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1976-02-22",
+   "what": "Israel leaves the Mitla and Gidi passes, and United Nations troops move in between the armies (rough date and line)",
+   "source": {
+    "title": "Sinai Interim Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sinai_Interim_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sinai-passes"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until the second agreement with Egypt, carried out in February 1976",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1975-11-30",
+   "what": "Israel gives the oilfields of Ras Sudr and Abu Rudeis back to Egypt (rough date and line)",
+   "source": {
+    "title": "Sinai Interim Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sinai_Interim_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "abu-rudeis"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until the second agreement with Egypt, in 1975",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1974-02-21",
+   "what": "Israel leaves the west bank of the Suez Canal under the first disengagement agreement",
+   "source": {
+    "title": "Yom Kippur War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "adabiya",
+      "fayid"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Egypt"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1973-10-24",
+      "occupied": true,
+      "note": "Taken by Israel in the last days of the Yom Kippur War, and left under the agreement of January 1974",
+      "source": {
+       "title": "Yom Kippur War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1973-10-24",
+   "what": "The Yom Kippur War ends with Egypt on the east bank of the Suez Canal and Israel on the west bank around Suez (rough lines)",
+   "source": {
+    "title": "Yom Kippur War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "adabiya",
+      "fayid"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Egypt"
+     }
+    },
+    {
+     "pieces": [
+      "canal-east",
+      "suez-east"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Egypt"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1967-06-10",
+      "occupied": true,
+      "note": "Occupied by Israel in the Six-Day War of June 1967, until Egypt crossed the Suez Canal in October 1973",
+      "source": {
+       "title": "Israeli occupation of the Sinai Peninsula (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1968-07-01",
+   "what": "Israel starts to fence in and farm Jordanian land along the Araba valley (rough date and line)",
+   "source": {
+    "title": "Israel, Jordan mark border in Arava in official ceremony (Jewish Telegraphic Agency)",
+    "url": "https://www.jta.org/archive/israel-jordan-mark-border-in-arava-in-official-ceremony"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "araba-aqaba",
+      "araba-tafilah"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Jordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jordan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1967-06-10",
+   "what": "Israel takes the Sinai in the Six-Day War",
+   "source": {
+    "title": "Six-Day War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Six-Day_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "canal-east",
+      "suez-east"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Egypt"
+     }
+    },
+    {
+     "pieces": [
+      "EGY-1557",
+      "EGY-1558",
+      "abu-ageila",
+      "abu-rudeis",
+      "el-arish",
+      "sinai-centre",
+      "sinai-passes",
+      "sinai-south-west"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1957-03-08",
+   "what": "Israel withdraws from the Sinai and the Gaza Strip, handing over to UN forces",
+   "source": {
+    "title": "Suez Crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "EGY-1557",
+      "EGY-1558",
+      "abu-ageila",
+      "abu-rudeis",
+      "el-arish",
+      "sinai-centre",
+      "sinai-south-west"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1956-11-02",
+      "occupied": true,
+      "note": "Occupied by Israel in the Suez Crisis. Most of the Sinai was handed to United Nations troops in January 1957, and Sharm el-Sheikh in March",
+      "source": {
+       "title": "Suez Crisis (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1956-12-03",
+   "what": "Israel pulls back about 50 kilometres from the Suez Canal, and United Nations troops follow (rough line)",
+   "source": {
+    "title": "Suez Crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sinai-passes"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1956-11-02",
+      "occupied": true,
+      "note": "Occupied by Israel in the Suez Crisis, until December 1956",
+      "source": {
+       "title": "Suez Crisis (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1956-11-02",
+   "what": "Israel occupies the Gaza Strip and the Sinai in the Suez Crisis",
+   "source": {
+    "title": "Suez Crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "EGY-1557",
+      "EGY-1558",
+      "abu-ageila",
+      "abu-rudeis",
+      "el-arish",
+      "sinai-centre",
+      "sinai-passes",
+      "sinai-south-west"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-07-20",
+   "what": "Israel and Syria sign an armistice: Syria leaves the west bank of the Jordan, which becomes a demilitarised zone (rough line)",
+   "source": {
+    "title": "1949 Armistice Agreements (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1949_Armistice_Agreements"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mishmar-hayarden"
+     ],
+     "owner": "Israel",
+     "source": {
+      "title": "Israel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Israel"
+     },
+     "hatch": {
+      "by": "Syria",
+      "since": "1948-06-10",
+      "occupied": true,
+      "note": "Taken by Syria in the first Arab–Israeli war, and turned into a demilitarised zone by the armistice of July 1949",
+      "source": {
+       "title": "1949 Armistice Agreements (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1949_Armistice_Agreements"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-04-03",
+   "what": "Israel and Jordan sign an armistice: Israel receives Wadi Ara and the east of the Sharon plain, held by the Iraqi army until then (rough line)",
+   "source": {
+    "title": "1949 Armistice Agreements (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1949_Armistice_Agreements"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "little-triangle",
+      "wadi-ara",
+      "wadi-ara-north"
+     ],
+     "owner": "Jordan",
+     "territory": "West Bank",
+     "source": {
+      "title": "Triangle (Israel) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Triangle_(Israel)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-03-10",
+   "what": "Israel takes the south of the Negev, down to the Red Sea, and Ein Gedi on the Dead Sea; the Jordanian posts withdraw (rough lines)",
+   "source": {
+    "title": "Operation Uvda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Uvda"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ein-gedi"
+     ],
+     "owner": "Jordan",
+     "territory": "West Bank",
+     "source": {
+      "title": "Ein Gedi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ein_Gedi"
+     }
+    },
+    {
+     "pieces": [
+      "negev-south"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Operation Uvda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Operation_Uvda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-02-26",
+   "what": "The Egyptian brigade besieged at Faluja goes home under the armistice with Egypt (rough line)",
+   "source": {
+    "title": "1949 Armistice Agreements (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1949_Armistice_Agreements"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "faluja"
+     ],
+     "owner": "Israel",
+     "source": {
+      "title": "Israel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Israel"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1948-10-16",
+      "occupied": true,
+      "note": "Held by an Egyptian brigade besieged by Israel; Gamal Abdel Nasser was one of its officers",
+      "source": {
+       "title": "Al-Faluja (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Al-Faluja"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1949-01-07",
+   "what": "Israeli troops leave the Sinai at the end of Operation Horev (rough date and line)",
+   "source": {
+    "title": "Operation Horev (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Horev"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "abu-ageila"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     },
+     "hatch": {
+      "by": "Israel",
+      "since": "1948-12-29",
+      "occupied": true,
+      "note": "Taken by Israel in Operation Horev, and left in the first days of 1949 after Britain threatened to step in",
+      "source": {
+       "title": "Operation Horev (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Horev"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-12-29",
+   "what": "Israeli troops cross into the Sinai, take Abu Ageila and reach the airfield of El Arish (rough line)",
+   "source": {
+    "title": "Operation Horev (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Horev"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "abu-ageila"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Sinai Peninsula (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-10-16",
+   "what": "Israel cuts off an Egyptian brigade around Faluja (rough line)",
+   "source": {
+    "title": "Operation Yoav (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Yoav"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "faluja"
+     ],
+     "owner": "Israel",
+     "source": {
+      "title": "Israel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Israel"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-06-10",
+   "what": "Syria takes Mishmar HaYarden, west of the Jordan (rough line)",
+   "source": {
+    "title": "1948 Arab–Israeli War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mishmar-hayarden"
+     ],
+     "owner": "Israel",
+     "source": {
+      "title": "Israel (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Israel"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-05-15",
+   "what": "The British mandate ends and Israel declares independence; war follows with its Arab neighbours (drawn along the front of the end of 1948, rough lines)",
+   "source": {
+    "title": "1948 Arab–Israeli War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ISR-3053",
+      "ISR-3054",
+      "ISR-3055",
+      "ISR-3056",
+      "ISR-3057",
+      "ISR-3058",
+      "ein-gedi",
+      "faluja",
+      "huleh-finger",
+      "little-triangle",
+      "mishmar-hayarden",
+      "negev-south",
+      "sharon",
+      "wadi-ara",
+      "wadi-ara-north"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Mandatory Palestine",
+     "source": {
+      "title": "Mandatory Palestine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-07-01",
+      "trust": true,
+      "note": "Administered by the United Kingdom under a League of Nations mandate",
+      "source": {
+       "title": "Mandate for Palestine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
+      },
+      "confirmed": "1923-09-29"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-04-01",
+   "what": "Metula, the Huleh valley and some twenty villages pass from French to British administration, under the border agreement of March 1923 (rough line)",
+   "source": {
+    "title": "Paulet–Newcombe Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Paulet–Newcombe_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "huleh-finger"
+     ],
+     "owner": "France",
+     "territory": "Mandatory Lebanon",
+     "source": {
+      "title": "Galilee Panhandle (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Galilee_Panhandle"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-09-01",
+      "trust": true,
+      "note": "Administered by France under a League of Nations mandate from 1920",
+      "source": {
+       "title": "Mandate for Syria and the Lebanon (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
+      },
+      "confirmed": "1923-09-29"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-09-01",
+   "what": "France proclaims Greater Lebanon, and still runs the Huleh valley with it (rough line)",
+   "source": {
+    "title": "Greater Lebanon (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Greater_Lebanon"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "huleh-finger"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Occupied Enemy Territory Administration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1918-10-08",
+      "note": "Occupied Enemy Territory Administration, under French control. Bands of Arab fighters roamed the area, and attacked Tel Hai in March 1920",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-01",
+   "what": "A British civil administration under Herbert Samuel replaces military rule in Palestine; the mandate also covers the lands east of the Jordan",
+   "source": {
+    "title": "Mandatory Palestine (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISR-3053",
+      "ein-gedi",
+      "faluja",
+      "negev-south"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1917-10-31",
+      "note": "Taken from the Ottoman Empire by British forces (Beersheba, 31 October 1917) and run as Occupied Enemy Territory until July 1920",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ISR-3055",
+      "ISR-3057"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1917-11-16",
+      "note": "Taken from the Ottoman Empire by British forces (Jaffa, 16 November 1917) and run as Occupied Enemy Territory until July 1920",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ISR-3058"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1917-12-09",
+      "note": "Taken from the Ottoman Empire by British forces (Jerusalem, 9 December 1917) and run as Occupied Enemy Territory until July 1920",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "little-triangle",
+      "sharon"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1918-09-20",
+      "note": "Taken from the Ottoman Empire by British forces (battle of Megiddo, September 1918) and run as Occupied Enemy Territory until July 1920",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ISR-3054",
+      "ISR-3056",
+      "mishmar-hayarden",
+      "wadi-ara",
+      "wadi-ara-north"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1918-09-23",
+      "note": "Taken from the Ottoman Empire by British forces (Haifa and Acre, 23 September 1918) and run as Occupied Enemy Territory until July 1920",
+      "source": {
+       "title": "Occupied Enemy Territory Administration (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-08",
+   "what": "French troops land at Beirut and take over the north of the Galilee with Lebanon (rough line)",
+   "source": {
+    "title": "Occupied Enemy Territory Administration (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "huleh-finger"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Occupied Enemy Territory Administration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-09-23",
+   "what": "British forces take Haifa and Acre after the battle of Megiddo",
+   "source": {
+    "title": "Battle of Megiddo (1918) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISR-3054",
+      "ISR-3056",
+      "mishmar-hayarden",
+      "wadi-ara",
+      "wadi-ara-north"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-09-20",
+   "what": "British forces take the north of the Sharon plain in the battle of Megiddo (rough line)",
+   "source": {
+    "title": "Battle of Megiddo (1918) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "little-triangle",
+      "sharon"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-12-09",
+   "what": "British forces take Jerusalem",
+   "source": {
+    "title": "Battle of Jerusalem (1917) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Jerusalem_(1917)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISR-3058"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-11-16",
+   "what": "British forces take Jaffa",
+   "source": {
+    "title": "Battle of Mughar Ridge (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mughar_Ridge"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISR-3055",
+      "ISR-3057"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-10-31",
+   "what": "British and Australian forces take Beersheba",
+   "source": {
+    "title": "Battle of Beersheba (1917) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Beersheba_(1917)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ISR-3053",
+      "ein-gedi",
+      "faluja",
+      "negev-south"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-12-29",
+   "what": "The European powers force Muhammad Ali to give up Syria, and the Egyptian army leaves Palestine by way of Gaza in the winter of 1840-41 (rough date)",
+   "source": {
+    "title": "Oriental Crisis of 1840 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "huleh-finger"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Occupied Enemy Territory Administration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1831-11-17",
+      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, and held until 1840",
+      "source": {
+       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ISR-3053",
+      "ISR-3054",
+      "ISR-3055",
+      "ISR-3056",
+      "ISR-3057",
+      "ISR-3058",
+      "ein-gedi",
+      "faluja",
+      "little-triangle",
+      "mishmar-hayarden",
+      "negev-south",
+      "sharon",
+      "wadi-ara",
+      "wadi-ara-north"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1831-11-17",
+      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, and held until 1840",
+      "source": {
+       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-11-17",
+   "what": "Ibrahim Pasha of Egypt lands at Jaffa and takes Haifa; Gaza, Jerusalem and Nablus submit. Only Acre resists, until May 1832 (rough date)",
+   "source": {
+    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "huleh-finger"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Occupied Enemy Territory Administration (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+     }
+    },
+    {
+     "pieces": [
+      "ISR-3053",
+      "ISR-3054",
+      "ISR-3055",
+      "ISR-3056",
+      "ISR-3057",
+      "ISR-3058",
+      "ein-gedi",
+      "faluja",
+      "little-triangle",
+      "mishmar-hayarden",
+      "negev-south",
+      "sharon",
+      "wadi-ara",
+      "wadi-ara-north"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  }
+ ]
+}

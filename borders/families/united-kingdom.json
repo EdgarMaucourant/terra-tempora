@@ -122,12 +122,6 @@
   },
   {
    "pieces": [
-    "ISR-3053",
-    "ISR-3054",
-    "ISR-3055",
-    "ISR-3056",
-    "ISR-3057",
-    "ISR-3058",
     "WEB+00?",
     "east-jerusalem",
     "GAZ+00?",
@@ -137,7 +131,7 @@
     "EGY"
    ],
    "from": 1815,
-   "why": "Mandatory Palestine and Transjordan, and what became of them: Israel, the West Bank, the Gaza Strip, Jordan, and the Sinai occupied by Israel; Kuwait, occupied by Iraq in 1990-91; Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
+   "why": "The West Bank, East Jerusalem and the Gaza Strip, Transjordan and Jordan (Israel, and the land it held in the Sinai and the Araba, have their own rebuild); Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
   },
   {
    "pieces": [
@@ -462,37 +456,6 @@
      },
      "map": "https://commons.wikimedia.org/wiki/File:LocationSt.Kitts Nevis Anguilla.PNG",
      "territory": "Saint Christopher-Nevis-Anguilla"
-    }
-   ]
-  },
-  {
-   "date": "1982-04-25",
-   "what": "Israel hands the last of the Sinai back to Egypt under the 1979 peace treaty",
-   "source": {
-    "title": "Egypt–Israel peace treaty (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Egypt–Israel_peace_treaty"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "EGY-1558",
-      "EGY-1557"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Sinai Peninsula (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
-     },
-     "hatch": {
-      "by": "Israel",
-      "since": "1967-06-10",
-      "note": "Occupied by Israel in the Six-Day War of June 1967",
-      "source": {
-       "title": "Israeli-occupied territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
-      }
-     }
     }
    ]
   },
@@ -1334,17 +1297,6 @@
       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
      },
      "territory": "Gaza Strip"
-    },
-    {
-     "pieces": [
-      "EGY-1558",
-      "EGY-1557"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Sinai Peninsula (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
-     }
     }
    ]
   },
@@ -2544,26 +2496,6 @@
        "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
       }
      }
-    },
-    {
-     "pieces": [
-      "EGY-1558",
-      "EGY-1557"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Sinai Peninsula (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
-     },
-     "hatch": {
-      "by": "Israel",
-      "since": "1956-11-02",
-      "note": "Occupied by Israel in the Suez Crisis, until March 1957",
-      "source": {
-       "title": "Suez Crisis (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-      }
-     }
     }
    ]
   },
@@ -2642,17 +2574,6 @@
       "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
      },
      "territory": "Gaza Strip"
-    },
-    {
-     "pieces": [
-      "EGY-1558",
-      "EGY-1557"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Sinai Peninsula (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sinai_Peninsula"
-     }
     }
    ]
   },
@@ -2893,12 +2814,6 @@
    "before": [
     {
      "pieces": [
-      "ISR-3053",
-      "ISR-3054",
-      "ISR-3055",
-      "ISR-3056",
-      "ISR-3057",
-      "ISR-3058",
       "WEB+00?",
       "east-jerusalem",
       "GAZ+00?"
@@ -4263,7 +4178,8 @@
     {
      "pieces": [
       "JOR-849",
-      "JOR-853"
+      "JOR-853",
+      "araba-aqaba"
      ],
      "owner": "Kingdom of Hejaz",
      "source": {
@@ -4357,7 +4273,8 @@
       "JOR-851",
       "JOR-860",
       "JOR-855",
-      "JOR-856"
+      "JOR-856",
+      "araba-tafilah"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -4454,31 +4371,13 @@
       "JOR-851",
       "JOR-860",
       "JOR-855",
-      "JOR-856"
+      "JOR-856",
+      "araba-tafilah"
      ],
      "owner": "Arab Kingdom of Syria",
      "source": {
       "title": "Arab Kingdom of Syria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
-     }
-    },
-    {
-     "pieces": [
-      "ISR-3053"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-10-31",
-      "note": "Taken from the Ottoman Empire by British forces (Beersheba, 31 October 1917) and run as Occupied Enemy Territory until July 1920",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
      }
     },
     {
@@ -4502,27 +4401,6 @@
     },
     {
      "pieces": [
-      "ISR-3057",
-      "ISR-3055"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-11-16",
-      "note": "Taken from the Ottoman Empire by British forces (Jaffa, 16 November 1917) and run as Occupied Enemy Territory until July 1920",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "ISR-3058",
       "east-jerusalem"
      ],
      "owner": "Turkey",
@@ -4553,26 +4431,6 @@
       "by": "United Kingdom",
       "since": "1918-09-20",
       "note": "Taken from the Ottoman Empire by British forces at the battle of Megiddo (Nablus, 20 September 1918); the front had run north of Jerusalem since December 1917",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "ISR-3054",
-      "ISR-3056"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1918-09-23",
-      "note": "Taken from the Ottoman Empire by British forces after Megiddo (Haifa and Acre, 23 September 1918) and run as Occupied Enemy Territory until July 1920",
       "source": {
        "title": "Occupied Enemy Territory Administration (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
@@ -4824,7 +4682,8 @@
       "JOR-851",
       "JOR-860",
       "JOR-855",
-      "JOR-856"
+      "JOR-856",
+      "araba-tafilah"
      ],
      "owner": "Turkey",
      "source": {
@@ -4840,28 +4699,6 @@
      "source": {
       "title": "Ottoman Syria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-09-23",
-   "what": "British forces take Haifa and Acre after the battle of Megiddo",
-   "source": {
-    "title": "Battle of Megiddo (1918) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ISR-3054",
-      "ISR-3056"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Megiddo (1918) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
      }
     }
    ]
@@ -4898,7 +4735,6 @@
    "before": [
     {
      "pieces": [
-      "ISR-3058",
       "east-jerusalem"
      ],
      "owner": "Turkey",
@@ -4975,28 +4811,6 @@
    ]
   },
   {
-   "date": "1917-11-16",
-   "what": "British forces take Jaffa",
-   "source": {
-    "title": "Battle of Mughar Ridge (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Mughar_Ridge"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ISR-3057",
-      "ISR-3055"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Mughar Ridge (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Mughar_Ridge"
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-11-07",
    "what": "British forces take Gaza at the third attempt",
    "source": {
@@ -5018,27 +4832,6 @@
    ]
   },
   {
-   "date": "1917-10-31",
-   "what": "British and Australian forces take Beersheba",
-   "source": {
-    "title": "Battle of Beersheba (1917) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Beersheba_(1917)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ISR-3053"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Beersheba (1917) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Beersheba_(1917)"
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-07-06",
    "what": "Arab forces of the Hejaz take Aqaba from the Ottoman Empire",
    "source": {
@@ -5049,7 +4842,8 @@
    "before": [
     {
      "pieces": [
-      "JOR-849"
+      "JOR-849",
+      "araba-aqaba"
      ],
      "owner": "Turkey",
      "source": {
@@ -5070,7 +4864,11 @@
    "before": [
     {
      "pieces": [
-      "EGY-1558"
+      "EGY-1558",
+      "abu-ageila",
+      "sinai-passes",
+      "el-arish",
+      "sinai-centre"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -5309,7 +5107,11 @@
    "before": [
     {
      "pieces": [
-      "EGY-1558"
+      "EGY-1558",
+      "abu-ageila",
+      "sinai-passes",
+      "el-arish",
+      "sinai-centre"
      ],
      "owner": "Khedivate of Egypt",
      "source": {
@@ -7901,7 +7703,11 @@
       "EGY",
       "EGY-1558",
       "SDN-149",
-      "suakin"
+      "suakin",
+      "abu-ageila",
+      "sinai-passes",
+      "el-arish",
+      "sinai-centre"
      ],
      "owner": "Khedivate of Egypt",
      "source": {
@@ -8478,6 +8284,38 @@
    ]
   },
   {
+   "date": "1840-12-29",
+   "what": "The European powers force Muhammad Ali to give up Syria, and the Egyptian army leaves Palestine by way of Gaza in the winter of 1840-41 (rough date)",
+   "source": {
+    "title": "Oriental Crisis of 1840 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "WEB+00?",
+      "east-jerusalem",
+      "GAZ+00?"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1831-11-17",
+      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, and held until 1840",
+      "source": {
+       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+      }
+     }
+    }
+   ]
+  },
+  {
    "date": "1839-01-19",
    "what": "British troops take Aden from the Sultan of Lahej",
    "source": {
@@ -8559,27 +8397,6 @@
      "source": {
       "title": "Reassertion of British sovereignty over the Falkland Islands (1833) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Reassertion_of_British_sovereignty_over_the_Falkland_Islands_(1833)"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1826-01-01",
-   "what": "Luis Vernet's settlers from Buenos Aires settle at Puerto Luis (Puerto Soledad), the first people on the islands since the Spanish garrison left in 1811; Buenos Aires had claimed them in 1820",
-   "source": {
-    "title": "Luis Vernet (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Luis_Vernet"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "FLK"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Falkland Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Falkland_Islands"
      }
     }
    ]
@@ -8676,6 +8493,29 @@
    ]
   },
   {
+   "date": "1831-11-17",
+   "what": "Ibrahim Pasha of Egypt lands at Jaffa and takes Haifa; Gaza, Jerusalem and Nablus submit. Only Acre resists, until May 1832 (rough date)",
+   "source": {
+    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "WEB+00?",
+      "east-jerusalem",
+      "GAZ+00?"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
    "date": "1826-08-01",
    "what": "Penang, Malacca and Singapore are joined as the Straits Settlements, governed from Penang",
    "source": {
@@ -8694,6 +8534,27 @@
       "url": "https://en.wikipedia.org/wiki/Straits_Settlements"
      },
      "territory": "Company rule in India"
+    }
+   ]
+  },
+  {
+   "date": "1826-01-01",
+   "what": "Luis Vernet's settlers from Buenos Aires settle at Puerto Luis (Puerto Soledad), the first people on the islands since the Spanish garrison left in 1811; Buenos Aires had claimed them in 1820",
+   "source": {
+    "title": "Luis Vernet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Luis_Vernet"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "FLK"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Falkland Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Falkland_Islands"
+     }
     }
    ]
   },
