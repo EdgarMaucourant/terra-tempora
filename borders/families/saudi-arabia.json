@@ -1,0 +1,1635 @@
+{
+ "family": "Saudi Arabia",
+ "note": "Saudi Arabia walked back from 2026 to 1815, with the Ottoman, Hashemite, Rashidi and other states whose land it took between 1902 and 1934. The Hejaz, al-Hasa, Asir and Jizan were taken over from the Ottoman rebuild. Land held only by Bedouin tribes (the northern desert, the steppe of the Utaybah, the Empty Quarter) has no owner until Ibn Saud ruled it. The neutral zones, Al-Wadiah and the land exchanged with the Emirates and Qatar are in the families of those countries.",
+ "reviewed": [
+  {
+   "pieces": [
+    "SAU-1096",
+    "SAU-1097",
+    "SAU-1098",
+    "SAU-845",
+    "SAU-846",
+    "SAU-847",
+    "SAU-848",
+    "SAU-861",
+    "SAU-862",
+    "SAU-885",
+    "SAU-886",
+    "SAU-887",
+    "SAU-888",
+    "empty-quarter",
+    "jawf-desert",
+    "jordan-until-1965",
+    "kaf",
+    "khurma",
+    "midian-coast",
+    "najran-desert",
+    "riyadh-sands",
+    "tayma",
+    "utaybah-steppe",
+    "yanbu-coast"
+   ],
+   "from": 1815,
+   "why": "Saudi Arabia, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "neutral-zone-south"
+   ],
+   "from": 1815,
+   "why": "The southern half of the Saudi–Iraqi neutral zone, before 1922"
+  },
+  {
+   "pieces": [
+    "tiran-sanafir",
+    "jordan-since-1965-maan",
+    "jordan-since-1965-aqaba",
+    "jordan-since-1965-amman"
+   ],
+   "from": 1815,
+   "why": "The islands handed over by Egypt in 2017 and the land given to Jordan in 1965"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2017-06-24",
+   "what": "Egypt hands the islands of Tiran and Sanafir over to Saudi Arabia",
+   "source": {
+    "title": "Tiran Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tiran_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "tiran-sanafir"
+     ],
+     "owner": "Egypt",
+     "source": {
+      "title": "Tiran Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tiran_Island"
+     },
+     "note": "Egyptian troops had been there since 1950"
+    }
+   ]
+  },
+  {
+   "date": "1965-11-04",
+   "what": "Jordan and Saudi Arabia exchange land: Jordan gains the coast south of Aqaba and the edge of Wadi Sirhan, Saudi Arabia the desert north-east of Tabuk",
+   "source": {
+    "title": "Jordan–Saudi Arabia border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jordan–Saudi_Arabia_border"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "jordan-until-1965"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Jordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jordan"
+     }
+    },
+    {
+     "pieces": [
+      "jordan-since-1965-amman",
+      "jordan-since-1965-aqaba",
+      "jordan-since-1965-maan"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Kingdom of Hejaz and Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz_and_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-05-20",
+   "what": "By the Treaty of Taif Yemen gives up Najran, which becomes Saudi",
+   "source": {
+    "title": "Treaty of Taif (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Taif"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1096"
+     ],
+     "owner": "Principality of Najran",
+     "source": {
+      "title": "Principality of Najran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Najran"
+     }
+    },
+    {
+     "pieces": [
+      "najran-desert"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Rub' al Khali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rub'_al_Khali"
+     },
+     "note": "Held by the Al Murrah and other Bedouin tribes, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1934-04-21",
+   "what": "Saudi troops take Najran from the Yemenis",
+   "source": {
+    "title": "Saudi–Yemeni war (1934) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi–Yemeni_war_(1934)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1096"
+     ],
+     "owner": "Principality of Najran",
+     "source": {
+      "title": "Principality of Najran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Najran"
+     },
+     "hatch": {
+      "by": "North Yemen",
+      "since": "1933-11-15",
+      "occupied": true,
+      "note": "Occupied by the troops of Imam Yahya of Yemen, who claimed Najran",
+      "source": {
+       "title": "Saudi–Yemeni war (1934) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saudi–Yemeni_war_(1934)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1933-11-15",
+   "what": "Yemeni troops occupy Najran",
+   "source": {
+    "title": "Saudi–Yemeni war (1934) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi–Yemeni_war_(1934)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1096"
+     ],
+     "owner": "Principality of Najran",
+     "source": {
+      "title": "Principality of Najran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Najran"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-09-23",
+   "what": "The Kingdom of Saudi Arabia is proclaimed; it counts the tribes of the Empty Quarter as its own by about then (year estimated)",
+   "source": {
+    "title": "Rub' al Khali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rub'_al_Khali"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "empty-quarter",
+      "riyadh-sands"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Rub' al Khali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rub'_al_Khali"
+     },
+     "note": "Held by the Al Murrah and other Bedouin tribes, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1930-11-20",
+   "what": "Ibn Saud takes over the government of the Idrisi Emirate of Asir",
+   "source": {
+    "title": "Idrisid Emirate of Asir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Emirate of Asir",
+     "source": {
+      "title": "Idrisid Emirate of Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+     },
+     "hatch": {
+      "by": "Saudi Arabia",
+      "since": "1926-10-21",
+      "note": "Protectorate of Ibn Saud: by the Treaty of Mecca the Idrisi emir gave him his foreign affairs",
+      "source": {
+       "title": "Idrisid Emirate of Asir (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1926-10-21",
+   "what": "By the Treaty of Mecca the Idrisi emir places Asir under the protection of Ibn Saud",
+   "source": {
+    "title": "Idrisid Emirate of Asir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Emirate of Asir",
+     "source": {
+      "title": "Idrisid Emirate of Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-12-17",
+   "what": "Jeddah surrenders to Ibn Saud: the Kingdom of Hejaz comes to an end",
+   "source": {
+    "title": "Saudi conquest of Hejaz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi_conquest_of_Hejaz"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SAU-848",
+      "jordan-since-1965-aqaba",
+      "jordan-since-1965-maan",
+      "midian-coast",
+      "yanbu-coast"
+     ],
+     "owner": "Kingdom of Hejaz",
+     "source": {
+      "title": "Kingdom of Hejaz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+     }
+    },
+    {
+     "pieces": [
+      "SAU-885",
+      "SAU-888"
+     ],
+     "owner": "Kingdom of Hejaz",
+     "source": {
+      "title": "Kingdom of Hejaz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+     },
+     "hatch": {
+      "by": "Saudi Arabia",
+      "since": "1924-10-13",
+      "note": "Mecca and Taif, taken by the Ikhwan of Ibn Saud, Sultan of Nejd; King Ali held out in Jeddah until December 1925",
+      "source": {
+       "title": "Saudi conquest of Hejaz (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saudi_conquest_of_Hejaz"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-12-05",
+   "what": "Medina surrenders to the forces of Ibn Saud",
+   "source": {
+    "title": "Saudi conquest of Hejaz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi_conquest_of_Hejaz"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SAU-845"
+     ],
+     "owner": "Kingdom of Hejaz",
+     "source": {
+      "title": "Kingdom of Hejaz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-11-02",
+   "what": "By the Hadda Agreement Britain leaves Kaf and Wadi Sirhan to Ibn Saud",
+   "source": {
+    "title": "Hadda Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "jordan-since-1965-amman",
+      "kaf"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Emirate of Transjordan",
+     "source": {
+      "title": "Emirate of Transjordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-07-01",
+      "trust": true,
+      "note": "Administered by the United Kingdom under the League of Nations mandate for Palestine",
+      "source": {
+       "title": "Mandate for Palestine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
+      },
+      "confirmed": "1923-09-29"
+     }
+    },
+    {
+     "pieces": [
+      "jawf-desert"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Northern Borders Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Borders_Province"
+     },
+     "note": "Held by the Ruwallah, the Shammar and other Bedouin tribes, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1924-10-13",
+   "what": "The Ikhwan of Ibn Saud enter Mecca, after taking Taif; King Hussein has abdicated",
+   "source": {
+    "title": "Saudi conquest of Hejaz (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi_conquest_of_Hejaz"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SAU-885",
+      "SAU-888"
+     ],
+     "owner": "Kingdom of Hejaz",
+     "source": {
+      "title": "Kingdom of Hejaz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-12-02",
+   "what": "The Uqair Protocol gives Iraq and Nejd a border through the northern desert",
+   "source": {
+    "title": "Uqair Protocol of 1922 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uqair_Protocol_of_1922"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-861",
+      "neutral-zone-south"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Northern Borders Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Borders_Province"
+     },
+     "note": "Held by the Ruwallah, the Shammar and other Bedouin tribes, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1922-09-15",
+   "what": "Troops of Emir Abdullah of Transjordan take Kaf in Wadi Sirhan",
+   "source": {
+    "title": "Hadda Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kaf"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Hadda Agreement (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
+     },
+     "note": "The villages and the Ruwallah tribe of Wadi Sirhan, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1922-07-20",
+   "what": "The forces of Ibn Saud take Al-Jawf",
+   "source": {
+    "title": "Hadda Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-862"
+     ],
+     "owner": "Al-Jawf (Al Shaalan)",
+     "source": {
+      "title": "Nawwaf bin Nuri Al Sha'alan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nawwaf_bin_Nuri_Al_Sha'alan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-11-02",
+   "what": "Ha’il surrenders to Ibn Saud: the Emirate of Jabal Shammar comes to an end",
+   "source": {
+    "title": "Saudi conquest of Hail (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi_conquest_of_Hail"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SAU-847",
+      "tayma"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-08-31",
+   "what": "Sultan bin Nawwaf Al Shaalan takes Al-Jawf back from the Rashidis",
+   "source": {
+    "title": "Nawwaf bin Nuri Al Sha'alan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nawwaf_bin_Nuri_Al_Sha'alan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-862"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-21",
+   "what": "Ibn Saud's forces enter Abha and drive out the Al Aidh emir: the Asir highlands pass to Nejd",
+   "source": {
+    "title": "Sheikdom of Upper Asir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sheikdom_of_Upper_Asir"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-886"
+     ],
+     "owner": "Al Aidh Emirate",
+     "source": {
+      "title": "Al Aidh Emirate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al_Aidh_Emirate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-12-31",
+   "what": "The Rashidis of Ha’il occupy Al-Jawf again (year only)",
+   "source": {
+    "title": "Nawwaf bin Nuri Al Sha'alan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nawwaf_bin_Nuri_Al_Sha'alan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-862"
+     ],
+     "owner": "Al-Jawf (Al Shaalan)",
+     "source": {
+      "title": "Nawwaf bin Nuri Al Sha'alan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nawwaf_bin_Nuri_Al_Sha'alan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-05-26",
+   "what": "The Ikhwan destroy the army of the Hejaz at Turabah: Khurma and Turabah stay with Ibn Saud (rough line)",
+   "source": {
+    "title": "Al-Khurma dispute (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Khurma_dispute"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "khurma"
+     ],
+     "owner": "Kingdom of Hejaz",
+     "source": {
+      "title": "Kingdom of Hejaz (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-10",
+   "what": "Fakhri Pasha surrenders Medina, the last Ottoman stronghold in the Hejaz",
+   "source": {
+    "title": "Siege of Medina (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Medina"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-845"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-30",
+   "what": "By the Armistice of Mudros the Ottoman Empire gives up its last provinces in Arabia: Abha to the Al Aidh, the Tihama to the Idrisi",
+   "source": {
+    "title": "Armistice of Mudros (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Armistice_of_Mudros"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-886"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asir"
+     }
+    },
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asir"
+     },
+     "hatch": {
+      "by": "Emirate of Asir",
+      "since": "1910-01-01",
+      "note": "The Tihama of Asir, held by Muhammad al-Idrisi, who rose against the Ottomans at Sabya in 1910 and was allied with Britain from 1915",
+      "source": {
+       "title": "Idrisid Emirate of Asir (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-22",
+   "what": "Arab forces take Tabuk, three weeks after the fall of Damascus",
+   "source": {
+    "title": "Tabuk, Saudi Arabia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tabuk,_Saudi_Arabia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-848"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-01-24",
+   "what": "Arab and British forces take Al-Wajh and with it the coast of Midian (rough line)",
+   "source": {
+    "title": "Capture of Wejh (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Wejh"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "midian-coast"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-07-27",
+   "what": "Arab forces take Yanbu (rough line)",
+   "source": {
+    "title": "Arab Revolt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Arab_Revolt"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yanbu-coast"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-06-10",
+   "what": "Sharif Hussein of Mecca launches the Arab Revolt and is soon proclaimed King of the Hejaz",
+   "source": {
+    "title": "Arab Revolt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Arab_Revolt"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-885",
+      "SAU-888",
+      "khurma"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-12-31",
+   "what": "The Utaybah join the Ikhwan of Ibn Saud and settle in new villages such as Ghatghat (year estimated)",
+   "source": {
+    "title": "Otaibah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Otaibah"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "utaybah-steppe"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Otaibah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Otaibah"
+     },
+     "note": "Held by the Utaybah tribe, who obeyed neither Riyadh nor Ha’il for long"
+    }
+   ]
+  },
+  {
+   "date": "1913-05-05",
+   "what": "Ibn Saud takes Hofuf and drives the Ottoman garrison out of al-Hasa",
+   "source": {
+    "title": "Conquest of al-Hasa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Conquest_of_al-Hasa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1098",
+      "dammam"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Al-Hasa Expedition (1871) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Hasa_Expedition_(1871)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1910-01-01",
+   "what": "Muhammad al-Idrisi rises against the Ottomans at Sabya",
+   "source": {
+    "title": "Idrisid Emirate of Asir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asir"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-02-15",
+   "what": "Nawwaf Al Shaalan of the Ruwallah takes Al-Jawf from the Rashidis",
+   "source": {
+    "title": "Nawwaf bin Nuri Al Sha'alan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nawwaf_bin_Nuri_Al_Sha'alan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-862"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-11-03",
+   "what": "Ottoman troops leave Al-Qassim to Ibn Saud",
+   "source": {
+    "title": "Sami Pasha al-Farouqi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sami_Pasha_al-Farouqi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Saudi Arabia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabia"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1905-04-15",
+      "occupied": true,
+      "note": "Ottoman garrisons in Buraydah and Unaizah, meant to keep Ibn Saud and Ibn Rashid apart; they left at the end of 1906",
+      "source": {
+       "title": "Sami Pasha al-Farouqi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sami_Pasha_al-Farouqi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-04-15",
+   "what": "Ottoman troops occupy Buraydah and Unaizah",
+   "source": {
+    "title": "First Saudi–Rashidi War (1903–1907) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Saudi–Rashidi_War_(1903–1907)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Saudi Arabia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-06-30",
+   "what": "Ibn Saud takes Unaizah in March and Buraydah a few months later",
+   "source": {
+    "title": "First Saudi–Rashidi War (1903–1907) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Saudi–Rashidi_War_(1903–1907)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-01-15",
+   "what": "Ibn Saud takes Riyadh by surprise from the Rashidis",
+   "source": {
+    "title": "Battle of Riyadh (1902) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Riyadh_(1902)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-04-08",
+   "what": "Egypt hands its last posts on the pilgrim road along the coast of Midian to the Hejaz",
+   "source": {
+    "title": "Taba Crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taba_Crisis"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "midian-coast"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1840-12-29",
+      "note": "Egypt kept the forts of Al-Wajh, Al-Muwaylih and Duba, on the road of the Egyptian pilgrims to Mecca, with the consent of the sultan. Al-Wajh went back to the Hejaz a few years before the others",
+      "source": {
+       "title": "Taba Crisis (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Taba_Crisis"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-01-21",
+   "what": "Muhammad ibn Rashid wins the Battle of Mulayda: Al-Qassim and Riyadh pass to Ha’il",
+   "source": {
+    "title": "Battle of Mulayda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mulayda"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     },
+     "hatch": {
+      "by": "Emirate of Jabal Shammar",
+      "since": "1887-10-31",
+      "occupied": true,
+      "note": "Muhammad ibn Rashid of Ha’il took Riyadh from the quarrelling sons of the house of Saud and put his own governor there",
+      "source": {
+       "title": "Muhammad bin Abdullah Al Rashid (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Abdullah_Al_Rashid"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Towns of Al-Qassim",
+     "source": {
+      "title": "Al-Qassim Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Qassim_Province"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-10-31",
+   "what": "Muhammad ibn Rashid takes Riyadh and puts his own governor there",
+   "source": {
+    "title": "Muhammad bin Abdullah Al Rashid (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Abdullah_Al_Rashid"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-09-15",
+   "what": "Ottoman troops subdue Asir and take Abha from the Al Aidh emir",
+   "source": {
+    "title": "Al Aidh Emirate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al_Aidh_Emirate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-886"
+     ],
+     "owner": "Al Aidh Emirate",
+     "source": {
+      "title": "Al Aidh Emirate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al_Aidh_Emirate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-06-30",
+   "what": "During the war between the sons of Faisal the towns of Al-Qassim go their own way (year estimated)",
+   "source": {
+    "title": "Emirate of Nejd (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-06-03",
+   "what": "Midhat Pasha's expedition takes Qatif and Hofuf: al-Hasa becomes an Ottoman sanjak",
+   "source": {
+    "title": "Al-Hasa Expedition (1871) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Hasa_Expedition_(1871)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1098",
+      "dammam",
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-06-30",
+   "what": "Talal ibn Rashid takes Al-Jawf with two cannons (year only)",
+   "source": {
+    "title": "Talal bin Abdullah Al Rashid (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Talal_bin_Abdullah_Al_Rashid"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-862"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Dumat al-Jandal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dumat_al-Jandal"
+     },
+     "note": "The townspeople of Al-Jawf, who had no common ruler"
+    }
+   ]
+  },
+  {
+   "date": "1849-04-30",
+   "what": "Ottoman troops under Tevfik Pasha take the Tihama from Sharif Husayn of Abu Arish",
+   "source": {
+    "title": "Yemen Eyalet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemen_Eyalet"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Abu Arish",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1848-12-31",
+   "what": "Under Talal ibn Rashid Ha’il becomes a state of its own and brings Tayma under its rule (year estimated)",
+   "source": {
+    "title": "Emirate of Jabal Shammar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-847"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     },
+     "hatch": {
+      "by": "Saudi Arabia",
+      "since": "1843-06-30",
+      "note": "Ruled by the Al Rashid as vassals of the Saudi emirs of Riyadh, who had made Abdullah ibn Rashid governor of Ha’il",
+      "source": {
+       "title": "Emirate of Jabal Shammar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "tayma"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Tayma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tayma"
+     },
+     "note": "Held by its townspeople and the tribes around them"
+    }
+   ]
+  },
+  {
+   "date": "1843-06-30",
+   "what": "Faisal bin Turki comes back from Cairo and rules in Riyadh again; the Al Rashid of Ha’il support him",
+   "source": {
+    "title": "Emirate of Nejd (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-847"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-12-29",
+   "what": "Egyptian troops leave the Hejaz after the Convention of London: the holy cities are governed from Constantinople again",
+   "source": {
+    "title": "Hejaz vilayet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-845",
+      "SAU-848",
+      "SAU-885",
+      "SAU-888",
+      "khurma",
+      "midian-coast",
+      "yanbu-coast"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1813-01-20",
+      "note": "Run for the sultan by Muhammad Ali, governor of Egypt, whose troops had taken the holy cities back from the Saudis; given back to Ottoman officials after the 1840 crisis",
+      "source": {
+       "title": "Ottoman–Wahhabi war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-06-01",
+   "what": "Egyptian troops are called back from Nejd and al-Hasa",
+   "source": {
+    "title": "Emirate of Nejd (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097",
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1837-05-31",
+      "occupied": true,
+      "note": "Khalid bin Saud, a Saudi prince brought up in Cairo, ruled here with the help of Egyptian troops",
+      "source": {
+       "title": "Expedition to Najd (1836) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_to_Najd_(1836)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "SAU-1098",
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1838-12-01",
+      "occupied": true,
+      "note": "Khalid bin Saud, a Saudi prince brought up in Cairo, ruled here with the help of Egyptian troops",
+      "source": {
+       "title": "Expedition to Najd (1836) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Expedition_to_Najd_(1836)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-05-31",
+   "what": "The Egyptians leave the Tihama, which passes to Sharif Husayn of Abu Arish",
+   "source": {
+    "title": "Principality of Abu 'Arish (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1818-12-31",
+      "note": "The Tihama around Abu Arish, taken from the sharif by the army of Muhammad Ali, governor of Egypt, after the death of Sharif Hamud; the Egyptians left in 1840",
+      "source": {
+       "title": "Principality of Abu 'Arish (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1838-12-10",
+   "what": "Faisal bin Turki surrenders to Khurshid Pasha and is taken to Cairo",
+   "source": {
+    "title": "Expedition to Najd (1836) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Expedition_to_Najd_(1836)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-847"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     },
+     "hatch": {
+      "by": "Saudi Arabia",
+      "since": "1836-06-30",
+      "note": "Ruled by the Al Rashid as vassals of the Saudi emirs of Riyadh, who had made Abdullah ibn Rashid governor of Ha’il",
+      "source": {
+       "title": "Emirate of Jabal Shammar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1838-12-01",
+   "what": "Egyptian troops under Khurshid Pasha take al-Hasa",
+   "source": {
+    "title": "Emirate of Nejd (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1098",
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1837-05-31",
+   "what": "Egyptian troops put Khalid bin Saud in power in Riyadh",
+   "source": {
+    "title": "Expedition to Najd (1836) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Expedition_to_Najd_(1836)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097",
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-06-30",
+   "what": "Faisal bin Turki makes Abdullah ibn Rashid governor of Ha’il: the start of the Emirate of Jabal Shammar",
+   "source": {
+    "title": "Emirate of Jabal Shammar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-847"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-01-01",
+   "what": "The Saudi emir Turki defeats the Bani Khalid and takes al-Hasa",
+   "source": {
+    "title": "Bani Khalid Emirate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bani_Khalid_Emirate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1098",
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Bani Khalid Emirate",
+     "source": {
+      "title": "Bani Khalid Emirate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bani_Khalid_Emirate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1828-06-30",
+   "what": "Al-Qassim and Jabal Shammar have submitted to Turki bin Abdullah by 1828",
+   "source": {
+    "title": "Turki bin Abdullah Al Saud (1755–1834) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turki_bin_Abdullah_Al_Saud_(1755–1834)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-847"
+     ],
+     "owner": "Emirate of Jabal Shammar",
+     "source": {
+      "title": "Emirate of Jabal Shammar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+     }
+    },
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Towns of Al-Qassim",
+     "source": {
+      "title": "Al-Qassim Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Qassim_Province"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-12-01",
+   "what": "Turki bin Abdullah takes Riyadh from its Egyptian garrison: the second Saudi state",
+   "source": {
+    "title": "Turki bin Abdullah Al Saud (1755–1834) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Turki_bin_Abdullah_Al_Saud_(1755–1834)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Ottoman–Wahhabi war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-12-31",
+   "what": "The emirs of the Banu Mughayd unite Asir and keep the Egyptians out (year estimated)",
+   "source": {
+    "title": "Ali bin Mujathal al-Mughaidi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ali_bin_Mujathal_al-Mughaidi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-886"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Asir"
+     },
+     "note": "Held by the tribes of Asir, against whom Egypt sent one expedition after another"
+    }
+   ]
+  },
+  {
+   "date": "1821-03-31",
+   "what": "Egyptian troops come back to Nejd and garrison Riyadh (rough date)",
+   "source": {
+    "title": "Ottoman–Wahhabi war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Diriyah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Diriyah"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1820-12-10",
+   "what": "Turki bin Abdullah takes Diriyah and Riyadh from Ibn Muammar",
+   "source": {
+    "title": "Mu'ammarid Imamate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mu'ammarid_Imamate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097"
+     ],
+     "owner": "Diriyah (Ibn Muammar)",
+     "source": {
+      "title": "Mu'ammarid Imamate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mu'ammarid_Imamate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-07-01",
+   "what": "Egyptian troops leave Nejd, and al-Hasa to the chiefs of the Bani Khalid; Ibn Muammar rebuilds Diriyah",
+   "source": {
+    "title": "Mu'ammarid Imamate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mu'ammarid_Imamate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097",
+      "SAU-1098",
+      "SAU-846",
+      "SAU-847",
+      "dammam",
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Ottoman–Wahhabi war (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-12-31",
+   "what": "After the death of Sharif Hamud, Egyptian troops take Abu Arish",
+   "source": {
+    "title": "Al-Mahdi Abdallah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Mahdi_Abdallah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Abu Arish",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-09-11",
+   "what": "Diriyah surrenders to Ibrahim Pasha: the first Saudi state falls and Egyptian troops occupy Nejd and al-Hasa",
+   "source": {
+    "title": "Ottoman–Wahhabi war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-1097",
+      "SAU-1098",
+      "SAU-847",
+      "SAU-862",
+      "dammam",
+      "kuwait-green-line",
+      "kuwait-zone-south",
+      "tayma"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Diriyah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Diriyah"
+     }
+    },
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Diriyah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Diriyah"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1817-12-15",
+      "occupied": true,
+      "note": "Taken by Ibrahim Pasha, son of the governor of Egypt, on his march to Diriyah",
+      "source": {
+       "title": "Nejd Expedition (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Nejd_Expedition"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1817-12-15",
+   "what": "Ibrahim Pasha takes the towns of Al-Qassim",
+   "source": {
+    "title": "Nejd Expedition (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nejd_Expedition"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-846"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Emirate of Diriyah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Diriyah"
+     }
+    }
+   ]
+  }
+ ]
+}

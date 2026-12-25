@@ -9944,6 +9944,9 @@
     "label": "Emirate of Diriyah",
     "labelFr": "Émirat de Diriyah",
     "labelEs": "Emirato de Diriyah",
+    "detail": "Emirate (House of Saud)",
+    "detailFr": "Émirat (maison des Saoud)",
+    "detailEs": "Emirato (casa de Saúd)",
     "note": "The first Saudi state, until Diriyah fell to Ibrahim Pasha in 1818"
    },
    {
@@ -9955,6 +9958,9 @@
     "label": "Emirate of Nejd",
     "labelFr": "Émirat du Nejd",
     "labelEs": "Emirato de Néyed",
+    "detail": "Emirate (House of Saud)",
+    "detailFr": "Émirat (maison des Saoud)",
+    "detailEs": "Emirato (casa de Saúd)",
     "note": "The second Saudi state, from Riyadh, until the Rashidis took it in 1891"
    },
    {
@@ -9966,6 +9972,9 @@
     "label": "Emirate of Riyadh",
     "labelFr": "Émirat de Riyad",
     "labelEs": "Emirato de Riad",
+    "detail": "Emirate (Ibn Saud)",
+    "detailFr": "Émirat (Ibn Saoud)",
+    "detailEs": "Emirato (Ibn Saúd)",
     "note": "Ibn Saud took Riyadh back on 15 January 1902"
    },
    {
@@ -9977,6 +9986,9 @@
     "label": "Emirate of Nejd and Hasa",
     "labelFr": "Émirat du Nejd et du Hasa",
     "labelEs": "Emirato de Néyed y Hasa",
+    "detail": "Emirate (Ibn Saud)",
+    "detailFr": "Émirat (Ibn Saoud)",
+    "detailEs": "Emirato (Ibn Saúd)",
     "note": "Ibn Saud's emirate after he took al-Hasa from the Ottomans"
    },
    {
@@ -9988,6 +10000,9 @@
     "label": "Sultanate of Nejd",
     "labelFr": "Sultanat du Nejd",
     "labelEs": "Sultanato de Néyed",
+    "detail": "Sultanate (Ibn Saud)",
+    "detailFr": "Sultanat (Ibn Saoud)",
+    "detailEs": "Sultanato (Ibn Saúd)",
     "note": "Ibn Saud took the title of Sultan of Nejd in 1921"
    },
    {
@@ -9999,6 +10014,9 @@
     "label": "Kingdom of Hejaz and Nejd",
     "labelFr": "Royaume du Hedjaz et du Nejd",
     "labelEs": "Reino de Hiyaz y Néyed",
+    "detail": "Absolute monarchy (Ibn Saud)",
+    "detailFr": "Monarchie absolue (Ibn Saoud)",
+    "detailEs": "Monarquía absoluta (Ibn Saúd)",
     "note": "Ibn Saud was proclaimed King of the Hejaz on 8 January 1926"
    },
    {
@@ -10007,6 +10025,9 @@
     "wikipedia": "Saudi Arabia",
     "fr": "Arabie saoudite",
     "es": "Arabia Saudita",
+    "detail": "Absolute monarchy (House of Saud)",
+    "detailFr": "Monarchie absolue (maison des Saoud)",
+    "detailEs": "Monarquía absoluta (casa de Saúd)",
     "note": "The kingdom took the name Saudi Arabia on 23 September 1932"
    }
   ]
@@ -18559,5 +18580,71 @@
   "fr": "Chihr (Al Burayk)",
   "es": "Shihr (Al Burayk)",
   "note": "The Al Burayk family, until the Kathiri took the port in 1866"
+ },
+ "Emirate of Jabal Shammar": {
+  "wikipedia": "Emirate of Jabal Shammar",
+  "fr": "Émirat du Djebel Chammar",
+  "es": "Emirato de Yábal Shammar",
+  "periods": [
+   {
+    "from": "1700-01-01",
+    "name": "Jabal Shammar",
+    "wikipedia": "Ha'il",
+    "fr": "Djebel Chammar",
+    "es": "Yábal Shammar",
+    "label": "Jabal Shammar",
+    "labelFr": "Djebel Chammar",
+    "labelEs": "Yábal Shammar",
+    "detail": "Emirs of the Al Ali family",
+    "detailFr": "Émirs de la famille Al Ali",
+    "detailEs": "Emires de la familia Al Ali",
+    "note": "The Al Ali emirs of Ha’il, before the Al Rashid"
+   },
+   {
+    "from": "1836-06-30",
+    "name": "Emirate of Jabal Shammar",
+    "wikipedia": "Emirate of Jabal Shammar",
+    "fr": "Émirat du Djebel Chammar",
+    "es": "Emirato de Yábal Shammar",
+    "label": "Emirate of Jabal Shammar",
+    "labelFr": "Émirat du Djebel Chammar",
+    "labelEs": "Emirato de Yábal Shammar",
+    "detail": "Emirate (Al Rashid family)",
+    "detailFr": "Émirat (famille Al Rachid)",
+    "detailEs": "Emirato (familia Al Rashid)",
+    "note": "Vassals of the Saudi emirs at first, then masters of all Nejd from 1891 to 1902"
+   }
+  ],
+  "note": "The emirs of Ha’il, of the Al Rashid family from 1836 until Ibn Saud took the town in 1921"
+ },
+ "Towns of Al-Qassim": {
+  "wikipedia": "Al-Qassim Province",
+  "fr": "Villes du Qassim",
+  "es": "Ciudades de Al-Qasim",
+  "note": "Unaizah, Buraydah and the smaller towns, each under its own emir"
+ },
+ "Al Aidh Emirate": {
+  "wikipedia": "Al Aidh Emirate",
+  "fr": "Émirat d’Asir (Al Aïdh)",
+  "es": "Emirato de Asir (Al Aidh)",
+  "note": "The emirs of Abha, of the Banu Mughayd, and from 1833 of the Al Aidh family; ended by the Ottomans in 1871, restored in 1918 and ended by Ibn Saud in 1920"
+ },
+ "Principality of Najran": {
+  "wikipedia": "Principality of Najran",
+  "fr": "Principauté de Najran",
+  "es": "Principado de Najrán",
+  "note": "The Yam tribe and the Ismaili Makrami family of Najran, until 1934"
+ },
+ "Al-Jawf (Al Shaalan)": {
+  "wikipedia": "Nawwaf bin Nuri Al Sha'alan",
+  "fr": "Al-Jawf (Al Chaalan)",
+  "es": "Al-Jawf (Al Shaalan)",
+  "note": "The Al Shaalan family, chiefs of the Ruwallah tribe, who held the oasis from 1909 until Ibn Saud took it in 1922"
+ },
+ "Diriyah (Ibn Muammar)": {
+  "wikipedia": "Mu'ammarid Imamate",
+  "fr": "Diriyah (Ibn Muammar)",
+  "es": "Diriyah (Ibn Muammar)",
+  "note": "Muhammad ibn Muammar, who rebuilt Diriyah after the Egyptians had left and claimed to rule Nejd in 1819-20"
  }
 }

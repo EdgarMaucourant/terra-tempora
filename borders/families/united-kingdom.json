@@ -2533,7 +2533,8 @@
    "before": [
     {
      "pieces": [
-      "JOR"
+      "JOR",
+      "jordan-until-1965"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2551,6 +2552,18 @@
        "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
       },
       "confirmed": "1923-09-29"
+     }
+    },
+    {
+     "pieces": [
+      "jordan-since-1965-aqaba",
+      "jordan-since-1965-maan",
+      "jordan-since-1965-amman"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Kingdom of Hejaz and Nejd (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz_and_Nejd"
      }
     }
    ]
@@ -3614,7 +3627,8 @@
      "pieces": [
       "JOR-849",
       "JOR-853",
-      "araba-aqaba"
+      "araba-aqaba",
+      "jordan-until-1965"
      ],
      "owner": "Kingdom of Hejaz",
      "source": {
@@ -3688,7 +3702,8 @@
       "JOR-860",
       "JOR-855",
       "JOR-856",
-      "araba-tafilah"
+      "araba-tafilah",
+      "jordan-since-1965-amman"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -3756,7 +3771,8 @@
       "JOR-860",
       "JOR-855",
       "JOR-856",
-      "araba-tafilah"
+      "araba-tafilah",
+      "jordan-since-1965-amman"
      ],
      "owner": "Arab Kingdom of Syria",
      "source": {
@@ -3923,7 +3939,8 @@
       "JOR-860",
       "JOR-855",
       "JOR-856",
-      "araba-tafilah"
+      "araba-tafilah",
+      "jordan-since-1965-amman"
      ],
      "owner": "Turkey",
      "source": {
@@ -3933,7 +3950,9 @@
     },
     {
      "pieces": [
-      "JOR-853"
+      "JOR-853",
+      "jordan-until-1965",
+      "jordan-since-1965-maan"
      ],
      "owner": "Turkey",
      "source": {
@@ -4020,7 +4039,8 @@
     {
      "pieces": [
       "JOR-849",
-      "araba-aqaba"
+      "araba-aqaba",
+      "jordan-since-1965-aqaba"
      ],
      "owner": "Turkey",
      "source": {
