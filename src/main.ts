@@ -1995,8 +1995,8 @@ function lanePeriods(c: Civilization): Lane["periods"] {
 }
 
 /** The periods of a lane with "part of" its owner written over the owner's years. */
-function partOfOver(periods: NonNullable<Lane["periods"]>, span: { from: number; to: number; name: string }) {
-  const owner = placeName(span.name);
+function partOfOver(periods: NonNullable<Lane["periods"]>, span: { from: number; to: number; name: string; label?: string }) {
+  const owner = placeName(span.label ?? span.name);
   const out: NonNullable<Lane["periods"]> = [];
   for (const p of periods) {
     const from = Math.max(p.from, span.from);
