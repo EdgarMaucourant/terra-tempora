@@ -52,7 +52,6 @@
   {
    "pieces": [
     "YEM",
-    "kuria-muria",
     "FJI",
     "TON",
     "SWZ",
@@ -977,7 +976,7 @@
   },
   {
    "date": "1967-11-30",
-   "what": "South Yemen becomes independent from the Federation and the Protectorate of South Arabia, and Britain hands the Kuria Muria Islands back to the Sultan of Muscat and Oman",
+   "what": "South Yemen becomes independent from the Federation and the Protectorate of South Arabia",
    "source": {
     "title": "South Yemen (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/South_Yemen"
@@ -1032,17 +1031,6 @@
       "url": "https://en.wikipedia.org/wiki/Kamaran"
      },
      "territory": "Kamaran"
-    },
-    {
-     "pieces": [
-      "kuria-muria"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Khuriya Muriya Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khuriya_Muriya_Islands"
-     },
-     "territory": "Khuriya Muriya Islands"
     }
    ]
   },
@@ -6659,14 +6647,24 @@
     {
      "pieces": [
       "KEN-1193",
-      "SOM-2314",
-      "SOM-2315",
+      "lamu",
       "SOM-2645"
      ],
      "owner": "Sultanate of Zanzibar",
      "source": {
       "title": "Sultanate of Zanzibar (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
+     }
+    },
+    {
+     "pieces": [
+      "SOM-2314",
+      "SOM-2315"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "History of Somalia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Somalia"
      }
     }
    ]
@@ -7622,27 +7620,6 @@
      "source": {
       "title": "Perim (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Perim"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1854-07-14",
-   "what": "The Sultan of Muscat gives the Khuriya Muriya Islands to Britain",
-   "source": {
-    "title": "Kuria Muria Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kuria_Muria_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kuria-muria"
-     ],
-     "owner": "Oman",
-     "source": {
-      "title": "Kuria Muria Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kuria_Muria_Islands"
      }
     }
    ]
