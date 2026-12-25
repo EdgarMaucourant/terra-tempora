@@ -8408,7 +8408,42 @@
   "wikipedia": "Palestine",
   "wikidata": "Q219060",
   "fr": "Palestine",
-  "es": "Palestina"
+  "es": "Palestina",
+  "periods": [
+   {
+    "from": "1988-11-15",
+    "name": "Palestine",
+    "wikipedia": "Palestinian Declaration of Independence",
+    "fr": "Palestine",
+    "es": "Palestina",
+    "detail": "State declared in exile",
+    "detailFr": "État proclamé en exil",
+    "detailEs": "Estado proclamado en el exilio",
+    "note": "Declared in Algiers by the Palestine Liberation Organization under Yasser Arafat, while Israel held the land"
+   },
+   {
+    "from": "1994-05-04",
+    "name": "Palestine",
+    "wikipedia": "Palestinian Authority",
+    "fr": "Palestine",
+    "es": "Palestina",
+    "detail": "Palestinian Authority",
+    "detailFr": "Autorité palestinienne",
+    "detailEs": "Autoridad Palestina",
+    "note": "Self-government set up under the Oslo Accords, led by Yasser Arafat until 2004 and by Mahmoud Abbas since 2005"
+   },
+   {
+    "from": "2013-01-03",
+    "name": "Palestine",
+    "wikipedia": "Palestine",
+    "fr": "Palestine",
+    "es": "Palestina",
+    "detail": "Semi-presidential republic",
+    "detailFr": "République semi-présidentielle",
+    "detailEs": "República semipresidencialista",
+    "note": "The Palestinian Authority takes the name State of Palestine, weeks after the UN General Assembly made Palestine a non-member observer state"
+   }
+  ]
  },
  "Panama": {
   "wikipedia": "Panama",
@@ -12654,13 +12689,72 @@
   "wikipedia": "West Bank",
   "wikidata": "Q36678",
   "fr": "Cisjordanie",
-  "es": "Cisjordania"
+  "es": "Cisjordania",
+  "periods": [
+   {
+    "from": "1948-05-15",
+    "name": "West Bank",
+    "wikipedia": "Jordanian annexation of the West Bank",
+    "fr": "Cisjordanie",
+    "es": "Cisjordania",
+    "detail": "Jordanian military rule",
+    "detailFr": "Administration militaire jordanienne",
+    "detailEs": "Administración militar jordana",
+    "note": "Palestinian notables meeting in Jericho in December 1948 asked for union with Jordan"
+   },
+   {
+    "from": "1950-04-24",
+    "name": "West Bank",
+    "wikipedia": "Jordanian annexation of the West Bank",
+    "fr": "Cisjordanie",
+    "es": "Cisjordania",
+    "detail": "Part of the Kingdom of Jordan",
+    "detailFr": "Partie du royaume de Jordanie",
+    "detailEs": "Parte del Reino de Jordania",
+    "note": "Annexed by Jordan, which gave the inhabitants citizenship. Few countries recognised it"
+   },
+   {
+    "from": "1967-06-10",
+    "name": "West Bank",
+    "wikipedia": "Israeli Military Governorate",
+    "fr": "Cisjordanie",
+    "es": "Cisjordania",
+    "detail": "Israeli military rule",
+    "detailFr": "Administration militaire israélienne",
+    "detailEs": "Administración militar israelí",
+    "note": "Run by the Israeli army. Jordan kept its claim until July 1988"
+   }
+  ]
  },
  "Gaza Strip": {
   "wikipedia": "Gaza Strip",
   "wikidata": "Q39760",
   "fr": "Bande de Gaza",
-  "es": "Franja de Gaza"
+  "es": "Franja de Gaza",
+  "periods": [
+   {
+    "from": "1948-05-15",
+    "name": "Gaza Strip",
+    "wikipedia": "All-Palestine Protectorate",
+    "fr": "Bande de Gaza",
+    "es": "Franja de Gaza",
+    "detail": "Egyptian military rule",
+    "detailFr": "Administration militaire égyptienne",
+    "detailEs": "Administración militar egipcia",
+    "note": "An All-Palestine Government was proclaimed in Gaza in September 1948, but Egypt held the power and dissolved it in 1959"
+   },
+   {
+    "from": "1967-06-10",
+    "name": "Gaza Strip",
+    "wikipedia": "Israeli occupation of the Gaza Strip",
+    "fr": "Bande de Gaza",
+    "es": "Franja de Gaza",
+    "detail": "Israeli military rule",
+    "detailFr": "Administration militaire israélienne",
+    "detailEs": "Administración militar israelí",
+    "note": "Run by the Israeli army. Egypt never annexed the strip nor took it back"
+   }
+  ]
  },
  "Mandatory Iraq": {
   "wikipedia": "Mandatory Iraq",
@@ -17689,5 +17783,18 @@
   "fr": "Moutassarifat du Mont-Liban",
   "es": "Mutasarrifato del Monte Líbano",
   "note": "A self-governing district of the Ottoman Empire under a Christian governor named with the consent of the European powers"
+ },
+ "Hamas": {
+  "wikipedia": "Hamas",
+  "fr": "Hamas",
+  "es": "Hamás",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Islamist party and armed group that won the Palestinian elections of 2006 and has run the Gaza Strip on its own since 2007",
+  "apartFrom": [
+   "Palestine",
+   "Israel",
+   "Egypt"
+  ]
  }
 }

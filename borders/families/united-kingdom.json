@@ -122,16 +122,13 @@
   },
   {
    "pieces": [
-    "WEB+00?",
-    "east-jerusalem",
-    "GAZ+00?",
     "EGY-1558",
     "EGY-1557",
     "JOR",
     "EGY"
    ],
    "from": 1815,
-   "why": "The West Bank, East Jerusalem and the Gaza Strip, Transjordan and Jordan (Israel, and the land it held in the Sinai and the Araba, have their own rebuild); Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
+   "why": "Transjordan and Jordan (Israel and Palestine have their own rebuilds); Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
   },
   {
    "pieces": [
@@ -331,58 +328,6 @@
      "source": {
       "title": "South Yemen (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/South_Yemen"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1988-11-15",
-   "what": "The Palestine Liberation Organization declares the State of Palestine; Jordan gave up its claim to the West Bank on 31 July",
-   "source": {
-    "title": "Palestinian Declaration of Independence (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Palestinian_Declaration_of_Independence"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem"
-     ],
-     "owner": "Jordan",
-     "source": {
-      "title": "Jordanian annexation of the West Bank (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Jordanian_annexation_of_the_West_Bank"
-     },
-     "territory": "West Bank",
-     "hatch": {
-      "by": "Israel",
-      "since": "1967-06-10",
-      "note": "Occupied by Israel in the Six-Day War of June 1967",
-      "source": {
-       "title": "Israeli-occupied territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip",
-     "hatch": {
-      "by": "Israel",
-      "since": "1967-06-10",
-      "note": "Occupied by Israel in the Six-Day War of June 1967",
-      "source": {
-       "title": "Israeli-occupied territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
-      }
      }
     }
    ]
@@ -1263,40 +1208,6 @@
       "url": "https://en.wikipedia.org/wiki/Khuriya_Muriya_Islands"
      },
      "territory": "Khuriya Muriya Islands"
-    }
-   ]
-  },
-  {
-   "date": "1967-06-10",
-   "what": "Israel takes the West Bank, East Jerusalem, the Gaza Strip and the Sinai in the Six-Day War",
-   "source": {
-    "title": "Six-Day War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Six-Day_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem"
-     ],
-     "owner": "Jordan",
-     "source": {
-      "title": "Jordanian annexation of the West Bank (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Jordanian_annexation_of_the_West_Bank"
-     },
-     "territory": "West Bank"
-    },
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip"
     }
    ]
   },
@@ -2469,37 +2380,6 @@
    ]
   },
   {
-   "date": "1957-03-08",
-   "what": "Israel withdraws from the Sinai and the Gaza Strip, handing over to UN forces",
-   "source": {
-    "title": "Suez Crisis (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip",
-     "hatch": {
-      "by": "Israel",
-      "since": "1956-11-02",
-      "note": "Occupied by Israel in the Suez Crisis, until March 1957",
-      "source": {
-       "title": "Suez Crisis (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1957-03-06",
    "what": "The Gold Coast becomes independent as Ghana, with British Togoland",
    "source": {
@@ -2552,28 +2432,6 @@
        "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1956-11-02",
-   "what": "Israel occupies the Gaza Strip and the Sinai in the Suez Crisis",
-   "source": {
-    "title": "Suez Crisis (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip"
     }
    ]
   },
@@ -2799,41 +2657,6 @@
      "source": {
       "title": "Dominion of Newfoundland (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Dominion_of_Newfoundland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1948-05-15",
-   "what": "The British Mandate ends and Israel declares independence; in the war that follows Jordan holds the West Bank and Egypt the Gaza Strip (drawn along the 1949 armistice lines)",
-   "source": {
-    "title": "1948 Arab–Israeli War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem",
-      "GAZ+00?"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Mandatory Palestine (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine"
-     },
-     "territory": "Mandatory Palestine",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-07-01",
-      "trust": true,
-      "note": "Administered by the United Kingdom under a League of Nations mandate",
-      "source": {
-       "title": "Mandate for Palestine (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
-      },
-      "confirmed": "1923-09-29"
      }
     }
    ]
@@ -4379,63 +4202,6 @@
       "title": "Arab Kingdom of Syria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
      }
-    },
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-11-07",
-      "note": "Taken from the Ottoman Empire by British forces (Gaza, 7 November 1917) and run as Occupied Enemy Territory until July 1920",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "east-jerusalem"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-12-09",
-      "note": "Taken from the Ottoman Empire by British forces (Jerusalem, 9 December 1917) and run as Occupied Enemy Territory until July 1920",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "WEB+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1918-09-20",
-      "note": "Taken from the Ottoman Empire by British forces at the battle of Megiddo (Nablus, 20 September 1918); the front had run north of Jerusalem since December 1917",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
     }
    ]
   },
@@ -4704,48 +4470,6 @@
    ]
   },
   {
-   "date": "1918-09-20",
-   "what": "British forces take Nablus and the hills north of Jerusalem in the battle of Megiddo",
-   "source": {
-    "title": "Battle of Megiddo (1918) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Megiddo (1918) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1917-12-09",
-   "what": "British forces take Jerusalem",
-   "source": {
-    "title": "Battle of Jerusalem (1917) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Jerusalem_(1917)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "east-jerusalem"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Jerusalem (1917) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Jerusalem_(1917)"
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-11-25",
    "what": "The last German troops in German East Africa cross into Mozambique",
    "source": {
@@ -4807,27 +4531,6 @@
       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
      },
      "territory": "German East Africa"
-    }
-   ]
-  },
-  {
-   "date": "1917-11-07",
-   "what": "British forces take Gaza at the third attempt",
-   "source": {
-    "title": "Third Battle of Gaza (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Gaza"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Third Battle of Gaza (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Gaza"
-     }
     }
    ]
   },
@@ -8284,38 +7987,6 @@
    ]
   },
   {
-   "date": "1840-12-29",
-   "what": "The European powers force Muhammad Ali to give up Syria, and the Egyptian army leaves Palestine by way of Gaza in the winter of 1840-41 (rough date)",
-   "source": {
-    "title": "Oriental Crisis of 1840 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem",
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     },
-     "hatch": {
-      "by": "Egypt",
-      "since": "1831-11-17",
-      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, and held until 1840",
-      "source": {
-       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1839-01-19",
    "what": "British troops take Aden from the Sultan of Lahej",
    "source": {
@@ -8489,29 +8160,6 @@
      },
      "territory": "Dominica",
      "note": "A British colony of its own since 1771 (French again 1778-84), with a governor at Roseau, a council and an elected House of Assembly; from 1833 a lieutenant-governor under the governor-in-chief of the Leeward Islands takes over"
-    }
-   ]
-  },
-  {
-   "date": "1831-11-17",
-   "what": "Ibrahim Pasha of Egypt lands at Jaffa and takes Haifa; Gaza, Jerusalem and Nablus submit. Only Acre resists, until May 1832 (rough date)",
-   "source": {
-    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem",
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
     }
    ]
   },
