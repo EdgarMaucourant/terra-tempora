@@ -56,6 +56,14 @@ const PICTURES = existsSync("scripts/civ-pictures.json") ? JSON.parse(readFileSy
 const index = JSON.parse(readFileSync("public/data/index.json", "utf8"));
 const REALMS = existsSync("borders/realms.json") ? JSON.parse(readFileSync("borders/realms.json", "utf8")) : {};
 
+/** A state's name of the time, when it is not just today's name with a regime: { label: "Ottoman Empire" } for Turkey. */
+function labelThen(name, year) {
+  const label = (REALMS[name]?.periods ?? [])
+    .filter((p) => Number(p.from.slice(0, 4)) <= year)
+    .sort((a, b) => b.from.localeCompare(a.from))[0]?.label;
+  return label && !label.includes(name) ? { label } : {};
+}
+
 /**
  * The names a realm went by over its years, when its periods name it
  * differently (Republic of Upper Volta, then Burkina Faso), for the
@@ -232,7 +240,7 @@ function heartland(shapes) {
 const otherOwners = (g) =>
   Object.entries(g.partOfYears)
     .filter(([name]) => name !== g.partOf)
-    .map(([name, [from, to]]) => ({ from, to, name }))
+    .map(([name, [from, to]]) => ({ from, to, name, ...labelThen(name, from) }))
     .sort((a, b) => a.from - b.from);
 
 const slugify = (name) =>

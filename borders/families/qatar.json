@@ -1,0 +1,223 @@
+{
+ "family": "Qatar",
+ "note": "Qatar walked back from 2026 to 1815, taken over from the United Kingdom and Bahrain rebuilds: independent since 1971, under British protection from 1916, an Ottoman district from 1871 to 1915, under the Al Thani of Doha from 1868. Before that the towns of the north and east coast were dependencies of Bahrain, and the desert behind them belonged to no state. Zubarah stayed with the Na'im tribe until 1878",
+ "reviewed": [
+  {
+   "pieces": [
+    "QAT",
+    "zubarah",
+    "doha-hinterland",
+    "khawr-interior",
+    "wakrah-south"
+   ],
+   "from": 1815,
+   "why": "Qatar, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "adaid-south-shore"
+   ],
+   "from": 1815,
+   "why": "The south shore of Khor al-Adaid, with al-Hasa before 2008"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2008-07-05",
+   "what": "Qatar and Saudi Arabia amend their border of 1965: all the shores of Khor al-Adaid become Qatari, and Saudi Arabia keeps its access to the Gulf (rough line)",
+   "source": {
+    "title": "Qatar: legislation and treaties (United Nations)",
+    "url": "https://static.un.org/Depts/los/LEGISLATIONANDTREATIES/STATEFILES/QAT.htm"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "adaid-south-shore"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Qatar–Saudi Arabia border (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qatar–Saudi_Arabia_border"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1971-09-03",
+   "what": "Qatar ends British protection and becomes independent",
+   "source": {
+    "title": "Qatar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qatar"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "QAT"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Qatar",
+     "source": {
+      "title": "Qatar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qatar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-11-03",
+   "what": "Qatar signs a treaty putting itself under British protection",
+   "source": {
+    "title": "Anglo-Qatari Treaty of 1916 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Qatari_Treaty_of_1916"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "QAT"
+     ],
+     "owner": "Qatar",
+     "source": {
+      "title": "Qatar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qatar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-08-20",
+   "what": "The Ottoman garrison leaves Doha; Qatar is on its own",
+   "source": {
+    "title": "Qatar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qatar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "QAT"
+     ],
+     "owner": "Turkey",
+     "territory": "Qatar",
+     "source": {
+      "title": "Battle of Al Wajbah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Al_Wajbah"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-11-01",
+   "what": "Jassim bin Mohammed Al Thani takes Zubarah from the Na'im tribe and moves most of its people to Doha (rough date and line)",
+   "source": {
+    "title": "Zubarah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zubarah"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zubarah"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Qatar v. Bahrain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qatar_v._Bahrain"
+     },
+     "note": "Held by the Na'im tribe, who had pledged themselves to the sheikh of Bahrain. Britain did not accept his claim, and the Al Thani did not yet rule here"
+    }
+   ]
+  },
+  {
+   "date": "1871-12-01",
+   "what": "Jassim Al Thani flies the Ottoman flag and lets Ottoman troops into Al Bidda: Qatar becomes an Ottoman district",
+   "source": {
+    "title": "History of Qatar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "QAT"
+     ],
+     "owner": "Qatar",
+     "source": {
+      "title": "History of Qatar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+     }
+    },
+    {
+     "pieces": [
+      "zubarah"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Qatar v. Bahrain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qatar_v._Bahrain"
+     },
+     "note": "Held by the Na'im tribe, who had pledged themselves to the sheikh of Bahrain. Britain did not accept his claim, and the Al Thani did not yet rule here"
+    }
+   ]
+  },
+  {
+   "date": "1868-09-12",
+   "what": "Bahrain gives up its rule over the towns of Qatar: the British Resident signs an agreement with Muhammad bin Thani of Doha, the first to treat the peninsula on its own (rough line: the desert was nobody's before)",
+   "source": {
+    "title": "Qatari–Bahraini War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qatari–Bahraini_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "QAT"
+     ],
+     "owner": "Bahrain",
+     "territory": "Qatar",
+     "source": {
+      "title": "History of Qatar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+     }
+    },
+    {
+     "pieces": [
+      "zubarah"
+     ],
+     "owner": "Bahrain",
+     "territory": "Qatar",
+     "source": {
+      "title": "Zubarah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zubarah"
+     }
+    },
+    {
+     "pieces": [
+      "doha-hinterland"
+     ],
+     "owner": "Bahrain",
+     "territory": "Qatar",
+     "source": {
+      "title": "History of Qatar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+     }
+    },
+    {
+     "pieces": [
+      "QAT-1100",
+      "khawr-interior",
+      "wakrah-south"
+     ],
+     "owner": null,
+     "source": {
+      "title": "History of Qatar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+     },
+     "note": "Desert without towns, grazed by nomads. The sheikhs of Bahrain ruled only the towns on the coast"
+    }
+   ]
+  }
+ ]
+}

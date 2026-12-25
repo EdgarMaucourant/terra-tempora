@@ -107108,6 +107108,266 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "zubarah",
+    "from": "QAT-1106",
+    "keep": true,
+    "note": "Zubarah and the fort of Murair, held by the Na'im tribe until 1878 (rough line)",
+    "source": {
+     "title": "Zubarah (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Zubarah"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       51.103915,
+       25.928332
+      ],
+      [
+       51.1,
+       26.03
+      ],
+      [
+       50.9,
+       26.03
+      ],
+      [
+       50.9,
+       25.8
+      ],
+      [
+       51.13,
+       25.8
+      ],
+      [
+       51.13,
+       25.9
+      ],
+      [
+       51.103915,
+       25.928332
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "doha-hinterland",
+    "from": "QAT-1100",
+    "keep": true,
+    "note": "The land behind Doha as far as Al Wajbah, with the coast towns before 1868 (rough line)",
+    "source": {
+     "title": "History of Qatar (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       51.304324,
+       25.384367
+      ],
+      [
+       51.331782,
+       25.089864
+      ],
+      [
+       51.36,
+       25.04
+      ],
+      [
+       51.7,
+       25.04
+      ],
+      [
+       51.7,
+       25.6
+      ],
+      [
+       51.35,
+       25.45
+      ],
+      [
+       51.304324,
+       25.384367
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "khawr-interior",
+    "from": "QAT-1105",
+    "keep": true,
+    "note": "The inland part and the west coast of the Al Khor district, desert without towns before 1868 (rough line)",
+    "source": {
+     "title": "History of Qatar (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       51.345941,
+       25.829096
+      ],
+      [
+       51.39,
+       25.7
+      ],
+      [
+       51.302016,
+       25.551154
+      ],
+      [
+       51.28,
+       25.5
+      ],
+      [
+       50.85,
+       25.45
+      ],
+      [
+       50.85,
+       26.0
+      ],
+      [
+       51.36,
+       25.95
+      ],
+      [
+       51.36,
+       25.86
+      ],
+      [
+       51.345941,
+       25.829096
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "wakrah-south",
+    "from": "QAT-1101",
+    "keep": true,
+    "note": "The desert south of Wakrah, without towns before 1868 (rough line)",
+    "source": {
+     "title": "History of Qatar (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       51.332953,
+       25.009577
+      ],
+      [
+       51.42,
+       25.0
+      ],
+      [
+       51.75,
+       24.97
+      ],
+      [
+       51.75,
+       24.4
+      ],
+      [
+       51.1,
+       24.4
+      ],
+      [
+       51.1,
+       25.06
+      ],
+      [
+       51.3,
+       25.05
+      ],
+      [
+       51.332953,
+       25.009577
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "adaid-south-shore",
+    "from": "SAU-1098",
+    "keep": true,
+    "note": "The south shore of Khor al-Adaid, Qatari since the joint minutes of 2008 (rough line: the coordinates were not found)",
+    "source": {
+     "title": "Khor Al Adaid (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Khor_Al_Adaid"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       51.215258,
+       24.62585
+      ],
+      [
+       51.28,
+       24.565
+      ],
+      [
+       51.288,
+       24.515
+      ],
+      [
+       51.328,
+       24.515
+      ],
+      [
+       51.375,
+       24.572
+      ],
+      [
+       51.6,
+       24.572
+      ],
+      [
+       51.6,
+       24.68
+      ],
+      [
+       51.24,
+       24.68
+      ],
+      [
+       51.215258,
+       24.62585
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
