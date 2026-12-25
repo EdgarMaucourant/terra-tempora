@@ -1,6 +1,6 @@
 {
  "family": "Turkey",
- "note": "Turkey and, before 1922, the Ottoman Empire with the land it held, walked back from 2026. Ottoman land already drawn by other families: Cyprus, Egypt and the Levant, Iraq, Yemen and Qatar (United Kingdom, France), Kars, Ardahan, Artvin and Iğdır (Russia), Hatay (France).",
+ "note": "Turkey and, before 1922, the Ottoman Empire with the land it held, walked back from 2026. Ottoman land already drawn by other families: Cyprus, Egypt and the Levant, Iraq, Yemen (Yemen) and Qatar (United Kingdom, France), Kars, Ardahan, Artvin and Iğdır (Russia), Hatay (France).",
  "reviewed": [
   {
    "pieces": [
@@ -10034,6 +10034,27 @@
    ]
   },
   {
+   "date": "1849-04-30",
+   "what": "Ottoman troops under Tevfik Pasha take the Tihama from Sharif Husayn of Abu Arish",
+   "source": {
+    "title": "Yemen Eyalet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemen_Eyalet"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Abu Arish",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     }
+    }
+   ]
+  },
+  {
    "date": "1848-09-25",
    "what": "Russian and Ottoman troops put down the Wallachian revolution",
    "source": {
@@ -10159,8 +10180,7 @@
       "SAU-888",
       "SAU-885",
       "SAU-845",
-      "SAU-848",
-      "SAU-887"
+      "SAU-848"
      ],
      "owner": "Turkey",
      "source": {
@@ -10230,6 +10250,36 @@
      "source": {
       "title": "Emirate of Nejd (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Emirate_of_Nejd"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-05-31",
+   "what": "The Egyptians leave the Tihama, which passes to Sharif Husayn of Abu Arish",
+   "source": {
+    "title": "Principality of Abu 'Arish (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1818-12-31",
+      "note": "The Tihama around Abu Arish, taken from the sharif by the army of Muhammad Ali, governor of Egypt, after the death of Sharif Hamud; the Egyptians left in 1840",
+      "source": {
+       "title": "Principality of Abu 'Arish (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+      }
      }
     }
    ]
@@ -10938,6 +10988,27 @@
      "source": {
       "title": "Ottoman–Wahhabi war (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-12-31",
+   "what": "After the death of Sharif Hamud, Egyptian troops take Abu Arish",
+   "source": {
+    "title": "Al-Mahdi Abdallah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Mahdi_Abdallah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SAU-887"
+     ],
+     "owner": "Abu Arish",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
      }
     }
    ]

@@ -1,0 +1,2749 @@
+{
+ "family": "Yemen",
+ "note": "Yemen walked back from 2026 to 1815, taken over from the United Kingdom rebuild: North and South Yemen until 1990, the kingdom of the imams, the Aden Protectorate as its rulers signed one by one, the Ottomans in the Tihama from 1849 and in the highlands from 1872, and the sultanates and tribes of the south before the British treaties. Hatched, most with rough lines: land held by the Houthis, the Southern Transitional Council and Al-Qaeda since 2011, by the royalists in the 1960s, by the imam's troops in the protectorate, and by Egypt in the 1830s. The states inside the protectorate are not drawn one by one.",
+ "reviewed": [
+  {
+   "pieces": [
+    "YEM-150",
+    "YEM-151",
+    "YEM-152",
+    "YEM-153",
+    "YEM-154",
+    "YEM-155",
+    "YEM-156",
+    "YEM-157",
+    "YEM-158",
+    "YEM-332",
+    "YEM-333",
+    "YEM-334",
+    "YEM-335",
+    "YEM-336",
+    "YEM-337",
+    "YEM-3496",
+    "YEM-3497",
+    "YEM-3498",
+    "YEM-3499",
+    "YEM-3510",
+    "YEM-3511",
+    "audhali",
+    "barat",
+    "beihan",
+    "dali-south",
+    "dathina",
+    "durayhimi-coast",
+    "hadhramaut-desert",
+    "hajjah-coast",
+    "hanish",
+    "harib",
+    "haushabi",
+    "hayfan",
+    "hays-khawkhah",
+    "hazm",
+    "kamaran",
+    "kathiri",
+    "lower-aulaqi",
+    "lower-yafa",
+    "maqatirah-qubaytah",
+    "marib-south",
+    "midi",
+    "mokha-coast",
+    "mukalla",
+    "mukayras",
+    "perim",
+    "qatabah",
+    "rada",
+    "radfan",
+    "shabwa-desert",
+    "shihr",
+    "sirwah",
+    "socotra",
+    "subeihi",
+    "subeihi-west",
+    "taiz-city",
+    "taiz-south",
+    "upper-yafa",
+    "wahidi",
+    "zuqar"
+   ],
+   "from": 1815,
+   "why": "Yemen: today's governorates, with Socotra and the Red Sea islands, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "wadiah"
+   ],
+   "from": 1955,
+   "why": "Al-Wadiah, on the southern side of the line that Britain declared in 1955; earlier years are left to the Saudi rebuild"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-11-15",
+   "what": "The Houthis take Al Madaribah and the coast of the Subeihi east of Bab al-Mandab (rough line)",
+   "source": {
+    "title": "2026 Yemen offensives (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "subeihi-west"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "what": "The Houthis take At Turbah and cut off the city of Taiz (rough line)",
+   "source": {
+    "title": "2026 Yemen offensives (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "taiz-south"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "what": "The Houthis take Mokha, Hays, Al Khawkhah, Perim and the Hanish Islands (rough line)",
+   "source": {
+    "title": "2026 Yemen offensives (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hanish",
+      "hays-khawkhah",
+      "mokha-coast",
+      "perim",
+      "zuqar"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-01-07",
+   "what": "Government troops backed by Saudi Arabia take back the south from the Southern Transitional Council, which is dissolved two days later",
+   "source": {
+    "title": "2025–2026 Southern Yemen campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2025–2026_Southern_Yemen_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157",
+      "YEM-3510",
+      "YEM-3511",
+      "dali-south",
+      "haushabi",
+      "lower-yafa",
+      "radfan",
+      "subeihi",
+      "subeihi-west",
+      "upper-yafa"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Southern Transitional Council",
+      "since": "2019-08-10",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Southern Transitional Council, which wants an independent South Yemen; its troops were driven out in January 2026 and the council was dissolved",
+      "source": {
+       "title": "Southern Transitional Council (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "socotra"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Southern Transitional Council",
+      "since": "2020-06-21",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Southern Transitional Council, which wants an independent South Yemen; its troops were driven out in January 2026 and the council was dissolved",
+      "source": {
+       "title": "Southern Transitional Council (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "YEM-336",
+      "audhali",
+      "beihan",
+      "dathina",
+      "lower-aulaqi",
+      "shabwa-desert",
+      "wahidi"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Southern Transitional Council",
+      "since": "2022-08-23",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Southern Transitional Council, which wants an independent South Yemen; its troops were driven out in January 2026 and the council was dissolved",
+      "source": {
+       "title": "Southern Transitional Council (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "YEM-332",
+      "YEM-3497",
+      "hadhramaut-desert",
+      "kathiri",
+      "mukalla",
+      "shihr"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Southern Transitional Council",
+      "since": "2025-12-03",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Southern Transitional Council, which wants an independent South Yemen; its troops were driven out in January 2026 and the council was dissolved",
+      "source": {
+       "title": "Southern Transitional Council (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2025-12-03",
+   "what": "The Southern Transitional Council takes Hadhramaut and Al Mahrah within a week",
+   "source": {
+    "title": "2025–2026 Southern Yemen campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2025–2026_Southern_Yemen_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-332",
+      "YEM-3497",
+      "hadhramaut-desert",
+      "kathiri",
+      "mukalla",
+      "shihr"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2022-08-23",
+   "what": "The Southern Transitional Council takes over Shabwah and the rest of Abyan",
+   "source": {
+    "title": "Southern Transitional Council (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-336",
+      "audhali",
+      "beihan",
+      "dathina",
+      "lower-aulaqi",
+      "shabwa-desert",
+      "wahidi"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2022-01-25",
+   "what": "Southern troops drive the Houthis out of Beihan and Harib",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beihan",
+      "harib"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2021-09-21",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Yemeni civil war (2014–present) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2021-11-12",
+   "what": "Government forces leave the coast south of Hodeidah to the Houthis (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "durayhimi-coast"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2021-10-16",
+   "what": "The Houthis take the south of Ma'rib governorate (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "marib-south"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2021-09-21",
+   "what": "The Houthis take Beihan and Harib (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "beihan",
+      "harib"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-06-21",
+   "what": "The Southern Transitional Council takes Socotra",
+   "source": {
+    "title": "Southern Transitional Council (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "socotra"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-03-01",
+   "what": "The Houthis take Al Hazm, capital of Al Jawf (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hazm"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-08-10",
+   "what": "The Southern Transitional Council takes Aden (rough line)",
+   "source": {
+    "title": "Southern Transitional Council (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Southern_Transitional_Council"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157",
+      "YEM-3510",
+      "YEM-3511",
+      "dali-south",
+      "haushabi",
+      "lower-yafa",
+      "radfan",
+      "subeihi",
+      "subeihi-west",
+      "upper-yafa"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2018-06-13",
+   "what": "Government forces advance along the coast to the edge of Hodeidah (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "durayhimi-coast"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2014-10-15",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Houthi takeover in Yemen (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2018-04-11",
+   "what": "Government forces complete the capture of Midi (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "midi"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2014-10-15",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Houthi takeover in Yemen (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-12-15",
+   "what": "Government forces take Beihan and Usaylan back from the Houthis (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beihan"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2015-03-31",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Yemeni civil war (2014–present) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-12-07",
+   "what": "Government forces take Al Khawkhah (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hays-khawkhah"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2014-10-15",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Houthi takeover in Yemen (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-02-10",
+   "what": "Government forces take Mokha (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mokha-coast"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2015-03-31",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Yemeni civil war (2014–present) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-08-14",
+   "what": "Government forces take Zinjibar and Jaar back from Al-Qaeda",
+   "source": {
+    "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3511",
+      "lower-yafa"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Al-Qaeda in the Arabian Peninsula",
+      "since": "2015-12-02",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by Al-Qaeda in the Arabian Peninsula, under the name Ansar al-Sharia",
+      "source": {
+       "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-04-24",
+   "what": "Government and Emirati troops take Mukalla back from Al-Qaeda",
+   "source": {
+    "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "mukalla",
+      "shihr"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Al-Qaeda in the Arabian Peninsula",
+      "since": "2015-04-02",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by Al-Qaeda in the Arabian Peninsula, under the name Ansar al-Sharia",
+      "source": {
+       "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-12-18",
+   "what": "Government forces take back Al Hazm, capital of Al Jawf (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hazm"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Houthis",
+      "since": "2015-06-14",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+      "source": {
+       "title": "Yemeni civil war (2014–present) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-12-02",
+   "what": "Al-Qaeda takes Zinjibar and Jaar again (rough line)",
+   "source": {
+    "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3511",
+      "lower-yafa"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-06-14",
+   "what": "The Houthis take Al Hazm and Al Jawf up to the desert (rough line)",
+   "source": {
+    "title": "Yemeni civil war (2014–present) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "barat",
+      "hazm"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-04-02",
+   "what": "Al-Qaeda takes Mukalla (rough line)",
+   "source": {
+    "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mukalla",
+      "shihr"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-03-31",
+   "what": "The Houthis take Al Bayda', most of Taiz, the north of Al Dali', Sirwah and Beihan in the spring of 2015 (rough line)",
+   "source": {
+    "title": "Houthi takeover in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-158",
+      "YEM-333",
+      "YEM-334",
+      "beihan",
+      "mokha-coast",
+      "mukayras",
+      "sirwah"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-10-15",
+   "what": "The Houthis take Hodeidah, Hajjah, Al Mahwit, Raymah, Dhamar, Ibb and Rada' (rough line)",
+   "source": {
+    "title": "Houthi takeover in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "YEM-152",
+      "YEM-153",
+      "YEM-154",
+      "YEM-156",
+      "YEM-3499",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hays-khawkhah",
+      "midi",
+      "rada"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-09-21",
+   "what": "The Houthis take Sanaa",
+   "source": {
+    "title": "Houthi takeover in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-155",
+      "YEM-3496",
+      "YEM-3498"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2012-06-12",
+   "what": "The Yemeni army takes Zinjibar and Jaar back from Al-Qaeda",
+   "source": {
+    "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3511",
+      "lower-yafa"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Al-Qaeda in the Arabian Peninsula",
+      "since": "2011-05-27",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by Al-Qaeda in the Arabian Peninsula, under the name Ansar al-Sharia",
+      "source": {
+       "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2011-05-27",
+   "what": "Al-Qaeda takes Zinjibar during the uprising of 2011 (rough line)",
+   "source": {
+    "title": "Al-Qaeda insurgency in Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Qaeda_insurgency_in_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3511",
+      "lower-yafa"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2011-03-26",
+   "what": "The Houthis take over Saada during the uprising of 2011",
+   "source": {
+    "title": "Houthi insurgency (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Houthi_insurgency"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-150"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-11-01",
+   "what": "Eritrea hands the Hanish Islands over to Yemen after the award of the arbitrators",
+   "source": {
+    "title": "Hanish Islands conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hanish_Islands_conflict"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "hanish"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "1995-12-17",
+      "occupied": true,
+      "note": "Held by Eritrea from the fighting of December 1995 until the award of the arbitrators of 1998",
+      "source": {
+       "title": "Hanish Islands conflict (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hanish_Islands_conflict"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1995-12-17",
+   "what": "Eritrea takes Great Hanish after three days of fighting",
+   "source": {
+    "title": "Hanish Islands conflict (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hanish_Islands_conflict"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "hanish"
+     ],
+     "owner": "Yemen",
+     "source": {
+      "title": "Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-05-22",
+   "what": "North Yemen and South Yemen unite as the Republic of Yemen",
+   "source": {
+    "title": "Yemeni unification (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemeni_unification"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-150",
+      "YEM-151",
+      "YEM-152",
+      "YEM-153",
+      "YEM-154",
+      "YEM-155",
+      "YEM-156",
+      "YEM-158",
+      "YEM-333",
+      "YEM-334",
+      "YEM-335",
+      "YEM-337",
+      "YEM-3496",
+      "YEM-3498",
+      "YEM-3499",
+      "barat",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hanish",
+      "harib",
+      "hayfan",
+      "hays-khawkhah",
+      "hazm",
+      "kamaran",
+      "maqatirah-qubaytah",
+      "marib-south",
+      "midi",
+      "mokha-coast",
+      "qatabah",
+      "rada",
+      "sirwah",
+      "taiz-city",
+      "taiz-south",
+      "zuqar"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "North Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Yemen"
+     }
+    },
+    {
+     "pieces": [
+      "YEM-157",
+      "YEM-332",
+      "YEM-336",
+      "YEM-3497",
+      "YEM-3510",
+      "YEM-3511",
+      "audhali",
+      "beihan",
+      "dali-south",
+      "dathina",
+      "hadhramaut-desert",
+      "haushabi",
+      "kathiri",
+      "lower-aulaqi",
+      "lower-yafa",
+      "mukalla",
+      "mukayras",
+      "perim",
+      "radfan",
+      "shabwa-desert",
+      "shihr",
+      "socotra",
+      "subeihi",
+      "subeihi-west",
+      "upper-yafa",
+      "wahidi"
+     ],
+     "owner": "South Yemen",
+     "source": {
+      "title": "South Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1973-06-30",
+   "what": "North Yemen puts troops on Zuqar and the Hanish Islands (year only)",
+   "source": {
+    "title": "Eritrea/Yemen, Award of the Arbitral Tribunal in the First Stage, 9 October 1998 (Jus Mundi)",
+    "url": "https://jusmundi.com/en/document/decision/en-eritrea-yemen-sovereignty-and-maritime-delimitation-in-the-red-sea-award-of-the-arbitral-tribunal-in-the-first-stage-territorial-sovereignty-and-scope-of-the-dispute-friday-9th-october-1998"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hanish",
+      "zuqar"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Hanish Islands conflict (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hanish_Islands_conflict"
+     },
+     "note": "Given up by the Ottoman Empire, without saying to whom, in the Treaty of Lausanne of 1923"
+    }
+   ]
+  },
+  {
+   "date": "1972-10-01",
+   "what": "North Yemen takes Kamaran island from South Yemen during their border war",
+   "source": {
+    "title": "Kamaran (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kamaran"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kamaran"
+     ],
+     "owner": "South Yemen",
+     "source": {
+      "title": "South Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1970-05-23",
+   "what": "The royalists of North Yemen make peace with the republic",
+   "source": {
+    "title": "North Yemen Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-150",
+      "YEM-335",
+      "barat",
+      "hazm"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "North Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Yemen"
+     },
+     "hatch": {
+      "by": "Yemeni royalists",
+      "since": "1962-11-10",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the royalists of Imam Muhammad al-Badr, supported by Saudi Arabia, against the republic and the Egyptian army",
+      "source": {
+       "title": "North Yemen Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1969-12-06",
+   "what": "Saudi Arabia takes Al-Wadiah from South Yemen (rough line)",
+   "source": {
+    "title": "Al-Wadiah War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Wadiah_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "wadiah"
+     ],
+     "owner": "South Yemen",
+     "source": {
+      "title": "South Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1968-02-08",
+   "what": "The republicans hold Sanaa against the royalists, who lose the east (rough line)",
+   "source": {
+    "title": "North Yemen Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-337",
+      "harib",
+      "marib-south",
+      "sirwah"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "North Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Yemen"
+     },
+     "hatch": {
+      "by": "Yemeni royalists",
+      "since": "1965-07-16",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the royalists of Imam Muhammad al-Badr, supported by Saudi Arabia, against the republic and the Egyptian army",
+      "source": {
+       "title": "North Yemen Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1967-11-30",
+   "what": "South Yemen becomes independent from the Federation and the Protectorate of South Arabia",
+   "source": {
+    "title": "South Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Yemen"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157",
+      "YEM-336",
+      "YEM-3510",
+      "YEM-3511",
+      "audhali",
+      "beihan",
+      "dali-south",
+      "dathina",
+      "haushabi",
+      "lower-aulaqi",
+      "lower-yafa",
+      "mukayras",
+      "radfan",
+      "subeihi",
+      "subeihi-west",
+      "wahidi"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Federation of South Arabia",
+     "source": {
+      "title": "Federation of South Arabia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
+     }
+    },
+    {
+     "pieces": [
+      "kamaran"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kamaran",
+     "source": {
+      "title": "Kamaran (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kamaran"
+     }
+    },
+    {
+     "pieces": [
+      "perim"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Perim",
+     "source": {
+      "title": "Perim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Perim"
+     }
+    },
+    {
+     "pieces": [
+      "YEM-332",
+      "YEM-3497",
+      "hadhramaut-desert",
+      "kathiri",
+      "mukalla",
+      "shabwa-desert",
+      "shihr",
+      "socotra",
+      "upper-yafa",
+      "wadiah"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1965-07-16",
+   "what": "The royalists take Ma'rib again (rough line)",
+   "source": {
+    "title": "North Yemen Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-337",
+      "harib",
+      "marib-south",
+      "sirwah"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "North Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1963-03-07",
+   "what": "The republicans and the Egyptians take Ma'rib and Harib (rough line)",
+   "source": {
+    "title": "North Yemen Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-337",
+      "harib",
+      "marib-south",
+      "sirwah"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "North Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Yemen"
+     },
+     "hatch": {
+      "by": "Yemeni royalists",
+      "since": "1962-11-10",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the royalists of Imam Muhammad al-Badr, supported by Saudi Arabia, against the republic and the Egyptian army",
+      "source": {
+       "title": "North Yemen Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1963-01-18",
+   "what": "Aden Colony joins the Federation of South Arabia as the State of Aden; the Haushabi Sultanate joins in the same year",
+   "source": {
+    "title": "Federation of South Arabia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3510"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Aden Colony",
+     "source": {
+      "title": "Aden Colony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Colony"
+     }
+    },
+    {
+     "pieces": [
+      "haushabi"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-11-10",
+   "what": "Royalists hold the north and the east of North Yemen against the new republic (rough line)",
+   "source": {
+    "title": "North Yemen Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/North_Yemen_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-150",
+      "YEM-335",
+      "YEM-337",
+      "barat",
+      "harib",
+      "hazm",
+      "marib-south",
+      "sirwah"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "North Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/North_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-04-01",
+   "what": "The Wahidi Sultanate joins the federation",
+   "source": {
+    "title": "Federation of South Arabia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "wahidi"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1960-02-01",
+   "what": "The Lower Aulaqi Sultanate and Dathina join the federation",
+   "source": {
+    "title": "Lower Aulaqi Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Lower_Aulaqi_Sultanate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dathina",
+      "lower-aulaqi"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1959-10-05",
+   "what": "The Sultanate of Lahej joins the federation",
+   "source": {
+    "title": "Sultanate of Lahej (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Lahej"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157",
+      "subeihi",
+      "subeihi-west"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1959-02-11",
+   "what": "Six states of the Western Aden Protectorate form the Federation of Arab Emirates of the South",
+   "source": {
+    "title": "Federation of South Arabia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-336",
+      "YEM-3511",
+      "audhali",
+      "beihan",
+      "dali-south",
+      "lower-yafa",
+      "mukayras",
+      "radfan"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1938-12-31",
+   "what": "British troops drive the men of Imam Yahya out of Shabwa and occupy it (year only)",
+   "source": {
+    "title": "Mutawakkilite Kingdom of Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mutawakkilite_Kingdom_of_Yemen"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "shabwa-desert"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Shabwa Governorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shabwa_Governorate"
+     },
+     "note": "Held by the tribes of the desert, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1937-04-01",
+   "what": "Aden is separated from British India and becomes a Crown colony",
+   "source": {
+    "title": "Aden Colony (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aden_Colony"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3510"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Raj",
+     "source": {
+      "title": "Aden Colony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Colony"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1937-02-28",
+   "what": "The tribes of Hadhramaut sign the truce known as \"Ingrams' Peace\", which brings the desert under British protection",
+   "source": {
+    "title": "Harold Ingrams (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Harold_Ingrams"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hadhramaut-desert"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Hadhramaut (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hadhramaut"
+     },
+     "note": "Held by Bedouin tribes, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1934-02-11",
+   "what": "By the Treaty of Sanaa Imam Yahya leaves the Audhali plateau",
+   "source": {
+    "title": "Audhali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Audhali"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mukayras"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     },
+     "hatch": {
+      "by": "North Yemen",
+      "since": "1923-12-31",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the troops of Imam Yahya, who claimed all of South Arabia",
+      "source": {
+       "title": "Audhali (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Audhali"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-12-31",
+   "what": "Imam Yahya's troops take Ma'rib from its sharifs (year only)",
+   "source": {
+    "title": "Marib (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Marib"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-337"
+     ],
+     "owner": "Emirate of Marib",
+     "source": {
+      "title": "Marib (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marib"
+     }
+    },
+    {
+     "pieces": [
+      "harib",
+      "marib-south",
+      "sirwah"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Marib (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Marib"
+     },
+     "note": "Held by the Murad and other tribes, outside any state"
+    }
+   ]
+  },
+  {
+   "date": "1928-07-14",
+   "what": "British aircraft drive the imam's troops out of Dhala",
+   "source": {
+    "title": "Emirate of Dhala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dali-south"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     },
+     "hatch": {
+      "by": "North Yemen",
+      "since": "1919-11-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the troops of Imam Yahya, who claimed all of South Arabia",
+      "source": {
+       "title": "Emirate of Dhala (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "radfan"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     },
+     "hatch": {
+      "by": "North Yemen",
+      "since": "1922-06-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the troops of Imam Yahya, who claimed all of South Arabia",
+      "source": {
+       "title": "Emirate of Dhala (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-04-01",
+   "what": "The Kingdom of Yemen takes Hodeidah and the Tihama coast from the Idrisid Emirate of Asir",
+   "source": {
+    "title": "Emirate of Asir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Asir"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hays-khawkhah",
+      "midi"
+     ],
+     "owner": "Emirate of Asir",
+     "source": {
+      "title": "Emirate of Asir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Asir"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-12-31",
+   "what": "Imam Yahya brings the tribes of Al Jawf under his rule (year only)",
+   "source": {
+    "title": "Mutawakkilite Kingdom of Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mutawakkilite_Kingdom_of_Yemen"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-335",
+      "barat",
+      "hazm"
+     ],
+     "owner": null,
+     "source": {
+      "title": "History of Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Yemen"
+     },
+     "note": "Held by the tribes of the Jawf and of Barat, who obeyed neither the imams nor the Ottomans"
+    }
+   ]
+  },
+  {
+   "date": "1923-12-31",
+   "what": "Imam Yahya takes Al Bayda' and the Audhali plateau (year only)",
+   "source": {
+    "title": "Baidah Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Baidah_Sultanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-333"
+     ],
+     "owner": "Baidah Sultanate",
+     "source": {
+      "title": "Baidah Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Baidah_Sultanate"
+     }
+    },
+    {
+     "pieces": [
+      "mukayras"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-06-30",
+   "what": "Imam Yahya's troops occupy Radfan (year only)",
+   "source": {
+    "title": "Emirate of Dhala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "radfan"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-01-29",
+   "what": "British troops leave Hodeidah, which passes to the Idrisi Emirate of Asir",
+   "source": {
+    "title": "Hodeidah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hodeidah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hays-khawkhah"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Yemen Vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1918-12-14",
+      "occupied": true,
+      "note": "Occupied by British and Indian troops, who held the port of Hodeidah",
+      "source": {
+       "title": "Hodeidah (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Hodeidah"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-11-30",
+   "what": "Imam Yahya's troops occupy Dhala",
+   "source": {
+    "title": "Emirate of Dhala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dali-south"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-01-01",
+   "what": "Ottoman troops leave Lahej after the armistice (around the turn of 1919)",
+   "source": {
+    "title": "South Arabia during World War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157",
+      "dali-south",
+      "haushabi",
+      "subeihi",
+      "subeihi-west"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1915-07-04",
+      "occupied": true,
+      "rough": true,
+      "note": "Occupied by Ottoman troops from Yemen until they left after the armistice of 1918",
+      "source": {
+       "title": "South Arabia during World War I (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-12-14",
+   "what": "British and Indian troops land at Hodeidah",
+   "source": {
+    "title": "Hodeidah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hodeidah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hays-khawkhah"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Yemen Vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-10-30",
+   "what": "By the Armistice of Mudros the Ottoman Empire leaves the war; Imam Yahya rules Yemen as an independent king",
+   "source": {
+    "title": "Mutawakkilite Kingdom of Yemen (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mutawakkilite_Kingdom_of_Yemen"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-152",
+      "YEM-153",
+      "YEM-154",
+      "YEM-155",
+      "YEM-156",
+      "YEM-158",
+      "YEM-334",
+      "YEM-3496",
+      "YEM-3498",
+      "YEM-3499",
+      "hanish",
+      "hayfan",
+      "maqatirah-qubaytah",
+      "mokha-coast",
+      "qatabah",
+      "rada",
+      "taiz-city",
+      "taiz-south",
+      "zuqar"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Yemen Vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+     }
+    },
+    {
+     "pieces": [
+      "hajjah-coast",
+      "midi"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Yemen Vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+     },
+     "hatch": {
+      "by": "Emirate of Asir",
+      "since": "1910-01-01",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by Muhammad al-Idrisi, who rose against the Ottomans at Sabya and was allied with Britain from 1915",
+      "source": {
+       "title": "Idrisid Emirate of Asir (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-06-30",
+   "what": "The Kathiri sultan accepts British protection in an agreement with the Qu'aiti (year only)",
+   "source": {
+    "title": "Kathiri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kathiri"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kathiri"
+     ],
+     "owner": "Kathiri Sultanate",
+     "source": {
+      "title": "Kathiri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kathiri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-07-04",
+   "what": "Ottoman troops from Yemen take Lahej, in the Aden Protectorate",
+   "source": {
+    "title": "South Arabia during World War I (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157",
+      "dali-south",
+      "haushabi",
+      "subeihi",
+      "subeihi-west"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Protectorate of South Arabia",
+     "source": {
+      "title": "Aden Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-06-09",
+   "what": "British troops land on Kamaran, which the Ottoman garrison had left",
+   "source": {
+    "title": "Kamaran (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kamaran"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kamaran"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Yemen Vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-09-19",
+   "what": "The Audhali sultan signs a protectorate treaty with Britain; Dathina is counted in the protectorate from about then",
+   "source": {
+    "title": "Audhali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Audhali"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "audhali",
+      "mukayras"
+     ],
+     "owner": "Audhali Sultanate",
+     "source": {
+      "title": "Audhali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Audhali"
+     }
+    },
+    {
+     "pieces": [
+      "dathina"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Dathina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dathina"
+     },
+     "note": "Held by the tribes of Dathina, who had no common ruler"
+    }
+   ]
+  },
+  {
+   "date": "1910-01-01",
+   "what": "Muhammad al-Idrisi rises against the Ottomans at Sabya",
+   "source": {
+    "title": "Idrisid Emirate of Asir (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "hajjah-coast",
+      "midi"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Yemen Vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-11-28",
+   "what": "The emir of Dhala signs a protectorate treaty with Britain",
+   "source": {
+    "title": "Emirate of Dhala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dali-south"
+     ],
+     "owner": "Emirate of Dhala",
+     "source": {
+      "title": "Emirate of Dhala (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-03-18",
+   "what": "The Upper Aulaqi sultan signs a protectorate treaty with Britain",
+   "source": {
+    "title": "Upper Aulaqi Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Aulaqi_Sultanate"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-336"
+     ],
+     "owner": "Upper Aulaqi Sultanate",
+     "source": {
+      "title": "Upper Aulaqi Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Aulaqi_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-12-29",
+   "what": "Upper Yafa and Beihan sign protectorate treaties with Britain",
+   "source": {
+    "title": "Upper Yafa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Upper_Yafa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "beihan"
+     ],
+     "owner": "Emirate of Beihan",
+     "source": {
+      "title": "Emirate of Beihan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Beihan"
+     }
+    },
+    {
+     "pieces": [
+      "upper-yafa"
+     ],
+     "owner": "Upper Yafa",
+     "source": {
+      "title": "Upper Yafa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Yafa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-08-06",
+   "what": "The Haushabi and Lower Yafa sultans sign protectorate treaties with Britain",
+   "source": {
+    "title": "Haushabi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Haushabi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "haushabi"
+     ],
+     "owner": "Haushabi Sultanate",
+     "source": {
+      "title": "Haushabi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Haushabi"
+     }
+    },
+    {
+     "pieces": [
+      "lower-yafa"
+     ],
+     "owner": "Lower Yafa",
+     "source": {
+      "title": "Lower Yafa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lower_Yafa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-07-16",
+   "what": "The Alawi sheikh signs a protectorate treaty with Britain",
+   "source": {
+    "title": "Alawi Sheikhdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Alawi_Sheikhdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "radfan"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Alawi Sheikhdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alawi_Sheikhdom"
+     },
+     "note": "Held by the Alawi and the tribes of Radfan"
+    }
+   ]
+  },
+  {
+   "date": "1888-08-04",
+   "what": "The Fadhli, Lower Aulaqi and Wahidi rulers sign protectorate treaties with Britain",
+   "source": {
+    "title": "Aden Protectorate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3511"
+     ],
+     "owner": "Fadhli Sultanate",
+     "source": {
+      "title": "Fadhli Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fadhli_Sultanate"
+     }
+    },
+    {
+     "pieces": [
+      "lower-aulaqi"
+     ],
+     "owner": "Lower Aulaqi Sultanate",
+     "source": {
+      "title": "Lower Aulaqi Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lower_Aulaqi_Sultanate"
+     }
+    },
+    {
+     "pieces": [
+      "wahidi"
+     ],
+     "owner": "Wahidi Sultanate",
+     "source": {
+      "title": "Wahidi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wahidi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-05-01",
+   "what": "The Qu'aiti sultan of Shihr and Mukalla accepts British protection",
+   "source": {
+    "title": "Qu'aiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3497",
+      "mukalla",
+      "shihr"
+     ],
+     "owner": "Qu'aiti Sultanate",
+     "source": {
+      "title": "Qu'aiti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-04-23",
+   "what": "The Mahra Sultanate of Qishn and Socotra signs the first protectorate treaty east of Aden",
+   "source": {
+    "title": "Mahra Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mahra_Sultanate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-332",
+      "socotra"
+     ],
+     "owner": "Mahra Sultanate",
+     "source": {
+      "title": "Mahra Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahra_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-11-30",
+   "what": "With British help the Qu'aiti of Shihr take Mukalla from its naqib",
+   "source": {
+    "title": "Qu'aiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "mukalla"
+     ],
+     "owner": "Mukalla (Kasadi)",
+     "source": {
+      "title": "Qu'aiti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-05-05",
+   "what": "The Subeihi tribes are put under the sultan of Lahej, who is protected by Britain",
+   "source": {
+    "title": "Subeihi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Subeihi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "subeihi",
+      "subeihi-west"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Subeihi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Subeihi"
+     },
+     "note": "Held by the Subeihi tribes, who had no common ruler"
+    }
+   ]
+  },
+  {
+   "date": "1878-06-30",
+   "what": "The Ottomans give up their candidate in Dhala (year only)",
+   "source": {
+    "title": "Emirate of Dhala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dali-south"
+     ],
+     "owner": "Emirate of Dhala",
+     "source": {
+      "title": "Emirate of Dhala (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1873-06-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by an emir whom the Ottomans had put in place of the one recognised by Britain",
+      "source": {
+       "title": "Emirate of Dhala (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1873-10-31",
+   "what": "British troops are sent to protect the sultan of Lahej against the Ottomans",
+   "source": {
+    "title": "Sultanate of Lahej (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Lahej"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-157"
+     ],
+     "owner": "Sultanate of Lahej",
+     "source": {
+      "title": "Sultanate of Lahej (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Lahej"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1873-06-30",
+   "what": "Ottoman troops put their own candidate in Dhala (year only)",
+   "source": {
+    "title": "Emirate of Dhala (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dali-south"
+     ],
+     "owner": "Emirate of Dhala",
+     "source": {
+      "title": "Emirate of Dhala (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Dhala"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-04-25",
+   "what": "Ottoman troops under Ahmed Muhtar Pasha take Sanaa and the highlands from the imams",
+   "source": {
+    "title": "Yemen Vilayet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-152",
+      "YEM-153",
+      "YEM-154",
+      "YEM-155",
+      "YEM-156",
+      "YEM-158",
+      "YEM-334",
+      "YEM-3496",
+      "YEM-3498",
+      "YEM-3499",
+      "hayfan",
+      "maqatirah-qubaytah",
+      "qatabah",
+      "rada",
+      "taiz-city",
+      "taiz-south"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "Imams of Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Imams_of_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-04-30",
+   "what": "The Qu'aiti take Shihr from the Kathiri",
+   "source": {
+    "title": "Qu'aiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "shihr"
+     ],
+     "owner": "Kathiri Sultanate",
+     "source": {
+      "title": "Kathiri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kathiri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-11-30",
+   "what": "The Kathiri sultan drives the Al Burayk out of Shihr (year only)",
+   "source": {
+    "title": "Qu'aiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "shihr"
+     ],
+     "owner": "Shihr (Al Burayk)",
+     "source": {
+      "title": "Al-Shihr (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Shihr"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-11-01",
+   "what": "Queen Victoria’s proclamation: the Crown takes over the East India Company’s rule in India",
+   "source": {
+    "title": "Company rule in India (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3510"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Company rule in India",
+     "source": {
+      "title": "Company rule in India (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-06-30",
+   "what": "The Qu'aiti take Shibam from the Kathiri (year only)",
+   "source": {
+    "title": "Qu'aiti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Qu'aiti"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3497"
+     ],
+     "owner": "Kathiri Sultanate",
+     "source": {
+      "title": "Kathiri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kathiri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1857-01-01",
+   "what": "British troops occupy the island of Perim",
+   "source": {
+    "title": "Perim (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Perim"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "perim"
+     ],
+     "owner": null,
+     "source": {
+      "title": "Perim (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Perim"
+     },
+     "note": "Not inhabited"
+    }
+   ]
+  },
+  {
+   "date": "1849-04-30",
+   "what": "Ottoman troops under Tevfik Pasha take the Tihama from Sharif Husayn of Abu Arish",
+   "source": {
+    "title": "Yemen Eyalet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yemen_Eyalet"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hanish",
+      "hays-khawkhah",
+      "kamaran",
+      "midi",
+      "mokha-coast",
+      "zuqar"
+     ],
+     "owner": "Abu Arish",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-05-31",
+   "what": "The Egyptians leave the Tihama, which passes to Sharif Husayn of Abu Arish",
+   "source": {
+    "title": "Principality of Abu 'Arish (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hanish",
+      "hays-khawkhah",
+      "kamaran",
+      "midi",
+      "mokha-coast",
+      "zuqar"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "Imams of Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Imams_of_Yemen"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1833-06-30",
+      "occupied": true,
+      "rough": true,
+      "note": "Occupied by the army of Muhammad Ali, governor of Egypt",
+      "source": {
+       "title": "Al-Mahdi Abdallah (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Al-Mahdi_Abdallah"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1839-01-19",
+   "what": "British troops take Aden from the Sultan of Lahej",
+   "source": {
+    "title": "Aden Colony (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aden_Colony"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "YEM-3510"
+     ],
+     "owner": "Sultanate of Lahej",
+     "source": {
+      "title": "Sultanate of Lahej (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Lahej"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1833-06-30",
+   "what": "The army of Muhammad Ali, governor of Egypt, takes Mokha, Hodeidah and the coast of Yemen",
+   "source": {
+    "title": "Al-Mahdi Abdallah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Mahdi_Abdallah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hanish",
+      "hays-khawkhah",
+      "kamaran",
+      "midi",
+      "mokha-coast",
+      "zuqar"
+     ],
+     "owner": "North Yemen",
+     "source": {
+      "title": "Imams of Yemen (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Imams_of_Yemen"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-12-31",
+   "what": "After the death of Sharif Hamud of Abu Arish the Tihama goes back to the imam of Sanaa",
+   "source": {
+    "title": "Al-Mahdi Abdallah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Mahdi_Abdallah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "YEM-151",
+      "durayhimi-coast",
+      "hajjah-coast",
+      "hanish",
+      "hays-khawkhah",
+      "kamaran",
+      "midi",
+      "zuqar"
+     ],
+     "owner": "Abu Arish",
+     "source": {
+      "title": "Principality of Abu 'Arish (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Principality_of_Abu_'Arish"
+     }
+    }
+   ]
+  }
+ ]
+}
