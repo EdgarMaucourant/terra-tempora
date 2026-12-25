@@ -404,28 +404,6 @@
    "why": "Syria's, occupied by Israel since 1967 (UN Security Council resolution 497)"
   },
   {
-   "place": "East Jerusalem",
-   "lonLat": [
-    35.235,
-    31.785
-   ],
-   "years": [
-    2026,
-    2026
-   ],
-   "realm": "Palestine",
-   "heldBy": [
-    {
-     "years": [
-      2026,
-      2026
-     ],
-     "by": "Israel"
-    }
-   ],
-   "why": "Beyond the 1949 armistice line"
-  },
-  {
    "place": "Laayoune",
    "lonLat": [
     -13.2,
@@ -8227,123 +8205,6 @@
    ],
    "realm": "Jordan",
    "why": "Independent since 25 May 1946"
-  },
-  {
-   "place": "Nablus (mandate)",
-   "lonLat": [
-    35.26,
-    32.22
-   ],
-   "years": [
-    1945,
-    1947
-   ],
-   "realm": "Mandatory Palestine",
-   "why": "British mandate until 15 May 1948",
-   "heldBy": [
-    {
-     "years": [
-      1945,
-      1947
-     ],
-     "by": "League of Nations"
-    }
-   ]
-  },
-  {
-   "place": "Nablus (Jordan)",
-   "lonLat": [
-    35.26,
-    32.22
-   ],
-   "years": [
-    1948,
-    1987
-   ],
-   "realm": "West Bank",
-   "why": "Held by Jordan 1948-67, then occupied by Israel",
-   "heldBy": [
-    {
-     "years": [
-      1967,
-      1987
-     ],
-     "by": "Israel"
-    }
-   ]
-  },
-  {
-   "place": "Nablus",
-   "lonLat": [
-    35.26,
-    32.22
-   ],
-   "years": [
-    1988,
-    2026
-   ],
-   "realm": "Palestine",
-   "why": "State of Palestine declared 15 November 1988, occupied by Israel",
-   "heldBy": [
-    {
-     "years": [
-      1988,
-      2026
-     ],
-     "by": "Israel"
-    }
-   ]
-  },
-  {
-   "place": "Gaza (Egypt)",
-   "lonLat": [
-    34.45,
-    31.5
-   ],
-   "years": [
-    1948,
-    1987
-   ],
-   "realm": "Gaza Strip",
-   "why": "Held by Egypt 1948-67, then occupied by Israel",
-   "heldBy": [
-    {
-     "years": [
-      1956,
-      1956
-     ],
-     "by": "Israel"
-    },
-    {
-     "years": [
-      1967,
-      1987
-     ],
-     "by": "Israel"
-    }
-   ]
-  },
-  {
-   "place": "Gaza",
-   "lonLat": [
-    34.45,
-    31.5
-   ],
-   "years": [
-    1988,
-    2026
-   ],
-   "realm": "Palestine",
-   "why": "State of Palestine declared 15 November 1988, occupied by Israel",
-   "heldBy": [
-    {
-     "years": [
-      1988,
-      2026
-     ],
-     "by": "Israel"
-    }
-   ]
   },
   {
    "place": "Arish",
@@ -47074,7 +46935,16 @@
     1948
    ],
    "realm": "West Bank",
-   "why": "Held by the Iraqi army until the armistice"
+   "why": "Held by the Iraqi army until the armistice",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Iraq"
+    }
+   ]
   },
   {
    "place": "Tira (1948)",
@@ -47087,7 +46957,16 @@
     1948
    ],
    "realm": "West Bank",
-   "why": "Held by the Iraqi army until the armistice"
+   "why": "Held by the Iraqi army until the armistice",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Iraq"
+    }
+   ]
   },
   {
    "place": "Tira",
@@ -47780,17 +47659,90 @@
    ]
   },
   {
-   "place": "Nablus (1830s)",
+   "place": "Nablus",
+   "lonLat": [
+    35.26,
+    32.22
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area A since December 1995",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1994
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Nablus (Jordan)",
+   "lonLat": [
+    35.26,
+    32.22
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Iraq"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Nablus (mandate)",
+   "lonLat": [
+    35.26,
+    32.22
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Nablus (Ottoman)",
    "lonLat": [
     35.26,
     32.22
    ],
    "years": [
     1815,
-    1916
+    1919
    ],
    "realm": "Turkey",
-   "why": "Ottoman, under Egyptian rule in 1831-40",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
    "heldBy": [
     {
      "years": [
@@ -47798,21 +47750,101 @@
       1839
      ],
      "by": "Egypt"
+    },
+    {
+     "years": [
+      1918,
+      1919
+     ],
+     "by": "United Kingdom"
     }
    ]
   },
   {
-   "place": "Gaza (1830s)",
+   "place": "Jenin",
    "lonLat": [
-    34.45,
-    31.5
+    35.3,
+    32.45
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area A since November 1995",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1994
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Jenin (Jordan)",
+   "lonLat": [
+    35.3,
+    32.45
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Iraq"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Jenin (mandate)",
+   "lonLat": [
+    35.3,
+    32.45
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Jenin (Ottoman)",
+   "lonLat": [
+    35.3,
+    32.45
    ],
    "years": [
     1815,
-    1916
+    1919
    ],
    "realm": "Turkey",
-   "why": "Ottoman, under Egyptian rule in 1831-40",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
    "heldBy": [
     {
      "years": [
@@ -47820,6 +47852,1504 @@
       1839
      ],
      "by": "Egypt"
+    },
+    {
+     "years": [
+      1918,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Ramallah",
+   "lonLat": [
+    35.2,
+    31.91
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area A since December 1995",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1994
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Ramallah (Jordan)",
+   "lonLat": [
+    35.2,
+    31.91
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Ramallah (mandate)",
+   "lonLat": [
+    35.2,
+    31.91
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Ramallah (Ottoman)",
+   "lonLat": [
+    35.2,
+    31.91
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Hebron",
+   "lonLat": [
+    35.09,
+    31.535
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Handed over in January 1997",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1996
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Hebron (Jordan)",
+   "lonLat": [
+    35.09,
+    31.535
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Hebron (mandate)",
+   "lonLat": [
+    35.09,
+    31.535
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Hebron (Ottoman)",
+   "lonLat": [
+    35.09,
+    31.535
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Bethlehem",
+   "lonLat": [
+    35.2,
+    31.7
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area A since December 1995",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1994
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Bethlehem (Jordan)",
+   "lonLat": [
+    35.2,
+    31.7
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Bethlehem (mandate)",
+   "lonLat": [
+    35.2,
+    31.7
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Bethlehem (Ottoman)",
+   "lonLat": [
+    35.2,
+    31.7
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Tulkarm",
+   "lonLat": [
+    35.03,
+    32.31
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area A since December 1995",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1994
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Tulkarm (Jordan)",
+   "lonLat": [
+    35.03,
+    32.31
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Iraq"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Tulkarm (mandate)",
+   "lonLat": [
+    35.03,
+    32.31
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Tulkarm (Ottoman)",
+   "lonLat": [
+    35.03,
+    32.31
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1918,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Jericho",
+   "lonLat": [
+    35.45,
+    31.86
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Handed over in May 1994",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1993
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Jericho (Jordan)",
+   "lonLat": [
+    35.45,
+    31.86
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Jericho (mandate)",
+   "lonLat": [
+    35.45,
+    31.86
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Jericho (Ottoman)",
+   "lonLat": [
+    35.45,
+    31.86
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1918,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Tubas valley",
+   "lonLat": [
+    35.5,
+    32.25
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area C",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      2026
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Tubas valley (Jordan)",
+   "lonLat": [
+    35.5,
+    32.25
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1948,
+      1948
+     ],
+     "by": "Iraq"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Tubas valley (mandate)",
+   "lonLat": [
+    35.5,
+    32.25
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Tubas valley (Ottoman)",
+   "lonLat": [
+    35.5,
+    32.25
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1918,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Judean desert",
+   "lonLat": [
+    35.4,
+    31.65
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Area C",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      2026
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Judean desert (Jordan)",
+   "lonLat": [
+    35.4,
+    31.65
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Judean desert (mandate)",
+   "lonLat": [
+    35.4,
+    31.65
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Judean desert (Ottoman)",
+   "lonLat": [
+    35.4,
+    31.65
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1918,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "East Jerusalem",
+   "lonLat": [
+    35.235,
+    31.785
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Occupied and annexed by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      2026
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "East Jerusalem (Jordan)",
+   "lonLat": [
+    35.235,
+    31.785
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "West Bank",
+   "why": "Held by Jordan in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "East Jerusalem (mandate)",
+   "lonLat": [
+    35.235,
+    31.785
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "East Jerusalem (Ottoman)",
+   "lonLat": [
+    35.235,
+    31.785
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Gaza",
+   "lonLat": [
+    34.46,
+    31.515
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Handed over in May 1994, Hamas since 2007",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1993
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2007,
+      2022
+     ],
+     "by": "Hamas"
+    },
+    {
+     "years": [
+      2023,
+      2023
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2024,
+      2026
+     ],
+     "by": "Hamas"
+    }
+   ]
+  },
+  {
+   "place": "Gaza (Egypt)",
+   "lonLat": [
+    34.46,
+    31.515
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "Gaza Strip",
+   "why": "Held by Egypt in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1956,
+      1956
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Gaza (mandate)",
+   "lonLat": [
+    34.46,
+    31.515
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Gaza (Ottoman)",
+   "lonLat": [
+    34.46,
+    31.515
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Deir al-Balah",
+   "lonLat": [
+    34.35,
+    31.42
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Handed over in May 1994, Hamas since 2007",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1993
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2007,
+      2026
+     ],
+     "by": "Hamas"
+    }
+   ]
+  },
+  {
+   "place": "Deir al-Balah (Egypt)",
+   "lonLat": [
+    34.35,
+    31.42
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "Gaza Strip",
+   "why": "Held by Egypt in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1956,
+      1956
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Deir al-Balah (mandate)",
+   "lonLat": [
+    34.35,
+    31.42
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Deir al-Balah (Ottoman)",
+   "lonLat": [
+    34.35,
+    31.42
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Beit Hanoun",
+   "lonLat": [
+    34.53,
+    31.54
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Held by Israel since October 2023",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1993
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2007,
+      2022
+     ],
+     "by": "Hamas"
+    },
+    {
+     "years": [
+      2023,
+      2026
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Beit Hanoun (Egypt)",
+   "lonLat": [
+    34.53,
+    31.54
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "Gaza Strip",
+   "why": "Held by Egypt in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1956,
+      1956
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Beit Hanoun (mandate)",
+   "lonLat": [
+    34.53,
+    31.54
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Beit Hanoun (Ottoman)",
+   "lonLat": [
+    34.53,
+    31.54
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Rafah",
+   "lonLat": [
+    34.25,
+    31.28
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Taken by Israel in May 2024",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1993
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2007,
+      2023
+     ],
+     "by": "Hamas"
+    },
+    {
+     "years": [
+      2024,
+      2026
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Rafah (Egypt)",
+   "lonLat": [
+    34.25,
+    31.28
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "Gaza Strip",
+   "why": "Held by Egypt in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1956,
+      1956
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Rafah (mandate)",
+   "lonLat": [
+    34.25,
+    31.28
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Rafah (Ottoman)",
+   "lonLat": [
+    34.25,
+    31.28
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Abasan",
+   "lonLat": [
+    34.34,
+    31.32
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "East of Khan Younis, behind the yellow line",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      1993
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2007,
+      2022
+     ],
+     "by": "Hamas"
+    },
+    {
+     "years": [
+      2023,
+      2023
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2024,
+      2024
+     ],
+     "by": "Hamas"
+    },
+    {
+     "years": [
+      2025,
+      2026
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Abasan (Egypt)",
+   "lonLat": [
+    34.34,
+    31.32
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "Gaza Strip",
+   "why": "Held by Egypt in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1956,
+      1956
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Abasan (mandate)",
+   "lonLat": [
+    34.34,
+    31.32
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Abasan (Ottoman)",
+   "lonLat": [
+    34.34,
+    31.32
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Neve Dekalim",
+   "lonLat": [
+    34.27,
+    31.355
+   ],
+   "years": [
+    1988,
+    2026
+   ],
+   "realm": "Palestine",
+   "why": "Settlements of Gush Katif, left in 2005",
+   "heldBy": [
+    {
+     "years": [
+      1988,
+      2004
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      2007,
+      2026
+     ],
+     "by": "Hamas"
+    }
+   ]
+  },
+  {
+   "place": "Neve Dekalim (Egypt)",
+   "lonLat": [
+    34.27,
+    31.355
+   ],
+   "years": [
+    1948,
+    1987
+   ],
+   "realm": "Gaza Strip",
+   "why": "Held by Egypt in 1948-67, then by Israel",
+   "heldBy": [
+    {
+     "years": [
+      1956,
+      1956
+     ],
+     "by": "Israel"
+    },
+    {
+     "years": [
+      1967,
+      1987
+     ],
+     "by": "Israel"
+    }
+   ]
+  },
+  {
+   "place": "Neve Dekalim (mandate)",
+   "lonLat": [
+    34.27,
+    31.355
+   ],
+   "years": [
+    1920,
+    1947
+   ],
+   "realm": "Mandatory Palestine",
+   "why": "British mandate until 15 May 1948",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1947
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Neve Dekalim (Ottoman)",
+   "lonLat": [
+    34.27,
+    31.355
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman, under Egyptian rule in 1831-40 and British troops at the end",
+   "heldBy": [
+    {
+     "years": [
+      1831,
+      1839
+     ],
+     "by": "Egypt"
+    },
+    {
+     "years": [
+      1917,
+      1919
+     ],
+     "by": "United Kingdom"
     }
    ]
   }
