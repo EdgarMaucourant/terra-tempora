@@ -228,6 +228,13 @@ function heartland(shapes) {
   return best?.point ?? null;
 }
 
+/** The other states a territory was part of, oldest first. */
+const otherOwners = (g) =>
+  Object.entries(g.partOfYears)
+    .filter(([name]) => name !== g.partOf)
+    .map(([name, [from, to]]) => ({ from, to, name }))
+    .sort((a, b) => a.from - b.from);
+
 const slugify = (name) =>
   name
     .normalize("NFKD")
@@ -249,16 +256,16 @@ const territories = new Map();
 for (const s of shapes.values()) {
   if (s.kind) continue;
   if (s.partOf) {
-    territories.set(s.name, s.partOf);
     realm(s.partOf).territory.push(s);
     realm(s.partOf).shapes.push(s);
     realm(s.name).own.push(s);
     realm(s.name).shapes.push(s);
-    realm(s.name).partOf = s.partOf;
     // The years it was a territory, for a realm that was also a state of its
     // own (Bahrain, a British protected state until 1971).
-    const span = realm(s.name).partOfYears;
-    realm(s.name).partOfYears = span ? [Math.min(span[0], s.from), Math.max(span[1], s.to)] : [s.from, s.to];
+    // Kept owner by owner: Qatar was a dependency of Bahrain, then under Britain's protection.
+    const spans = (realm(s.name).partOfYears ??= {});
+    const span = spans[s.partOf];
+    spans[s.partOf] = span ? [Math.min(span[0], s.from), Math.max(span[1], s.to)] : [s.from, s.to];
     for (const key of s.groups ?? []) realm(key).shapes.push(s);
     continue;
   }
@@ -267,6 +274,14 @@ for (const s of shapes.values()) {
   realm(s.name).free = true;
   realm(s.name).freeFrom = Math.min(realm(s.name).freeFrom ?? Infinity, s.from);
   for (const key of s.groups ?? []) realm(key).shapes.push(s);
+}
+
+// A territory that changed hands counts as part of the state that held it the longest.
+const spanYears = ([from, to]) => to - from;
+for (const g of groups.values()) {
+  if (!g.partOfYears) continue;
+  g.partOf = Object.keys(g.partOfYears).reduce((a, b) => (spanYears(g.partOfYears[b]) > spanYears(g.partOfYears[a]) ? b : a));
+  territories.set(g.name, g.partOf);
 }
 
 // A group with no realm of its name (the Delhi Sultanate, the Warring States)
@@ -330,7 +345,9 @@ for (const g of groups.values()) {
     name: g.name,
     // The state a territory belongs to, by its realm name.
     ...(g.partOf && { partOf: g.partOf }),
-    ...(g.partOf && g.free && { partOfYears: g.partOfYears, ownFrom: g.freeFrom }),
+    ...(g.partOf && g.free && { partOfYears: g.partOfYears[g.partOf], ownFrom: g.freeFrom }),
+    // The other states it was part of, oldest first.
+    ...(g.partOf && g.free && Object.keys(g.partOfYears).length > 1 && { partOfOthers: otherOwners(g) }),
     // The realm or group it shows, then the territories it owned.
     names: [g.name, ...[...territories].filter(([, owner]) => owner === g.name).map(([name]) => name)],
     wikidata: (REALMS[g.name]?.periods && REALMS[g.name].wikidata) || count("wikidata"),
@@ -342,7 +359,8 @@ for (const g of groups.values()) {
     area: peak.area,
     center: peak.label,
     // Where the camera frames the realm from (see heartland()).
-    home: heartland(g.shapes),
+    // A realm's own land comes first: Bahrain, not the larger Qatar it held.
+    home: heartland(g.own.length ? g.own : g.shapes),
     family: familyOf.get(g.name) ?? null,
     continents: continentsOf(g.shapes),
     ...(PICTURES[wikipedia] && { picture: PICTURES[wikipedia] }),
