@@ -51,7 +51,6 @@
   },
   {
    "pieces": [
-    "YEM",
     "FJI",
     "TON",
     "SWZ",
@@ -64,7 +63,7 @@
     "GRD"
    ],
    "from": 1815,
-   "why": "The Gulf protected states, South Arabia with all of Yemen (North Yemen until 1990), and the colonies and protectorates in Africa, the Caribbean, the Pacific and the Indian Ocean that Britain still held in 1965, with today's borders, until their independence"
+   "why": "The Gulf protected states and the colonies and protectorates in Africa, the Caribbean, the Pacific and the Indian Ocean that Britain still held in 1965, with today's borders, until their independence"
   },
   {
    "pieces": [
@@ -233,44 +232,6 @@
      "source": {
       "title": "Somalia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Somalia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1990-05-22",
-   "what": "North Yemen and South Yemen unite as the Republic of Yemen",
-   "source": {
-    "title": "Yemeni unification (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Yemeni_unification"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM"
-     ],
-     "owner": "North Yemen",
-     "source": {
-      "title": "North Yemen (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Yemen"
-     }
-    },
-    {
-     "pieces": [
-      "YEM-3510",
-      "YEM-157",
-      "YEM-3511",
-      "YEM-336",
-      "dali-south",
-      "YEM-3497",
-      "YEM-332",
-      "perim"
-     ],
-     "owner": "South Yemen",
-     "source": {
-      "title": "South Yemen (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Yemen"
      }
     }
    ]
@@ -824,27 +785,6 @@
    ]
   },
   {
-   "date": "1972-10-01",
-   "what": "North Yemen takes Kamaran island from South Yemen during their border war",
-   "source": {
-    "title": "Kamaran (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kamaran"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kamaran"
-     ],
-     "owner": "South Yemen",
-     "source": {
-      "title": "Kamaran (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamaran"
-     }
-    }
-   ]
-  },
-  {
    "date": "1970-10-10",
    "what": "Fiji becomes independent",
    "source": {
@@ -971,66 +911,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
      },
      "territory": "British Indian Ocean Territory"
-    }
-   ]
-  },
-  {
-   "date": "1967-11-30",
-   "what": "South Yemen becomes independent from the Federation and the Protectorate of South Arabia",
-   "source": {
-    "title": "South Yemen (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Yemen"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510",
-      "YEM-157",
-      "YEM-3511",
-      "YEM-336",
-      "dali-south"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federation of South Arabia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
-     },
-     "territory": "Federation of South Arabia"
-    },
-    {
-     "pieces": [
-      "YEM-3497",
-      "YEM-332"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Protectorate of South Arabia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Protectorate_of_South_Arabia"
-     },
-     "territory": "Protectorate of South Arabia"
-    },
-    {
-     "pieces": [
-      "perim"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Perim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Perim"
-     },
-     "territory": "Perim"
-    },
-    {
-     "pieces": [
-      "kamaran"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Kamaran (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamaran"
-     },
-     "territory": "Kamaran"
     }
    ]
   },
@@ -1545,28 +1425,6 @@
    ]
   },
   {
-   "date": "1963-01-18",
-   "what": "Aden Colony joins the Federation of South Arabia as the State of Aden",
-   "source": {
-    "title": "Federation of South Arabia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Aden Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Colony"
-     },
-     "territory": "Aden Colony"
-    }
-   ]
-  },
-  {
    "date": "1962-11-14",
    "what": "Ethiopia ends the federation and annexes Eritrea",
    "source": {
@@ -2013,31 +1871,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Somaliland"
      },
      "territory": "British Somaliland"
-    }
-   ]
-  },
-  {
-   "date": "1959-02-11",
-   "what": "Six states of the Western Aden Protectorate form the Federation of Arab Emirates of the South",
-   "source": {
-    "title": "Federation of South Arabia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-157",
-      "YEM-3511",
-      "YEM-336",
-      "dali-south"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Aden Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-     },
-     "territory": "Protectorate of South Arabia"
     }
    ]
   },
@@ -3555,28 +3388,6 @@
    ]
   },
   {
-   "date": "1937-04-01",
-   "what": "Burma and Aden are separated from British India: Burma becomes a colony of its own, Aden a Crown colony",
-   "source": {
-    "title": "Government of India Act 1935 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Aden Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Colony"
-     },
-     "territory": "British Raj"
-    }
-   ]
-  },
-  {
    "date": "1936-05-05",
    "what": "Italian troops enter Addis Ababa; Italy declares Ethiopia annexed",
    "source": {
@@ -3814,27 +3625,6 @@
    ]
   },
   {
-   "date": "1925-04-01",
-   "what": "The Kingdom of Yemen takes Hodeidah and the Tihama coast from the Idrisid Emirate of Asir",
-   "source": {
-    "title": "Emirate of Asir (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Asir"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-151"
-     ],
-     "owner": "Emirate of Asir",
-     "source": {
-      "title": "Emirate of Asir (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Asir"
-     }
-    }
-   ]
-  },
-  {
    "date": "1922-12-06",
    "what": "The Irish Free State is founded under the Anglo-Irish Treaty; Northern Ireland opts out the next day and stays in the United Kingdom",
    "source": {
@@ -3916,36 +3706,6 @@
        "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
       },
       "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1921-01-29",
-   "what": "British troops leave Hodeidah, which passes to the Idrisi Emirate of Asir",
-   "source": {
-    "title": "Hodeidah (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Hodeidah"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-151"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Hodeidah (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Hodeidah"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1918-12-14",
-      "note": "Occupied by British and Indian troops from 14 December 1918 until January 1921",
-      "source": {
-       "title": "Hodeidah (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Hodeidah"
-      }
      }
     }
    ]
@@ -4138,93 +3898,6 @@
        "title": "Togoland campaign (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1919-01-01",
-   "what": "Ottoman troops leave Lahej after the armistice (around the turn of 1919)",
-   "source": {
-    "title": "South Arabia during World War I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-157"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "South Arabia during World War I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-     },
-     "territory": "Protectorate of South Arabia",
-     "hatch": {
-      "by": "Turkey",
-      "since": "1915-07-04",
-      "note": "Occupied by Ottoman troops from Yemen from July 1915 until they left after the 1918 armistice",
-      "source": {
-       "title": "South Arabia during World War I (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-12-14",
-   "what": "British and Indian troops land at Hodeidah",
-   "source": {
-    "title": "Hodeidah (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Hodeidah"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-151"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Yemen Vilayet (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-10-30",
-   "what": "By the Armistice of Mudros the Ottoman Empire leaves the war; Imam Yahya rules Yemen as an independent king",
-   "source": {
-    "title": "Mutawakkilite Kingdom of Yemen (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mutawakkilite_Kingdom_of_Yemen"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-150",
-      "YEM-154",
-      "YEM-335",
-      "YEM-155",
-      "YEM-3496",
-      "YEM-3498",
-      "YEM-152",
-      "YEM-151",
-      "YEM-3499",
-      "YEM-153",
-      "YEM-156",
-      "YEM-158",
-      "YEM-337",
-      "YEM-333",
-      "YEM-334"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Yemen Vilayet (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
      }
     }
    ]
@@ -4482,49 +4155,6 @@
       "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
      },
      "territory": "Kamerun"
-    }
-   ]
-  },
-  {
-   "date": "1915-07-04",
-   "what": "Ottoman troops from Yemen take Lahej, in the Aden Protectorate",
-   "source": {
-    "title": "South Arabia during World War I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-157"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "South Arabia during World War I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-     },
-     "territory": "Protectorate of South Arabia"
-    }
-   ]
-  },
-  {
-   "date": "1915-06-09",
-   "what": "British troops land on Kamaran, which the Ottoman garrison had left",
-   "source": {
-    "title": "Kamaran (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kamaran"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kamaran"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Kamaran (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamaran"
-     }
     }
    ]
   },
@@ -6670,49 +6300,6 @@
    ]
   },
   {
-   "date": "1888-07-01",
-   "what": "The Fadhli, Lower Aulaqi and Wahidi rulers sign protectorate treaties with Britain",
-   "source": {
-    "title": "Aden Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3511",
-      "YEM-336"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Aden Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1888-05-01",
-   "what": "The Qu’aiti and Kathiri sultans of the Hadhramaut accept British protection",
-   "source": {
-    "title": "Aden Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3497"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Aden Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-     }
-    }
-   ]
-  },
-  {
    "date": "1887-12-16",
    "what": "The Sultan of the Maldives accepts British protection",
    "source": {
@@ -6777,27 +6364,6 @@
      "source": {
       "title": "Royal Niger Company (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Royal_Niger_Company"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1886-07-01",
-   "what": "The Mahra Sultanate of Qishn and Socotra signs the first protectorate treaty east of Aden",
-   "source": {
-    "title": "Mahra Sultanate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahra_Sultanate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-332"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Mahra Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahra_Sultanate"
      }
     }
    ]
@@ -7589,7 +7155,6 @@
    "before": [
     {
      "pieces": [
-      "YEM-3510",
       "naya-muluk-bheri",
       "naya-muluk-seti",
       "naya-muluk-mahakali"
@@ -7600,27 +7165,6 @@
       "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
      },
      "territory": "Company rule in India"
-    }
-   ]
-  },
-  {
-   "date": "1857-01-01",
-   "what": "British troops occupy the island of Perim",
-   "source": {
-    "title": "Perim (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Perim"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "perim"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Perim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Perim"
-     }
     }
    ]
   },
@@ -7667,27 +7211,6 @@
      "source": {
       "title": "Treaty of Nanking (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1839-01-19",
-   "what": "British troops take Aden from the Sultan of Lahej",
-   "source": {
-    "title": "Aden Province (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Aden_Province"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510"
-     ],
-     "owner": "Sultanate of Lahej",
-     "source": {
-      "title": "Sultanate of Lahej (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Lahej"
      }
     }
    ]

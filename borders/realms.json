@@ -12171,7 +12171,42 @@
   "wikipedia": "Yemen",
   "wikidata": "Q805",
   "fr": "Yémen",
-  "es": "Yemen"
+  "es": "Yemen",
+  "periods": [
+   {
+    "from": "1990-05-22",
+    "name": "Yemen",
+    "wikipedia": "Yemen",
+    "fr": "Yémen",
+    "es": "Yemen",
+    "detail": "Republic (Ali Abdullah Saleh)",
+    "detailFr": "République (Ali Abdallah Saleh)",
+    "detailEs": "República (Ali Abdalá Salé)",
+    "note": "United on 22 May 1990. Ali Abdullah Saleh, president of North Yemen since 1978, stays president until February 2012"
+   },
+   {
+    "from": "2012-02-27",
+    "name": "Yemen",
+    "wikipedia": "Yemen",
+    "fr": "Yémen",
+    "es": "Yemen",
+    "detail": "Republic (Abdrabbuh Mansur Hadi)",
+    "detailFr": "République (Abdrabbo Mansour Hadi)",
+    "detailEs": "República (Abd Rabbuh Mansur al Hadi)",
+    "note": "Hadi governs from Aden and Riyadh after the Houthis take Sanaa"
+   },
+   {
+    "from": "2022-04-07",
+    "name": "Yemen",
+    "wikipedia": "Presidential Leadership Council",
+    "fr": "Yémen",
+    "es": "Yemen",
+    "detail": "Republic, Presidential Leadership Council",
+    "detailFr": "République, Conseil de direction présidentiel",
+    "detailEs": "República, Consejo de Liderazgo Presidencial",
+    "note": "Hadi hands his powers to a council led by Rashad al-Alimi"
+   }
+  ]
  },
  "Zambia": {
   "wikipedia": "Zambia",
@@ -12418,12 +12453,12 @@
   "es": "Protectorado de Arabia del Sur",
   "periods": [
    {
-    "from": "1886-01-01",
+    "from": "1873-01-01",
     "name": "Aden Protectorate",
     "wikipedia": "Aden Protectorate",
     "fr": "Protectorat d'Aden",
     "es": "Protectorado de Adén",
-    "note": "The Western and Eastern Aden Protectorates until 1963"
+    "note": "Lahej defended by British troops from 1873, the other rulers by treaty from 1886 to 1914; the Western and Eastern Aden Protectorates until 1963"
    },
    {
     "from": "1963-01-18",
@@ -12437,7 +12472,37 @@
   "wikipedia": "South Yemen",
   "wikidata": "Q199841",
   "fr": "Yémen du Sud",
-  "es": "Yemen del Sur"
+  "es": "Yemen del Sur",
+  "periods": [
+   {
+    "from": "1967-11-30",
+    "name": "People's Republic of Southern Yemen",
+    "wikipedia": "South Yemen",
+    "fr": "République populaire du Yémen du Sud",
+    "es": "República Popular de Yemen del Sur",
+    "label": "South Yemen",
+    "labelFr": "Yémen du Sud",
+    "labelEs": "Yemen del Sur",
+    "detail": "Republic (National Liberation Front)",
+    "detailFr": "République (Front de libération nationale)",
+    "detailEs": "República (Frente de Liberación Nacional)",
+    "note": "People's Republic of Southern Yemen"
+   },
+   {
+    "from": "1970-11-30",
+    "name": "People's Democratic Republic of Yemen",
+    "wikipedia": "South Yemen",
+    "fr": "République démocratique populaire du Yémen",
+    "es": "República Democrática Popular de Yemen",
+    "label": "South Yemen",
+    "labelFr": "Yémen du Sud",
+    "labelEs": "Yemen del Sur",
+    "detail": "One-party communist state",
+    "detailFr": "État communiste à parti unique",
+    "detailEs": "Estado comunista de partido único",
+    "note": "People's Democratic Republic of Yemen"
+   }
+  ]
  },
  "North Yemen": {
   "wikipedia": "North Yemen",
@@ -12445,6 +12510,34 @@
   "fr": "Yémen du Nord",
   "es": "Yemen del Norte",
   "periods": [
+   {
+    "from": "1597-01-01",
+    "name": "Imamate of Yemen",
+    "wikipedia": "Imams of Yemen",
+    "fr": "Imamat du Yémen",
+    "es": "Imanato de Yemen",
+    "label": "Yemen",
+    "labelFr": "Yémen",
+    "labelEs": "Yemen",
+    "detail": "Zaydi imams (Qasimid dynasty)",
+    "detailFr": "Imams zaydites (dynastie qasimide)",
+    "detailEs": "Imanes zaidíes (dinastía qasimí)",
+    "note": "The Qasimid imams of Sanaa, whose power fell apart in the 1850s"
+   },
+   {
+    "from": "1872-04-25",
+    "name": "Imamate of Yemen",
+    "wikipedia": "Imams of Yemen",
+    "fr": "Imamat du Yémen",
+    "es": "Imanato de Yemen",
+    "label": "Yemen",
+    "labelFr": "Yémen",
+    "labelEs": "Yemen",
+    "detail": "Zaydi imams in the northern mountains",
+    "detailFr": "Imams zaydites dans les montagnes du nord",
+    "detailEs": "Imanes zaidíes en las montañas del norte",
+    "note": "Rival imams fight the Ottomans from the mountains around Saada; Imam Yahya follows his father in 1904"
+   },
    {
     "from": "1918-10-30",
     "name": "Mutawakkilite Kingdom of Yemen",
@@ -12454,6 +12547,9 @@
     "label": "Yemen",
     "labelFr": "Yémen",
     "labelEs": "Yemen",
+    "detail": "Monarchy (Imam Yahya, then Imam Ahmad)",
+    "detailFr": "Monarchie (imam Yahya, puis imam Ahmad)",
+    "detailEs": "Monarquía (imán Yahya, después imán Ahmad)",
     "note": "Kingdom until the revolution of September 1962"
    },
    {
@@ -12464,7 +12560,39 @@
     "es": "República Árabe de Yemen",
     "label": "North Yemen",
     "labelFr": "Yémen du Nord",
-    "labelEs": "Yemen del Norte"
+    "labelEs": "Yemen del Norte",
+    "detail": "Republic, military rule",
+    "detailFr": "République, régime militaire",
+    "detailEs": "República, régimen militar",
+    "note": "A republic from the revolution of 26 September 1962, at war with the royalists until 1970"
+   },
+   {
+    "from": "1967-11-05",
+    "name": "Yemen Arab Republic",
+    "wikipedia": "North Yemen",
+    "fr": "République arabe du Yémen",
+    "es": "República Árabe de Yemen",
+    "label": "North Yemen",
+    "labelFr": "Yémen du Nord",
+    "labelEs": "Yemen del Norte",
+    "detail": "Republic (Abdul Rahman al-Iryani)",
+    "detailFr": "République (Abdul Rahman al-Iryani)",
+    "detailEs": "República (Abdul Rahman al-Iryani)",
+    "note": "The first civilian president, until the army takes power in June 1974"
+   },
+   {
+    "from": "1974-06-13",
+    "name": "Yemen Arab Republic",
+    "wikipedia": "North Yemen",
+    "fr": "République arabe du Yémen",
+    "es": "República Árabe de Yemen",
+    "label": "North Yemen",
+    "labelFr": "Yémen du Nord",
+    "labelEs": "Yemen del Norte",
+    "detail": "Republic, military rule",
+    "detailFr": "République, régime militaire",
+    "detailEs": "República, régimen militar",
+    "note": "Ibrahim al-Hamdi, then Ahmad al-Ghashmi and, from July 1978, Ali Abdullah Saleh"
    }
   ]
  },
@@ -18291,5 +18419,145 @@
   "fr": "Al Buraimi",
   "es": "Al Buraimi",
   "notACountry": true
+ },
+ "Houthis": {
+  "wikipedia": "Houthis",
+  "fr": "Houthis",
+  "es": "Hutíes",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Zaydi movement led by the Houthi family from Saada, which has held Sanaa and most of the north since 2014"
+ },
+ "Southern Transitional Council": {
+  "wikipedia": "Southern Transitional Council",
+  "fr": "Conseil de transition du Sud",
+  "es": "Consejo de Transición del Sur",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The movement for an independent South Yemen set up at Aden in 2017 and dissolved in January 2026"
+ },
+ "Al-Qaeda in the Arabian Peninsula": {
+  "wikipedia": "Al-Qaeda in the Arabian Peninsula",
+  "fr": "Al-Qaïda dans la péninsule Arabique",
+  "es": "Al Qaeda en la península arábiga",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The branch of Al-Qaeda in Yemen, which held Zinjibar in 2011-12 and Mukalla in 2015-16"
+ },
+ "Yemeni royalists": {
+  "wikipedia": "North Yemen Civil War",
+  "fr": "Royalistes yéménites",
+  "es": "Realistas yemeníes",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The tribes and the army of Imam Muhammad al-Badr and his family, from 1962 to 1970"
+ },
+ "Abu Arish": {
+  "wikipedia": "Principality of Abu 'Arish",
+  "fr": "Abou Arich",
+  "es": "Abu Arish",
+  "note": "The sharifs of Abu Arish, who took the Tihama from the imams around 1802 under Sharif Hamud and again in 1840 under Sharif Husayn"
+ },
+ "Emirate of Marib": {
+  "wikipedia": "Marib",
+  "fr": "Émirat de Marib",
+  "es": "Emirato de Marib",
+  "note": "The sharifs of Ma'rib, independent of the imams since the 17th century, until 1931"
+ },
+ "Baidah Sultanate": {
+  "wikipedia": "Baidah Sultanate",
+  "fr": "Sultanat d’Al-Bayda",
+  "es": "Sultanato de Al Bayda",
+  "note": "The Al Rassas sultans of Al Bayda', until Imam Yahya took it in the 1920s"
+ },
+ "Emirate of Dhala": {
+  "wikipedia": "Emirate of Dhala",
+  "fr": "Émirat de Dhala",
+  "es": "Emirato de Dhala",
+  "note": "Under British protection from 1904, until 1967"
+ },
+ "Haushabi Sultanate": {
+  "wikipedia": "Haushabi",
+  "fr": "Sultanat haouchabi",
+  "es": "Sultanato Haushabi",
+  "note": "The sultans of Musaymir, under British protection from 1895, until 1967"
+ },
+ "Upper Yafa": {
+  "wikipedia": "Upper Yafa",
+  "fr": "Haut-Yafa",
+  "es": "Alta Yafa",
+  "note": "A sultanate and its sheikhdoms, under British protection from 1903, until 1967"
+ },
+ "Lower Yafa": {
+  "wikipedia": "Lower Yafa",
+  "fr": "Bas-Yafa",
+  "es": "Baja Yafa",
+  "note": "The Afifi sultans, under British protection from 1895, until 1967"
+ },
+ "Fadhli Sultanate": {
+  "wikipedia": "Fadhli Sultanate",
+  "fr": "Sultanat fadhli",
+  "es": "Sultanato Fadhli",
+  "note": "The sultans of Shuqra, under British protection from 1888, until 1967"
+ },
+ "Audhali Sultanate": {
+  "wikipedia": "Audhali",
+  "fr": "Sultanat audhali",
+  "es": "Sultanato Audhali",
+  "note": "The sultans of Lawdar, under British protection from 1914, until 1967"
+ },
+ "Lower Aulaqi Sultanate": {
+  "wikipedia": "Lower Aulaqi Sultanate",
+  "fr": "Sultanat du Bas-Aulaqi",
+  "es": "Sultanato de Baja Aulaqi",
+  "note": "The sultans of Ahwar, under British protection from 1888, until 1967"
+ },
+ "Upper Aulaqi Sultanate": {
+  "wikipedia": "Upper Aulaqi Sultanate",
+  "fr": "Sultanat du Haut-Aulaqi",
+  "es": "Sultanato de Alta Aulaqi",
+  "note": "The sultans of Nisab and the sheikhs of Yashbum, under British protection from 1903-04, until 1967"
+ },
+ "Wahidi Sultanate": {
+  "wikipedia": "Wahidi",
+  "fr": "Sultanat wahidi",
+  "es": "Sultanato Wahidi",
+  "note": "The sultans of Habban, Balhaf and Bir Ali, under British protection from 1888, until 1967"
+ },
+ "Emirate of Beihan": {
+  "wikipedia": "Emirate of Beihan",
+  "fr": "Émirat de Beihan",
+  "es": "Emirato de Beihan",
+  "note": "The sharifs of Beihan, under British protection from 1903, until 1967"
+ },
+ "Mahra Sultanate": {
+  "wikipedia": "Mahra Sultanate",
+  "fr": "Sultanat de Mahra",
+  "es": "Sultanato de Mahra",
+  "note": "The sultans of Qishn and Socotra, under British protection from 1886, until 1967"
+ },
+ "Qu'aiti Sultanate": {
+  "wikipedia": "Qu'aiti",
+  "fr": "Sultanat quaïti",
+  "es": "Sultanato Qu'aiti",
+  "note": "The Yafai family that took Shibam, Shihr and Mukalla between 1858 and 1881, under British protection from 1888, until 1967"
+ },
+ "Kathiri Sultanate": {
+  "wikipedia": "Kathiri",
+  "fr": "Sultanat kathiri",
+  "es": "Sultanato Kathiri",
+  "note": "The old sultanate of Hadhramaut, which kept Seiyun and Tarim, until 1967"
+ },
+ "Mukalla (Kasadi)": {
+  "wikipedia": "Mukalla",
+  "fr": "Moukalla (Kasadi)",
+  "es": "Mukalla (Kasadi)",
+  "note": "The naqibs of the Kasadi family, until the Qu'aiti took the port in 1881"
+ },
+ "Shihr (Al Burayk)": {
+  "wikipedia": "Al-Shihr",
+  "fr": "Chihr (Al Burayk)",
+  "es": "Shihr (Al Burayk)",
+  "note": "The Al Burayk family, until the Kathiri took the port in 1866"
  }
 }
