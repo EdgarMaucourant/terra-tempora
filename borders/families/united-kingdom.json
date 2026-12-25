@@ -85,7 +85,6 @@
     "SGP",
     "NGA",
     "SLE",
-    "KWT",
     "CYP",
     "CYN",
     "nicosia-enclave",
@@ -239,57 +238,6 @@
      "source": {
       "title": "Somalia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Somalia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1991-02-28",
-   "what": "The Gulf War ends: Kuwait is freed from Iraqi occupation",
-   "source": {
-    "title": "Iraqi occupation of Kuwait (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "Kuwait",
-     "source": {
-      "title": "Iraqi occupation of Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
-     },
-     "hatch": {
-      "by": "Iraq",
-      "since": "1990-08-02",
-      "note": "Invaded and annexed by Iraq on 2 August 1990, freed in the Gulf War in February 1991",
-      "source": {
-       "title": "Iraqi occupation of Kuwait (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1990-08-02",
-   "what": "Iraq invades Kuwait",
-   "source": {
-    "title": "Iraqi invasion of Kuwait (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Kuwait"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "Kuwait",
-     "source": {
-      "title": "Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kuwait"
      }
     }
    ]
@@ -1963,28 +1911,6 @@
       "title": "United Arab Republic (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
      }
-    }
-   ]
-  },
-  {
-   "date": "1961-06-19",
-   "what": "Kuwait ends British protection and becomes independent",
-   "source": {
-    "title": "Kuwait (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kuwait"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kuwait"
-     },
-     "territory": "Kuwait"
     }
    ]
   },
@@ -5660,27 +5586,6 @@
      "source": {
       "title": "Convention for the Extension of Hong Kong Territory (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Convention_for_the_Extension_of_Hong_Kong_Territory"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1899-01-23",
-   "what": "By the Anglo-Kuwaiti Agreement, Kuwait’s sheikh Mubarak puts Kuwait under British protection",
-   "source": {
-    "title": "Anglo-Kuwaiti Agreement of 1899 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "Kuwait",
-     "source": {
-      "title": "Sheikhdom of Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
      }
     }
    ]
