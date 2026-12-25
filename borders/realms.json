@@ -11418,7 +11418,31 @@
   "wikipedia": "United Arab Emirates",
   "wikidata": "Q878",
   "fr": "Émirats arabes unis",
-  "es": "Emiratos Árabes Unidos"
+  "es": "Emiratos Árabes Unidos",
+  "periods": [
+   {
+    "from": "1971-12-02",
+    "name": "United Arab Emirates",
+    "wikipedia": "United Arab Emirates",
+    "fr": "Émirats arabes unis",
+    "es": "Emiratos Árabes Unidos",
+    "detail": "Federation of emirates",
+    "detailFr": "Fédération d’émirats",
+    "detailEs": "Federación de emiratos",
+    "note": "Six emirates united on 2 December 1971, and Ras Al Khaimah joined on 10 February 1972. The seven rulers choose the president, who has always been the ruler of Abu Dhabi. The constitution was provisional until 1996"
+   },
+   {
+    "from": "1996-12-02",
+    "name": "United Arab Emirates",
+    "wikipedia": "Constitution of the United Arab Emirates",
+    "fr": "Émirats arabes unis",
+    "es": "Emiratos Árabes Unidos",
+    "detail": "Federation of emirates with a permanent constitution",
+    "detailFr": "Fédération d’émirats dotée d’une constitution permanente",
+    "detailEs": "Federación de emiratos con una constitución permanente",
+    "note": "The constitution of 1971 was made permanent in 1996, with Abu Dhabi as the capital. Since 2006 half of the Federal National Council, which only advises, is chosen by a limited number of voters"
+   }
+  ]
  },
  "United Arab Republic": {
   "wikipedia": "United Arab Republic",
@@ -12251,13 +12275,39 @@
   "wikipedia": "Trucial States",
   "wikidata": "Q1852345",
   "fr": "États de la Trêve",
-  "es": "Estados de la Tregua"
+  "es": "Estados de la Tregua",
+  "periods": [
+   {
+    "from": "1892-03-08",
+    "name": "Trucial States",
+    "wikipedia": "Trucial States",
+    "fr": "États de la Trêve",
+    "es": "Estados de la Tregua",
+    "detail": "Sheikhdoms under British protection",
+    "detailFr": "Cheikhats sous protection britannique",
+    "detailEs": "Gobernados por jeques bajo protección británica",
+    "note": "Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain and Ras Al Khaimah (part of Sharjah in 1900-21), with Kalba in 1936-51 and Fujairah from 1952. Each kept its own ruler"
+   }
+  ]
  },
  "Ras Al Khaimah": {
   "wikipedia": "Emirate of Ras Al Khaimah",
   "wikidata": "Q170024",
   "fr": "Ras el Khaïmah",
-  "es": "Ras al-Jaima"
+  "es": "Ras al-Jaima",
+  "periods": [
+   {
+    "from": "1803-01-01",
+    "name": "Ras Al Khaimah",
+    "wikipedia": "Emirate of Ras Al Khaimah",
+    "fr": "Ras el Khaïmah",
+    "es": "Ras al-Jaima",
+    "detail": "Sheikhdom (Al Qasimi family)",
+    "detailFr": "Cheikhat (famille Al Qassimi)",
+    "detailEs": "Gobernado por la familia Al Qasimi",
+    "note": "Allied to the first Saudi state, to which it paid tribute until 1818. Under Sharjah from 1820 to 1869 and again from 1900 to 1921"
+   }
+  ]
  },
  "Federation of South Arabia": {
   "wikipedia": "Federation of South Arabia",
@@ -13311,7 +13361,20 @@
   "wikipedia": "Emirate of Abu Dhabi",
   "wikidata": "Q187712",
   "fr": "Abou Dabi",
-  "es": "Abu Dabi"
+  "es": "Abu Dabi",
+  "periods": [
+   {
+    "from": "1761-01-01",
+    "name": "Abu Dhabi",
+    "wikipedia": "Emirate of Abu Dhabi",
+    "fr": "Abou Dabi",
+    "es": "Abu Dabi",
+    "detail": "Sheikhdom (Al Nahyan family)",
+    "detailFr": "Cheikhat (famille Al Nahyane)",
+    "detailEs": "Gobernado por la familia Al Nahayan",
+    "note": "Ruled by the Al Nahyan, the leading family of the Bani Yas tribes, from the oases of Liwa to the coast"
+   }
+  ]
  },
  "Kingdom of Kandy": {
   "wikipedia": "Kingdom of Kandy",
@@ -18025,5 +18088,86 @@
    }
   ],
   "note": "The desert with oil fields between Kuwait and Saudi Arabia left without a border from 1922 to 1969"
+ },
+ "Dubai": {
+  "wikipedia": "Emirate of Dubai",
+  "wikidata": "Q613",
+  "fr": "Dubaï",
+  "es": "Dubái",
+  "periods": [
+   {
+    "from": "1833-07-09",
+    "name": "Dubai",
+    "wikipedia": "Emirate of Dubai",
+    "fr": "Dubaï",
+    "es": "Dubái",
+    "detail": "Sheikhdom (Al Maktoum family)",
+    "detailFr": "Cheikhat (famille Al Maktoum)",
+    "detailEs": "Gobernado por la familia Al Maktum",
+    "note": "Founded in 1833 by the Al Bu Falasah, who left Abu Dhabi. The Al Maktoum have ruled it since"
+   }
+  ]
+ },
+ "Sharjah": {
+  "wikipedia": "Emirate of Sharjah",
+  "wikidata": "Q188810",
+  "fr": "Charjah",
+  "es": "Sarja",
+  "periods": [
+   {
+    "from": "1803-01-01",
+    "name": "Sharjah",
+    "wikipedia": "Emirate of Sharjah",
+    "fr": "Charjah",
+    "es": "Sarja",
+    "detail": "Sheikhdom (Al Qasimi family)",
+    "detailFr": "Cheikhat (famille Al Qassimi)",
+    "detailEs": "Gobernado por la familia Al Qasimi",
+    "note": "Ruled by Sultan bin Saqr Al Qasimi until 1866, with Ras Al Khaimah from 1820 to 1869"
+   }
+  ]
+ },
+ "Ajman": {
+  "wikipedia": "Emirate of Ajman",
+  "fr": "Ajman",
+  "es": "Ajmán",
+  "periods": [
+   {
+    "from": "1810-01-01",
+    "name": "Ajman",
+    "wikipedia": "Emirate of Ajman",
+    "fr": "Ajman",
+    "es": "Ajmán",
+    "detail": "Sheikhdom (Al Nuaimi family)",
+    "detailFr": "Cheikhat (famille Al Nouaïmi)",
+    "detailEs": "Gobernado por la familia Al Nuaimi",
+    "note": "Ruled by the Al Nuaimi, who took the town in the 1810s. It long lived in the shadow of the Al Qasimi of Sharjah"
+   }
+  ]
+ },
+ "Umm Al Quwain": {
+  "wikipedia": "Emirate of Umm Al Quwain",
+  "fr": "Oumm al Qaïwaïn",
+  "es": "Umm al-Qaywayn",
+  "periods": [
+   {
+    "from": "1775-01-01",
+    "name": "Umm Al Quwain",
+    "wikipedia": "Emirate of Umm Al Quwain",
+    "fr": "Oumm al Qaïwaïn",
+    "es": "Umm al-Qaywayn",
+    "detail": "Sheikhdom (Al Mualla family)",
+    "detailFr": "Cheikhat (famille Al Mualla)",
+    "detailEs": "Gobernado por la familia Al Mualla",
+    "note": "Ruled by the Al Mualla, of the Al Ali tribe, since about 1775"
+   }
+  ]
+ },
+ "Al Ain": {
+  "wikipedia": "Al Ain",
+  "wikidata": "Q234600",
+  "fr": "Al-Aïn",
+  "es": "Al Ain",
+  "notACountry": true
  }
 }
