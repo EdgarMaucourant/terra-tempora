@@ -51,8 +51,6 @@
   },
   {
    "pieces": [
-    "ARE",
-    "abu-musa",
     "YEM",
     "kuria-muria",
     "FJI",
@@ -844,71 +842,6 @@
       "title": "Kamaran (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kamaran"
      }
-    }
-   ]
-  },
-  {
-   "date": "1972-02-10",
-   "what": "Ras Al Khaimah joins the United Arab Emirates",
-   "source": {
-    "title": "Emirate of Ras Al Khaimah (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ARE-338"
-     ],
-     "owner": "Ras Al Khaimah",
-     "source": {
-      "title": "Emirate of Ras Al Khaimah (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1971-12-02",
-   "what": "Six of the Trucial States end British protection and form the United Arab Emirates; Ras Al Khaimah stays apart for ten weeks",
-   "source": {
-    "title": "United Arab Emirates (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ARE"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Trucial States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trucial_States"
-     },
-     "territory": "Trucial States"
-    }
-   ]
-  },
-  {
-   "date": "1971-11-30",
-   "what": "Iran takes the Greater and Lesser Tunbs from Ras Al Khaimah and lands on Abu Musa under an agreement with Sharjah, two days before British protection ends",
-   "source": {
-    "title": "Greater and Lesser Tunbs (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Greater_and_Lesser_Tunbs"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "abu-musa"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Trucial States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trucial_States"
-     },
-     "territory": "Trucial States"
     }
    ]
   },
@@ -8007,44 +7940,6 @@
        "title": "Temenggung Abdul Rahman (National Library Board, Singapore)",
        "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2019-08-14_191122.html"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1820-01-08",
-   "what": "The sheikhs of the Gulf coast sign the General Maritime Treaty with Britain after the 1819 Ras Al Khaimah campaign",
-   "source": {
-    "title": "General Maritime Treaty of 1820 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/General_Maritime_Treaty_of_1820"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "ARE-338",
-      "ARE-348",
-      "ARE-346",
-      "ARE-339",
-      "ARE-341",
-      "ARE-344",
-      "ARE-347"
-     ],
-     "owner": "Ras Al Khaimah",
-     "source": {
-      "title": "Al Qasimi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Al_Qasimi"
-     }
-    },
-    {
-     "pieces": [
-      "ARE-349",
-      "ARE-350"
-     ],
-     "owner": "Abu Dhabi",
-     "source": {
-      "title": "Emirate of Abu Dhabi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Abu_Dhabi"
      }
     }
    ]
