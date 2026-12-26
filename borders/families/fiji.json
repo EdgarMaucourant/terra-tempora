@@ -1,0 +1,323 @@
+{
+ "family": "Fiji",
+ "note": "Fiji walked back from 2026 to 1815. Before the kingdom of 1871 the islands were split between chiefdoms (matanitu) that each had one ruler: Bau, Rewa, Cakaudrove, Bua, Macuata and Lau. They are drawn as states, on the lines of today’s provinces (rough). The west of Viti Levu, with its many small chiefdoms, the highlands and Rotuma had no common ruler and are drawn as the land of their peoples. Not drawn: vassals of Bau and Cakaudrove, the independent Lovoni of Ovalau (to 1871), Verata (beaten by Bau by 1829), the part of the Rewa delta that sided with Bau in the war of 1843-55, Macuata under Bete and the Tongans in 1859-61, the Tongans on Beqa and Kadavu in 1859, the march of the Kingdom of Fiji into the highlands in 1873, and the Minerva Reefs, which Fiji disputes with Tonga.",
+ "reviewed": [
+  {
+   "pieces": [
+    "FJI",
+    "FJI-2618",
+    "FJI-2620",
+    "FJI-2617",
+    "FJI-2619",
+    "FJI-2658",
+    "fiji-kadavu",
+    "fiji-moala",
+    "fiji-north-lau",
+    "fiji-south-lau",
+    "fiji-hills-west",
+    "fiji-hills-east",
+    "fiji-rewa",
+    "fiji-bua",
+    "fiji-macuata"
+   ],
+   "from": 1815,
+   "why": "Fiji, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1970-10-10",
+   "what": "Fiji becomes independent",
+   "source": {
+    "title": "Fiji (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fiji"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "FJI"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Colony of Fiji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Fiji"
+     },
+     "territory": "Colony of Fiji"
+    }
+   ]
+  },
+  {
+   "date": "1881-05-13",
+   "what": "Rotuma is ceded to Britain and joins the Colony of Fiji",
+   "source": {
+    "title": "Rotuma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rotuma"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "FJI-2658"
+     ],
+     "owner": "Rotumans",
+     "source": {
+      "title": "Rotuma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rotuma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-10-31",
+   "what": "The Little War ends: British rule reaches the western highlands of Viti Levu, where Fort Carnarvon is built (rough line)",
+   "source": {
+    "title": "Colo Wars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colo_Wars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fiji-hills-west"
+     ],
+     "owner": "Hill peoples of Viti Levu",
+     "source": {
+      "title": "Colo Wars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colo_Wars"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-01-22",
+   "what": "At Navuso, the hill chiefs of Viti Levu hear of the cession and accept British rule. The eastern highlands keep to it (rough line)",
+   "source": {
+    "title": "Naitasiri Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Naitasiri_Province"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fiji-hills-east"
+     ],
+     "owner": "Hill peoples of Viti Levu",
+     "source": {
+      "title": "Colo Wars (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colo_Wars"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1874-10-10",
+   "what": "Cakobau and the chiefs of Fiji cede the islands to Britain",
+   "source": {
+    "title": "Colony of Fiji (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Fiji"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "FJI-2618",
+      "FJI-2620",
+      "FJI-2617",
+      "FJI-2619",
+      "fiji-kadavu",
+      "fiji-moala",
+      "fiji-north-lau",
+      "fiji-south-lau",
+      "fiji-rewa",
+      "fiji-bua",
+      "fiji-macuata"
+     ],
+     "owner": "Kingdom of Fiji",
+     "source": {
+      "title": "Kingdom of Fiji (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Fiji"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-06-05",
+   "what": "Cakobau is made king of a united Fiji, with a government of settlers and chiefs. The highlands of Viti Levu stay out of its reach",
+   "source": {
+    "title": "Kingdom of Fiji (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Fiji"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "FJI-2618",
+      "FJI-2617"
+     ],
+     "owner": "Bau",
+     "source": {
+      "title": "Bau (island) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bau_(island)"
+     }
+    },
+    {
+     "pieces": [
+      "fiji-rewa",
+      "fiji-kadavu"
+     ],
+     "owner": "Rewa",
+     "source": {
+      "title": "Rewa Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rewa_Province"
+     }
+    },
+    {
+     "pieces": [
+      "FJI-2620"
+     ],
+     "owner": "Chiefs of western Viti Levu",
+     "source": {
+      "title": "Viti Levu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Viti_Levu"
+     }
+    },
+    {
+     "pieces": [
+      "FJI-2619"
+     ],
+     "owner": "Cakaudrove",
+     "source": {
+      "title": "Tui Cakau (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tui_Cakau"
+     }
+    },
+    {
+     "pieces": [
+      "fiji-bua"
+     ],
+     "owner": "Bua",
+     "source": {
+      "title": "Bua Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bua_Province"
+     }
+    },
+    {
+     "pieces": [
+      "fiji-macuata"
+     ],
+     "owner": "Macuata",
+     "source": {
+      "title": "Macuata Province (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Macuata_Province"
+     }
+    },
+    {
+     "pieces": [
+      "fiji-moala",
+      "fiji-north-lau",
+      "fiji-south-lau"
+     ],
+     "owner": "Lau",
+     "source": {
+      "title": "Lau Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lau_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1868-06-15",
+   "what": "The parliament of Tonga gives up all claims to land in Fiji, the Lau Islands included. Maʻafu stays as a chief of Fiji",
+   "source": {
+    "title": "Enele Maʻafu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Enele_Maʻafu"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fiji-north-lau"
+     ],
+     "owner": "Lau",
+     "source": {
+      "title": "Lau Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lau_Islands"
+     },
+     "hatch": {
+      "by": "Tonga",
+      "since": "1854-06-03",
+      "note": "Held by the Tongans of Maʻafu, the governor sent by King George Tupou I, until Tonga gave up its lands in Fiji in June 1868",
+      "source": {
+       "title": "Enele Maʻafu (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Enele_Maʻafu"
+      },
+      "occupied": true
+     }
+    },
+    {
+     "pieces": [
+      "fiji-moala"
+     ],
+     "owner": "Lau",
+     "source": {
+      "title": "Lau Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lau_Islands"
+     },
+     "hatch": {
+      "by": "Tonga",
+      "since": "1853-09-01",
+      "note": "Held by the Tongans of Maʻafu, the governor sent by King George Tupou I, until Tonga gave up its lands in Fiji in June 1868",
+      "source": {
+       "title": "Enele Maʻafu (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Enele_Maʻafu"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1854-06-03",
+   "what": "After a war of religion on Vanua Balavu, the northern Lau Islands, given up by the Tui Cakau, are in the hands of Maʻafu and his Tongans",
+   "source": {
+    "title": "John Spurway, Ma‘afu, Prince of Tonga, Chief of Fiji (ANU Press, 2015)",
+    "url": "https://press-files.anu.edu.au/downloads/press/p312281/pdf/ch052.pdf"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fiji-north-lau"
+     ],
+     "owner": "Cakaudrove",
+     "source": {
+      "title": "Lau Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lau_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-09-01",
+   "what": "Maʻafu and his Tongans conquer Matuku after a siege, and hold Moala and Totoya too (rough date)",
+   "source": {
+    "title": "John Spurway, Ma‘afu, Prince of Tonga, Chief of Fiji (ANU Press, 2015)",
+    "url": "https://press-files.anu.edu.au/downloads/press/p312281/pdf/ch052.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fiji-moala"
+     ],
+     "owner": "Bau",
+     "source": {
+      "title": "Lau Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lau_Islands"
+     }
+    }
+   ]
+  }
+ ]
+}
