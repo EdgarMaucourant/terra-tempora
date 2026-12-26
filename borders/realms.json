@@ -6431,7 +6431,10 @@
     "es": "Reino Hachemita de Transjordania",
     "label": "Transjordan",
     "labelFr": "Transjordanie",
-    "labelEs": "Transjordania"
+    "labelEs": "Transjordania",
+    "detail": "Monarchy (King Abdullah I)",
+    "detailFr": "Monarchie (roi Abdallah Ier)",
+    "detailEs": "Monarquía (rey Abdalá I)"
    },
    {
     "from": "1949-04-26",
@@ -6440,7 +6443,54 @@
     "label": "Jordan",
     "labelFr": "Jordanie",
     "labelEs": "Jordania",
-    "note": "Renamed the Hashemite Kingdom of Jordan in 1949"
+    "note": "Renamed the Hashemite Kingdom of Jordan in 1949",
+    "fr": "Jordanie",
+    "es": "Jordania",
+    "detail": "Monarchy (King Abdullah I)",
+    "detailFr": "Monarchie (roi Abdallah Ier)",
+    "detailEs": "Monarquía (rey Abdalá I)"
+   },
+   {
+    "from": "1952-01-08",
+    "name": "Jordan",
+    "wikipedia": "Jordan",
+    "fr": "Jordanie",
+    "es": "Jordania",
+    "label": "Jordan",
+    "labelFr": "Jordanie",
+    "labelEs": "Jordania",
+    "detail": "Constitutional monarchy (House of Hashim)",
+    "detailFr": "Monarchie constitutionnelle (Hachémites)",
+    "detailEs": "Monarquía constitucional (hachemitas)",
+    "note": "The constitution of 1952, given by King Talal, makes the government answer to parliament"
+   },
+   {
+    "from": "1957-04-25",
+    "name": "Jordan",
+    "wikipedia": "Jordan",
+    "fr": "Jordanie",
+    "es": "Jordania",
+    "label": "Jordan",
+    "labelFr": "Jordanie",
+    "labelEs": "Jordania",
+    "detail": "Monarchy under martial law (King Hussein)",
+    "detailFr": "Monarchie sous loi martiale (roi Hussein)",
+    "detailEs": "Monarquía bajo ley marcial (rey Husein)",
+    "note": "King Hussein bans the political parties and rules by decree after a crisis with his own government"
+   },
+   {
+    "from": "1989-11-08",
+    "name": "Jordan",
+    "wikipedia": "Jordan",
+    "fr": "Jordanie",
+    "es": "Jordania",
+    "label": "Jordan",
+    "labelFr": "Jordanie",
+    "labelEs": "Jordania",
+    "detail": "Constitutional monarchy (House of Hashim)",
+    "detailFr": "Monarchie constitutionnelle (Hachémites)",
+    "detailEs": "Monarquía constitucional (hachemitas)",
+    "note": "Parliament is elected again in November 1989, for the first time since 1967; martial law ends by 1992"
    }
   ]
  },
@@ -13155,7 +13205,20 @@
   "wikipedia": "Emirate of Transjordan",
   "wikidata": "Q1121819",
   "fr": "Émirat de Transjordanie",
-  "es": "Emirato de Transjordania"
+  "es": "Emirato de Transjordania",
+  "periods": [
+   {
+    "from": "1921-04-11",
+    "name": "Emirate of Transjordan",
+    "wikipedia": "Emirate of Transjordan",
+    "fr": "Émirat de Transjordanie",
+    "es": "Emirato de Transjordania",
+    "detail": "Emirate (Abdullah) under British mandate",
+    "detailFr": "Émirat (Abdallah) sous mandat britannique",
+    "detailEs": "Emirato (Abdalá) bajo mandato británico",
+    "note": "Ruled by Emir Abdullah with British advisers"
+   }
+  ]
  },
  "West Bank": {
   "wikipedia": "West Bank",
@@ -18184,7 +18247,7 @@
   "es": "Organización para la Liberación de Palestina",
   "notACountry": true,
   "hatchOnly": true,
-  "note": "The union of Palestinian armed groups led by Yasser Arafat, based in Lebanon from 1970 to 1982",
+  "note": "The union of Palestinian armed groups led by Yasser Arafat, based in Jordan until 1971 and in Lebanon until 1982",
   "apartFrom": [
    "Lebanon",
    "Syria",
@@ -18192,7 +18255,8 @@
    "Amal Movement",
    "Lebanese Forces",
    "Progressive Socialist Party",
-   "State of Free Lebanon"
+   "State of Free Lebanon",
+   "Jordan"
   ]
  },
  "Amal Movement": {
@@ -18646,5 +18710,17 @@
   "fr": "Diriyah (Ibn Muammar)",
   "es": "Diriyah (Ibn Muammar)",
   "note": "Muhammad ibn Muammar, who rebuilt Diriyah after the Egyptians had left and claimed to rule Nejd in 1819-20"
+ },
+ "Local governments of Transjordan": {
+  "wikipedia": "Interregnum (Transjordan)",
+  "fr": "Gouvernements locaux de Transjordanie",
+  "es": "Gobiernos locales de Transjordania",
+  "note": "Ajloun, Irbid, Salt, Karak and Tafilah, each under its own council with a few British advisers, from the fall of Faisal’s kingdom until Emir Abdullah came to Amman"
+ },
+ "Karak (Al Majali)": {
+  "wikipedia": "Al-Karak",
+  "fr": "Karak (Al Majali)",
+  "es": "Karak (Al Majali)",
+  "note": "The town of Karak and its villages, ruled by the sheikhs of the Majali family until Ottoman troops moved in at the end of 1893"
  }
 }

@@ -117,11 +117,10 @@
    "pieces": [
     "EGY-1558",
     "EGY-1557",
-    "JOR",
     "EGY"
    ],
    "from": 1815,
-   "why": "Transjordan and Jordan (Israel and Palestine have their own rebuilds); Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
+   "why": "Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
   },
   {
    "pieces": [
@@ -2523,52 +2522,6 @@
    ]
   },
   {
-   "date": "1946-05-25",
-   "what": "Transjordan becomes independent as the Hashemite Kingdom of Transjordan",
-   "source": {
-    "title": "Treaty of London (1946) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1946)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "JOR",
-      "jordan-until-1965"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Emirate of Transjordan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-     },
-     "territory": "Emirate of Transjordan",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-07-01",
-      "trust": true,
-      "note": "Administered by the United Kingdom under the League of Nations mandate for Palestine",
-      "source": {
-       "title": "Mandate for Palestine (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
-      },
-      "confirmed": "1923-09-29"
-     }
-    },
-    {
-     "pieces": [
-      "jordan-since-1965-aqaba",
-      "jordan-since-1965-maan",
-      "jordan-since-1965-amman"
-     ],
-     "owner": "Saudi Arabia",
-     "source": {
-      "title": "Kingdom of Hejaz and Nejd (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz_and_Nejd"
-     }
-    }
-   ]
-  },
-  {
    "date": "1946-04-01",
    "what": "The Straits Settlements are dissolved: Singapore becomes a colony of its own, and Penang and Malacca join the Malay states in the Malayan Union",
    "source": {
@@ -3615,30 +3568,6 @@
    ]
   },
   {
-   "date": "1925-06-15",
-   "what": "Transjordan takes over Aqaba and Ma’an from the Kingdom of Hejaz, as Ibn Saud conquers the Hejaz",
-   "source": {
-    "title": "Emirate of Transjordan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "JOR-849",
-      "JOR-853",
-      "araba-aqaba",
-      "jordan-until-1965"
-     ],
-     "owner": "Kingdom of Hejaz",
-     "source": {
-      "title": "Kingdom of Hejaz (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
-     }
-    }
-   ]
-  },
-  {
    "date": "1922-12-06",
    "what": "The Irish Free State is founded under the Anglo-Irish Treaty; Northern Ireland opts out the next day and stays in the United Kingdom",
    "source": {
@@ -3682,50 +3611,6 @@
    ]
   },
   {
-   "date": "1921-04-11",
-   "what": "Abdullah founds the Emirate of Transjordan under British protection",
-   "source": {
-    "title": "Emirate of Transjordan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "JOR-854",
-      "JOR-858",
-      "JOR-859",
-      "JOR-852",
-      "JOR-857",
-      "JOR-850",
-      "JOR-851",
-      "JOR-860",
-      "JOR-855",
-      "JOR-856",
-      "araba-tafilah",
-      "jordan-since-1965-amman"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Emirate of Transjordan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-     },
-     "territory": "Mandatory Palestine",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-07-01",
-      "trust": true,
-      "note": "Administered by the United Kingdom under a League of Nations mandate",
-      "source": {
-       "title": "Mandate for Palestine (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
    "date": "1920-07-23",
    "what": "The East Africa Protectorate becomes the Kenya Colony and Protectorate",
    "source": {
@@ -3747,38 +3632,6 @@
       "url": "https://en.wikipedia.org/wiki/East_Africa_Protectorate"
      },
      "territory": "East Africa Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1920-07-01",
-   "what": "A British civil administration under Herbert Samuel replaces military rule in Palestine; the mandate also covers the lands east of the Jordan",
-   "source": {
-    "title": "Mandatory Palestine (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "JOR-854",
-      "JOR-858",
-      "JOR-859",
-      "JOR-852",
-      "JOR-857",
-      "JOR-850",
-      "JOR-851",
-      "JOR-860",
-      "JOR-855",
-      "JOR-856",
-      "araba-tafilah",
-      "jordan-since-1965-amman"
-     ],
-     "owner": "Arab Kingdom of Syria",
-     "source": {
-      "title": "Arab Kingdom of Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
-     }
     }
    ]
   },
@@ -3919,50 +3772,6 @@
    ]
   },
   {
-   "date": "1918-09-25",
-   "what": "British and Arab forces take Amman and Ma’an: Transjordan passes to Faisal’s Arab government in Damascus, Ma’an to the Kingdom of Hejaz",
-   "source": {
-    "title": "Occupied Enemy Territory Administration (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "JOR-854",
-      "JOR-858",
-      "JOR-859",
-      "JOR-852",
-      "JOR-857",
-      "JOR-850",
-      "JOR-851",
-      "JOR-860",
-      "JOR-855",
-      "JOR-856",
-      "araba-tafilah",
-      "jordan-since-1965-amman"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
-    },
-    {
-     "pieces": [
-      "JOR-853",
-      "jordan-until-1965",
-      "jordan-since-1965-maan"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-11-25",
    "what": "The last German troops in German East Africa cross into Mozambique",
    "source": {
@@ -4024,29 +3833,6 @@
       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
      },
      "territory": "German East Africa"
-    }
-   ]
-  },
-  {
-   "date": "1917-07-06",
-   "what": "Arab forces of the Hejaz take Aqaba from the Ottoman Empire",
-   "source": {
-    "title": "Battle of Aqaba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "JOR-849",
-      "araba-aqaba",
-      "jordan-since-1965-aqaba"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Aqaba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
-     }
     }
    ]
   },
