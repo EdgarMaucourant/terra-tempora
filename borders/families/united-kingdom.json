@@ -50,14 +50,6 @@
   },
   {
    "pieces": [
-    "BHR",
-    "QAT",
-    "ARE",
-    "abu-musa",
-    "YEM",
-    "kuria-muria",
-    "FJI",
-    "TON",
     "SWZ",
     "MUS",
     "BWA",
@@ -68,7 +60,7 @@
     "GRD"
    ],
    "from": 1815,
-   "why": "The Gulf protected states, South Arabia with all of Yemen (North Yemen until 1990), and the colonies and protectorates in Africa, the Caribbean, the Pacific and the Indian Ocean that Britain still held in 1965, with today's borders, until their independence"
+   "why": "The Gulf protected states and the colonies and protectorates in Africa, the Caribbean, the Pacific and the Indian Ocean that Britain still held in 1965, with today's borders, until their independence"
   },
   {
    "pieces": [
@@ -84,7 +76,6 @@
     "SGP",
     "NGA",
     "SLE",
-    "KWT",
     "CYP",
     "CYN",
     "nicosia-enclave",
@@ -121,16 +112,12 @@
   },
   {
    "pieces": [
-    "WEB+00?",
-    "east-jerusalem",
-    "GAZ+00?",
     "EGY-1558",
     "EGY-1557",
-    "JOR",
     "EGY"
    ],
    "from": 1815,
-   "why": "The West Bank, East Jerusalem and the Gaza Strip, Transjordan and Jordan (Israel, and the land it held in the Sinai and the Araba, have their own rebuild); Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
+   "why": "Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
   },
   {
    "pieces": [
@@ -241,147 +228,6 @@
      "source": {
       "title": "Somalia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Somalia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1991-02-28",
-   "what": "The Gulf War ends: Kuwait is freed from Iraqi occupation",
-   "source": {
-    "title": "Iraqi occupation of Kuwait (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "Kuwait",
-     "source": {
-      "title": "Iraqi occupation of Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
-     },
-     "hatch": {
-      "by": "Iraq",
-      "since": "1990-08-02",
-      "note": "Invaded and annexed by Iraq on 2 August 1990, freed in the Gulf War in February 1991",
-      "source": {
-       "title": "Iraqi occupation of Kuwait (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1990-08-02",
-   "what": "Iraq invades Kuwait",
-   "source": {
-    "title": "Iraqi invasion of Kuwait (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Kuwait"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "Kuwait",
-     "source": {
-      "title": "Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kuwait"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1990-05-22",
-   "what": "North Yemen and South Yemen unite as the Republic of Yemen",
-   "source": {
-    "title": "Yemeni unification (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Yemeni_unification"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM"
-     ],
-     "owner": "North Yemen",
-     "source": {
-      "title": "North Yemen (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North_Yemen"
-     }
-    },
-    {
-     "pieces": [
-      "YEM-3510",
-      "YEM-157",
-      "YEM-3511",
-      "YEM-336",
-      "dali-south",
-      "YEM-3497",
-      "YEM-332",
-      "perim"
-     ],
-     "owner": "South Yemen",
-     "source": {
-      "title": "South Yemen (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Yemen"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1988-11-15",
-   "what": "The Palestine Liberation Organization declares the State of Palestine; Jordan gave up its claim to the West Bank on 31 July",
-   "source": {
-    "title": "Palestinian Declaration of Independence (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Palestinian_Declaration_of_Independence"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem"
-     ],
-     "owner": "Jordan",
-     "source": {
-      "title": "Jordanian annexation of the West Bank (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Jordanian_annexation_of_the_West_Bank"
-     },
-     "territory": "West Bank",
-     "hatch": {
-      "by": "Israel",
-      "since": "1967-06-10",
-      "note": "Occupied by Israel in the Six-Day War of June 1967",
-      "source": {
-       "title": "Israeli-occupied territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip",
-     "hatch": {
-      "by": "Israel",
-      "since": "1967-06-10",
-      "note": "Occupied by Israel in the Six-Day War of June 1967",
-      "source": {
-       "title": "Israeli-occupied territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
-      }
      }
     }
    ]
@@ -911,180 +757,6 @@
    ]
   },
   {
-   "date": "1972-10-01",
-   "what": "North Yemen takes Kamaran island from South Yemen during their border war",
-   "source": {
-    "title": "Kamaran (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kamaran"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kamaran"
-     ],
-     "owner": "South Yemen",
-     "source": {
-      "title": "Kamaran (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamaran"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1972-02-10",
-   "what": "Ras Al Khaimah joins the United Arab Emirates",
-   "source": {
-    "title": "Emirate of Ras Al Khaimah (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ARE-338"
-     ],
-     "owner": "Ras Al Khaimah",
-     "source": {
-      "title": "Emirate of Ras Al Khaimah (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Ras_Al_Khaimah"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1971-12-02",
-   "what": "Six of the Trucial States end British protection and form the United Arab Emirates; Ras Al Khaimah stays apart for ten weeks",
-   "source": {
-    "title": "United Arab Emirates (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Arab_Emirates"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ARE"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Trucial States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trucial_States"
-     },
-     "territory": "Trucial States"
-    }
-   ]
-  },
-  {
-   "date": "1971-11-30",
-   "what": "Iran takes the Greater and Lesser Tunbs from Ras Al Khaimah and lands on Abu Musa under an agreement with Sharjah, two days before British protection ends",
-   "source": {
-    "title": "Greater and Lesser Tunbs (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Greater_and_Lesser_Tunbs"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "abu-musa"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Trucial States (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trucial_States"
-     },
-     "territory": "Trucial States"
-    }
-   ]
-  },
-  {
-   "date": "1971-09-03",
-   "what": "Qatar ends British protection and becomes independent",
-   "source": {
-    "title": "Qatar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Qatar"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "QAT"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Qatar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Qatar"
-     },
-     "territory": "Qatar"
-    }
-   ]
-  },
-  {
-   "date": "1971-08-15",
-   "what": "Bahrain ends British protection and becomes independent",
-   "source": {
-    "title": "Bahrain (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bahrain"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BHR"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Bahrain (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bahrain"
-     },
-     "territory": "Bahrain"
-    }
-   ]
-  },
-  {
-   "date": "1970-10-10",
-   "what": "Fiji becomes independent",
-   "source": {
-    "title": "Fiji (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Fiji"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "FJI"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Colony of Fiji (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colony_of_Fiji"
-     },
-     "territory": "Colony of Fiji"
-    }
-   ]
-  },
-  {
-   "date": "1970-06-04",
-   "what": "Tonga, a British protected state since 1900, becomes fully independent",
-   "source": {
-    "title": "Tonga (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tonga"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TON"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Tonga (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tonga"
-     },
-     "territory": "Tonga"
-    }
-   ]
-  },
-  {
    "date": "1969-03-19",
    "what": "British troops land on Anguilla and end its self-declared republic",
    "source": {
@@ -1167,111 +839,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
      },
      "territory": "British Indian Ocean Territory"
-    }
-   ]
-  },
-  {
-   "date": "1967-11-30",
-   "what": "South Yemen becomes independent from the Federation and the Protectorate of South Arabia, and Britain hands the Kuria Muria Islands back to the Sultan of Muscat and Oman",
-   "source": {
-    "title": "South Yemen (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Yemen"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510",
-      "YEM-157",
-      "YEM-3511",
-      "YEM-336",
-      "dali-south"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Federation of South Arabia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
-     },
-     "territory": "Federation of South Arabia"
-    },
-    {
-     "pieces": [
-      "YEM-3497",
-      "YEM-332"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Protectorate of South Arabia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Protectorate_of_South_Arabia"
-     },
-     "territory": "Protectorate of South Arabia"
-    },
-    {
-     "pieces": [
-      "perim"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Perim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Perim"
-     },
-     "territory": "Perim"
-    },
-    {
-     "pieces": [
-      "kamaran"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Kamaran (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamaran"
-     },
-     "territory": "Kamaran"
-    },
-    {
-     "pieces": [
-      "kuria-muria"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Khuriya Muriya Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khuriya_Muriya_Islands"
-     },
-     "territory": "Khuriya Muriya Islands"
-    }
-   ]
-  },
-  {
-   "date": "1967-06-10",
-   "what": "Israel takes the West Bank, East Jerusalem, the Gaza Strip and the Sinai in the Six-Day War",
-   "source": {
-    "title": "Six-Day War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Six-Day_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem"
-     ],
-     "owner": "Jordan",
-     "source": {
-      "title": "Jordanian annexation of the West Bank (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Jordanian_annexation_of_the_West_Bank"
-     },
-     "territory": "West Bank"
-    },
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip"
     }
    ]
   },
@@ -1786,28 +1353,6 @@
    ]
   },
   {
-   "date": "1963-01-18",
-   "what": "Aden Colony joins the Federation of South Arabia as the State of Aden",
-   "source": {
-    "title": "Federation of South Arabia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Aden Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Colony"
-     },
-     "territory": "Aden Colony"
-    }
-   ]
-  },
-  {
    "date": "1962-11-14",
    "what": "Ethiopia ends the federation and annexes Eritrea",
    "source": {
@@ -2027,28 +1572,6 @@
       "title": "United Arab Republic (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
      }
-    }
-   ]
-  },
-  {
-   "date": "1961-06-19",
-   "what": "Kuwait ends British protection and becomes independent",
-   "source": {
-    "title": "Kuwait (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kuwait"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kuwait"
-     },
-     "territory": "Kuwait"
     }
    ]
   },
@@ -2280,31 +1803,6 @@
    ]
   },
   {
-   "date": "1959-02-11",
-   "what": "Six states of the Western Aden Protectorate form the Federation of Arab Emirates of the South",
-   "source": {
-    "title": "Federation of South Arabia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Federation_of_South_Arabia"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-157",
-      "YEM-3511",
-      "YEM-336",
-      "dali-south"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Aden Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-     },
-     "territory": "Protectorate of South Arabia"
-    }
-   ]
-  },
-  {
    "date": "1959-01-03",
    "what": "Addu Atoll breaks away from the Maldives; Huvadhu and Fuvahmulah join it in the United Suvadive Republic until July 1959",
    "source": {
@@ -2444,37 +1942,6 @@
    ]
   },
   {
-   "date": "1957-03-08",
-   "what": "Israel withdraws from the Sinai and the Gaza Strip, handing over to UN forces",
-   "source": {
-    "title": "Suez Crisis (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip",
-     "hatch": {
-      "by": "Israel",
-      "since": "1956-11-02",
-      "note": "Occupied by Israel in the Suez Crisis, until March 1957",
-      "source": {
-       "title": "Suez Crisis (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1957-03-06",
    "what": "The Gold Coast becomes independent as Ghana, with British Togoland",
    "source": {
@@ -2527,28 +1994,6 @@
        "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1956-11-02",
-   "what": "Israel occupies the Gaza Strip and the Sinai in the Suez Crisis",
-   "source": {
-    "title": "Suez Crisis (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Suez_Crisis"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Occupation of the Gaza Strip by Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupation_of_the_Gaza_Strip_by_Egypt"
-     },
-     "territory": "Gaza Strip"
     }
    ]
   },
@@ -2779,41 +2224,6 @@
    ]
   },
   {
-   "date": "1948-05-15",
-   "what": "The British Mandate ends and Israel declares independence; in the war that follows Jordan holds the West Bank and Egypt the Gaza Strip (drawn along the 1949 armistice lines)",
-   "source": {
-    "title": "1948 Arab–Israeli War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem",
-      "GAZ+00?"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Mandatory Palestine (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine"
-     },
-     "territory": "Mandatory Palestine",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-07-01",
-      "trust": true,
-      "note": "Administered by the United Kingdom under a League of Nations mandate",
-      "source": {
-       "title": "Mandate for Palestine (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
    "date": "1947-09-15",
    "what": "The peace treaty with Italy comes into force: Italy gives up Libya, Eritrea and Somalia, which Britain and France have occupied since 1941–43",
    "source": {
@@ -3036,39 +2446,6 @@
        "url": "https://en.wikipedia.org/wiki/League_of_Nations_mandate"
       },
       "confirmed": "1922-07-20"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-05-25",
-   "what": "Transjordan becomes independent as the Hashemite Kingdom of Transjordan",
-   "source": {
-    "title": "Treaty of London (1946) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1946)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "JOR"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Emirate of Transjordan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-     },
-     "territory": "Emirate of Transjordan",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-07-01",
-      "trust": true,
-      "note": "Administered by the United Kingdom under the League of Nations mandate for Palestine",
-      "source": {
-       "title": "Mandate for Palestine (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
-      },
-      "confirmed": "1923-09-29"
      }
     }
    ]
@@ -3849,28 +3226,6 @@
    ]
   },
   {
-   "date": "1937-04-01",
-   "what": "Burma and Aden are separated from British India: Burma becomes a colony of its own, Aden a Crown colony",
-   "source": {
-    "title": "Government of India Act 1935 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Aden Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Colony"
-     },
-     "territory": "British Raj"
-    }
-   ]
-  },
-  {
    "date": "1936-05-05",
    "what": "Italian troops enter Addis Ababa; Italy declares Ethiopia annexed",
    "source": {
@@ -4085,50 +3440,6 @@
    ]
   },
   {
-   "date": "1925-06-15",
-   "what": "Transjordan takes over Aqaba and Ma’an from the Kingdom of Hejaz, as Ibn Saud conquers the Hejaz",
-   "source": {
-    "title": "Emirate of Transjordan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "JOR-849",
-      "JOR-853",
-      "araba-aqaba"
-     ],
-     "owner": "Kingdom of Hejaz",
-     "source": {
-      "title": "Kingdom of Hejaz (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1925-04-01",
-   "what": "The Kingdom of Yemen takes Hodeidah and the Tihama coast from the Idrisid Emirate of Asir",
-   "source": {
-    "title": "Emirate of Asir (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Asir"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-151"
-     ],
-     "owner": "Emirate of Asir",
-     "source": {
-      "title": "Emirate of Asir (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Asir"
-     }
-    }
-   ]
-  },
-  {
    "date": "1922-12-06",
    "what": "The Irish Free State is founded under the Anglo-Irish Treaty; Northern Ireland opts out the next day and stays in the United Kingdom",
    "source": {
@@ -4172,79 +3483,6 @@
    ]
   },
   {
-   "date": "1921-04-11",
-   "what": "Abdullah founds the Emirate of Transjordan under British protection",
-   "source": {
-    "title": "Emirate of Transjordan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "JOR-854",
-      "JOR-858",
-      "JOR-859",
-      "JOR-852",
-      "JOR-857",
-      "JOR-850",
-      "JOR-851",
-      "JOR-860",
-      "JOR-855",
-      "JOR-856",
-      "araba-tafilah"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Emirate of Transjordan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
-     },
-     "territory": "Mandatory Palestine",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-07-01",
-      "trust": true,
-      "note": "Administered by the United Kingdom under a League of Nations mandate",
-      "source": {
-       "title": "Mandate for Palestine (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
-      },
-      "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1921-01-29",
-   "what": "British troops leave Hodeidah, which passes to the Idrisi Emirate of Asir",
-   "source": {
-    "title": "Hodeidah (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Hodeidah"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-151"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Hodeidah (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Hodeidah"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1918-12-14",
-      "note": "Occupied by British and Indian troops from 14 December 1918 until January 1921",
-      "source": {
-       "title": "Hodeidah (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Hodeidah"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1920-07-23",
    "what": "The East Africa Protectorate becomes the Kenya Colony and Protectorate",
    "source": {
@@ -4266,94 +3504,6 @@
       "url": "https://en.wikipedia.org/wiki/East_Africa_Protectorate"
      },
      "territory": "East Africa Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1920-07-01",
-   "what": "A British civil administration under Herbert Samuel replaces military rule in Palestine; the mandate also covers the lands east of the Jordan",
-   "source": {
-    "title": "Mandatory Palestine (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mandatory_Palestine"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "JOR-854",
-      "JOR-858",
-      "JOR-859",
-      "JOR-852",
-      "JOR-857",
-      "JOR-850",
-      "JOR-851",
-      "JOR-860",
-      "JOR-855",
-      "JOR-856",
-      "araba-tafilah"
-     ],
-     "owner": "Arab Kingdom of Syria",
-     "source": {
-      "title": "Arab Kingdom of Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
-     }
-    },
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-11-07",
-      "note": "Taken from the Ottoman Empire by British forces (Gaza, 7 November 1917) and run as Occupied Enemy Territory until July 1920",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "east-jerusalem"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-12-09",
-      "note": "Taken from the Ottoman Empire by British forces (Jerusalem, 9 December 1917) and run as Occupied Enemy Territory until July 1920",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "WEB+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Occupied Enemy Territory Administration (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1918-09-20",
-      "note": "Taken from the Ottoman Empire by British forces at the battle of Megiddo (Nablus, 20 September 1918); the front had run north of Jerusalem since December 1917",
-      "source": {
-       "title": "Occupied Enemy Territory Administration (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-      }
-     }
     }
    ]
   },
@@ -4494,176 +3644,6 @@
    ]
   },
   {
-   "date": "1919-01-01",
-   "what": "Ottoman troops leave Lahej after the armistice (around the turn of 1919)",
-   "source": {
-    "title": "South Arabia during World War I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-157"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "South Arabia during World War I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-     },
-     "territory": "Protectorate of South Arabia",
-     "hatch": {
-      "by": "Turkey",
-      "since": "1915-07-04",
-      "note": "Occupied by Ottoman troops from Yemen from July 1915 until they left after the 1918 armistice",
-      "source": {
-       "title": "South Arabia during World War I (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-12-14",
-   "what": "British and Indian troops land at Hodeidah",
-   "source": {
-    "title": "Hodeidah (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Hodeidah"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-151"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Yemen Vilayet (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-10-30",
-   "what": "By the Armistice of Mudros the Ottoman Empire leaves the war; Imam Yahya rules Yemen as an independent king",
-   "source": {
-    "title": "Mutawakkilite Kingdom of Yemen (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mutawakkilite_Kingdom_of_Yemen"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-150",
-      "YEM-154",
-      "YEM-335",
-      "YEM-155",
-      "YEM-3496",
-      "YEM-3498",
-      "YEM-152",
-      "YEM-151",
-      "YEM-3499",
-      "YEM-153",
-      "YEM-156",
-      "YEM-158",
-      "YEM-337",
-      "YEM-333",
-      "YEM-334"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Yemen Vilayet (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Yemen_Vilayet"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-09-25",
-   "what": "British and Arab forces take Amman and Ma’an: Transjordan passes to Faisal’s Arab government in Damascus, Ma’an to the Kingdom of Hejaz",
-   "source": {
-    "title": "Occupied Enemy Territory Administration (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "JOR-854",
-      "JOR-858",
-      "JOR-859",
-      "JOR-852",
-      "JOR-857",
-      "JOR-850",
-      "JOR-851",
-      "JOR-860",
-      "JOR-855",
-      "JOR-856",
-      "araba-tafilah"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
-    },
-    {
-     "pieces": [
-      "JOR-853"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1918-09-20",
-   "what": "British forces take Nablus and the hills north of Jerusalem in the battle of Megiddo",
-   "source": {
-    "title": "Battle of Megiddo (1918) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Megiddo (1918) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1917-12-09",
-   "what": "British forces take Jerusalem",
-   "source": {
-    "title": "Battle of Jerusalem (1917) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Jerusalem_(1917)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "east-jerusalem"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Jerusalem (1917) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Jerusalem_(1917)"
-     }
-    }
-   ]
-  },
-  {
    "date": "1917-11-25",
    "what": "The last German troops in German East Africa cross into Mozambique",
    "source": {
@@ -4729,49 +3709,6 @@
    ]
   },
   {
-   "date": "1917-11-07",
-   "what": "British forces take Gaza at the third attempt",
-   "source": {
-    "title": "Third Battle of Gaza (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Gaza"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Third Battle of Gaza (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Gaza"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1917-07-06",
-   "what": "Arab forces of the Hejaz take Aqaba from the Ottoman Empire",
-   "source": {
-    "title": "Battle of Aqaba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "JOR-849",
-      "araba-aqaba"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Battle of Aqaba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
-     }
-    }
-   ]
-  },
-  {
    "date": "1916-12-21",
    "what": "British forces enter El Arish and clear the Ottoman army from Sinai",
    "source": {
@@ -4802,27 +3739,6 @@
        "title": "Sinai and Palestine campaign (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Sinai_and_Palestine_campaign"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1916-11-03",
-   "what": "Qatar signs a treaty putting itself under British protection",
-   "source": {
-    "title": "Anglo-Qatari Treaty of 1916 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Qatari_Treaty_of_1916"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "QAT"
-     ],
-     "owner": "Qatar",
-     "source": {
-      "title": "Qatar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Qatar"
      }
     }
    ]
@@ -4917,70 +3833,6 @@
       "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
      },
      "territory": "Kamerun"
-    }
-   ]
-  },
-  {
-   "date": "1915-08-20",
-   "what": "The Ottoman garrison leaves Doha; Qatar is on its own",
-   "source": {
-    "title": "Qatar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Qatar"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "QAT"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Qatar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Qatar"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1915-07-04",
-   "what": "Ottoman troops from Yemen take Lahej, in the Aden Protectorate",
-   "source": {
-    "title": "South Arabia during World War I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "YEM-157"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "South Arabia during World War I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Arabia_during_World_War_I"
-     },
-     "territory": "Protectorate of South Arabia"
-    }
-   ]
-  },
-  {
-   "date": "1915-06-09",
-   "what": "British troops land on Kamaran, which the Ottoman garrison had left",
-   "source": {
-    "title": "Kamaran (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kamaran"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kamaran"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Kamaran (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamaran"
-     }
     }
    ]
   },
@@ -5713,27 +4565,6 @@
    ]
   },
   {
-   "date": "1900-05-18",
-   "what": "Tonga becomes a British protected state",
-   "source": {
-    "title": "Tonga (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tonga"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TON"
-     ],
-     "owner": "Tonga",
-     "source": {
-      "title": "Tonga (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tonga"
-     }
-    }
-   ]
-  },
-  {
    "date": "1900-01-01",
    "what": "The Crown takes over the Royal Niger Company’s lands and the Niger Coast Protectorate: Northern and Southern Nigeria are formed",
    "source": {
@@ -5852,27 +4683,6 @@
      "source": {
       "title": "Convention for the Extension of Hong Kong Territory (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Convention_for_the_Extension_of_Hong_Kong_Territory"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1899-01-23",
-   "what": "By the Anglo-Kuwaiti Agreement, Kuwait’s sheikh Mubarak puts Kuwait under British protection",
-   "source": {
-    "title": "Anglo-Kuwaiti Agreement of 1899 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KWT"
-     ],
-     "owner": "Kuwait",
-     "source": {
-      "title": "Sheikhdom of Kuwait (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
      }
     }
    ]
@@ -7053,8 +5863,7 @@
     {
      "pieces": [
       "KEN-1193",
-      "SOM-2314",
-      "SOM-2315",
+      "lamu",
       "SOM-2645"
      ],
      "owner": "Sultanate of Zanzibar",
@@ -7062,48 +5871,16 @@
       "title": "Sultanate of Zanzibar (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
      }
-    }
-   ]
-  },
-  {
-   "date": "1888-07-01",
-   "what": "The Fadhli, Lower Aulaqi and Wahidi rulers sign protectorate treaties with Britain",
-   "source": {
-    "title": "Aden Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-   },
-   "confidence": "rough",
-   "before": [
+    },
     {
      "pieces": [
-      "YEM-3511",
-      "YEM-336"
+      "SOM-2314",
+      "SOM-2315"
      ],
-     "owner": null,
+     "owner": "Somali clans",
      "source": {
-      "title": "Aden Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1888-05-01",
-   "what": "The Qu’aiti and Kathiri sultans of the Hadhramaut accept British protection",
-   "source": {
-    "title": "Aden Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3497"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Aden Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+      "title": "History of Somalia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Somalia"
      }
     }
    ]
@@ -7151,27 +5928,6 @@
      "source": {
       "title": "Royal Niger Company (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Royal_Niger_Company"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1886-07-01",
-   "what": "The Mahra Sultanate of Qishn and Socotra signs the first protectorate treaty east of Aden",
-   "source": {
-    "title": "Mahra Sultanate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahra_Sultanate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "YEM-332"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Mahra Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahra_Sultanate"
      }
     }
    ]
@@ -7564,27 +6320,6 @@
    ]
   },
   {
-   "date": "1881-05-13",
-   "what": "Rotuma is ceded to Britain and joins the Colony of Fiji",
-   "source": {
-    "title": "Rotuma (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Rotuma"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "FJI-2658"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Rotuma (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rotuma"
-     }
-    }
-   ]
-  },
-  {
    "date": "1878-07-12",
    "what": "Britain takes over the administration of Cyprus under the Cyprus Convention; the island stays Ottoman",
    "source": {
@@ -7651,30 +6386,6 @@
      "source": {
       "title": "Sultanate of Darfur (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Darfur"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1874-10-10",
-   "what": "Cakobau and the chiefs of Fiji cede the islands to Britain",
-   "source": {
-    "title": "Colony of Fiji (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colony_of_Fiji"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "FJI-2618",
-      "FJI-2620",
-      "FJI-2617",
-      "FJI-2619"
-     ],
-     "owner": "Kingdom of Fiji",
-     "source": {
-      "title": "Kingdom of Fiji (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Fiji"
      }
     }
    ]
@@ -7767,51 +6478,6 @@
       "url": "https://en.wikipedia.org/wiki/Redonda"
      },
      "note": "Sighted by Columbus in 1493 but held by no one; guano mining began in the 1860s and Antigua took charge of the island in 1869, formalised by the Redonda Annexation Act of 1872"
-    }
-   ]
-  },
-  {
-   "date": "1871-12-01",
-   "what": "Jassim Al Thani flies the Ottoman flag and lets Ottoman troops into Al Bidda: Qatar becomes an Ottoman district",
-   "source": {
-    "title": "History of Qatar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "QAT"
-     ],
-     "owner": "Qatar",
-     "source": {
-      "title": "History of Qatar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/History_of_Qatar"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1871-06-05",
-   "what": "Cakobau is crowned king of a united Fiji",
-   "source": {
-    "title": "Kingdom of Fiji (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Fiji"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "FJI-2618",
-      "FJI-2620",
-      "FJI-2617",
-      "FJI-2619"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Kingdom of Fiji (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Fiji"
-     }
     }
    ]
   },
@@ -7927,27 +6593,6 @@
    ]
   },
   {
-   "date": "1861-05-31",
-   "what": "Bahrain signs a perpetual truce with Britain and comes under its protection",
-   "source": {
-    "title": "Bahrain (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bahrain"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "BHR"
-     ],
-     "owner": "Bahrain",
-     "source": {
-      "title": "Bahrain (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bahrain"
-     }
-    }
-   ]
-  },
-  {
    "date": "1860-11-01",
    "what": "Britain gives Naya Muluk, the western Terai, back to Nepal for its help in 1857",
    "source": {
@@ -8005,7 +6650,6 @@
    "before": [
     {
      "pieces": [
-      "YEM-3510",
       "naya-muluk-bheri",
       "naya-muluk-seti",
       "naya-muluk-mahakali"
@@ -8016,48 +6660,6 @@
       "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
      },
      "territory": "Company rule in India"
-    }
-   ]
-  },
-  {
-   "date": "1857-01-01",
-   "what": "British troops occupy the island of Perim",
-   "source": {
-    "title": "Perim (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Perim"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "perim"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Perim (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Perim"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1854-07-14",
-   "what": "The Sultan of Muscat gives the Khuriya Muriya Islands to Britain",
-   "source": {
-    "title": "Kuria Muria Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kuria_Muria_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kuria-muria"
-     ],
-     "owner": "Oman",
-     "source": {
-      "title": "Kuria Muria Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kuria_Muria_Islands"
-     }
     }
    ]
   },
@@ -8104,59 +6706,6 @@
      "source": {
       "title": "Treaty of Nanking (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Nanking"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1840-12-29",
-   "what": "The European powers force Muhammad Ali to give up Syria, and the Egyptian army leaves Palestine by way of Gaza in the winter of 1840-41 (rough date)",
-   "source": {
-    "title": "Oriental Crisis of 1840 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Oriental_Crisis_of_1840"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem",
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     },
-     "hatch": {
-      "by": "Egypt",
-      "since": "1831-11-17",
-      "note": "Conquered by Ibrahim Pasha for his father Muhammad Ali, governor of Egypt, and held until 1840",
-      "source": {
-       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1839-01-19",
-   "what": "British troops take Aden from the Sultan of Lahej",
-   "source": {
-    "title": "Aden Province (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Aden_Province"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "YEM-3510"
-     ],
-     "owner": "Sultanate of Lahej",
-     "source": {
-      "title": "Sultanate of Lahej (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Lahej"
      }
     }
    ]
@@ -8318,29 +6867,6 @@
    ]
   },
   {
-   "date": "1831-11-17",
-   "what": "Ibrahim Pasha of Egypt lands at Jaffa and takes Haifa; Gaza, Jerusalem and Nablus submit. Only Acre resists, until May 1832 (rough date)",
-   "source": {
-    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "WEB+00?",
-      "east-jerusalem",
-      "GAZ+00?"
-     ],
-     "owner": "Turkey",
-     "source": {
-      "title": "Ottoman Syria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
-     }
-    }
-   ]
-  },
-  {
    "date": "1826-08-01",
    "what": "Penang, Malacca and Singapore are joined as the Straits Settlements, governed from Penang",
    "source": {
@@ -8409,44 +6935,6 @@
        "title": "Temenggung Abdul Rahman (National Library Board, Singapore)",
        "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2019-08-14_191122.html"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1820-01-08",
-   "what": "The sheikhs of the Gulf coast sign the General Maritime Treaty with Britain after the 1819 Ras Al Khaimah campaign",
-   "source": {
-    "title": "General Maritime Treaty of 1820 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/General_Maritime_Treaty_of_1820"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "ARE-338",
-      "ARE-348",
-      "ARE-346",
-      "ARE-339",
-      "ARE-341",
-      "ARE-344",
-      "ARE-347"
-     ],
-     "owner": "Ras Al Khaimah",
-     "source": {
-      "title": "Al Qasimi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Al_Qasimi"
-     }
-    },
-    {
-     "pieces": [
-      "ARE-349",
-      "ARE-350"
-     ],
-     "owner": "Abu Dhabi",
-     "source": {
-      "title": "Emirate of Abu Dhabi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Abu_Dhabi"
      }
     }
    ]

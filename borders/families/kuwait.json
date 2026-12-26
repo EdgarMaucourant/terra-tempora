@@ -1,0 +1,450 @@
+{
+ "family": "Kuwait",
+ "note": "Kuwait walked back from 2026 to 1815, taken over from the United Kingdom rebuild: independent since 1961, under British protection from 1899, its own sheikhdom before. With the neutral zone shared with Saudi Arabia from 1922 to 1969, and the desert to the south whose tribes followed the sheikh until Ibn Saud took it in 1920. Hatches show Iraq in 1990-91 and near Umm Qasr in 1969-77, the Ottoman post on Bubiyan in 1902-14, and the Ottoman overlordship of 1871-99",
+ "reviewed": [
+  {
+   "pieces": [
+    "KWT-1663",
+    "KWT-1664",
+    "KWT-1665",
+    "KWT-1666",
+    "KWT-1667",
+    "KWT-3506",
+    "bubiyan",
+    "kuwait-zone-north",
+    "samita"
+   ],
+   "from": 1815,
+   "why": "Kuwait, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "kuwait-green-line",
+    "kuwait-zone-south"
+   ],
+   "from": 1815,
+   "why": "The southern half of the Saudi–Kuwaiti neutral zone and the desert south of it, under the sheikh of Kuwait until 1920-22; with al-Hasa before 1896"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1991-02-28",
+   "what": "The Gulf War ends: Kuwait is freed from Iraqi occupation",
+   "source": {
+    "title": "Iraqi occupation of Kuwait (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KWT-1663",
+      "KWT-1664",
+      "KWT-1665",
+      "KWT-1666",
+      "KWT-1667",
+      "KWT-3506",
+      "bubiyan",
+      "kuwait-zone-north",
+      "samita"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kuwait"
+     },
+     "hatch": {
+      "by": "Iraq",
+      "since": "1990-08-02",
+      "note": "Invaded and annexed by Iraq on 2 August 1990, freed in the Gulf War in February 1991",
+      "source": {
+       "title": "Iraqi occupation of Kuwait (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Iraqi_occupation_of_Kuwait"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-08-02",
+   "what": "Iraq invades Kuwait",
+   "source": {
+    "title": "Iraqi invasion of Kuwait (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iraqi_invasion_of_Kuwait"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "KWT-1663",
+      "KWT-1664",
+      "KWT-1665",
+      "KWT-1666",
+      "KWT-1667",
+      "KWT-3506",
+      "bubiyan",
+      "kuwait-zone-north",
+      "samita"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kuwait"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1977-07-15",
+   "what": "Iraqi troops leave the Kuwaiti side of the border near Umm Qasr (rough date and line)",
+   "source": {
+    "title": "1973 Samita border skirmish (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1973_Samita_border_skirmish"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "samita"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kuwait"
+     },
+     "hatch": {
+      "by": "Iraq",
+      "since": "1969-04-19",
+      "occupied": true,
+      "note": "Iraqi troops came in 1969, saying that they had to guard Umm Qasr against Iran, and stayed. In March 1973 they attacked the Kuwaiti post of Samita. They left in the summer of 1977",
+      "source": {
+       "title": "1973 Samita border skirmish (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1973_Samita_border_skirmish"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1969-12-18",
+   "what": "Kuwait and Saudi Arabia divide their neutral zone into two halves, as agreed in 1965",
+   "source": {
+    "title": "Saudi Arabian–Kuwaiti neutral zone (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Kuwaiti_neutral_zone"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kuwait-zone-north",
+      "kuwait-zone-south"
+     ],
+     "owner": "Saudi–Kuwaiti neutral zone",
+     "source": {
+      "title": "Saudi Arabian–Kuwaiti neutral zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Kuwaiti_neutral_zone"
+     },
+     "hatch": {
+      "by": "Kuwait",
+      "since": "1961-06-19",
+      "with": "Saudi Arabia",
+      "note": "A neutral zone where Kuwait and Saudi Arabia had equal rights. Oil was found there in 1953, and each country let its own company pump it",
+      "source": {
+       "title": "Saudi Arabian–Kuwaiti neutral zone (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Kuwaiti_neutral_zone"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1969-04-19",
+   "what": "Iraq moves troops to the Kuwaiti side of the border near Umm Qasr, during a crisis with Iran (rough date and line)",
+   "source": {
+    "title": "1973 Samita border skirmish (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1973_Samita_border_skirmish"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "samita"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kuwait"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1961-06-19",
+   "what": "Kuwait ends British protection and becomes independent",
+   "source": {
+    "title": "Kuwait (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kuwait"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kuwait-zone-north",
+      "kuwait-zone-south"
+     ],
+     "owner": "Saudi–Kuwaiti neutral zone",
+     "source": {
+      "title": "Saudi Arabian–Kuwaiti neutral zone (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Kuwaiti_neutral_zone"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1922-12-02",
+      "with": "Saudi Arabia",
+      "note": "A neutral zone between Kuwait, under British protection, and the lands of Ibn Saud, drawn at Uqair in 1922. Both had equal rights in it",
+      "source": {
+       "title": "Saudi Arabian–Kuwaiti neutral zone (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Saudi_Arabian–Kuwaiti_neutral_zone"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "KWT-1663",
+      "KWT-1664",
+      "KWT-1665",
+      "KWT-1666",
+      "KWT-1667",
+      "KWT-3506",
+      "bubiyan",
+      "samita"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kuwait",
+     "source": {
+      "title": "Sheikhdom of Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-12-02",
+   "what": "Percy Cox and Ibn Saud agree at Uqair on the border between Kuwait and Nejd, with a neutral zone south of it (rough line)",
+   "source": {
+    "title": "Uqair Protocol of 1922 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Uqair_Protocol_of_1922"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kuwait-zone-south"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kuwait",
+     "source": {
+      "title": "Anglo-Ottoman Convention of 1913 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Ottoman_Convention_of_1913"
+     }
+    },
+    {
+     "pieces": [
+      "kuwait-zone-north"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kuwait",
+     "source": {
+      "title": "Sheikhdom of Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-05-24",
+   "what": "Ibn Saud's Ikhwan beat the Kuwaitis at Hamdh, and the desert in the south passes to Nejd (rough date and line)",
+   "source": {
+    "title": "Kuwait–Najd War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kuwait–Najd_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kuwait-green-line"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kuwait",
+     "source": {
+      "title": "Anglo-Ottoman Convention of 1913 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Ottoman_Convention_of_1913"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-11-22",
+   "what": "The Ottomans leave their post on Bubiyan as British and Indian troops land and take Basra (rough date)",
+   "source": {
+    "title": "Sheikhdom of Kuwait (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bubiyan"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kuwait",
+     "source": {
+      "title": "Sheikhdom of Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1902-02-15",
+      "occupied": true,
+      "note": "A small Ottoman post stood on the empty island from early 1902. The sheikh of Kuwait and Britain protested, and the Ottomans left when the First World War reached the Gulf",
+      "source": {
+       "title": "Sheikhdom of Kuwait (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-02-15",
+   "what": "The Ottomans set up a post on Bubiyan (rough date)",
+   "source": {
+    "title": "Sheikhdom of Kuwait (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bubiyan"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kuwait",
+     "source": {
+      "title": "Sheikhdom of Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-01-23",
+   "what": "By the Anglo-Kuwaiti Agreement, Kuwait’s sheikh Mubarak puts Kuwait under British protection",
+   "source": {
+    "title": "Anglo-Kuwaiti Agreement of 1899 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Kuwaiti_Agreement_of_1899"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Anglo-Ottoman Convention of 1913 (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Ottoman_Convention_of_1913"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1871-06-03",
+      "note": "The sheikhs of Kuwait took the Ottoman title of qaimmaqam (district governor) in 1871, and on paper Kuwait was part of the province of Basra. They kept ruling on their own: no Ottoman official or garrison was sent",
+      "source": {
+       "title": "Sheikhdom of Kuwait (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "KWT-1663",
+      "KWT-1664",
+      "KWT-1665",
+      "KWT-1666",
+      "KWT-1667",
+      "KWT-3506",
+      "bubiyan",
+      "kuwait-zone-north",
+      "samita"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Sheikhdom of Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+     },
+     "hatch": {
+      "by": "Turkey",
+      "since": "1871-06-03",
+      "note": "The sheikhs of Kuwait took the Ottoman title of qaimmaqam (district governor) in 1871, and on paper Kuwait was part of the province of Basra. They kept ruling on their own: no Ottoman official or garrison was sent",
+      "source": {
+       "title": "Sheikhdom of Kuwait (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-05-17",
+   "what": "Mubarak al-Sabah seizes power in Kuwait and makes the desert tribes as far as Hafar al-Batin and Jabal Manifa follow him: the land later put inside the \"green line\" of 1913 (rough date and line)",
+   "source": {
+    "title": "Anglo-Ottoman Convention of 1913 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Ottoman_Convention_of_1913"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kuwait-green-line",
+      "kuwait-zone-south"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Najd Sanjak (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Najd_Sanjak"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-06-03",
+   "what": "Sheikh Abdullah II helps the Ottomans take al-Hasa and accepts the title of Ottoman district governor",
+   "source": {
+    "title": "Al-Hasa Expedition (1871) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Hasa_Expedition_(1871)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "KWT-1663",
+      "KWT-1664",
+      "KWT-1665",
+      "KWT-1666",
+      "KWT-1667",
+      "KWT-3506",
+      "bubiyan",
+      "kuwait-zone-north",
+      "samita"
+     ],
+     "owner": "Kuwait",
+     "source": {
+      "title": "Sheikhdom of Kuwait (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sheikhdom_of_Kuwait"
+     }
+    }
+   ]
+  }
+ ]
+}

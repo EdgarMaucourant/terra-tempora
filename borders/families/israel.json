@@ -32,7 +32,8 @@
     "sinai-south-west",
     "suez-east",
     "wadi-ara",
-    "wadi-ara-north"
+    "wadi-ara-north",
+    "negev-north"
    ],
    "from": 1815,
    "why": "Israel: today's districts rebuilt back to 1815, and the parts of Egypt and Jordan held by Israel at some time"
@@ -84,7 +85,8 @@
      "pieces": [
       "EGY-1557",
       "EGY-1558",
-      "abu-ageila"
+      "abu-ageila",
+      "tiran-sanafir"
      ],
      "owner": "Egypt",
      "source": {
@@ -385,7 +387,8 @@
       "el-arish",
       "sinai-centre",
       "sinai-passes",
-      "sinai-south-west"
+      "sinai-south-west",
+      "tiran-sanafir"
      ],
      "owner": "Egypt",
      "source": {
@@ -412,7 +415,8 @@
       "abu-rudeis",
       "el-arish",
       "sinai-centre",
-      "sinai-south-west"
+      "sinai-south-west",
+      "tiran-sanafir"
      ],
      "owner": "Egypt",
      "source": {
@@ -481,7 +485,8 @@
       "el-arish",
       "sinai-centre",
       "sinai-passes",
-      "sinai-south-west"
+      "sinai-south-west",
+      "tiran-sanafir"
      ],
      "owner": "Egypt",
      "source": {
@@ -542,6 +547,16 @@
      "source": {
       "title": "Triangle (Israel) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Triangle_(Israel)"
+     },
+     "hatch": {
+      "by": "Iraq",
+      "since": "1948-05-15",
+      "occupied": true,
+      "note": "Held by the Iraqi army, which came to fight Israel in May 1948 and left in the spring of 1949. Jordan took over its lines",
+      "source": {
+       "title": "1948 Arab–Israeli War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1948_Arab–Israeli_War"
+      }
      }
     }
    ]
@@ -728,7 +743,8 @@
       "negev-south",
       "sharon",
       "wadi-ara",
-      "wadi-ara-north"
+      "wadi-ara-north",
+      "negev-north"
      ],
      "owner": "United Kingdom",
      "territory": "Mandatory Palestine",
@@ -827,7 +843,8 @@
       "ISR-3053",
       "ein-gedi",
       "faluja",
-      "negev-south"
+      "negev-south",
+      "negev-north"
      ],
      "owner": "Turkey",
      "source": {
@@ -1053,12 +1070,35 @@
       "ISR-3053",
       "ein-gedi",
       "faluja",
-      "negev-south"
+      "negev-south",
+      "negev-north"
      ],
      "owner": "Turkey",
      "source": {
       "title": "Ottoman Syria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-06-30",
+   "what": "The Ottomans build the town of Beersheba and put a governor there for the Negev (year only, rough line)",
+   "source": {
+    "title": "Beersheba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Beersheba"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "negev-north",
+      "negev-south"
+     ],
+     "owner": "Tribes of the Negev",
+     "source": {
+      "title": "Negev Bedouin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Negev_Bedouin"
      }
     }
    ]
@@ -1103,7 +1143,6 @@
       "faluja",
       "little-triangle",
       "mishmar-hayarden",
-      "negev-south",
       "sharon",
       "wadi-ara",
       "wadi-ara-north"
@@ -1156,7 +1195,6 @@
       "faluja",
       "little-triangle",
       "mishmar-hayarden",
-      "negev-south",
       "sharon",
       "wadi-ara",
       "wadi-ara-north"

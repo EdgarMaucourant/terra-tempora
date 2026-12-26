@@ -1,0 +1,149 @@
+{
+ "family": "Bahrain",
+ "note": "Bahrain walked back from 2026 to 1815, taken over from the United Kingdom rebuild: independent since 1971, under British protection from 1861, the sheikhdom of the Al Khalifa before. With Dammam on the Arabian coast, held in 1826-30 and 1834-43. The coast towns of Qatar, dependencies of Bahrain until 1868, are in qatar.json. The Hawar Islands are Bahraini throughout, as the British decision of 1939 and the judgment of 2001 found",
+ "reviewed": [
+  {
+   "pieces": [
+    "BHR"
+   ],
+   "from": 1815,
+   "why": "Bahrain, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "dammam"
+   ],
+   "from": 1815,
+   "why": "Dammam, held by Bahrain in 1826-30 and 1834-43, with al-Hasa in the other years"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1971-08-15",
+   "what": "Bahrain ends British protection and becomes independent",
+   "source": {
+    "title": "Bahrain (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahrain"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BHR"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Bahrain",
+     "source": {
+      "title": "Bahrain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bahrain"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-05-31",
+   "what": "Bahrain signs a perpetual truce with Britain and comes under its protection",
+   "source": {
+    "title": "Bahrain (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bahrain"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BHR"
+     ],
+     "owner": "Bahrain",
+     "source": {
+      "title": "History of Bahrain (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Bahrain"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-12-01",
+   "what": "The Saudi emir Faisal bin Turki takes Dammam from Abdullah bin Ahmad, the ousted sheikh of Bahrain, and his sons (rough date and line)",
+   "source": {
+    "title": "Abdullah bin Ahmad Al Khalifa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Abdullah_bin_Ahmad_Al_Khalifa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dammam"
+     ],
+     "owner": "Bahrain",
+     "source": {
+      "title": "Abdullah bin Ahmad Al Khalifa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Abdullah_bin_Ahmad_Al_Khalifa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-05-09",
+   "what": "After the Saudi emir Turki is murdered, Sheikh Abdullah of Bahrain takes the island of Tarut and holds Dammam again (rough date and line)",
+   "source": {
+    "title": "Abdullah bin Ahmad Al Khalifa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Abdullah_bin_Ahmad_Al_Khalifa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dammam"
+     ],
+     "owner": "Saudi Arabia",
+     "source": {
+      "title": "Second Saudi state (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Second_Saudi_state"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-01-01",
+   "what": "Turki of Nejd takes al-Hasa, and the men of Bahrain leave Dammam (rough date)",
+   "source": {
+    "title": "Rahmah ibn Jabir al-Jalhami (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rahmah_ibn_Jabir_al-Jalhami"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dammam"
+     ],
+     "owner": "Bahrain",
+     "source": {
+      "title": "Rahmah ibn Jabir al-Jalhami (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rahmah_ibn_Jabir_al-Jalhami"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-10-20",
+   "what": "Rahmah ibn Jabir, lord of Dammam, blows up his ship in a fight with the fleet of Bahrain, and Bahrain takes his town (rough date and line)",
+   "source": {
+    "title": "Rahmah ibn Jabir al-Jalhami (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rahmah_ibn_Jabir_al-Jalhami"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dammam"
+     ],
+     "owner": "Bani Khalid Emirate",
+     "source": {
+      "title": "Bani Khalid Emirate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bani_Khalid_Emirate"
+     }
+    }
+   ]
+  }
+ ]
+}

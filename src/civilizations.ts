@@ -34,6 +34,8 @@ export interface Civilization {
   partOf?: string;
   /** The years it was a territory, when it was also a state of its own (Bahrain until 1971). */
   partOfYears?: [number, number];
+  /** The other states it was part of, oldest first (Qatar, of Bahrain until 1867), with their name of the time when it differs (the Ottoman Empire, not Turkey). */
+  partOfOthers?: { from: number; to: number; name: string; label?: string }[];
   /** For such a realm, the first year it stood as a state of its own (Jamaica, 1962). */
   ownFrom?: number;
 }

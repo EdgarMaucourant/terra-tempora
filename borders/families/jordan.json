@@ -1,0 +1,637 @@
+{
+ "family": "Jordan",
+ "note": "Jordan walked back from 2026 to 1815, taken over from the United Kingdom rebuild: independent from May 1946, an emirate under British mandate from 1921, with Ma’an and Aqaba only from 1925. The Ottomans held the villages of Ajloun and the pilgrim road to Mecca throughout, Salt from 1867 and Karak from 1893. Land held only by Bedouin tribes has no owner before a state ruled it: the Balqa until 1867, the hills of Tafilah and Petra and the desert behind Aqaba until 1893, the desert east of Ma’an until 1918, Azraq until 1922 and the corridor to Iraq until 1925 (all rough lines). The West Bank is in the Palestinian rebuild, the strip of the Araba valley that Israel held until 1995 in the Israeli one, and the land exchanged in 1965 in the Saudi one. Not drawn: Safi and Fifa, south of the Dead Sea, entered by Israel in 1970; the enclaves of Baqura and Al Ghamr, used by Israeli farmers until 2019; the Syrian tanks around Irbid in September 1970.",
+ "reviewed": [
+  {
+   "pieces": [
+    "JOR",
+    "JOR-849",
+    "JOR-850",
+    "JOR-851",
+    "JOR-852",
+    "JOR-853",
+    "JOR-854",
+    "JOR-855",
+    "JOR-856",
+    "JOR-857",
+    "JOR-858",
+    "JOR-859",
+    "JOR-860",
+    "amman-road",
+    "amman-west",
+    "aqaba-coast",
+    "karak-east",
+    "maan-road",
+    "mafraq-west",
+    "shobak-petra",
+    "tafilah-east",
+    "zarqa-west",
+    "iraq-until-1984"
+   ],
+   "from": 1815,
+   "why": "Jordan, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1984-03-19",
+   "what": "Jordan and Iraq exchange land: the straight border of 1932 gives way to a line with several bends (rough line)",
+   "source": {
+    "title": "Iraq–Jordan border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iraq–Jordan_border"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "iraq-until-1984"
+     ],
+     "owner": "Iraq",
+     "source": {
+      "title": "Iraq (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iraq"
+     }
+    },
+    {
+     "pieces": [
+      "jordan-until-1984"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Jordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jordan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1971-07-19",
+   "what": "The Jordanian army drives the last Palestinian fighters out of the hills of Ajloun and Jerash (rough line)",
+   "source": {
+    "title": "Ajlun offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ajlun_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-855",
+      "JOR-856"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Jordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jordan"
+     },
+     "hatch": {
+      "by": "Palestine Liberation Organization",
+      "since": "1970-09-27",
+      "occupied": true,
+      "note": "After the fighting of Black September, Palestinian fighters kept their bases in the hills between Ajloun and Jerash. The army cleared them in July 1971",
+      "source": {
+       "title": "Ajlun offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ajlun_offensive"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1970-09-27",
+   "what": "A ceasefire ends Black September: Palestinian fighters fall back to the hills of Ajloun and Jerash (rough line)",
+   "source": {
+    "title": "Black September (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Black_September"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-855",
+      "JOR-856"
+     ],
+     "owner": "Jordan",
+     "source": {
+      "title": "Jordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jordan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-05-25",
+   "what": "Transjordan becomes independent as the Hashemite Kingdom of Transjordan",
+   "source": {
+    "title": "Treaty of London (1946) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_London_(1946)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "JOR-849",
+      "JOR-850",
+      "JOR-851",
+      "JOR-852",
+      "JOR-853",
+      "JOR-854",
+      "JOR-855",
+      "JOR-856",
+      "JOR-857",
+      "JOR-858",
+      "JOR-859",
+      "JOR-860",
+      "amman-road",
+      "amman-west",
+      "aqaba-coast",
+      "araba-aqaba",
+      "araba-tafilah",
+      "jordan-until-1965",
+      "jordan-until-1984",
+      "karak-east",
+      "maan-road",
+      "mafraq-west",
+      "shobak-petra",
+      "tafilah-east",
+      "zarqa-west"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Emirate of Transjordan",
+     "source": {
+      "title": "Emirate of Transjordan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-07-01",
+      "trust": true,
+      "note": "Administered by the United Kingdom under the League of Nations mandate for Palestine",
+      "source": {
+       "title": "Mandate for Palestine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
+      },
+      "confirmed": "1923-09-29"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-11-02",
+   "what": "The Hadda Agreement draws the borders with Nejd and leaves Transjordan the desert corridor to Iraq",
+   "source": {
+    "title": "Hadda Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-850",
+      "jordan-until-1984"
+     ],
+     "owner": "Ruwallah",
+     "source": {
+      "title": "Ruwallah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruwallah"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-06-27",
+   "what": "Abdullah declares Ma’an and Aqaba part of Transjordan, on the authority of his brother Ali, King of the Hejaz",
+   "source": {
+    "title": "Occupation of Ma'an (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Ma'an"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "JOR-849",
+      "JOR-853",
+      "aqaba-coast",
+      "araba-aqaba",
+      "jordan-until-1965",
+      "maan-road",
+      "shobak-petra"
+     ],
+     "owner": "Kingdom of Hejaz",
+     "source": {
+      "title": "Occupation of Ma'an (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Occupation_of_Ma'an"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-09-15",
+   "what": "Transjordan takes Kaf and holds Azraq and the desert road that leads there (rough line)",
+   "source": {
+    "title": "Hadda Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "JOR-851",
+      "JOR-860",
+      "jordan-since-1965-amman"
+     ],
+     "owner": "Bani Sakhr",
+     "source": {
+      "title": "Bani Sakhr (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bani_Sakhr"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-04-11",
+   "what": "Abdullah founds the Emirate of Transjordan under British protection",
+   "source": {
+    "title": "Emirate of Transjordan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Transjordan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-852",
+      "JOR-854",
+      "JOR-855",
+      "JOR-856",
+      "JOR-857",
+      "JOR-858",
+      "JOR-859",
+      "amman-road",
+      "amman-west",
+      "araba-tafilah",
+      "karak-east",
+      "mafraq-west",
+      "tafilah-east",
+      "zarqa-west"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Local governments of Transjordan",
+     "source": {
+      "title": "Interregnum (Transjordan) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Interregnum_(Transjordan)"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-07-01",
+      "trust": true,
+      "note": "Administered by the United Kingdom under the League of Nations mandate for Palestine",
+      "source": {
+       "title": "Mandate for Palestine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mandate_for_Palestine"
+      },
+      "confirmed": "1923-09-29"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-07-01",
+   "what": "With the end of Faisal’s kingdom, Britain takes the lands east of the Jordan into its mandate but leaves them to local governments",
+   "source": {
+    "title": "Interregnum (Transjordan) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Interregnum_(Transjordan)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-852",
+      "JOR-854",
+      "JOR-855",
+      "JOR-856",
+      "JOR-857",
+      "JOR-858",
+      "JOR-859",
+      "amman-road",
+      "amman-west",
+      "araba-tafilah",
+      "karak-east",
+      "mafraq-west",
+      "tafilah-east",
+      "zarqa-west"
+     ],
+     "owner": "Arab Kingdom of Syria",
+     "source": {
+      "title": "Arab Kingdom of Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arab_Kingdom_of_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-09-25",
+   "what": "British and Arab forces take Amman and Ma’an: the north passes to Faisal’s Arab government in Damascus, Ma’an to the Kingdom of Hejaz",
+   "source": {
+    "title": "Occupied Enemy Territory Administration (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-852",
+      "JOR-854",
+      "JOR-855",
+      "JOR-856",
+      "JOR-857",
+      "JOR-858",
+      "JOR-859",
+      "amman-road",
+      "amman-west",
+      "araba-tafilah",
+      "karak-east",
+      "maan-road",
+      "mafraq-west",
+      "mudawwara-south",
+      "shobak-petra",
+      "tafilah-east",
+      "zarqa-west"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    },
+    {
+     "pieces": [
+      "JOR-853",
+      "jordan-since-1965-maan",
+      "jordan-until-1965"
+     ],
+     "owner": "Howeitat",
+     "source": {
+      "title": "Howeitat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Howeitat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-07-06",
+   "what": "Arab forces of the Hejaz take Aqaba from the Ottoman Empire",
+   "source": {
+    "title": "Battle of Aqaba (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "JOR-849",
+      "aqaba-coast",
+      "araba-aqaba",
+      "jordan-since-1965-aqaba"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Battle of Aqaba (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Aqaba"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-12-01",
+   "what": "Ottoman troops move into Karak, the seat of a new district that also covers Tafilah, Shobak and the road to Aqaba (rough lines)",
+   "source": {
+    "title": "Al-Karak (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Al-Karak"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-859"
+     ],
+     "owner": "Karak (Al Majali)",
+     "source": {
+      "title": "Al-Karak (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Karak"
+     }
+    },
+    {
+     "pieces": [
+      "JOR-849",
+      "JOR-852",
+      "araba-aqaba",
+      "araba-tafilah",
+      "shobak-petra"
+     ],
+     "owner": "Howeitat",
+     "source": {
+      "title": "Howeitat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Howeitat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-04-08",
+   "what": "Egypt gives up the fort of Aqaba to the Ottoman Empire",
+   "source": {
+    "title": "Taba Crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Taba_Crisis"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "aqaba-coast",
+      "jordan-since-1965-aqaba"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1840-12-29",
+      "note": "Egypt kept the fort of Aqaba, on the road of the Egyptian pilgrims to Mecca, with the consent of the sultan, until it gave up its posts east of the Sinai",
+      "source": {
+       "title": "Taba Crisis (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Taba_Crisis"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-08-17",
+   "what": "Rashid Pasha, governor of Damascus, enters Salt: the Balqa comes under Ottoman rule",
+   "source": {
+    "title": "As-Salt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/As-Salt"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "JOR-857",
+      "JOR-858",
+      "amman-west"
+     ],
+     "owner": "Tribes of the Balqa",
+     "source": {
+      "title": "Balqa (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Balqa_(region)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-12-29",
+   "what": "Ibrahim Pasha’s army leaves Damascus and withdraws from Syria; Salt and Karak rule themselves again",
+   "source": {
+    "title": "Siege of Al-Karak (1834) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Al-Karak_(1834)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-854",
+      "JOR-855",
+      "JOR-856",
+      "amman-road",
+      "karak-east",
+      "maan-road",
+      "mafraq-west",
+      "mudawwara-south",
+      "tafilah-east",
+      "zarqa-west"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1832-06-15",
+      "note": "Run by Ibrahim Pasha, son of Muhammad Ali of Egypt, who had taken Damascus from the sultan’s troops",
+      "source": {
+       "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "JOR-857",
+      "JOR-858",
+      "JOR-859",
+      "amman-west"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1834-08-25",
+      "note": "Taken by Ibrahim Pasha of Egypt while he crushed the revolt of 1834, which had spread to Salt and Karak",
+      "source": {
+       "title": "Siege of Al-Karak (1834) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Siege_of_Al-Karak_(1834)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "aqaba-coast",
+      "jordan-since-1965-aqaba"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Hejaz vilayet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hejaz_vilayet"
+     },
+     "hatch": {
+      "by": "Egypt",
+      "since": "1813-01-20",
+      "note": "Run for the sultan by Muhammad Ali, governor of Egypt, whose troops had taken the holy cities back from the Saudis; given back to Ottoman officials after the 1840 crisis",
+      "source": {
+       "title": "Ottoman–Wahhabi war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ottoman–Wahhabi_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-08-25",
+   "what": "Ibrahim Pasha of Egypt destroys Karak after a siege of 17 days, then marches on Salt",
+   "source": {
+    "title": "Siege of Al-Karak (1834) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Al-Karak_(1834)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-857",
+      "JOR-858",
+      "amman-west"
+     ],
+     "owner": "Tribes of the Balqa",
+     "source": {
+      "title": "Balqa (region) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Balqa_(region)"
+     }
+    },
+    {
+     "pieces": [
+      "JOR-859"
+     ],
+     "owner": "Karak (Al Majali)",
+     "source": {
+      "title": "Al-Karak (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Karak"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1832-06-15",
+   "what": "Damascus opens its gates to Ibrahim Pasha of Egypt; the villages of Ajloun and the pilgrim road follow",
+   "source": {
+    "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Egyptian–Ottoman_War_(1831–1833)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "JOR-854",
+      "JOR-855",
+      "JOR-856",
+      "amman-road",
+      "karak-east",
+      "maan-road",
+      "mafraq-west",
+      "mudawwara-south",
+      "tafilah-east",
+      "zarqa-west"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Syria (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  }
+ ]
+}

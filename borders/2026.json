@@ -615,16 +615,7 @@
    "owner": "Paraguay"
   },
   "PSX": {
-   "owner": "Palestine",
-   "hatch": {
-    "by": "Israel",
-    "since": "1967-06-10",
-    "note": "Occupied by Israel since 1967 (International Court of Justice advisory opinion, 19 July 2024)",
-    "source": {
-     "title": "Israeli-occupied territories (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
-    }
-   }
+   "owner": "Palestine"
   },
   "PYF": {
    "owner": "France",
@@ -1700,6 +1691,601 @@
      "url": "https://en.wikipedia.org/wiki/Israeli_occupation_of_Southern_Lebanon_(2026)"
     }
    }
+  },
+  "GAZ+00?": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Hamas",
+    "since": "2007-06-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Run by Hamas since it drove out the forces of President Mahmoud Abbas in June 2007. Hamas said in July 2026 that it was giving up its civil government, but its successor, a committee of Palestinian experts, had not been let in",
+    "source": {
+     "title": "Gaza Strip under Hamas (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gaza_Strip_under_Hamas"
+    }
+   }
+  },
+  "WEB+00?": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "1967-06-10",
+    "rough": true,
+    "note": "Occupied by Israel since 1967. Since 1995 this has been Area C, some 60% of the West Bank, under full Israeli control, with the Israeli settlements. The International Court of Justice counts the whole of the West Bank as occupied (2024)",
+    "source": {
+     "title": "Area C (West Bank) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Area_C_(West_Bank)"
+    }
+   }
+  },
+  "bethlehem-areas": {
+   "owner": "Palestine"
+  },
+  "deir-jarir-areas": {
+   "owner": "Palestine"
+  },
+  "gaza-city": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Hamas",
+    "since": "2007-06-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Run by Hamas since it drove out the forces of President Mahmoud Abbas in June 2007. Hamas said in July 2026 that it was giving up its civil government, but its successor, a committee of Palestinian experts, had not been let in",
+    "source": {
+     "title": "Gaza Strip under Hamas (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gaza_Strip_under_Hamas"
+    }
+   }
+  },
+  "gaza-east": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "2023-10-27",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by Israeli troops. The \"yellow line\" of the ceasefire of October 2025 left Israel 53% of the Gaza Strip; it has since pushed the line west, and held some 60% or more in 2026. Almost no one lives here now",
+    "source": {
+     "title": "Yellow Line (Gaza) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Gaza)"
+    }
+   }
+  },
+  "gaza-north": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Hamas",
+    "since": "2007-06-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Run by Hamas since it drove out the forces of President Mahmoud Abbas in June 2007. Hamas said in July 2026 that it was giving up its civil government, but its successor, a committee of Palestinian experts, had not been let in",
+    "source": {
+     "title": "Gaza Strip under Hamas (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gaza_Strip_under_Hamas"
+    }
+   }
+  },
+  "gush-katif": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Hamas",
+    "since": "2007-06-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Run by Hamas since it drove out the forces of President Mahmoud Abbas in June 2007. Hamas said in July 2026 that it was giving up its civil government, but its successor, a committee of Palestinian experts, had not been let in",
+    "source": {
+     "title": "Gaza Strip under Hamas (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gaza_Strip_under_Hamas"
+    }
+   }
+  },
+  "hebron-areas": {
+   "owner": "Palestine"
+  },
+  "hebron-city": {
+   "owner": "Palestine"
+  },
+  "hebron-hills": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "1967-06-10",
+    "rough": true,
+    "note": "Occupied by Israel since 1967. Since 1995 this has been Area C, some 60% of the West Bank, under full Israeli control, with the Israeli settlements. The International Court of Justice counts the whole of the West Bank as occupied (2024)",
+    "source": {
+     "title": "Area C (West Bank) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Area_C_(West_Bank)"
+    }
+   }
+  },
+  "jericho": {
+   "owner": "Palestine"
+  },
+  "judean-desert": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "1967-06-10",
+    "rough": true,
+    "note": "Occupied by Israel since 1967. Since 1995 this has been Area C, some 60% of the West Bank, under full Israeli control, with the Israeli settlements. The International Court of Justice counts the whole of the West Bank as occupied (2024)",
+    "source": {
+     "title": "Area C (West Bank) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Area_C_(West_Bank)"
+    }
+   }
+  },
+  "khan-younis-east": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "2025-05-18",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by Israeli troops. The \"yellow line\" of the ceasefire of October 2025 left Israel 53% of the Gaza Strip; it has since pushed the line west, and held some 60% or more in 2026. Almost no one lives here now",
+    "source": {
+     "title": "Yellow Line (Gaza) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Gaza)"
+    }
+   }
+  },
+  "nablus-areas": {
+   "owner": "Palestine"
+  },
+  "netzarim": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Hamas",
+    "since": "2007-06-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Run by Hamas since it drove out the forces of President Mahmoud Abbas in June 2007. Hamas said in July 2026 that it was giving up its civil government, but its successor, a committee of Palestinian experts, had not been let in",
+    "source": {
+     "title": "Gaza Strip under Hamas (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gaza_Strip_under_Hamas"
+    }
+   }
+  },
+  "nilin-areas": {
+   "owner": "Palestine"
+  },
+  "qalqilya-areas": {
+   "owner": "Palestine"
+  },
+  "rafah": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "2024-05-07",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by Israeli troops. The \"yellow line\" of the ceasefire of October 2025 left Israel 53% of the Gaza Strip; it has since pushed the line west, and held some 60% or more in 2026. Almost no one lives here now",
+    "source": {
+     "title": "Yellow Line (Gaza) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yellow_Line_(Gaza)"
+    }
+   }
+  },
+  "ramallah-areas": {
+   "owner": "Palestine"
+  },
+  "ramallah-hills": {
+   "owner": "Palestine",
+   "hatch": {
+    "by": "Israel",
+    "since": "1967-06-10",
+    "rough": true,
+    "note": "Occupied by Israel since 1967. Since 1995 this has been Area C, some 60% of the West Bank, under full Israeli control, with the Israeli settlements. The International Court of Justice counts the whole of the West Bank as occupied (2024)",
+    "source": {
+     "title": "Area C (West Bank) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Area_C_(West_Bank)"
+    }
+   }
+  },
+  "sair-areas": {
+   "owner": "Palestine"
+  },
+  "tulkarm-areas": {
+   "owner": "Palestine"
+  },
+  "adaid-south-shore": {
+   "owner": "Qatar"
+  },
+  "YEM-150": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2011-03-26",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, who took the town of Saada during the uprising of 2011 and have run the governorate since",
+    "source": {
+     "title": "Houthi insurgency (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_insurgency"
+    }
+   }
+  },
+  "YEM-151": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-152": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-153": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-154": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-155": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-09-21",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-156": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-158": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2015-03-31",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "YEM-333": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2015-03-31",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "YEM-334": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2015-03-31",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "YEM-3496": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-09-21",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-3498": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-09-21",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "YEM-3499": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "barat": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2015-06-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "durayhimi-coast": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2021-11-12",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "hajjah-coast": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "hanish": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-09-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "hays-khawkhah": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-09-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "hazm": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2020-03-01",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "marib-south": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2021-10-16",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "mokha-coast": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-09-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "mukayras": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2015-03-31",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "perim": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-09-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "rada": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2014-10-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Houthi takeover in Yemen (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Houthi_takeover_in_Yemen"
+    }
+   }
+  },
+  "sirwah": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2015-03-31",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "Yemeni civil war (2014–present) (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Yemeni_civil_war_(2014–present)"
+    }
+   }
+  },
+  "subeihi-west": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-11-15",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "taiz-south": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-10-04",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "zuqar": {
+   "owner": "Yemen",
+   "hatch": {
+    "by": "Houthis",
+    "since": "2026-09-14",
+    "occupied": true,
+    "rough": true,
+    "note": "Held by the Houthis, whose government in Sanaa is recognised by almost no country, in the civil war with the internationally recognised government",
+    "source": {
+     "title": "2026 Yemen offensives (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+    }
+   }
+  },
+  "tiran-sanafir": {
+   "owner": "Saudi Arabia"
   }
  }
 }

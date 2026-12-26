@@ -450,6 +450,16 @@ function regimeOf(name, year) {
   return p?.detail && !p.jointly ? p.detail : undefined;
 }
 
+/**
+ * A state's name in the brackets of its territories: the one of the time,
+ * "Qatar (Ottoman Empire)", unless that only adds a regime to today's name
+ * (the Russian Empire is just "Russia" there).
+ */
+function ownerThen(name, year) {
+  const then = countryName(name, year)?.en;
+  return then && !then.includes(name) ? then : name;
+}
+
 /** A holder's plain name for a year, when a period labels it otherwise: "held by the Ottoman Empire". */
 function heldName(name, year) {
   const label = periodOf(name, year)?.label;
@@ -587,12 +597,12 @@ for (let year = TODAY; year >= firstReviewed; year--) {
     // A period can say otherwise (Middle Congo, a period of French Congo).
     const period = periodName(g.meta.name, year);
     const withOwner = (period && periodOf(g.meta.name, year).withOwner) ?? realms[g.meta.name]?.withOwner;
-    const owner = g.meta.partOf && withOwner !== false ? g.meta.partOf : null;
+    const owner = g.meta.partOf && withOwner !== false ? ownerThen(g.meta.partOf, year) : null;
     // A country goes by its common name of the time (Siam); its regime
     // (Third Republic) is shown on hover, not in the name.
     const display = g.meta.partOf ? (owner ? `${period ?? g.meta.name} (${owner})` : period) : countryName(g.meta.name, year)?.en;
     const regime = g.meta.partOf ? undefined : regimeOf(g.meta.name, year);
-    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year, realms[g.meta.name]?.indigenous), year, g.ids) };
+    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year, realms[g.meta.name]?.indigenous || realms[g.meta.name]?.tribal), year, g.ids) };
     groups.set(key, g);
   }
   addYear(year, groups);
@@ -755,8 +765,8 @@ for (const [key, list] of runs) {
       ...(m.groups && { groups: m.groups }),
       ...(m.display && { display: m.display }),
       ...(m.regime && { regime: m.regime }),
-      // Land held by an Indigenous people rather than a state: drawn with a dashed border.
-      ...(!m.kind && realm?.indigenous && { native: true }),
+      // Land held by an Indigenous people or by tribes rather than a state: drawn with a dashed border.
+      ...(!m.kind && (realm?.tribal ? { native: "tribes" } : realm?.indigenous && { native: true })),
       ...(m.kind && { kind: m.kind }),
       ...(m.land && { land: m.land }),
       ...(m.by && { by: m.by, since: m.since, note: m.note }),
@@ -846,12 +856,13 @@ for (const [name, r] of Object.entries(realms)) {
 for (const s of shapes) {
   if (!s.display || names[s.display] || !s.partOf) continue;
   // The name shown is the realm's or its period's (Ubangi-Shari-Chad (France)).
-  const base = s.display.endsWith(` (${s.partOf})`) ? s.display.slice(0, -s.partOf.length - 3) : s.name;
+  const of = ownerThen(s.partOf, s.from);
+  const base = s.display.endsWith(` (${of})`) ? s.display.slice(0, -of.length - 3) : s.name;
   const own = base === s.name ? realms[s.name] : names[base];
-  const owner = names[s.partOf] ?? {};
+  const owner = names[of] ?? {};
   // A name that already says its owner (San Martín (Francia)) is kept as it is.
   const label = (name, of) => (name.endsWith(`(${of})`) ? name : `${name} (${of})`);
-  names[s.display] = { fr: label(own?.fr ?? base, owner.fr ?? s.partOf), es: label(own?.es ?? base, owner.es ?? s.partOf) };
+  names[s.display] = { fr: label(own?.fr ?? base, owner.fr ?? of), es: label(own?.es ?? base, owner.es ?? of) };
 }
 // Every place of today (a country, or a territory such as Macau) with the
 // realms and territories that held its land, oldest first.

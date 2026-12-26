@@ -67,7 +67,12 @@
     "tell-rifaat",
     "uqayribat",
     "yarmouk-basin",
-    "zabadani-yabrud"
+    "zabadani-yabrud",
+    "damascus-desert",
+    "homs-hamad",
+    "sukhnah-hamad",
+    "homs-steppe",
+    "salamiyah-steppe"
    ],
    "from": 1815,
    "why": "Syria with the Golan Heights: today's governorates rebuilt back to 1815, taken over from the France rebuild"
@@ -1279,7 +1284,8 @@
    "before": [
     {
      "pieces": [
-      "sukhnah"
+      "sukhnah",
+      "sukhnah-hamad"
      ],
      "owner": "Syria",
      "source": {
@@ -1920,7 +1926,8 @@
      "pieces": [
       "palmyra",
       "sukhnah",
-      "tanf"
+      "tanf",
+      "sukhnah-hamad"
      ],
      "owner": "Syria",
      "source": {
@@ -2689,7 +2696,12 @@
       "tell-rifaat",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "damascus-desert",
+      "homs-hamad",
+      "sukhnah-hamad",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "United Arab Republic",
      "source": {
@@ -2773,7 +2785,12 @@
       "tell-rifaat",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "damascus-desert",
+      "homs-hamad",
+      "sukhnah-hamad",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "Syria",
      "source": {
@@ -2857,7 +2874,12 @@
       "tell-rifaat",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "damascus-desert",
+      "homs-hamad",
+      "sukhnah-hamad",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "France",
      "territory": "Mandatory Syria",
@@ -3281,7 +3303,12 @@
       "tanf",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "damascus-desert",
+      "homs-hamad",
+      "sukhnah-hamad",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "France",
      "territory": "State of Damascus",
@@ -3333,6 +3360,30 @@
        "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
       },
       "confirmed": "1923-09-29"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-12-31",
+   "what": "The French set up a base at Palmyra to bring the Syrian Desert under their control (year only, rough line)",
+   "source": {
+    "title": "Palmyra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Palmyra"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "damascus-desert",
+      "homs-hamad",
+      "sukhnah-hamad",
+      "tanf"
+     ],
+     "owner": "Ruwallah",
+     "source": {
+      "title": "Ruwallah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruwallah"
      }
     }
    ]
@@ -3486,12 +3537,13 @@
       "rusafa",
       "sukhnah",
       "suwayda-west",
-      "tanf",
       "tell-abyad",
       "tell-rifaat",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "Arab Kingdom of Syria",
      "source": {
@@ -3613,12 +3665,13 @@
       "rusafa",
       "sukhnah",
       "suwayda-west",
-      "tanf",
       "tell-abyad",
       "tell-rifaat",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "Arab Kingdom of Syria",
      "source": {
@@ -3725,18 +3778,102 @@
       "rusafa",
       "sukhnah",
       "suwayda-west",
-      "tanf",
       "tell-abyad",
       "tell-kalakh",
       "tell-rifaat",
       "uqayribat",
       "yarmouk-basin",
-      "zabadani-yabrud"
+      "zabadani-yabrud",
+      "homs-steppe",
+      "salamiyah-steppe"
      ],
      "owner": "Turkey",
      "source": {
       "title": "Ottoman Syria (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ottoman_Syria"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-06-30",
+   "what": "A small Ottoman garrison is stationed at Palmyra in the 1870s (year estimated, rough line)",
+   "source": {
+    "title": "Picturesque Palestine, Sinai and Egypt, ed. C. W. Wilson, 1881 (Heidelberg University Library)",
+    "url": "https://digi.ub.uni-heidelberg.de/diglit/wilson1881bd1/0468"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "homs-steppe",
+      "palmyra",
+      "salamiyah-steppe",
+      "sukhnah",
+      "uqayribat"
+     ],
+     "owner": "Sba’a",
+     "source": {
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 104 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000072"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-09-30",
+   "what": "Ottoman troops end the revolt of the Shammar, and the Khabur valley comes under the governor of Deir ez-Zor (rough date and line)",
+   "source": {
+    "title": "Zor Sanjak (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zor_Sanjak"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SYR-141",
+      "hawl-hamis"
+     ],
+     "owner": "Shammar Jarba",
+     "source": {
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 104 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000072"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-06-30",
+   "what": "The Ottomans set up a garrison at Raqqa and put a district governor in Deir ez-Zor (year only, rough line)",
+   "source": {
+    "title": "Raqqa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Raqqa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SYR-136",
+      "ain-issa",
+      "rusafa"
+     ],
+     "owner": "Fid’an",
+     "source": {
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 104 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000072"
+     }
+    },
+    {
+     "pieces": [
+      "SYR-142",
+      "deir-ez-zor-city",
+      "deir-ez-zor-east",
+      "hajin"
+     ],
+     "owner": "Uqaydat",
+     "source": {
+      "title": "Al-Uqaydat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al-Uqaydat"
      }
     }
    ]
@@ -3831,14 +3968,10 @@
       "kobani",
       "maarat-saraqib",
       "manbij",
-      "palmyra",
       "qaryatayn",
       "qusayr",
       "rastan",
-      "sukhnah",
-      "tanf",
-      "tell-rifaat",
-      "uqayribat"
+      "tell-rifaat"
      ],
      "owner": "Turkey",
      "source": {
@@ -3888,14 +4021,10 @@
       "kobani",
       "maarat-saraqib",
       "manbij",
-      "palmyra",
       "qaryatayn",
       "qusayr",
       "rastan",
-      "sukhnah",
-      "tanf",
-      "tell-rifaat",
-      "uqayribat"
+      "tell-rifaat"
      ],
      "owner": "Turkey",
      "source": {

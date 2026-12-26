@@ -41,9 +41,6 @@
  "french-west-africa": {
   "name": "África Occidental Francesa"
  },
- "turkey": {
-  "name": "Turquía"
- },
  "mexico": {
   "name": "México"
  },
@@ -55,6 +52,9 @@
  },
  "new-spain": {
   "name": "Nueva España"
+ },
+ "turkey": {
+  "name": "Turquía"
  },
  "khedivate-of-egypt": {
   "name": "Jedivato de Egipto"
@@ -401,9 +401,6 @@
  "lower-canada": {
   "name": "Bajo Canadá"
  },
- "bani-khalid-emirate": {
-  "name": "Emirato de los Banu Jalid"
- },
  "fezzan": {
   "name": "Fezán"
  },
@@ -419,6 +416,9 @@
  "khanate-of-kokand": {
   "name": "Kanato de Kokand"
  },
+ "emirate-of-jabal-shammar": {
+  "name": "Emirato de Yábal Shammar"
+ },
  "newfoundland-colony": {
   "name": "Colonia de Terranova"
  },
@@ -430,6 +430,9 @@
  },
  "federal-league": {
   "name": "Liga Federal"
+ },
+ "al-murrah": {
+  "name": "Al Murrah"
  },
  "trust-territory-of-somaliland": {
   "name": "Territorio en fideicomiso de Somalia"
@@ -473,17 +476,17 @@
  "iraq": {
   "name": "Irak"
  },
- "mandatory-iraq": {
-  "name": "Irak bajo mandato británico"
- },
  "uganda-protectorate": {
   "name": "Protectorado de Uganda"
+ },
+ "oman": {
+  "name": "Omán"
  },
  "emirate-of-bukhara": {
   "name": "Emirato de Bujará"
  },
- "kingdom-of-hejaz": {
-  "name": "Reino del Hiyaz"
+ "mandatory-iraq": {
+  "name": "Irak bajo mandato británico"
  },
  "wangkumara": {
   "name": "Wangkumara"
@@ -524,9 +527,6 @@
  "french-morocco": {
   "name": "Protectorado francés de Marruecos"
  },
- "mamluk-iraq": {
-  "name": "Irak de los mamelucos"
- },
  "zimbabwe": {
   "name": "Zimbabue"
  },
@@ -541,6 +541,9 @@
  },
  "grand-duchy-of-finland": {
   "name": "Gran Ducado de Finlandia"
+ },
+ "kingdom-of-hejaz": {
+  "name": "Reino del Hiyaz"
  },
  "barotseland": {
   "name": "Barotselandia"
@@ -557,11 +560,11 @@
  "peoples-of-the-napo-and-putumayo": {
   "name": "Pueblos del Napo y del Putumayo"
  },
+ "somali-clans": {
+  "name": "Clanes somalíes"
+ },
  "republic-of-the-congo": {
   "name": "República del Congo"
- },
- "sultanate-of-zanzibar": {
-  "name": "Sultanato de Zanzíbar"
  },
  "rajputana": {
   "name": "Rajputana"
@@ -599,9 +602,6 @@
  "french-senegal": {
   "name": "Senegal francés"
  },
- "oman": {
-  "name": "Omán"
- },
  "khanate-of-khiva": {
   "name": "Kanato de Jiva"
  },
@@ -620,11 +620,11 @@
  "south-yemen": {
   "name": "Yemen del Sur"
  },
- "apurina": {
-  "name": "Apurinã"
- },
  "protectorate-of-south-arabia": {
   "name": "Protectorado de Arabia del Sur"
+ },
+ "apurina": {
+  "name": "Apurinã"
  },
  "lakota": {
   "name": "Lakotas"
@@ -647,6 +647,9 @@
  "spanish-east-indies": {
   "name": "Indias Orientales Españolas"
  },
+ "sultanate-of-zanzibar": {
+  "name": "Sultanato de Zanzíbar"
+ },
  "burkina-faso": {
   "name": "Burkina Faso"
  },
@@ -656,14 +659,14 @@
  "bukharan-people-s-soviet-republic": {
   "name": "República Popular Soviética de Bujará"
  },
+ "new-zealand": {
+  "name": "Nueva Zelanda"
+ },
  "western-sahara": {
   "name": "Sahara Occidental"
  },
  "spanish-sahara": {
   "name": "Sahara español"
- },
- "new-zealand": {
-  "name": "Nueva Zelanda"
  },
  "north-eastern-rhodesia": {
   "name": "Rodesia del Noreste"
@@ -701,6 +704,9 @@
  "kazakh-khanate": {
   "name": "Kanato kazajo"
  },
+ "diriyah-ibn-muammar": {
+  "name": "Diriyah (Ibn Muammar)"
+ },
  "french-laos": {
   "name": "Protectorado francés de Laos"
  },
@@ -725,17 +731,14 @@
  "stickeen-territories": {
   "name": "Territorios de Stickeen"
  },
- "somali-clans": {
-  "name": "Clanes somalíes"
+ "zanzibar": {
+  "name": "Zanzíbar"
  },
  "dayak-peoples": {
   "name": "Dayak"
  },
  "laos": {
   "name": "Laos"
- },
- "arab-kingdom-of-syria": {
-  "name": "Reino Árabe de Siria"
  },
  "victoria": {
   "name": "Victoria"
@@ -782,11 +785,14 @@
  "belarus": {
   "name": "Bielorrusia"
  },
+ "islamic-state-of-afghanistan": {
+  "name": "Estado Islámico de Afganistán"
+ },
  "mandate-for-syria-and-the-lebanon": {
   "name": "Mandato francés de Siria y el Líbano"
  },
- "islamic-state-of-afghanistan": {
-  "name": "Estado Islámico de Afganistán"
+ "mamluk-iraq": {
+  "name": "Irak de los mamelucos"
  },
  "kyrgyzstan": {
   "name": "Kirguistán"
@@ -797,20 +803,23 @@
  "senegal": {
   "name": "Senegal"
  },
- "mandatory-syria": {
-  "name": "Siria bajo mandato francés"
+ "bani-khalid-emirate": {
+  "name": "Emirato de los Banu Jalid"
  },
  "peoples-of-the-madre-de-dios": {
   "name": "Pueblos del Madre de Dios"
  },
- "syria": {
-  "name": "Siria"
+ "mandatory-syria": {
+  "name": "Siria bajo mandato francés"
  },
  "principality-of-kandahar": {
   "name": "Principado de Kandahar"
  },
  "russian-america": {
   "name": "América rusa"
+ },
+ "syria": {
+  "name": "Siria"
  },
  "karelo-finnish-ssr": {
   "name": "RSS Carelo-Finesa"
@@ -854,6 +863,9 @@
  "south-vietnam": {
   "name": "Vietnam del Sur"
  },
+ "arab-kingdom-of-syria": {
+  "name": "Reino Árabe de Siria"
+ },
  "tuvan-people-s-republic": {
   "name": "República Popular de Tuvá"
  },
@@ -874,6 +886,9 @@
  },
  "british-new-guinea": {
   "name": "Nueva Guinea Británica"
+ },
+ "ruwallah": {
+  "name": "Ruwallah"
  },
  "royal-niger-company": {
   "name": "Compañía Real del Níger"
@@ -1016,6 +1031,9 @@
  "malayan-union": {
   "name": "Unión Malaya"
  },
+ "ngai-tahu": {
+  "name": "Ngāi Tahu"
+ },
  "greece": {
   "name": "Grecia"
  },
@@ -1024,6 +1042,15 @@
  },
  "nicaragua": {
   "name": "Nicaragua"
+ },
+ "tribes-of-dhofar": {
+  "name": "Tribus de Dhofar"
+ },
+ "dhofar": {
+  "name": "Dhofar"
+ },
+ "amarat": {
+  "name": "Amarat"
  },
  "state-of-buenos-aires": {
   "name": "Estado de Buenos Aires"
@@ -1118,8 +1145,14 @@
  "sultanate-of-hobyo": {
   "name": "Sultanato de Hobyo"
  },
+ "mombasa": {
+  "name": "Mombasa"
+ },
  "blackfoot-confederacy": {
   "name": "Confederación Pies Negros"
+ },
+ "jordan": {
+  "name": "Jordania"
  },
  "gamilaraay": {
   "name": "Gamilaraay"
@@ -1142,9 +1175,6 @@
  "iningai": {
   "name": "Iningai"
  },
- "jordan": {
-  "name": "Jordania"
- },
  "iceland": {
   "name": "Islandia"
  },
@@ -1163,6 +1193,9 @@
  "south-korea": {
   "name": "Corea del Sur"
  },
+ "bedouin-of-hadhramaut": {
+  "name": "Beduinos de Hadramaut"
+ },
  "republic-of-tucuman": {
   "name": "República de Tucumán"
  },
@@ -1178,8 +1211,8 @@
  "togoland": {
   "name": "Togolandia"
  },
- "state-of-damascus": {
-  "name": "Estado de Damasco"
+ "emirate-of-transjordan": {
+  "name": "Emirato de Transjordania"
  },
  "mirning": {
   "name": "Mirning"
@@ -1192,9 +1225,6 @@
  },
  "waimiri-atroari": {
   "name": "Waimiri-Atroari"
- },
- "emirate-of-transjordan": {
-  "name": "Emirato de Transjordania"
  },
  "ngarrindjeri": {
   "name": "Ngarrindjeri"
@@ -1235,6 +1265,9 @@
  "georgia": {
   "name": "Georgia"
  },
+ "state-of-damascus": {
+  "name": "Estado de Damasco"
+ },
  "french-guiana": {
   "name": "Guayana Francesa"
  },
@@ -1262,14 +1295,29 @@
  "czech-republic": {
   "name": "República Checa"
  },
+ "imamate-of-oman": {
+  "name": "Imamato de Omán"
+ },
+ "utaybah": {
+  "name": "Utaybah"
+ },
+ "trucial-states": {
+  "name": "Estados de la Tregua"
+ },
+ "united-arab-emirates": {
+  "name": "Emiratos Árabes Unidos"
+ },
  "north-east-frontier-tribes": {
   "name": "Tribus de la frontera del Noreste"
  },
+ "al-aidh-emirate": {
+  "name": "Emirato de Asir (Al Aidh)"
+ },
+ "tribes-of-asir": {
+  "name": "Tribus de Asir"
+ },
  "lagos-colony": {
   "name": "Colonia de Lagos"
- },
- "mandatory-palestine": {
-  "name": "Mandato británico de Palestina"
  },
  "panama": {
   "name": "Panamá"
@@ -1316,12 +1364,6 @@
  "sierra-leone-colony-and-protectorate": {
   "name": "Colonia y Protectorado de Sierra Leona"
  },
- "trucial-states": {
-  "name": "Estados de la Tregua"
- },
- "united-arab-emirates": {
-  "name": "Emiratos Árabes Unidos"
- },
  "achuar": {
   "name": "Achuar"
  },
@@ -1331,11 +1373,11 @@
  "kingdom-of-ladakh": {
   "name": "Reino de Ladakh"
  },
- "federation-of-south-arabia": {
-  "name": "Federación de Arabia del Sur"
- },
  "ireland": {
   "name": "Irlanda"
+ },
+ "abu-dhabi": {
+  "name": "Abu Dabi"
  },
  "kaiowa": {
   "name": "Kaiowá"
@@ -1345,6 +1387,9 @@
  },
  "tasmania": {
   "name": "Tasmania"
+ },
+ "mahra-sultanate": {
+  "name": "Sultanato de Mahra"
  },
  "tsimshian": {
   "name": "Tsimshian"
@@ -1376,11 +1421,11 @@
  "bororo": {
   "name": "Bororo"
  },
- "abu-dhabi": {
-  "name": "Abu Dabi"
- },
  "french-cochinchina": {
   "name": "Cochinchina francesa"
+ },
+ "qu-aiti-sultanate": {
+  "name": "Sultanato Qu'aiti"
  },
  "buganda": {
   "name": "Buganda"
@@ -1390,6 +1435,12 @@
  },
  "pataxo": {
   "name": "Pataxó"
+ },
+ "federation-of-south-arabia": {
+  "name": "Federación de Arabia del Sur"
+ },
+ "kathiri-sultanate": {
+  "name": "Sultanato Kathiri"
  },
  "unfederated-malay-states": {
   "name": "Estados Malayos No Federados"
@@ -1403,6 +1454,9 @@
  "french-togoland": {
   "name": "Togolandia francesa"
  },
+ "southern-shammar": {
+  "name": "Shammar del sur"
+ },
  "aceh-sultanate": {
   "name": "Sultanato de Aceh"
  },
@@ -1411,6 +1465,9 @@
  },
  "croatia": {
   "name": "Croacia"
+ },
+ "towns-of-al-qassim": {
+  "name": "Ciudades de Al-Qasim"
  },
  "bhutan": {
   "name": "Bután"
@@ -1454,8 +1511,14 @@
  "jambi-sultanate": {
   "name": "Sultanato de Jambi"
  },
+ "dhafir": {
+  "name": "Dhafir"
+ },
  "batak": {
   "name": "Bataks"
+ },
+ "kuwait": {
+  "name": "Kuwait"
  },
  "sultanate-of-sulu": {
   "name": "Sultanato de Joló"
@@ -1487,6 +1550,12 @@
  "kulin": {
   "name": "Kulin"
  },
+ "al-jawf-al-shaalan": {
+  "name": "Al-Jawf (Al Shaalan)"
+ },
+ "towns-of-al-jawf": {
+  "name": "Ciudades de Al-Jawf"
+ },
  "nivacle": {
   "name": "Nivaclé"
  },
@@ -1495,6 +1564,9 @@
  },
  "united-provinces-of-central-italy": {
   "name": "Provincias Unidas de Italia Central"
+ },
+ "shammar-jarba": {
+  "name": "Shammar Jarba"
  },
  "bahawalpur": {
   "name": "Bahawalpur"
@@ -1544,8 +1616,17 @@
  "portuguese-guinea": {
   "name": "Guinea portuguesa"
  },
+ "howeitat": {
+  "name": "Howeitat"
+ },
+ "dahm": {
+  "name": "Dahm"
+ },
  "hanover": {
   "name": "Hannover"
+ },
+ "abu-arish": {
+  "name": "Abu Arish"
  },
  "ka-apor": {
   "name": "Ka'apor"
@@ -1586,6 +1667,9 @@
  "karafuto": {
   "name": "Karafuto"
  },
+ "emirate-of-asir": {
+  "name": "Emirato de Asir"
+ },
  "creek-nation": {
   "name": "Nación creek"
  },
@@ -1625,14 +1709,20 @@
  "basutoland": {
   "name": "Basutolandia"
  },
+ "sba-a": {
+  "name": "Sba’a"
+ },
  "wirangu": {
   "name": "Wirangu"
  },
- "emirate-of-asir": {
-  "name": "Emirato de Asir"
- },
  "tsilhqot-in": {
   "name": "Tsilhqot'in"
+ },
+ "tribes-of-ad-dhahirah": {
+  "name": "Tribus de Ad-Dhahirah"
+ },
+ "mandatory-palestine": {
+  "name": "Mandato británico de Palestina"
  },
  "wonnarua": {
   "name": "Wonnarua"
@@ -1646,6 +1736,9 @@
  "hazarajat": {
   "name": "Hazarajat"
  },
+ "tayma": {
+  "name": "Taima"
+ },
  "albania": {
   "name": "Albania"
  },
@@ -1657,6 +1750,9 @@
  },
  "burundi": {
   "name": "Burundi"
+ },
+ "uqaydat": {
+  "name": "Uqaydat"
  },
  "equatorial-guinea": {
   "name": "Guinea Ecuatorial"
@@ -1778,6 +1874,9 @@
  "mosquito-reserve": {
   "name": "Reserva Mosquitia"
  },
+ "ngati-kahungunu": {
+  "name": "Ngāti Kahungunu"
+ },
  "spanish-morocco": {
   "name": "Protectorado español de Marruecos"
  },
@@ -1792,9 +1891,6 @@
  },
  "colony-of-fiji": {
   "name": "Colonia de Fiyi"
- },
- "kingdom-of-fiji": {
-  "name": "Reino de Fiyi"
  },
  "berbice": {
   "name": "Berbice"
@@ -1820,11 +1916,17 @@
  "caucasian-imamate": {
   "name": "Imamato del Cáucaso"
  },
- "kuwait": {
-  "name": "Kuwait"
+ "maori-king-movement": {
+  "name": "Movimiento del rey maorí"
  },
  "icaiche-maya": {
   "name": "Mayas de Icaiché"
+ },
+ "principality-of-najran": {
+  "name": "Principado de Najrán"
+ },
+ "local-governments-of-transjordan": {
+  "name": "Gobiernos locales de Transjordania"
  },
  "xokleng": {
   "name": "Xokleng"
@@ -1841,6 +1943,9 @@
  "hawaii": {
   "name": "Hawái"
  },
+ "fid-an": {
+  "name": "Fid’an"
+ },
  "saxony": {
   "name": "Sajonia"
  },
@@ -1850,6 +1955,9 @@
  "luwu": {
   "name": "Luwu"
  },
+ "kingdom-of-fiji": {
+  "name": "Reino de Fiyi"
+ },
  "yaghan": {
   "name": "Yaganes"
  },
@@ -1858,6 +1966,9 @@
  },
  "federal-government-of-loja": {
   "name": "Gobierno Federal de Loja"
+ },
+ "rangitane": {
+  "name": "Rangitāne"
  },
  "yasin": {
   "name": "Yasin"
@@ -1880,11 +1991,17 @@
  "dardistan": {
   "name": "Dardistán"
  },
+ "upper-aulaqi-sultanate": {
+  "name": "Sultanato de Alta Aulaqi"
+ },
  "jarai": {
   "name": "Jarai"
  },
  "baden": {
   "name": "Baden"
+ },
+ "ngati-apa": {
+  "name": "Ngāti Apa"
  },
  "persian-socialist-soviet-republic": {
   "name": "República Socialista Soviética de Persia"
@@ -1925,11 +2042,17 @@
  "wayuu": {
   "name": "Wayuu"
  },
+ "tribes-of-the-negev": {
+  "name": "Tribus del Néguev"
+ },
  "vanuatu": {
   "name": "Vanuatu"
  },
  "new-hebrides": {
   "name": "Nuevas Hébridas"
+ },
+ "united-tribes-of-new-zealand": {
+  "name": "Tribus Unidas de Nueva Zelanda"
  },
  "yorta-yorta": {
   "name": "Yorta Yorta"
@@ -1964,14 +2087,14 @@
  "kulob": {
   "name": "Kulob"
  },
+ "qatar": {
+  "name": "Catar"
+ },
  "sheberghan": {
   "name": "Sheberghan"
  },
  "hunza": {
   "name": "Hunza"
- },
- "qatar": {
-  "name": "Catar"
  },
  "bahnar-and-sedang": {
   "name": "Bahnar y sedang"
@@ -1981,6 +2104,9 @@
  },
  "kosovo": {
   "name": "Kosovo"
+ },
+ "emirate-of-marib": {
+  "name": "Emirato de Marib"
  },
  "cape-breton": {
   "name": "Isla del Cabo Bretón"
@@ -1997,11 +2123,20 @@
  "chiloe": {
   "name": "Chiloé"
  },
+ "wahidi-sultanate": {
+  "name": "Sultanato Wahidi"
+ },
  "mandatory-lebanon": {
   "name": "Líbano bajo mandato francés"
  },
+ "ngati-toa": {
+  "name": "Ngāti Toa"
+ },
  "wakhan": {
   "name": "Wakhán"
+ },
+ "sohar": {
+  "name": "Sohar"
  },
  "larrakia": {
   "name": "Larrakia"
@@ -2018,6 +2153,9 @@
  "kedah-sultanate": {
   "name": "Sultanato de Kedah"
  },
+ "ngati-rarua": {
+  "name": "Ngāti Rārua"
+ },
  "sultanate-of-maguindanao": {
   "name": "Sultanato de Maguindanao"
  },
@@ -2027,11 +2165,17 @@
  "haida": {
   "name": "Haida"
  },
+ "waikato": {
+  "name": "Waikato"
+ },
  "kingdom-of-sikkim": {
   "name": "Reino de Sikkim"
  },
  "garo-tribes": {
   "name": "Tribus garo"
+ },
+ "tribes-of-shabwa": {
+  "name": "Tribus de Shabwa"
  },
  "british-cyprus": {
   "name": "Chipre británico"
@@ -2060,6 +2204,12 @@
  "yaqui": {
   "name": "Yaquis"
  },
+ "ngati-maniapoto": {
+  "name": "Ngāti Maniapoto"
+ },
+ "lower-aulaqi-sultanate": {
+  "name": "Sultanato de Baja Aulaqi"
+ },
  "selangor": {
   "name": "Selangor"
  },
@@ -2069,23 +2219,35 @@
  "cretan-state": {
   "name": "Estado de Creta"
  },
+ "west-bank": {
+  "name": "Cisjordania"
+ },
  "khasi-chiefdoms": {
   "name": "Jefaturas khasis"
  },
  "peoples-of-seram": {
   "name": "Pueblos de Ceram"
  },
+ "ngati-tuwharetoa": {
+  "name": "Ngāti Tūwharetoa"
+ },
  "sistan": {
   "name": "Sistán"
  },
- "ras-al-khaimah": {
-  "name": "Ras al-Jaima"
+ "palestine": {
+  "name": "Palestina"
  },
  "lithuanian-soviet-socialist-republic": {
   "name": "República Socialista Soviética de Lituania"
  },
+ "tribes-of-the-qatar-desert": {
+  "name": "Tribus del desierto de Catar"
+ },
  "shaki-khanate": {
   "name": "Kanato de Shaki"
+ },
+ "ngapuhi": {
+  "name": "Ngāpuhi"
  },
  "holstein": {
   "name": "Holstein"
@@ -2111,6 +2273,9 @@
  "french-southern-and-antarctic-lands": {
   "name": "Tierras Australes y Antárticas Francesas"
  },
+ "bani-sakhr": {
+  "name": "Bani Sakhr"
+ },
  "luxembourg": {
   "name": "Luxemburgo"
  },
@@ -2120,14 +2285,17 @@
  "saudi-iraqi-neutral-zone": {
   "name": "Zona neutral saudí-iraquí"
  },
+ "sharjah": {
+  "name": "Sarja"
+ },
  "negeri-sembilan": {
   "name": "Negeri Sembilan"
  },
+ "ngati-whatua": {
+  "name": "Ngāti Whātua"
+ },
  "jabal-druze-state": {
   "name": "Estado de Yábal al-Druz"
- },
- "west-bank": {
-  "name": "Cisjordania"
  },
  "jaintia-kingdom": {
   "name": "Reino de Jaintia"
@@ -2138,11 +2306,11 @@
  "parma": {
   "name": "Parma"
  },
+ "saudi-kuwaiti-neutral-zone": {
+  "name": "Zona neutral saudí-kuwaití"
+ },
  "champa": {
   "name": "Champa"
- },
- "palestine": {
-  "name": "Palestina"
  },
  "shahrisabz": {
   "name": "Shahrisabz"
@@ -2159,8 +2327,17 @@
  "nagar": {
   "name": "Nagar"
  },
+ "baidah-sultanate": {
+  "name": "Sultanato de Al Bayda"
+ },
+ "na-im": {
+  "name": "Na’im"
+ },
  "prince-edward-island": {
   "name": "Isla del Príncipe Eduardo"
+ },
+ "al-buraimi": {
+  "name": "Al Buraimi"
  },
  "balinese-kingdoms": {
   "name": "Reinos balineses"
@@ -2183,11 +2360,20 @@
  "bunun": {
   "name": "Bunun"
  },
+ "shihr-al-burayk": {
+  "name": "Shihr (Al Burayk)"
+ },
  "trinidad-and-tobago": {
   "name": "Trinidad y Tobago"
  },
  "principality-of-mingrelia": {
   "name": "Principado de Mingrelia"
+ },
+ "chiefs-of-western-viti-levu": {
+  "name": "Jefes del oeste de Viti Levu"
+ },
+ "te-ati-awa": {
+  "name": "Te Āti Awa"
  },
  "trinidad": {
   "name": "Trinidad"
@@ -2204,23 +2390,53 @@
  "atayal": {
   "name": "Atayal"
  },
+ "te-arawa": {
+  "name": "Te Arawa"
+ },
  "lombok": {
   "name": "Lombok"
+ },
+ "subeihi": {
+  "name": "Subeihi"
+ },
+ "rongowhakaata": {
+  "name": "Rongowhakaata"
  },
  "nassau": {
   "name": "Nassau"
  },
+ "ngati-ruanui": {
+  "name": "Ngāti Ruanui"
+ },
  "republic-of-mountainous-armenia": {
   "name": "República de Armenia Montañosa"
  },
+ "bahrain": {
+  "name": "Baréin"
+ },
+ "peoples-of-espiritu-santo": {
+  "name": "Pueblos de Espíritu Santo"
+ },
+ "tovata": {
+  "name": "Tovata"
+ },
  "talamanca": {
   "name": "Talamanca"
+ },
+ "emirate-of-beihan": {
+  "name": "Emirato de Beihan"
+ },
+ "ngai-tuhoe": {
+  "name": "Ngāi Tūhoe"
  },
  "peoples-of-santa-isabel": {
   "name": "Pueblos de Santa Isabel"
  },
  "dir": {
   "name": "Dir"
+ },
+ "te-ati-haunui-a-paparangi": {
+  "name": "Te Āti Haunui-a-Pāpārangi"
  },
  "portuguese-india": {
   "name": "India portuguesa"
@@ -2243,14 +2459,29 @@
  "lanao-sultanates": {
   "name": "Sultanatos de Lanao"
  },
+ "tribes-of-the-balqa": {
+  "name": "Tribus de la Balqa"
+ },
+ "dubai": {
+  "name": "Dubái"
+ },
  "straits-settlements": {
   "name": "Establecimientos de los Estrechos"
+ },
+ "murad": {
+  "name": "Murad"
  },
  "dutch-gold-coast": {
   "name": "Costa de Oro Neerlandesa"
  },
  "seri": {
   "name": "Seris (comcaac)"
+ },
+ "fadhli-sultanate": {
+  "name": "Sultanato Fadhli"
+ },
+ "marutuahu": {
+  "name": "Marutūāhu"
  },
  "kingdom-of-lagos": {
   "name": "Reino de Lagos"
@@ -2264,6 +2495,9 @@
  "french-polynesia": {
   "name": "Polinesia Francesa"
  },
+ "ngati-porou": {
+  "name": "Ngāti Porou"
+ },
  "kwantung-leased-territory": {
   "name": "Territorio arrendado de Kwantung"
  },
@@ -2273,6 +2507,9 @@
  "brunswick": {
   "name": "Brunswick"
  },
+ "hill-peoples-of-viti-levu": {
+  "name": "Pueblos de las tierras altas de Viti Levu"
+ },
  "peoples-of-makira": {
   "name": "Pueblos de Makira"
  },
@@ -2281,6 +2518,15 @@
  },
  "samoa": {
   "name": "Samoa"
+ },
+ "samoans": {
+  "name": "Samoanos"
+ },
+ "sultanate-of-lahej": {
+  "name": "Sultanato de Lahej"
+ },
+ "mukalla-kasadi": {
+  "name": "Mukalla (Kasadi)"
  },
  "western-samoa": {
   "name": "Samoa Occidental"
@@ -2300,8 +2546,14 @@
  "territory-of-the-saar-basin": {
   "name": "Territorio de la Cuenca del Sarre"
  },
+ "macuata": {
+  "name": "Macuata"
+ },
  "azores": {
   "name": "Azores"
+ },
+ "khawlan": {
+  "name": "Jawlán"
  },
  "reunion": {
   "name": "Reunión"
@@ -2309,17 +2561,20 @@
  "italian-islands-of-the-aegean": {
   "name": "Islas italianas del Egeo"
  },
+ "ras-al-khaimah": {
+  "name": "Ras al-Jaima"
+ },
  "guna-yala": {
   "name": "Guna Yala"
  },
  "united-states-of-the-ionian-islands": {
   "name": "Estados Unidos de las Islas Jónicas"
  },
- "zanzibar": {
-  "name": "Zanzíbar"
- },
  "british-mauritius": {
   "name": "Mauricio británico"
+ },
+ "te-rarawa": {
+  "name": "Te Rarawa"
  },
  "gwadar": {
   "name": "Gwadar"
@@ -2327,8 +2582,23 @@
  "paiwan-and-rukai": {
   "name": "Paiwan y rukai"
  },
+ "rustaq": {
+  "name": "Rustaq"
+ },
+ "muaupoko": {
+  "name": "Muaūpoko"
+ },
  "jar-balakan": {
   "name": "Yar-Balakán"
+ },
+ "ngati-kuia": {
+  "name": "Ngāti Kuia"
+ },
+ "cakaudrove": {
+  "name": "Cakaudrove"
+ },
+ "karak-al-majali": {
+  "name": "Karak (Al Majali)"
  },
  "saxe-meiningen": {
   "name": "Sajonia-Meiningen"
@@ -2338,6 +2608,9 @@
  },
  "ryukyu-kingdom": {
   "name": "Reino de Ryukyu"
+ },
+ "bau": {
+  "name": "Bau"
  },
  "mayotte": {
   "name": "Mayotte"
@@ -2354,8 +2627,14 @@
  "kiautschou-bay-leased-territory": {
   "name": "Territorio arrendado de Kiautschou"
  },
+ "rewa": {
+  "name": "Rewa"
+ },
  "panama-canal-zone": {
   "name": "Zona del Canal de Panamá"
+ },
+ "lower-yafa": {
+  "name": "Baja Yafa"
  },
  "principality-of-guria": {
   "name": "Principado de Guria"
@@ -2372,6 +2651,9 @@
  "truku": {
   "name": "Truku"
  },
+ "tribes-of-dathina": {
+  "name": "Tribus de Dathina"
+ },
  "danish-gold-coast": {
   "name": "Costa de Oro Danesa"
  },
@@ -2384,8 +2666,17 @@
  "guadeloupe": {
   "name": "Guadalupe"
  },
+ "emirate-of-dhala": {
+  "name": "Emirato de Dhala"
+ },
+ "haushabi-sultanate": {
+  "name": "Sultanato Haushabi"
+ },
  "nicobarese": {
   "name": "Nicobareses"
+ },
+ "peoples-of-malekula": {
+  "name": "Pueblos de Malekula"
  },
  "comoros": {
   "name": "Comoras"
@@ -2399,8 +2690,17 @@
  "lauenburg": {
   "name": "Sajonia-Lauenburgo"
  },
+ "audhali-sultanate": {
+  "name": "Sultanato Audhali"
+ },
+ "te-whanau-a-apanui": {
+  "name": "Te Whānau-ā-Apanui"
+ },
  "free-city-of-danzig": {
   "name": "Ciudad Libre de Dánzig"
+ },
+ "bua": {
+  "name": "Bua"
  },
  "ifni": {
   "name": "Ifni"
@@ -2408,8 +2708,14 @@
  "lori-neutral-zone": {
   "name": "Zona neutral de Lori"
  },
+ "ngai-te-rangi": {
+  "name": "Ngāi Te Rangi"
+ },
  "anhalt": {
   "name": "Anhalt"
+ },
+ "tribes-of-radfan": {
+  "name": "Tribus de Radfan"
  },
  "elisu-sultanate": {
   "name": "Sultanato de Elisu"
@@ -2423,8 +2729,14 @@
  "principality-of-svaneti": {
   "name": "Principado de Svanetia"
  },
+ "ngati-mutunga": {
+  "name": "Ngāti Mutunga"
+ },
  "faroe-islands": {
   "name": "Islas Feroe"
+ },
+ "upper-yafa": {
+  "name": "Alta Yafa"
  },
  "free-city-of-krakow": {
   "name": "Ciudad Libre de Cracovia"
@@ -2438,11 +2750,23 @@
  "dagohoy-s-followers": {
   "name": "Seguidores de Dagohoy"
  },
+ "peoples-of-ambae-maewo-and-pentecost": {
+  "name": "Pueblos de Ambae, Maewo y Pentecostés"
+ },
+ "ngati-raukawa": {
+  "name": "Ngāti Raukawa"
+ },
  "lippe": {
   "name": "Lippe"
  },
  "san-pedro-maya": {
   "name": "Mayas de San Pedro"
+ },
+ "al-ain": {
+  "name": "Al Ain"
+ },
+ "dhawahir": {
+  "name": "Dhawahir"
  },
  "saxe-altenburg": {
   "name": "Sajonia-Altemburgo"
@@ -2455,6 +2779,9 @@
  },
  "muar": {
   "name": "Muar"
+ },
+ "ngati-ira": {
+  "name": "Ngāti Ira"
  },
  "seediq": {
   "name": "Seediq"
@@ -2474,6 +2801,9 @@
  "british-hong-kong": {
   "name": "Hong Kong británico"
  },
+ "chiefs-of-efate-and-the-shepherd-islands": {
+  "name": "Jefes de Efate y las islas Shepherd"
+ },
  "anhalt-dessau": {
   "name": "Anhalt-Dessau"
  },
@@ -2482,6 +2812,12 @@
  },
  "walvis-bay": {
   "name": "Walvis Bay"
+ },
+ "taranaki-iwi": {
+  "name": "Iwi Taranaki"
+ },
+ "ngati-awa": {
+  "name": "Ngāti Awa"
  },
  "gilbert-and-ellice-islands": {
   "name": "Islas Gilbert y Ellice"
@@ -2507,6 +2843,12 @@
  "gilbert-islands": {
   "name": "Islas Gilbert"
  },
+ "whakatohea": {
+  "name": "Whakatōhea"
+ },
+ "erromangans": {
+  "name": "Erromangueses"
+ },
  "peoples-of-the-santa-cruz-islands": {
   "name": "Pueblos de las islas Santa Cruz"
  },
@@ -2515,6 +2857,12 @@
  },
  "principality-of-neuchatel": {
   "name": "Principado de Neuchâtel"
+ },
+ "moriori": {
+  "name": "Moriori"
+ },
+ "peoples-of-the-banks-and-torres-islands": {
+  "name": "Pueblos de las islas Banks y Torres"
  },
  "madeira": {
   "name": "Madeira"
@@ -2525,11 +2873,14 @@
  "hamburg": {
   "name": "Hamburgo"
  },
+ "umm-al-quwain": {
+  "name": "Umm al-Qaywayn"
+ },
+ "peoples-of-ambrym-and-paama": {
+  "name": "Pueblos de Ambrym y Paama"
+ },
  "dominica": {
   "name": "Dominica"
- },
- "bahrain": {
-  "name": "Baréin"
  },
  "massa-and-carrara": {
   "name": "Massa y Carrara"
@@ -2561,6 +2912,9 @@
  "northern-mariana-islands": {
   "name": "Islas Marianas del Norte"
  },
+ "tannese": {
+  "name": "Taneses"
+ },
  "isle-of-man": {
   "name": "Isla de Man"
  },
@@ -2579,14 +2933,14 @@
  "aden-colony": {
   "name": "Colonia de Adén"
  },
- "sultanate-of-lahej": {
-  "name": "Sultanato de Lahej"
- },
  "schwarzburg-sondershausen": {
   "name": "Schwarzburgo-Sondershausen"
  },
  "kwaio": {
   "name": "Kwaio"
+ },
+ "auckland-islands": {
+  "name": "Islas Auckland"
  },
  "schwarzburg-rudolstadt": {
   "name": "Schwarzburgo-Rudolstadt"
@@ -2600,6 +2954,9 @@
  "palau": {
   "name": "Palaos"
  },
+ "lau": {
+  "name": "Lau"
+ },
  "principality-of-samos": {
   "name": "Principado de Samos"
  },
@@ -2611,6 +2968,9 @@
  },
  "saxe-hildburghausen": {
   "name": "Sajonia-Hildburghausen"
+ },
+ "peoples-of-epi": {
+  "name": "Pueblos de Epi"
  },
  "seqalu": {
   "name": "Seqalu"
@@ -2641,6 +3001,9 @@
  },
  "french-india": {
   "name": "India francesa"
+ },
+ "big-nambas": {
+  "name": "Big Nambas"
  },
  "hohenzollern-hechingen": {
   "name": "Hohenzollern-Hechingen"
@@ -2687,6 +3050,9 @@
  "gaza-strip": {
   "name": "Franja de Gaza"
  },
+ "chiefs-of-tongatapu": {
+  "name": "Jefes de Tongatapu"
+ },
  "malta": {
   "name": "Malta"
  },
@@ -2707,6 +3073,9 @@
  },
  "ile-sainte-marie": {
   "name": "Isla Santa María"
+ },
+ "ha-apai": {
+  "name": "Haʻapai"
  },
  "saint-kitts-and-nevis": {
   "name": "San Cristóbal y Nieves"
@@ -2732,6 +3101,9 @@
  "niue": {
   "name": "Niue"
  },
+ "niueans": {
+  "name": "Niueanos"
+ },
  "british-indian-ocean-territory": {
   "name": "Territorio Británico del Océano Índico"
  },
@@ -2740,6 +3112,9 @@
  },
  "american-samoa": {
   "name": "Samoa Estadounidense"
+ },
+ "cook-islanders": {
+  "name": "Pueblo de las islas Cook"
  },
  "rapa-nui": {
   "name": "Rapa Nui"
@@ -2756,6 +3131,12 @@
  "kamaran": {
   "name": "Kamaran"
  },
+ "chiefs-of-aneityum": {
+  "name": "Jefes de Aneityum"
+ },
+ "ajman": {
+  "name": "Ajmán"
+ },
  "khuriya-muriya-islands": {
   "name": "Islas Kuria Muria"
  },
@@ -2764,6 +3145,9 @@
  },
  "liechtenstein": {
   "name": "Liechtenstein"
+ },
+ "vava-u": {
+  "name": "Vavaʻu"
  },
  "jersey": {
   "name": "Jersey"
@@ -2776,6 +3160,9 @@
  },
  "christmas-island": {
   "name": "Isla de Navidad"
+ },
+ "qubaisat": {
+  "name": "Qubaisat"
  },
  "crown-colony-of-labuan": {
   "name": "Colonia de Labuan"
@@ -2795,11 +3182,17 @@
  "saint-martin": {
   "name": "San Martín (Francia)"
  },
+ "kingdom-of-rarotonga": {
+  "name": "Reino de Rarotonga"
+ },
  "bermuda": {
   "name": "Bermudas"
  },
  "san-marino": {
   "name": "San Marino"
+ },
+ "chiefs-of-the-niua-islands": {
+  "name": "Jefes de las islas Niua"
  },
  "bouvet-island": {
   "name": "Isla Bouvet"
@@ -2821,6 +3214,9 @@
  },
  "norfolk-island": {
   "name": "Isla Norfolk"
+ },
+ "rotumans": {
+  "name": "Rotumanos"
  },
  "macau": {
   "name": "Macao"
@@ -2872,6 +3268,9 @@
  },
  "tokelau": {
   "name": "Tokelau"
+ },
+ "tokelauans": {
+  "name": "Tokelauanos"
  },
  "ashmore-and-cartier-islands": {
   "name": "Islas Ashmore y Cartier"

@@ -75,7 +75,10 @@ Russia).
   its Wikipedia article, Wikidata item and French and Spanish names.
   `periods` name a realm differently from a date (one realm per state, its
   name following the period). `notACountry` keeps it off the list of
-  countries (Western Sahara). `apartFrom` lists realms whose colour it must
+  countries (Western Sahara). `indigenous` marks an Indigenous people and
+  `tribal` a tribe or group of tribes that held land without a state (the
+  Ruwallah): their land is drawn with a dashed border and says so on hover.
+  `apartFrom` lists realms whose colour it must
   not take, when their map names stand too far apart for the build to see
   they are neighbours (China and the Atayal of Taiwan).
 - `lakes.json`: the years each lake is shown. The borders leave lakes alone, as
