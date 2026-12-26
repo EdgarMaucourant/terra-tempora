@@ -50,7 +50,19 @@
     "tr-hakurk",
     "tr-zap",
     "transferred-territory",
-    "jordan-until-1984"
+    "jordan-until-1984",
+    "anbar-desert",
+    "anbar-west-desert",
+    "najaf-desert",
+    "samawah-desert",
+    "zubair-desert",
+    "anbar-jazira",
+    "anbar-west-jazira",
+    "hit-jazira",
+    "nineveh-jazira",
+    "salahuddin-jazira",
+    "baiji-jazira",
+    "tikrit-jazira"
    ],
    "from": 1815,
    "why": "Iraq: today's governorates rebuilt back to 1815, taken over from the United Kingdom rebuild"
@@ -138,7 +150,9 @@
    "before": [
     {
      "pieces": [
-      "anbar-west"
+      "anbar-west",
+      "anbar-west-desert",
+      "anbar-west-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -329,7 +343,8 @@
    "before": [
     {
      "pieces": [
-      "IRQ-3051"
+      "IRQ-3051",
+      "nineveh-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -490,7 +505,8 @@
    "before": [
     {
      "pieces": [
-      "hit"
+      "hit",
+      "hit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -554,7 +570,8 @@
    "before": [
     {
      "pieces": [
-      "baiji"
+      "baiji",
+      "baiji-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -586,7 +603,8 @@
    "before": [
     {
      "pieces": [
-      "tikrit"
+      "tikrit",
+      "tikrit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -639,7 +657,8 @@
    "before": [
     {
      "pieces": [
-      "hit"
+      "hit",
+      "hit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -745,7 +764,9 @@
    "before": [
     {
      "pieces": [
-      "anbar-west"
+      "anbar-west",
+      "anbar-west-desert",
+      "anbar-west-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -790,7 +811,9 @@
      "pieces": [
       "baiji",
       "shirqat",
-      "tikrit"
+      "tikrit",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -812,7 +835,8 @@
     {
      "pieces": [
       "IRQ-3051",
-      "hawija"
+      "hawija",
+      "nineveh-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -900,7 +924,19 @@
       "tr-hakurk",
       "tr-zap",
       "transferred-territory",
-      "jordan-until-1984"
+      "jordan-until-1984",
+      "anbar-desert",
+      "anbar-west-desert",
+      "najaf-desert",
+      "samawah-desert",
+      "zubair-desert",
+      "anbar-jazira",
+      "anbar-west-jazira",
+      "hit-jazira",
+      "nineveh-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -965,7 +1001,19 @@
       "sinjar",
       "tikrit",
       "transferred-territory",
-      "jordan-until-1984"
+      "jordan-until-1984",
+      "anbar-desert",
+      "anbar-west-desert",
+      "najaf-desert",
+      "samawah-desert",
+      "zubair-desert",
+      "anbar-jazira",
+      "anbar-west-jazira",
+      "hit-jazira",
+      "nineveh-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -1649,7 +1697,19 @@
       "tr-hakurk",
       "tr-zap",
       "transferred-territory",
-      "iraq-until-1984"
+      "iraq-until-1984",
+      "anbar-desert",
+      "anbar-west-desert",
+      "najaf-desert",
+      "samawah-desert",
+      "zubair-desert",
+      "anbar-jazira",
+      "anbar-west-jazira",
+      "hit-jazira",
+      "nineveh-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -1725,7 +1785,19 @@
       "tr-hakurk",
       "tr-zap",
       "transferred-territory",
-      "iraq-until-1984"
+      "iraq-until-1984",
+      "anbar-desert",
+      "anbar-west-desert",
+      "najaf-desert",
+      "samawah-desert",
+      "zubair-desert",
+      "anbar-jazira",
+      "anbar-west-jazira",
+      "hit-jazira",
+      "nineveh-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Iraq",
      "source": {
@@ -1812,7 +1884,19 @@
       "tr-hakurk",
       "tr-zap",
       "transferred-territory",
-      "iraq-until-1984"
+      "iraq-until-1984",
+      "anbar-desert",
+      "anbar-west-desert",
+      "najaf-desert",
+      "samawah-desert",
+      "zubair-desert",
+      "anbar-jazira",
+      "anbar-west-jazira",
+      "hit-jazira",
+      "nineveh-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "United Kingdom",
      "territory": "Mandatory Iraq",
@@ -1829,6 +1913,31 @@
        "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
       },
       "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1927-06-30",
+   "what": "A British fort and an Iraqi garrison at Rutbah, on the new motor road from Baghdad to Damascus, bring the western desert under the government (year only, rough line)",
+   "source": {
+    "title": "Ar-Rutbah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ar-Rutbah"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "anbar-desert",
+      "anbar-west-desert",
+      "iraq-until-1984",
+      "najaf-desert",
+      "rutba"
+     ],
+     "owner": "Amarat",
+     "source": {
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 104 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000072"
      }
     }
    ]
@@ -1913,23 +2022,14 @@
    "before": [
     {
      "pieces": [
-      "neutral-zone-north"
+      "neutral-zone-north",
+      "samawah-desert",
+      "zubair-desert"
      ],
-     "owner": "United Kingdom",
-     "territory": "Mandatory Iraq",
+     "owner": "Dhafir",
      "source": {
-      "title": "Mandatory Iraq (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-04-25",
-      "note": "Assigned to the United Kingdom as a League of Nations mandate at San Remo in April 1920; Faisal I was made king in 1921 and the mandate ended with independence in 1932",
-      "source": {
-       "title": "Mandatory Iraq (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mandatory_Iraq"
-      },
-      "trust": true
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 102 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000070"
      }
     }
    ]
@@ -2105,9 +2205,12 @@
       "baiji",
       "fallujah",
       "khanaqin",
-      "neutral-zone-north",
       "tikrit",
-      "transferred-territory"
+      "transferred-territory",
+      "anbar-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Turkey",
      "source": {
@@ -2128,8 +2231,8 @@
      "pieces": [
       "anbar-west",
       "hit",
-      "rutba",
-      "iraq-until-1984"
+      "anbar-west-jazira",
+      "hit-jazira"
      ],
      "owner": "Turkey",
      "source": {
@@ -2168,7 +2271,8 @@
       "sinjar",
       "tr-haftanin",
       "tr-hakurk",
-      "tr-zap"
+      "tr-zap",
+      "nineveh-jazira"
      ],
      "owner": "Turkey",
      "source": {
@@ -2218,7 +2322,8 @@
       "sinjar",
       "tr-haftanin",
       "tr-hakurk",
-      "tr-zap"
+      "tr-zap",
+      "nineveh-jazira"
      ],
      "owner": "Turkey",
      "source": {
@@ -2241,8 +2346,8 @@
      "pieces": [
       "anbar-west",
       "hit",
-      "rutba",
-      "iraq-until-1984"
+      "anbar-west-jazira",
+      "hit-jazira"
      ],
      "owner": "Turkey",
      "source": {
@@ -2275,9 +2380,12 @@
       "baiji",
       "fallujah",
       "khanaqin",
-      "neutral-zone-north",
       "tikrit",
-      "transferred-territory"
+      "transferred-territory",
+      "anbar-jazira",
+      "salahuddin-jazira",
+      "baiji-jazira",
+      "tikrit-jazira"
      ],
      "owner": "Turkey",
      "source": {
@@ -2447,6 +2555,33 @@
    ]
   },
   {
+   "date": "1871-09-30",
+   "what": "Ottoman troops defeat Abd al-Karim al-Jarba and end the revolt of the Shammar; his brother Farhan takes the Ottoman side (rough date and line)",
+   "source": {
+    "title": "On the Shammar rebellion of 1871 against the Ottomans (after J. F. Williamson)",
+    "url": "https://daughterofthewind.org/on-the-shammar-rebellion-of-1871-against-the-ottomans/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "anbar-jazira",
+      "anbar-west-jazira",
+      "baiji-jazira",
+      "hit-jazira",
+      "nineveh-jazira",
+      "salahuddin-jazira",
+      "tikrit-jazira"
+     ],
+     "owner": "Shammar Jarba",
+     "source": {
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 104 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000072"
+     }
+    }
+   ]
+  },
+  {
    "date": "1836-08-31",
    "what": "An Ottoman army takes Rawanduz, and Mir Muhammad of Soran gives himself up (rough date and lines)",
    "source": {
@@ -2584,14 +2719,11 @@
       "hit",
       "khanaqin",
       "majnoon",
-      "neutral-zone-north",
       "penjwin",
-      "rutba",
       "shalamcheh",
       "sharbazher",
       "shirqat",
-      "tikrit",
-      "iraq-until-1984"
+      "tikrit"
      ],
      "owner": "Mamluk Iraq",
      "source": {
