@@ -88,6 +88,14 @@ function namePeriods(name, from, to) {
   if (out.length && out[0].from > from) out.unshift({ from, to: out[0].from - 1, name });
   return out.length > 1 || (out.length === 1 && out[0].name !== name) ? out : undefined;
 }
+
+/** The other names the map gives a realm over its years, in every language, so that a search for Nauru finds Naoero. */
+function formerNames(name, from, to) {
+  const periods = (REALMS[name]?.periods ?? []).toSorted((a, b) => a.from.localeCompare(b.from));
+  const start = (p) => Number(p.from.slice(0, 4));
+  const drawn = periods.filter((p, i) => start(p) <= to && (periods[i + 1] ? start(periods[i + 1]) : Infinity) > from);
+  return [...new Set(drawn.flatMap((p) => [p.label, p.labelFr, p.labelEs]))].filter((n) => n && n !== name);
+}
 const shapes = new Map();
 for (const w of index.windows) {
   for (const s of readWindow("public/data", w.file)) shapes.set(s.id, s);
@@ -373,6 +381,8 @@ for (const g of groups.values()) {
     continents: continentsOf(g.shapes),
     ...(PICTURES[wikipedia] && { picture: PICTURES[wikipedia] }),
   });
+  const former = formerNames(g.name, civilizations.at(-1).from, civilizations.at(-1).to);
+  if (former.length) civilizations.at(-1).formerNames = former;
   const named = namePeriods(g.name, civilizations.at(-1).from, civilizations.at(-1).to);
   if (named) civilizations.at(-1).periods = named;
   outlines[slug] = silhouette(peak);

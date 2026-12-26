@@ -18129,11 +18129,12 @@
     -0.53
    ],
    "civs": [
-    "nauru",
+    "naoero",
     "australia",
+    "united-kingdom",
     "german-new-guinea"
    ],
-   "summary": "On 6 November 1914 Australian troops land on Nauru, a German island prized for its phosphate, and take it without a fight. It stays under Australian control after the war.",
+   "summary": "On 6 November 1914 Australian troops land on Nauru, a German island prized for its phosphate, and take it without a fight. A British administrator takes charge in December, under the High Commissioner for the Western Pacific, and stays until 1921.",
    "wikipedia": "Nauru",
    "search": "Nauru 1914 Australian occupation German phosphate Pacific Phosphate Company First World War"
   },
@@ -18168,10 +18169,10 @@
    ],
    "civs": [
     "territory-of-new-guinea",
-    "nauru",
+    "naoero",
     "australia"
    ],
-   "summary": "Under the Treaty of Versailles, Germany gives up its colonies. The League of Nations hands German New Guinea to Australia as a class C mandate, run as part of its own territory, and Nauru to the British Empire, with Australia running it for Britain and New Zealand too. Civil government replaces military rule in New Guinea in 1921.",
+   "summary": "Under the Treaty of Versailles, Germany gives up its colonies. The League of Nations hands German New Guinea to Australia as a class C mandate, run as part of its own territory, and Nauru to the British Empire, with Australia running it for Britain and New Zealand too from 1921. Civil government replaces military rule in New Guinea in 1921.",
    "wikipedia": "Territory_of_New_Guinea",
    "search": "League of Nations class C mandate New Guinea Nauru 1920 Treaty of Versailles Australia Billy Hughes Rabaul"
   },
@@ -18206,7 +18207,7 @@
     -0.55
    ],
    "civs": [
-    "nauru",
+    "naoero",
     "japan"
    ],
    "summary": "Japanese troops land on Nauru on 26 August 1942 and build an airstrip. In 1943 they deport some 1,200 Nauruans to Chuuk, where hundreds die. The garrison surrenders to Australian forces on 13 September 1945.",
@@ -18300,7 +18301,7 @@
     -0.54
    ],
    "civs": [
-    "nauru",
+    "naoero",
     "australia"
    ],
    "summary": "Led by Hammer DeRoburt, who had won back control of the phosphate industry, Nauru becomes independent on 31 January 1968, ending the UN trusteeship run by Australia. It is the world's smallest republic.",
@@ -18520,7 +18521,9 @@
     -0.5
    ],
    "civs": [
-    "german-new-guinea",
+    "nauruans",
+    "naoero",
+    "marshall-islands",
     "germany"
    ],
    "summary": "Ten years of war among the island's twelve clans, fuelled by guns sold by traders, end when German troops land on 1 October 1888 and annex Nauru to the Marshall Islands protectorate. The chiefs are held until they give up their weapons. Phosphate is found there in 1900.",
@@ -50505,6 +50508,98 @@
    "summary": "While Michael Somare is in hospital in Singapore, parliament declares his post vacant and elects Peter O’Neill on 2 August 2011. On 12 December the Supreme Court rules that this was illegal and that Somare is still prime minister. For a while the country has two cabinets and two police chiefs. The governor-general, the civil service and most members of parliament side with O’Neill. The elections of mid-2012 settle the matter: O’Neill wins, and Somare joins his coalition.",
    "wikipedia": "2011–2012_Papua_New_Guinean_constitutional_crisis",
    "search": "Papua New Guinea constitutional crisis 2 August 2011 Peter O'Neill Michael Somare Supreme Court 12 December 2011 two prime ministers 2012 election"
+  },
+  {
+   "id": "nauru-joins-german-new-guinea-1906",
+   "kind": "empire",
+   "year": 1906,
+   "title": "Nauru is joined to German New Guinea, 1906",
+   "place": "Nauru",
+   "lonLat": [
+    166.91,
+    -0.51
+   ],
+   "civs": [
+    "naoero",
+    "marshall-islands",
+    "german-new-guinea",
+    "germany"
+   ],
+   "summary": "Since 1888 Germany has run Nauru with the Marshall Islands, where a trading firm, the Jaluit Company, pays for the administration. In 1906 this ends. The Marshall Islands and Nauru become part of German New Guinea, governed from a town on New Britain over 1,600 km away. The same year the Pacific Phosphate Company, a British firm with German partners, starts to mine Nauru. The first cargo leaves in 1907.",
+   "wikipedia": "German_New_Guinea",
+   "search": "Nauru German New Guinea 1 April 1906 Marshall Islands Protectorate Jaluit Company Pacific Phosphate Company phosphate mining Konrad Geppert"
+  },
+  {
+   "id": "australia-takes-over-nauru-1921",
+   "kind": "empire",
+   "year": 1921,
+   "title": "Australia takes over Nauru from Britain, June 1921",
+   "place": "Nauru",
+   "lonLat": [
+    166.95,
+    -0.53
+   ],
+   "civs": [
+    "naoero",
+    "australia",
+    "united-kingdom"
+   ],
+   "summary": "Australian troops took Nauru in 1914, but a British administrator has governed it since, under the High Commissioner for the Western Pacific. In 1919 Britain, Australia and New Zealand agree to share the island’s phosphate, to buy out the mining company, and to let Australia name the first administrator. The League of Nations confirms the mandate in December 1920. On 10 June 1921 the Australian general Thomas Griffiths takes charge. Australia governs Nauru until 1968, except for the years of Japanese occupation.",
+   "wikipedia": "Nauru_Island_Agreement",
+   "search": "Nauru June 1921 Thomas Griffiths administrator Smith-Rewse British High Commissioner Western Pacific Nauru Island Agreement 1919 British Phosphate Commissioners mandate"
+  },
+  {
+   "id": "nauru-un-trust-territory-1947",
+   "kind": "treaty",
+   "year": 1947,
+   "title": "Nauru becomes a United Nations trust territory, 1 November 1947",
+   "place": "Nauru",
+   "lonLat": [
+    166.91,
+    -0.54
+   ],
+   "civs": [
+    "naoero",
+    "australia"
+   ],
+   "summary": "The League of Nations is gone, and the United Nations takes over the watch on its mandates. On 1 November 1947 the General Assembly approves the agreement that places Nauru under trusteeship, by 46 votes to six. Australia, New Zealand and the United Kingdom hold the trust together, and Australia goes on governing the island for all three. They promise to give the Nauruans a growing part in running their own affairs, a promise the island’s leaders will hold them to.",
+   "wikipedia": "Nauru",
+   "search": "Nauru United Nations trust territory 1 November 1947 Trusteeship Agreement General Assembly Australia New Zealand United Kingdom"
+  },
+  {
+   "id": "nauru-legislative-council-1966",
+   "kind": "empire",
+   "year": 1966,
+   "title": "Nauruans get a share in governing, January 1966",
+   "place": "Nauru",
+   "lonLat": [
+    166.94,
+    -0.5
+   ],
+   "civs": [
+    "naoero",
+    "australia"
+   ],
+   "summary": "Until now the Nauruans have elected only a local council, while an Australian administrator governs. An Australian law of 1965 creates a Legislative Council for the island. On 22 January 1966 the voters choose nine of its 15 members; the administrator and five officials fill the other seats. It opens on 31 January. Hammer DeRoburt, head chief since the 1950s, uses it to press for full independence, which comes two years later to the day.",
+   "wikipedia": "1966_Nauruan_parliamentary_election",
+   "search": "Nauru Legislative Council 22 January 1966 election 31 January 1966 Nauru Act 1965 self-government Hammer DeRoburt Local Government Council Charles Barnes"
+  },
+  {
+   "id": "nauru-renamed-naoero-2026",
+   "kind": "empire",
+   "year": 2026,
+   "title": "Nauru becomes Naoero, 2026",
+   "place": "Yaren, Naoero",
+   "lonLat": [
+    166.92,
+    -0.55
+   ],
+   "civs": [
+    "naoero"
+   ],
+   "summary": "The name Nauru spread because foreigners could not say Naoero, the island’s name in its own language. In January 2026 President David Adeang asks parliament to restore it. All 16 members present vote for the change in May. A referendum was planned, but on 30 July Adeang announces that there will be none and that the new name is in force. The country is now the Republic of Naoero.",
+   "wikipedia": "Nauru",
+   "search": "Nauru renamed Naoero 2026 Republic of Naoero name change David Adeang parliament constitution amendment referendum dropped dei-Naoero NRO"
   }
  ]
 }
