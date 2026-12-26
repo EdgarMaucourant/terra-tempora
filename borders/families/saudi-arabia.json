@@ -1,6 +1,6 @@
 {
  "family": "Saudi Arabia",
- "note": "Saudi Arabia walked back from 2026 to 1815, with the Ottoman, Hashemite, Rashidi and other states whose land it took between 1902 and 1934. The Hejaz, al-Hasa, Asir and Jizan were taken over from the Ottoman rebuild. Land held only by Bedouin tribes (the northern desert, the steppe of the Utaybah, the Empty Quarter) has no owner until Ibn Saud ruled it. The neutral zones, Al-Wadiah and the land exchanged with the Emirates and Qatar are in the families of those countries.",
+ "note": "Saudi Arabia walked back from 2026 to 1815, with the Ottoman, Hashemite, Rashidi and other states whose land it took between 1902 and 1934. The Hejaz, al-Hasa, Asir and Jizan were taken over from the Ottoman rebuild. Land held only by Bedouin tribes (the northern desert, the steppe of the Utaybah, the Empty Quarter) is drawn under their names until Ibn Saud ruled it. The neutral zones, Al-Wadiah and the land exchanged with the Emirates and Qatar are in the families of those countries.",
  "reviewed": [
   {
    "pieces": [
@@ -29,7 +29,8 @@
     "utaybah-steppe",
     "yanbu-coast",
     "tabuk-north",
-    "haql-coast"
+    "haql-coast",
+    "rafha-desert"
    ],
    "from": 1815,
    "why": "Saudi Arabia, rebuilt back to 1815"
@@ -133,12 +134,11 @@
      "pieces": [
       "najran-desert"
      ],
-     "owner": null,
+     "owner": "Al Murrah",
      "source": {
-      "title": "Rub' al Khali (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rub'_al_Khali"
-     },
-     "note": "Held by the Al Murrah and other Bedouin tribes, outside any state"
+      "title": "Al Murrah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al_Murrah"
+     }
     }
    ]
   },
@@ -208,12 +208,11 @@
       "empty-quarter",
       "riyadh-sands"
      ],
-     "owner": null,
+     "owner": "Al Murrah",
      "source": {
-      "title": "Rub' al Khali (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Rub'_al_Khali"
-     },
-     "note": "Held by the Al Murrah and other Bedouin tribes, outside any state"
+      "title": "Al Murrah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Al_Murrah"
+     }
     }
    ]
   },
@@ -373,12 +372,11 @@
      "pieces": [
       "jawf-desert"
      ],
-     "owner": null,
+     "owner": "Ruwallah",
      "source": {
-      "title": "Northern Borders Province (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Northern_Borders_Province"
-     },
-     "note": "Held by the Ruwallah, the Shammar and other Bedouin tribes, outside any state"
+      "title": "Ruwallah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruwallah"
+     }
     }
    ]
   },
@@ -415,15 +413,33 @@
    "before": [
     {
      "pieces": [
-      "SAU-861",
+      "SAU-861"
+     ],
+     "owner": "Ruwallah",
+     "source": {
+      "title": "Ruwallah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruwallah"
+     }
+    },
+    {
+     "pieces": [
       "neutral-zone-south"
      ],
-     "owner": null,
+     "owner": "Dhafir",
      "source": {
-      "title": "Northern Borders Province (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Northern_Borders_Province"
-     },
-     "note": "Held by the Ruwallah, the Shammar and other Bedouin tribes, outside any state"
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 102 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000070"
+     }
+    },
+    {
+     "pieces": [
+      "rafha-desert"
+     ],
+     "owner": "Southern Shammar",
+     "source": {
+      "title": "Handbook of Mesopotamia, vol. I, 1918, p. 102 (Qatar Digital Library)",
+      "url": "https://www.qdl.qa/archive/81055/vdc_100023472673.0x000070"
+     }
     }
    ]
   },
@@ -440,12 +456,11 @@
      "pieces": [
       "kaf"
      ],
-     "owner": null,
+     "owner": "Ruwallah",
      "source": {
-      "title": "Hadda Agreement (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Hadda_Agreement"
-     },
-     "note": "The villages and the Ruwallah tribe of Wadi Sirhan, outside any state"
+      "title": "Ruwallah (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruwallah"
+     }
     }
    ]
   },
@@ -738,12 +753,11 @@
      "pieces": [
       "utaybah-steppe"
      ],
-     "owner": null,
+     "owner": "Utaybah",
      "source": {
       "title": "Otaibah (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Otaibah"
-     },
-     "note": "Held by the Utaybah tribe, who obeyed neither Riyadh nor Ha’il for long"
+     }
     }
    ]
   },
@@ -1077,12 +1091,11 @@
      "pieces": [
       "SAU-862"
      ],
-     "owner": null,
+     "owner": "Towns of Al-Jawf",
      "source": {
       "title": "Dumat al-Jandal (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Dumat_al-Jandal"
-     },
-     "note": "The townspeople of Al-Jawf, who had no common ruler"
+     }
     }
    ]
   },
@@ -1139,12 +1152,11 @@
      "pieces": [
       "tayma"
      ],
-     "owner": null,
+     "owner": "Tayma",
      "source": {
       "title": "Tayma (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Tayma"
-     },
-     "note": "Held by its townspeople and the tribes around them"
+     }
     }
    ]
   },
@@ -1475,12 +1487,11 @@
      "pieces": [
       "SAU-886"
      ],
-     "owner": null,
+     "owner": "Tribes of Asir",
      "source": {
       "title": "Asir (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Asir"
-     },
-     "note": "Held by the tribes of Asir, against whom Egypt sent one expedition after another"
+     }
     }
    ]
   },
