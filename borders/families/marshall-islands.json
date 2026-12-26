@@ -1,0 +1,629 @@
+{
+ "family": "Marshall Islands",
+ "note": "The Marshall Islands walked back from 2026 to 1815. Not drawn: Enewetak, Ujelang and the other atolls Natural Earth leaves out; the rival claims of Kabua and Loiak to the Ralik Chain from 1863, since both held land on the same atolls; the wars on Majuro and Arno around 1878-84; Kili and Jaluit before Kaibuke took them, at a date no source gives; and the Majuro and Arno end of Lamari’s union, which is an estimate.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MHL-4968",
+    "marshall-jaluit",
+    "marshall-bikini",
+    "MHL-4969",
+    "marshall-maloelap",
+    "marshall-wotje",
+    "marshall-majuro-arno",
+    "marshall-mili"
+   ],
+   "from": 1815,
+   "why": "The Marshall Islands, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1986-10-21",
+   "what": "The Marshall Islands become independent in free association with the United States",
+   "source": {
+    "title": "Compact of Free Association (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Compact_of_Free_Association"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-jaluit",
+      "marshall-bikini",
+      "MHL-4969",
+      "marshall-maloelap",
+      "marshall-wotje",
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Constitution of the Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Marshall_Islands"
+     },
+     "territory": "Marshall Islands",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1947-07-18",
+      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
+      "source": {
+       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-05-01",
+   "what": "The constitution of the Marshall Islands comes into force: the islands govern themselves, apart from the rest of the trust territory",
+   "source": {
+    "title": "Constitution of the Marshall Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Constitution_of_the_Marshall_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-jaluit",
+      "marshall-bikini",
+      "MHL-4969",
+      "marshall-maloelap",
+      "marshall-wotje",
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "United States",
+     "source": {
+      "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+     },
+     "territory": "Trust Territory of the Pacific Islands",
+     "hatch": {
+      "by": "United Nations",
+      "since": "1947-07-18",
+      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
+      "source": {
+       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+      },
+      "trust": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-07-18",
+   "what": "The UN places the former Japanese mandate under US trusteeship as the Trust Territory of the Pacific Islands",
+   "source": {
+    "title": "Trust Territory of the Pacific Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "marshall-majuro-arno"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1944-01-31",
+      "note": "US forces landed on Majuro on 31 January 1944 and met no resistance",
+      "source": {
+       "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-bikini"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1944-02-04",
+      "note": "US forces took Kwajalein in the first days of February 1944, then the smaller atolls one by one",
+      "source": {
+       "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1944-04-02",
+      "note": "US forces landed on Mejit on 2 April 1944",
+      "source": {
+       "title": "Mejit Island (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mejit_Island"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "marshall-mili"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1945-08-22",
+      "note": "The Japanese garrison, passed by and cut off since early 1944, surrendered to the US Navy on 22 August 1945",
+      "source": {
+       "title": "Japanese surrenders in the Pacific, 1945 (US Naval Administration in World War II, on Friends of Tobi)",
+       "url": "https://friendsoftobi.org/tobithenandnow/ifirineivi/tobisurrender100645.htm"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "marshall-jaluit"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-05",
+      "note": "The Japanese garrison, passed by and cut off since early 1944, surrendered to the US Navy on 5 September 1945",
+      "source": {
+       "title": "Japanese surrenders in the Pacific, 1945 (US Naval Administration in World War II, on Friends of Tobi)",
+       "url": "https://friendsoftobi.org/tobithenandnow/ifirineivi/tobisurrender100645.htm"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "marshall-maloelap",
+      "marshall-wotje"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-06",
+      "note": "The Japanese garrison, passed by and cut off since early 1944, surrendered to the US Navy on 6 September 1945",
+      "source": {
+       "title": "Japanese surrenders in the Pacific, 1945 (US Naval Administration in World War II, on Friends of Tobi)",
+       "url": "https://friendsoftobi.org/tobithenandnow/ifirineivi/tobisurrender100645.htm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-06",
+   "what": "The Japanese garrisons of Wotje and Maloelap surrender",
+   "source": {
+    "title": "Japanese surrenders in the Pacific, 1945 (US Naval Administration in World War II, on Friends of Tobi)",
+    "url": "https://friendsoftobi.org/tobithenandnow/ifirineivi/tobisurrender100645.htm"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "marshall-maloelap",
+      "marshall-wotje"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-09-05",
+   "what": "The Japanese garrison of Jaluit surrenders",
+   "source": {
+    "title": "Japanese surrenders in the Pacific, 1945 (US Naval Administration in World War II, on Friends of Tobi)",
+    "url": "https://friendsoftobi.org/tobithenandnow/ifirineivi/tobisurrender100645.htm"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "marshall-jaluit"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-08-22",
+   "what": "The Japanese garrison of Mili surrenders, the first in the Pacific to do so",
+   "source": {
+    "title": "Japanese surrenders in the Pacific, 1945 (US Naval Administration in World War II, on Friends of Tobi)",
+    "url": "https://friendsoftobi.org/tobithenandnow/ifirineivi/tobisurrender100645.htm"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "marshall-mili"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-04-02",
+   "what": "US forces take Mejit, in the north of the Ratak Chain",
+   "source": {
+    "title": "Mejit Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mejit_Island"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4969"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-02-04",
+   "what": "US forces take Kwajalein in the Ralik Chain",
+   "source": {
+    "title": "Battle of Kwajalein (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kwajalein"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-bikini"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-01-31",
+   "what": "US forces land on Majuro in the Ratak Chain",
+   "source": {
+    "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "marshall-majuro-arno"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "South Seas Mandate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+     },
+     "territory": "South Seas Mandate",
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "trust": true,
+      "confirmed": "1920-12-17"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-01-10",
+   "what": "The Treaty of Versailles comes into force: the Marshall Islands become part of Japan’s League of Nations mandate",
+   "source": {
+    "title": "Treaty of Versailles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-jaluit",
+      "marshall-bikini",
+      "MHL-4969",
+      "marshall-maloelap",
+      "marshall-wotje",
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea",
+     "hatch": {
+      "by": "Japan",
+      "since": "1914-10-03",
+      "note": "Taken by the Japanese navy, which landed at Jaluit on 3 October 1914, at the start of the First World War",
+      "source": {
+       "title": "South Seas Mandate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+      },
+      "occupied": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-10-03",
+   "what": "Japan lands at Jaluit and takes the Marshall Islands from Germany",
+   "source": {
+    "title": "South Seas Mandate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-jaluit",
+      "marshall-bikini",
+      "MHL-4969",
+      "marshall-maloelap",
+      "marshall-wotje",
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea"
+    }
+   ]
+  },
+  {
+   "date": "1906-04-01",
+   "what": "The Marshall Islands are joined to German New Guinea",
+   "source": {
+    "title": "History of the Marshall Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Marshall_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-jaluit",
+      "marshall-bikini",
+      "MHL-4969",
+      "marshall-maloelap",
+      "marshall-wotje",
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "History of the Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Marshall_Islands"
+     },
+     "territory": "Marshall Islands"
+    }
+   ]
+  },
+  {
+   "date": "1885-10-15",
+   "what": "Five chiefs sign a treaty of protection with Germany at Jaluit, and the German flag is raised",
+   "source": {
+    "title": "History of the Marshall Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Marshall_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MHL-4968",
+      "marshall-jaluit"
+     ],
+     "owner": "Chiefs of the Ralik Chain",
+     "source": {
+      "title": "History of the Marshall Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Marshall_Islands"
+     }
+    },
+    {
+     "pieces": [
+      "marshall-bikini"
+     ],
+     "owner": "Bikinians",
+     "source": {
+      "title": "The First Bikinians (Bikini Atoll)",
+      "url": "https://bikiniatoll.com/1stBikinians.html"
+     }
+    },
+    {
+     "pieces": [
+      "MHL-4969",
+      "marshall-maloelap",
+      "marshall-wotje"
+     ],
+     "owner": "Chiefs of the Ratak Chain",
+     "source": {
+      "title": "Anthropological Survey of Aur Atoll (Republic of the Marshall Islands, Historic Preservation Office, 2001)",
+      "url": "https://rmi-data.sprep.org/system/files/Anthropological-Survey-of-Aur-Atoll-2001.pdf"
+     }
+    },
+    {
+     "pieces": [
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "Chiefs of Majuro, Arno and Mili",
+     "source": {
+      "title": "Anthropological Survey of Aur Atoll (Republic of the Marshall Islands, Historic Preservation Office, 2001)",
+      "url": "https://rmi-data.sprep.org/system/files/Anthropological-Survey-of-Aur-Atoll-2001.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-01-01",
+   "what": "Majuro and Arno break away from the union of the Ratak Chain (estimate: no source gives the year)",
+   "source": {
+    "title": "Anthropological Survey of Aur Atoll (Republic of the Marshall Islands, Historic Preservation Office, 2001)",
+    "url": "https://rmi-data.sprep.org/system/files/Anthropological-Survey-of-Aur-Atoll-2001.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "Chiefs of the Ratak Chain",
+     "source": {
+      "title": "Anthropological Survey of Aur Atoll (Republic of the Marshall Islands, Historic Preservation Office, 2001)",
+      "url": "https://rmi-data.sprep.org/system/files/Anthropological-Survey-of-Aur-Atoll-2001.pdf"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-01-01",
+   "what": "Lamari of Aur conquers Majuro, Arno and Mili and rules the whole Ratak Chain",
+   "source": {
+    "title": "Anthropological Survey of Aur Atoll (Republic of the Marshall Islands, Historic Preservation Office, 2001)",
+    "url": "https://rmi-data.sprep.org/system/files/Anthropological-Survey-of-Aur-Atoll-2001.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "marshall-majuro-arno",
+      "marshall-mili"
+     ],
+     "owner": "Chiefs of Majuro, Arno and Mili",
+     "source": {
+      "title": "Anthropological Survey of Aur Atoll (Republic of the Marshall Islands, Historic Preservation Office, 2001)",
+      "url": "https://rmi-data.sprep.org/system/files/Anthropological-Survey-of-Aur-Atoll-2001.pdf"
+     }
+    }
+   ]
+  }
+ ]
+}

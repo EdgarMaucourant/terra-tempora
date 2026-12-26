@@ -696,12 +696,13 @@ function outline(ids, { bands = false } = {}) {
   };
   const parts = kept
     .flatMap((o) =>
-      (bands ? banded(o.ring) : [o.ring]).map((ring) => ({ ring, holes: o.holes, mark: o !== largest && marks.find((m) => atRing(m, o.ring)) })),
+      (bands ? banded(o.ring) : [o.ring]).map((ring) => ({ ring, holes: o.holes, largest: o === largest, mark: marks.find((m) => atRing(m, o.ring)) })),
     )
-    // A kept small place that simplifying has worn away is a small square.
-    .map(({ ring, holes, mark }) => {
+    // A kept small place that simplifying has worn away is a small square; so
+    // is the largest part, when nothing else is left of it (Bokak beside Mejit).
+    .map(({ ring, holes, largest, mark }) => {
       const r = encodeRing(ring);
-      return mark && (r.length < 6 || !inRing(mark, ring)) ? { r: square([mark]), holes: [] } : { r, holes };
+      return mark && (r.length < 6 || (!largest && !inRing(mark, ring))) ? { r: square([mark]), holes: [] } : { r, holes };
     })
     .filter(({ r }) => r.length >= 6);
   // A part too small to keep three points at 0.01° is drawn as a small square.

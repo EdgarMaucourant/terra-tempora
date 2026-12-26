@@ -179,12 +179,10 @@
     "NAM-3356",
     "walvis-bay",
     "RWA",
-    "BDI",
-    "MHL-4969",
-    "MHL-4968"
+    "BDI"
    ],
    "from": 1815,
-   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994), Rwanda, Burundi and the Marshall Islands"
+   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994), Rwanda and Burundi"
   }
  ],
  "changes": [
@@ -628,59 +626,6 @@
       "source": {
        "title": "United Nations General Assembly Resolution 2145 (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/United_Nations_General_Assembly_Resolution_2145"
-      },
-      "trust": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1986-10-21",
-   "what": "The trusteeship ends for the Marshall Islands, independent in free association with the United States",
-   "source": {
-    "title": "Marshall Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": "United States",
-     "source": {
-      "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
-     },
-     "territory": "Trust Territory of the Pacific Islands",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1947-07-18",
-      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
-      "source": {
-       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
-      },
-      "trust": true
-     }
-    },
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": "United States",
-     "source": {
-      "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
-     },
-     "territory": "Trust Territory of the Pacific Islands",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1947-07-18",
-      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
-      "source": {
-       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
       },
       "trust": true
      }
@@ -1630,57 +1575,6 @@
        "url": "https://en.wikipedia.org/wiki/West_Berlin"
       },
       "occupied": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1947-07-18",
-   "what": "The UN places the former Japanese mandate under US trusteeship as the Trust Territory of the Pacific Islands",
-   "source": {
-    "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "United States",
-      "since": "1944-01-31",
-      "note": "Taken by US forces in the Gilbert and Marshall Islands campaign; the Japanese garrisons the US bypassed (Jaluit, Mili, Maloelap, Wotje) held out until the surrender in September 1945",
-      "source": {
-       "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "United States",
-      "since": "1944-02-04",
-      "note": "Taken by US forces in the Gilbert and Marshall Islands campaign; the Japanese garrisons the US bypassed (Jaluit, Mili, Maloelap, Wotje) held out until the surrender in September 1945",
-      "source": {
-       "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
-      }
      }
     }
    ]
@@ -3580,72 +3474,6 @@
    ]
   },
   {
-   "date": "1944-02-04",
-   "what": "US forces take Kwajalein in the Ralik Chain",
-   "source": {
-    "title": "Battle of Kwajalein (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Kwajalein"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
-      "source": {
-       "title": "South Seas Mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-      },
-      "trust": true,
-      "confirmed": "1920-12-17"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1944-01-31",
-   "what": "US forces land on Majuro in the Ratak Chain",
-   "source": {
-    "title": "Gilbert and Marshall Islands campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Gilbert_and_Marshall_Islands_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
-      "source": {
-       "title": "South Seas Mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-      },
-      "trust": true,
-      "confirmed": "1920-12-17"
-     }
-    }
-   ]
-  },
-  {
    "date": "1940-05-18",
    "what": "Germany annexes Eupen-Malmedy",
    "source": {
@@ -4757,48 +4585,6 @@
       },
       "occupied": true
      }
-    },
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "territory": "German New Guinea",
-     "hatch": {
-      "by": "Japan",
-      "since": "1914-10-03",
-      "note": "Taken by the Japanese navy, which landed at Jaluit on 3 October 1914, at the start of the First World War",
-      "source": {
-       "title": "South Seas Mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-      },
-      "occupied": true
-     }
-    },
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "territory": "German New Guinea",
-     "hatch": {
-      "by": "Japan",
-      "since": "1914-10-03",
-      "note": "Taken by the Japanese navy, which landed at Jaluit on 3 October 1914, at the start of the First World War",
-      "source": {
-       "title": "South Seas Mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-      },
-      "occupied": true
-     }
     }
    ]
   },
@@ -5032,39 +4818,6 @@
    ]
   },
   {
-   "date": "1914-10-03",
-   "what": "Japan lands at Jaluit and takes the Marshall Islands from Germany",
-   "source": {
-    "title": "South Seas Mandate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "territory": "German New Guinea"
-    },
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German New Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
-     },
-     "territory": "German New Guinea"
-    }
-   ]
-  },
-  {
    "date": "1914-09-21",
    "what": "The Northern Rhodesia Police take the Caprivi Strip from Germany",
    "source": {
@@ -5126,39 +4879,6 @@
       "title": "Caprivi Strip (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
      }
-    }
-   ]
-  },
-  {
-   "date": "1906-04-01",
-   "what": "The Marshall Islands are joined to German New Guinea",
-   "source": {
-    "title": "Marshall Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Marshall Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
-     },
-     "territory": "Marshall Islands"
-    },
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Marshall Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
-     },
-     "territory": "Marshall Islands"
     }
    ]
   },
@@ -5246,37 +4966,6 @@
      "source": {
       "title": "Barotseland (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Barotseland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-10-15",
-   "what": "Germany declares a protectorate over the Marshall Islands at Jaluit",
-   "source": {
-    "title": "Marshall Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MHL-4969"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Marshall Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
-     }
-    },
-    {
-     "pieces": [
-      "MHL-4968"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Marshall Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Marshall_Islands"
      }
     }
    ]
