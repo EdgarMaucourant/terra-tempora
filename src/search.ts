@@ -92,8 +92,9 @@ export class Search {
   ) {
     this.input = root.querySelector<HTMLInputElement>("#all-search")!;
     const indexed = (names: string[]) => ({ names, words: wordsOf(names) });
-    for (const c of list) this.names.set(c, indexed([c.name, ...c.names].map(fold)));
-    for (const k of countries) this.countryNames.set(k, indexed([fold(k.name)]));
+    for (const c of list) this.names.set(c, indexed([c.name, ...c.names, ...(c.formerNames ?? [])].map(fold)));
+    const former = new Map(list.map((c) => [c.id, c.formerNames ?? []]));
+    for (const k of countries) this.countryNames.set(k, indexed([k.name, ...(former.get(k.civ) ?? [])].map(fold)));
     this.input.addEventListener("input", () => this.update(true));
     // The search pop-up focuses its box as it opens: the events download then.
     this.input.addEventListener("focus", () => this.fetchEvents());
