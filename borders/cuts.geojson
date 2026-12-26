@@ -133321,6 +133321,286 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-fais",
+    "from": "FSM-4943",
+    "keep": true,
+    "note": "Fais",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       140.3,
+       9.6
+      ],
+      [
+       140.8,
+       9.6
+      ],
+      [
+       140.8,
+       9.95
+      ],
+      [
+       140.3,
+       9.95
+      ],
+      [
+       140.3,
+       9.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-western-atolls",
+    "from": "FSM-4942",
+    "keep": true,
+    "note": "Puluwat, Pulusuk and Namonuito",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       149.0,
+       6.5
+      ],
+      [
+       150.6,
+       6.5
+      ],
+      [
+       150.6,
+       9.1
+      ],
+      [
+       149.0,
+       9.1
+      ],
+      [
+       149.0,
+       6.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-mortlocks",
+    "from": "FSM-4942",
+    "keep": true,
+    "note": "Mortlock Islands (Satawan)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       153.4,
+       5.1
+      ],
+      [
+       154.0,
+       5.1
+      ],
+      [
+       154.0,
+       5.6
+      ],
+      [
+       153.4,
+       5.6
+      ],
+      [
+       153.4,
+       5.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-nukuoro-kapingamarangi",
+    "from": "FSM-4941",
+    "keep": true,
+    "note": "Nukuoro and Kapingamarangi",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       154.5,
+       0.8
+      ],
+      [
+       155.1,
+       0.8
+      ],
+      [
+       155.1,
+       4.0
+      ],
+      [
+       154.5,
+       4.0
+      ],
+      [
+       154.5,
+       0.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-minto-reef",
+    "from": "FSM-4941",
+    "keep": true,
+    "note": "Minto Reef",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       154.1,
+       8.0
+      ],
+      [
+       154.45,
+       8.0
+      ],
+      [
+       154.45,
+       8.3
+      ],
+      [
+       154.1,
+       8.3
+      ],
+      [
+       154.1,
+       8.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-weno-tonoas",
+    "from": "FSM-4942",
+    "keep": true,
+    "note": "Weno and Tonoas, in Chuuk Lagoon",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       151.8,
+       7.25
+      ],
+      [
+       152.0,
+       7.25
+      ],
+      [
+       152.0,
+       7.5
+      ],
+      [
+       151.8,
+       7.5
+      ],
+      [
+       151.8,
+       7.25
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "micronesia-ant-sapwuahfik",
+    "from": "FSM-4941",
+    "keep": true,
+    "note": "Ant and Sapwuahfik",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       157.05,
+       5.7
+      ],
+      [
+       158.0,
+       5.7
+      ],
+      [
+       158.0,
+       6.8
+      ],
+      [
+       157.05,
+       6.8
+      ],
+      [
+       157.05,
+       5.7
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
