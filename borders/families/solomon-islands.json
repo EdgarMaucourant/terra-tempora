@@ -1,0 +1,659 @@
+{
+ "family": "Solomon Islands",
+ "note": "The Solomon Islands walked back from 2026 to 1815. Before the protectorates of Germany (1886) and Britain (1893 to 1900) no state held the islands: they are drawn as the land of their peoples, island by island or in groups, because some seventy languages do not fit on the map. Two parts that Britain proclaimed in 1893 stay with their peoples until the government had a post there: New Georgia until January 1900 and Malaita until September 1909, with the hills of Kwaio until 1927 (rough). Not drawn: Ontong Java, which Natural Earth leaves out; the interior of Guadalcanal, Choiseul and Santa Isabel, where officials came late but no source gives a date; the two weeks and more that Japan held Tulagi before August 1942; the villages and courts of Maasina Rule on Malaita (1944 to 1952); and Honiara under the Malaita Eagle Force (June to October 2000), which acted in the government’s name.",
+ "reviewed": [
+  {
+   "pieces": [
+    "SLB",
+    "SLB-1260",
+    "SLB-1261",
+    "SLB-1262",
+    "SLB-1263",
+    "SLB-1264",
+    "SLB-1934",
+    "SLB-3507",
+    "SLB-3508",
+    "SLB-3509",
+    "SLB-5130",
+    "solomons-shortlands",
+    "solomons-treasury",
+    "solomons-kwaio",
+    "solomons-sikaiana",
+    "solomons-ndai",
+    "guadalcanal-weather-coast",
+    "guadalcanal-north-west",
+    "solomons-tikopia"
+   ],
+   "from": 1815,
+   "why": "The Solomon Islands, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2003-08-13",
+   "what": "Harold Keke surrenders to the Regional Assistance Mission, and the government returns to the Weather Coast",
+   "source": {
+    "title": "Harold Keke (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Harold_Keke"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "guadalcanal-weather-coast"
+     ],
+     "owner": "Solomon Islands",
+     "source": {
+      "title": "Harold Keke (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Harold_Keke"
+     },
+     "hatch": {
+      "by": "Guadalcanal Liberation Front",
+      "since": "2000-10-15",
+      "note": "Held by Harold Keke’s men, who refused the Townsville Peace Agreement, until he surrendered to the regional mission (rough)",
+      "source": {
+       "title": "Harold Keke (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Harold_Keke"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2000-10-15",
+   "what": "The Townsville Peace Agreement ends the war between the Isatabu Freedom Movement and the Malaita Eagle Force. Harold Keke refuses to sign and keeps the Weather Coast",
+   "source": {
+    "title": "Townsville Peace Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Townsville_Peace_Agreement"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1263",
+      "guadalcanal-weather-coast",
+      "guadalcanal-north-west"
+     ],
+     "owner": "Solomon Islands",
+     "source": {
+      "title": "2000 Solomon Islands coup d'état (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/2000_Solomon_Islands_coup_d'état"
+     },
+     "hatch": {
+      "by": "Isatabu Freedom Movement",
+      "since": "1999-06-17",
+      "note": "Held by the Isatabu Freedom Movement, which drove about 20,000 Malaitan settlers out and closed the roads into Honiara; the government kept the capital (rough)",
+      "source": {
+       "title": "2000 Solomon Islands coup d'état (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2000_Solomon_Islands_coup_d'état"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1999-06-17",
+   "what": "The government declares a state of emergency: the Isatabu Freedom Movement holds rural Guadalcanal and closes the roads into Honiara",
+   "source": {
+    "title": "2000 Solomon Islands coup d'état (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2000_Solomon_Islands_coup_d'état"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1263",
+      "guadalcanal-weather-coast",
+      "guadalcanal-north-west"
+     ],
+     "owner": "Solomon Islands",
+     "source": {
+      "title": "Solomon Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Solomon_Islands"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-07-07",
+   "what": "The British Solomon Islands Protectorate becomes independent as the Solomon Islands",
+   "source": {
+    "title": "Solomon Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Solomon_Islands"
+   },
+   "map": "https://commons.wikimedia.org/wiki/File:Solomon Islands on the globe (Oceania centered).svg",
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SLB",
+      "solomons-shortlands",
+      "solomons-treasury",
+      "solomons-kwaio",
+      "solomons-sikaiana",
+      "solomons-ndai",
+      "guadalcanal-weather-coast",
+      "guadalcanal-north-west",
+      "solomons-tikopia"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Solomon Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Solomon_Islands"
+     },
+     "territory": "British Solomon Islands"
+    }
+   ]
+  },
+  {
+   "date": "1945-09-08",
+   "what": "The Japanese forces on Bougainville and the Shortland Islands surrender",
+   "source": {
+    "title": "Bougainville campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bougainville_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "solomons-shortlands"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Shortland Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shortland_Islands"
+     },
+     "territory": "British Solomon Islands",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-30",
+      "note": "Occupied by Japan from March 1942. The Allies passed the islands by, and the Japanese stayed until the surrender",
+      "source": {
+       "title": "Shortland Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Shortland_Islands"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1945-07-12",
+   "what": "The last Japanese garrison leaves Choiseul (about two weeks before the newspapers of 26 July)",
+   "source": {
+    "title": "Evening Post, 26 July 1945 (Papers Past)",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/EP19450726.2.41.10"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-3508"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Choiseul Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Choiseul_Island"
+     },
+     "territory": "British Solomon Islands",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-05-03",
+      "note": "Occupied by Japan in 1942. American marines raided the island in 1943, and the last garrison left in July 1945",
+      "source": {
+       "title": "Choiseul Island (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Choiseul_Island"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-10-27",
+   "what": "New Zealand troops land on the Treasury Islands",
+   "source": {
+    "title": "Battle of the Treasury Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Treasury_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "solomons-treasury"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Treasury Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Treasury_Islands"
+     },
+     "territory": "British Solomon Islands",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-03-30",
+      "note": "Occupied by Japan until New Zealand troops landed on 27 October 1943",
+      "source": {
+       "title": "Treasury Islands (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Treasury_Islands"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-10-07",
+   "what": "The last Japanese troops leave Vella Lavella, at the end of the New Georgia campaign",
+   "source": {
+    "title": "New Georgia campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/New_Georgia_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-3507"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Solomon Islands campaign (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Solomon_Islands_campaign"
+     },
+     "territory": "British Solomon Islands",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-05-03",
+      "note": "Occupied by Japan in 1942, with airfields at Munda and on Kolombangara, and retaken in the New Georgia campaign of 1943",
+      "source": {
+       "title": "New Georgia campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/New_Georgia_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-09-05",
+   "what": "The Japanese leave Rekata Bay on Santa Isabel (early September 1943)",
+   "source": {
+    "title": "Rekata Bay (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rekata_Bay"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1264"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Solomon Islands campaign (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Solomon_Islands_campaign"
+     },
+     "territory": "British Solomon Islands",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-05-03",
+      "note": "Occupied by Japan, with a seaplane base at Rekata Bay, until September 1943",
+      "source": {
+       "title": "Rekata Bay (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Rekata_Bay"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-02-08",
+   "what": "The last Japanese troops leave Guadalcanal",
+   "source": {
+    "title": "Guadalcanal campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "guadalcanal-north-west"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Guadalcanal campaign (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+     },
+     "territory": "British Solomon Islands",
+     "hatch": {
+      "by": "Japan",
+      "since": "1942-07-06",
+      "note": "Held by the Japanese army west of the Matanikau river during the Guadalcanal campaign (rough front line of December 1942)",
+      "source": {
+       "title": "Guadalcanal campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-07-06",
+   "what": "Japan lands builders on Guadalcanal to make an airfield. After the American landing of 7 August the Japanese army keeps the north-west of the island",
+   "source": {
+    "title": "Guadalcanal campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "guadalcanal-north-west"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Solomon Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Solomon_Islands"
+     },
+     "territory": "British Solomon Islands"
+    }
+   ]
+  },
+  {
+   "date": "1942-05-03",
+   "what": "Japan lands on Tulagi and takes the western and central Solomon Islands during the year",
+   "source": {
+    "title": "Solomon Islands campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Solomon_Islands_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-3507",
+      "SLB-1264",
+      "SLB-3508"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Solomon Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Solomon_Islands"
+     },
+     "territory": "British Solomon Islands"
+    }
+   ]
+  },
+  {
+   "date": "1942-03-30",
+   "what": "Japan lands on the Shortland Islands",
+   "source": {
+    "title": "Shortland Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Shortland_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "solomons-shortlands",
+      "solomons-treasury"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "British Solomon Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Solomon_Islands"
+     },
+     "territory": "British Solomon Islands"
+    }
+   ]
+  },
+  {
+   "date": "1927-10-26",
+   "what": "After the killing of the district officer William Bell, a punitive expedition marches into the hills of Kwaio, the last part of Malaita outside the government’s reach (rough line)",
+   "source": {
+    "title": "Bell, William Robert (Solomon Islands Encyclopaedia, 1893-1978)",
+    "url": "https://www.solomonencyclopaedia.net/biogs/E000385b.htm"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "solomons-kwaio"
+     ],
+     "owner": "Kwaio",
+     "source": {
+      "title": "Malaita massacre (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Malaita_massacre"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-09-15",
+   "what": "The government opens its first station on Malaita, at Auki (September 1909). It had claimed the island since 1893 without holding it",
+   "source": {
+    "title": "Auki (Solomon Islands Encyclopaedia, 1893-1978)",
+    "url": "https://www.solomonencyclopaedia.net/biogs/E000018b.htm"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1260"
+     ],
+     "owner": "Peoples of Malaita",
+     "source": {
+      "title": "Malaita (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Malaita"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-10-01",
+   "what": "Britain takes over the islands that Germany gave up in the convention of 14 November 1899: Choiseul, Santa Isabel, the Shortland and Fauro Islands, Ontong Java and Ndai (proclamation of October 1900)",
+   "source": {
+    "title": "British Solomon Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Solomon_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1264",
+      "SLB-3508",
+      "solomons-shortlands",
+      "solomons-ndai"
+     ],
+     "owner": "Germany",
+     "source": {
+      "title": "German New Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+     },
+     "territory": "German New Guinea"
+    }
+   ]
+  },
+  {
+   "date": "1900-01-01",
+   "what": "Arthur Mahaffy opens a government station at Gizo and ends the headhunting raids of New Georgia by force (January 1900). Britain had claimed these islands since 1893 without holding them",
+   "source": {
+    "title": "Mahaffy, Arthur (Solomon Islands Encyclopaedia, 1893-1978)",
+    "url": "https://www.solomonencyclopaedia.net/biogs/E000776b.htm"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "SLB-3507"
+     ],
+     "owner": "Chiefs of New Georgia",
+     "source": {
+      "title": "New Georgia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/New_Georgia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-10-01",
+   "what": "The British protectorate is extended to the Santa Cruz Islands, the Reef and Duff Islands, Anuta and Tikopia (proclamations of 18 August and 1 October 1898)",
+   "source": {
+    "title": "British Solomon Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Solomon_Islands"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1934"
+     ],
+     "owner": "Peoples of the Santa Cruz Islands",
+     "source": {
+      "title": "Santa Cruz Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Islands"
+     }
+    },
+    {
+     "pieces": [
+      "solomons-tikopia"
+     ],
+     "owner": "Chiefs of Tikopia",
+     "source": {
+      "title": "Tikopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tikopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-06-21",
+   "what": "The British protectorate is extended to Rennell, Bellona and Sikaiana",
+   "source": {
+    "title": "Sikaiana (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sikaiana"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "SLB-1261"
+     ],
+     "owner": "Rennellese and Bellonese",
+     "source": {
+      "title": "Rennell Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rennell_Island"
+     }
+    },
+    {
+     "pieces": [
+      "solomons-sikaiana"
+     ],
+     "owner": "Sikaianans",
+     "source": {
+      "title": "Sikaiana (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sikaiana"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-06-11",
+   "what": "Captain Gibson of HMS Curacoa proclaims a British protectorate over the southern Solomon Islands, first on Mono, then island by island through June and July",
+   "source": {
+    "title": "British Solomon Islands Protectorate, Proclamation of (Solomon Islands Encyclopaedia, 1893-1978)",
+    "url": "https://www.solomonencyclopaedia.net/biogs/E000042b.htm"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "solomons-treasury"
+     ],
+     "owner": "Chiefs of the Shortland and Treasury Islands",
+     "source": {
+      "title": "Shortland Islands (Solomon Islands Encyclopaedia, 1893-1978)",
+      "url": "https://www.solomonencyclopaedia.net/biogs/E000276b.htm"
+     }
+    },
+    {
+     "pieces": [
+      "SLB-1262"
+     ],
+     "owner": "Peoples of Nggela, Savo and the Russell Islands",
+     "source": {
+      "title": "Florida Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Florida_Islands"
+     }
+    },
+    {
+     "pieces": [
+      "SLB-1263",
+      "guadalcanal-weather-coast",
+      "guadalcanal-north-west",
+      "SLB-5130"
+     ],
+     "owner": "Peoples of Guadalcanal",
+     "source": {
+      "title": "Guadalcanal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Guadalcanal"
+     }
+    },
+    {
+     "pieces": [
+      "SLB-3509"
+     ],
+     "owner": "Peoples of Makira",
+     "source": {
+      "title": "Makira (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makira"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-10-28",
+   "what": "Germany extends its New Guinea protectorate to the northern Solomon Islands, after the Anglo-German declaration of 6 April 1886",
+   "source": {
+    "title": "German New Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_New_Guinea"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "solomons-shortlands"
+     ],
+     "owner": "Chiefs of the Shortland and Treasury Islands",
+     "source": {
+      "title": "Shortland Islands (Solomon Islands Encyclopaedia, 1893-1978)",
+      "url": "https://www.solomonencyclopaedia.net/biogs/E000276b.htm"
+     }
+    },
+    {
+     "pieces": [
+      "SLB-1264"
+     ],
+     "owner": "Peoples of Santa Isabel",
+     "source": {
+      "title": "Santa Isabel Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Santa_Isabel_Island"
+     }
+    },
+    {
+     "pieces": [
+      "SLB-3508"
+     ],
+     "owner": "Peoples of Choiseul",
+     "source": {
+      "title": "Choiseul Island (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Choiseul_Island"
+     }
+    },
+    {
+     "pieces": [
+      "solomons-ndai"
+     ],
+     "owner": "Peoples of Malaita",
+     "source": {
+      "title": "Malaita (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Malaita"
+     }
+    }
+   ]
+  }
+ ]
+}
