@@ -602,7 +602,7 @@ for (let year = TODAY; year >= firstReviewed; year--) {
     // (Third Republic) is shown on hover, not in the name.
     const display = g.meta.partOf ? (owner ? `${period ?? g.meta.name} (${owner})` : period) : countryName(g.meta.name, year)?.en;
     const regime = g.meta.partOf ? undefined : regimeOf(g.meta.name, year);
-    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year, realms[g.meta.name]?.indigenous), year, g.ids) };
+    g.meta = { ...g.meta, ...(display && { display }), ...(regime && { regime }), source: sourceOf(changeFor(g.ids, year, realms[g.meta.name]?.indigenous || realms[g.meta.name]?.tribal), year, g.ids) };
     groups.set(key, g);
   }
   addYear(year, groups);
@@ -765,8 +765,8 @@ for (const [key, list] of runs) {
       ...(m.groups && { groups: m.groups }),
       ...(m.display && { display: m.display }),
       ...(m.regime && { regime: m.regime }),
-      // Land held by an Indigenous people rather than a state: drawn with a dashed border.
-      ...(!m.kind && realm?.indigenous && { native: true }),
+      // Land held by an Indigenous people or by tribes rather than a state: drawn with a dashed border.
+      ...(!m.kind && (realm?.tribal ? { native: "tribes" } : realm?.indigenous && { native: true })),
       ...(m.kind && { kind: m.kind }),
       ...(m.land && { land: m.land }),
       ...(m.by && { by: m.by, since: m.since, note: m.note }),
