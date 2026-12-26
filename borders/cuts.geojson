@@ -131027,6 +131027,545 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-kadavu",
+    "from": "FJI-2618",
+    "note": "Kadavu and the islands around it (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       178.7,
+       -19.3
+      ],
+      [
+       178.7,
+       -18.7
+      ],
+      [
+       177.8,
+       -18.7
+      ],
+      [
+       177.8,
+       -19.3
+      ],
+      [
+       178.7,
+       -19.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-moala",
+    "from": "FJI-2618",
+    "note": "Moala, Totoya and Matuku (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        -180.0,
+        -19.15
+       ],
+       [
+        -180.0,
+        -18.8
+       ],
+       [
+        -179.7,
+        -18.8
+       ],
+       [
+        -179.7,
+        -19.15
+       ],
+       [
+        -180.0,
+        -19.15
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        179.6,
+        -19.4
+       ],
+       [
+        179.6,
+        -18.4
+       ],
+       [
+        180.0,
+        -18.4
+       ],
+       [
+        180.0,
+        -19.4
+       ],
+       [
+        179.6,
+        -19.4
+       ]
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-north-lau",
+    "from": "FJI-2618",
+    "note": "Vanua Balavu and the northern Lau Islands (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -178.5,
+       -17.7
+      ],
+      [
+       -178.5,
+       -16.9
+      ],
+      [
+       -179.6,
+       -16.9
+      ],
+      [
+       -179.6,
+       -17.7
+      ],
+      [
+       -178.5,
+       -17.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-south-lau",
+    "from": "FJI-2618",
+    "note": "Lakeba and the southern Lau Islands (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -178.0,
+       -20.9
+      ],
+      [
+       -178.0,
+       -17.7
+      ],
+      [
+       -179.65,
+       -17.7
+      ],
+      [
+       -179.65,
+       -20.9
+      ],
+      [
+       -178.0,
+       -20.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-hills-west",
+    "from": "FJI-2620",
+    "note": "The western highlands of Viti Levu, around the upper Sigatoka and Ba rivers (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       177.66,
+       -17.8
+      ],
+      [
+       177.78,
+       -17.64
+      ],
+      [
+       177.95,
+       -17.57
+      ],
+      [
+       178.12,
+       -17.6
+      ],
+      [
+       178.26,
+       -17.7
+      ],
+      [
+       178.32,
+       -17.86
+      ],
+      [
+       178.27,
+       -17.98
+      ],
+      [
+       178.14,
+       -18.06
+      ],
+      [
+       177.98,
+       -18.1
+      ],
+      [
+       177.8,
+       -18.06
+      ],
+      [
+       177.64,
+       -17.97
+      ],
+      [
+       177.66,
+       -17.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-hills-east",
+    "from": "FJI-2617",
+    "note": "The eastern highlands of Viti Levu, around the Wainimala river and Namosi (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       177.78,
+       -17.64
+      ],
+      [
+       177.9,
+       -17.590588235294113
+      ],
+      [
+       177.9,
+       -17.5
+      ],
+      [
+       178.12,
+       -17.5
+      ],
+      [
+       178.12,
+       -17.6
+      ],
+      [
+       178.26,
+       -17.7
+      ],
+      [
+       178.32,
+       -17.86
+      ],
+      [
+       178.27,
+       -17.98
+      ],
+      [
+       178.14,
+       -18.06
+      ],
+      [
+       177.98,
+       -18.1
+      ],
+      [
+       177.8,
+       -18.06
+      ],
+      [
+       177.64,
+       -17.97
+      ],
+      [
+       177.66,
+       -17.8
+      ],
+      [
+       177.78,
+       -17.64
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-rewa",
+    "from": "FJI-2617",
+    "note": "The Rewa delta, Suva, the south coast to Serua, and Beqa (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       177.65777777777777,
+       -17.98
+      ],
+      [
+       177.8,
+       -18.06
+      ],
+      [
+       177.98,
+       -18.1
+      ],
+      [
+       178.14,
+       -18.06
+      ],
+      [
+       178.26711111111112,
+       -17.981777777777783
+      ],
+      [
+       178.42,
+       -18.02
+      ],
+      [
+       178.55,
+       -18.03
+      ],
+      [
+       178.7,
+       -18.06
+      ],
+      [
+       178.9,
+       -18.1
+      ],
+      [
+       178.9,
+       -18.6
+      ],
+      [
+       177.6,
+       -18.6
+      ],
+      [
+       177.6,
+       -17.98
+      ],
+      [
+       177.65777777777777,
+       -17.98
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-bua",
+    "from": "FJI-2619",
+    "note": "Bua, the west of Vanua Levu (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       178.2,
+       -16.3
+      ],
+      [
+       178.8,
+       -16.4
+      ],
+      [
+       178.86,
+       -16.62
+      ],
+      [
+       178.98,
+       -16.7
+      ],
+      [
+       179.1,
+       -16.76
+      ],
+      [
+       179.12,
+       -17.1
+      ],
+      [
+       178.2,
+       -17.1
+      ],
+      [
+       178.2,
+       -16.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "fiji-macuata",
+    "from": "FJI-2619",
+    "note": "Macuata, the north coast of Vanua Levu (rough line)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+     [
+      [
+       [
+        178.8,
+        -15.5
+       ],
+       [
+        180.0,
+        -15.5
+       ],
+       [
+        180.0,
+        -16.2
+       ],
+       [
+        179.83,
+        -16.28
+       ],
+       [
+        179.68,
+        -16.42
+       ],
+       [
+        179.5,
+        -16.58
+       ],
+       [
+        179.3,
+        -16.62
+       ],
+       [
+        179.1,
+        -16.68
+       ],
+       [
+        178.98,
+        -16.7
+       ],
+       [
+        178.86,
+        -16.62
+       ],
+       [
+        178.8,
+        -16.4
+       ],
+       [
+        178.8,
+        -15.5
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        -180.0,
+        -16.2
+       ],
+       [
+        -180.0,
+        -15.5
+       ],
+       [
+        -179.7,
+        -15.5
+       ],
+       [
+        -179.7,
+        -16.2
+       ],
+       [
+        -180.0,
+        -16.2
+       ]
+      ]
+     ]
+    ]
+   }
   }
  ]
 }
