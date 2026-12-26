@@ -180,12 +180,11 @@
     "walvis-bay",
     "RWA",
     "BDI",
-    "WSM",
     "MHL-4969",
     "MHL-4968"
    ],
    "from": 1815,
-   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994), Rwanda, Burundi, Samoa and the Marshall Islands"
+   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994), Rwanda, Burundi and the Marshall Islands"
   }
  ],
  "changes": [
@@ -843,38 +842,6 @@
       "source": {
        "title": "Ruanda-Urundi (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-      },
-      "trust": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1962-01-01",
-   "what": "Western Samoa becomes independent",
-   "source": {
-    "title": "Samoa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Samoa"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WSM"
-     ],
-     "owner": "New Zealand",
-     "source": {
-      "title": "Western Samoa Trust Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Western_Samoa_Trust_Territory"
-     },
-     "territory": "Western Samoa",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "note": "A United Nations trust territory administered by New Zealand",
-      "source": {
-       "title": "Western Samoa Trust Territory (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Western_Samoa_Trust_Territory"
       },
       "trust": true
      }
@@ -1720,7 +1687,7 @@
   },
   {
    "date": "1946-12-13",
-   "what": "Ruanda-Urundi and Western Samoa become UN trust territories instead of League of Nations mandates",
+   "what": "Ruanda-Urundi becomes a UN trust territory instead of a League of Nations mandate",
    "source": {
     "title": "United Nations trust territories (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
@@ -1769,28 +1736,6 @@
       },
       "trust": true,
       "confirmed": "1922-07-20"
-     }
-    },
-    {
-     "pieces": [
-      "WSM"
-     ],
-     "owner": "New Zealand",
-     "source": {
-      "title": "Territory of Western Samoa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Territory_of_Western_Samoa"
-     },
-     "territory": "Western Samoa",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "note": "Administered by New Zealand under a League of Nations class C mandate, given out under the Treaty of Versailles",
-      "source": {
-       "title": "Territory of Western Samoa (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Territory_of_Western_Samoa"
-      },
-      "trust": true,
-      "confirmed": "1920-12-17"
      }
     }
    ]
@@ -4815,27 +4760,6 @@
     },
     {
      "pieces": [
-      "WSM"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German Samoa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_Samoa"
-     },
-     "territory": "German Samoa",
-     "hatch": {
-      "by": "New Zealand",
-      "since": "1914-08-29",
-      "note": "Taken without a fight by the Samoa Expeditionary Force from New Zealand on 29 August 1914",
-      "source": {
-       "title": "Occupation of German Samoa (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Occupation_of_German_Samoa"
-      },
-      "occupied": true
-     }
-    },
-    {
-     "pieces": [
       "MHL-4969"
      ],
      "owner": "Germany",
@@ -5163,28 +5087,6 @@
    ]
   },
   {
-   "date": "1914-08-29",
-   "what": "New Zealand forces occupy German Samoa",
-   "source": {
-    "title": "Occupation of German Samoa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Occupation_of_German_Samoa"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WSM"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German Samoa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_Samoa"
-     },
-     "territory": "German Samoa"
-    }
-   ]
-  },
-  {
    "date": "1910-05-31",
    "what": "The Cape Colony, with Walvis Bay, joins the Union of South Africa",
    "source": {
@@ -5277,27 +5179,6 @@
      "source": {
       "title": "Kingdom of Burundi (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1900-03-01",
-   "what": "Germany raises its flag over Upolu and Savai’i, given to it by the Tripartite Convention of 1899",
-   "source": {
-    "title": "German Samoa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/German_Samoa"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "WSM"
-     ],
-     "owner": "Samoa",
-     "source": {
-      "title": "Samoan Civil War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Samoan_Civil_War"
      }
     }
    ]
