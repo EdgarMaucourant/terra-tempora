@@ -8042,41 +8042,6 @@
    ]
   },
   {
-   "place": "Amman (emirate)",
-   "lonLat": [
-    35.93,
-    31.95
-   ],
-   "years": [
-    1945,
-    1945
-   ],
-   "realm": "Emirate of Transjordan",
-   "why": "British mandate until 25 May 1946",
-   "heldBy": [
-    {
-     "years": [
-      1945,
-      1945
-     ],
-     "by": "League of Nations"
-    }
-   ]
-  },
-  {
-   "place": "Amman",
-   "lonLat": [
-    35.93,
-    31.95
-   ],
-   "years": [
-    1946,
-    2026
-   ],
-   "realm": "Jordan",
-   "why": "Independent since 25 May 1946"
-  },
-  {
    "place": "Arish",
    "lonLat": [
     33.8,
@@ -8786,63 +8751,6 @@
    "why": "Part of Italian Somaliland from 1926"
   },
   {
-   "place": "Aqaba (Hejaz)",
-   "lonLat": [
-    35.01,
-    29.53
-   ],
-   "years": [
-    1920,
-    1924
-   ],
-   "realm": "Kingdom of Hejaz",
-   "why": "Part of the Kingdom of Hejaz until 1925"
-  },
-  {
-   "place": "Amman (1920)",
-   "lonLat": [
-    35.93,
-    31.95
-   ],
-   "years": [
-    1920,
-    1920
-   ],
-   "realm": "Mandatory Palestine",
-   "why": "Under the British mandate before the emirate",
-   "heldBy": [
-    {
-     "years": [
-      1920,
-      1920
-     ],
-     "by": "League of Nations"
-    }
-   ]
-  },
-  {
-   "place": "Amman (emirate 1921)",
-   "lonLat": [
-    35.93,
-    31.95
-   ],
-   "years": [
-    1921,
-    1944
-   ],
-   "realm": "Emirate of Transjordan",
-   "why": "Emirate under British mandate from 1921",
-   "heldBy": [
-    {
-     "years": [
-      1921,
-      1944
-     ],
-     "by": "League of Nations"
-    }
-   ]
-  },
-  {
    "place": "Dar es Salaam (mandate)",
    "lonLat": [
     39.27,
@@ -9086,58 +8994,6 @@
    ],
    "realm": "Turkey",
    "why": "Ottoman again after the siege of Kut"
-  },
-  {
-   "place": "Amman (Ottoman)",
-   "lonLat": [
-    35.93,
-    31.95
-   ],
-   "years": [
-    1910,
-    1917
-   ],
-   "realm": "Turkey",
-   "why": "Ottoman until September 1918"
-  },
-  {
-   "place": "Amman (Arab government)",
-   "lonLat": [
-    35.93,
-    31.95
-   ],
-   "years": [
-    1918,
-    1919
-   ],
-   "realm": "Arab Kingdom of Syria",
-   "why": "Faisal’s Arab government, 1918-20"
-  },
-  {
-   "place": "Aqaba (Ottoman)",
-   "lonLat": [
-    35.01,
-    29.53
-   ],
-   "years": [
-    1910,
-    1916
-   ],
-   "realm": "Turkey",
-   "why": "Ottoman until July 1917"
-  },
-  {
-   "place": "Aqaba (Hejaz 1917)",
-   "lonLat": [
-    35.01,
-    29.53
-   ],
-   "years": [
-    1917,
-    1919
-   ],
-   "realm": "Kingdom of Hejaz",
-   "why": "Taken by the Arab Revolt in July 1917"
   },
   {
    "place": "Sanaa (Ottoman)",
@@ -55740,6 +55596,1506 @@
    ],
    "realm": "Saudi Arabia",
    "why": "Handed over by Egypt in June 2017"
+  },
+  {
+   "place": "Amman (1815)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1815,
+    1833
+   ],
+   "realm": null,
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920"
+  },
+  {
+   "place": "Amman (1834)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1834,
+    1839
+   ],
+   "realm": "Turkey",
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920",
+   "heldBy": [
+    {
+     "years": [
+      1834,
+      1839
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Amman (1840)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1840,
+    1866
+   ],
+   "realm": null,
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920"
+  },
+  {
+   "place": "Amman (1867)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1867,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920"
+  },
+  {
+   "place": "Amman (1918)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1918,
+    1919
+   ],
+   "realm": "Arab Kingdom of Syria",
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920"
+  },
+  {
+   "place": "Amman (1920)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1920,
+    1920
+   ],
+   "realm": "Local governments of Transjordan",
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1920
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Amman (1921)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1921,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920",
+   "heldBy": [
+    {
+     "years": [
+      1921,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Amman (1946)",
+   "lonLat": [
+    35.9,
+    31.95
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Balqa tribes until 1867, Arab forces in September 1918, local governments in 1920"
+  },
+  {
+   "place": "Irbid (1815)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1815,
+    1831
+   ],
+   "realm": "Turkey",
+   "why": "Villages under Damascus"
+  },
+  {
+   "place": "Irbid (1832)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1832,
+    1839
+   ],
+   "realm": "Turkey",
+   "why": "Villages under Damascus",
+   "heldBy": [
+    {
+     "years": [
+      1832,
+      1839
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Irbid (1840)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1840,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "Villages under Damascus"
+  },
+  {
+   "place": "Irbid (1918)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1918,
+    1919
+   ],
+   "realm": "Arab Kingdom of Syria",
+   "why": "Villages under Damascus"
+  },
+  {
+   "place": "Irbid (1920)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1920,
+    1920
+   ],
+   "realm": "Local governments of Transjordan",
+   "why": "Villages under Damascus",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1920
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Irbid (1921)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1921,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Villages under Damascus",
+   "heldBy": [
+    {
+     "years": [
+      1921,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Irbid (1946)",
+   "lonLat": [
+    35.85,
+    32.55
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Villages under Damascus"
+  },
+  {
+   "place": "Ajloun (1840)",
+   "lonLat": [
+    35.75,
+    32.33
+   ],
+   "years": [
+    1840,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "Palestinian bases until July 1971"
+  },
+  {
+   "place": "Ajloun (1946)",
+   "lonLat": [
+    35.75,
+    32.33
+   ],
+   "years": [
+    1946,
+    1969
+   ],
+   "realm": "Jordan",
+   "why": "Palestinian bases until July 1971"
+  },
+  {
+   "place": "Ajloun (1970)",
+   "lonLat": [
+    35.75,
+    32.33
+   ],
+   "years": [
+    1970,
+    1970
+   ],
+   "realm": "Jordan",
+   "why": "Palestinian bases until July 1971",
+   "heldBy": [
+    {
+     "years": [
+      1970,
+      1970
+     ],
+     "by": "Palestine Liberation Organization"
+    }
+   ]
+  },
+  {
+   "place": "Ajloun (1971)",
+   "lonLat": [
+    35.75,
+    32.33
+   ],
+   "years": [
+    1971,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Palestinian bases until July 1971"
+  },
+  {
+   "place": "Salt (1815)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1815,
+    1833
+   ],
+   "realm": null,
+   "why": "Ottoman governor from August 1867"
+  },
+  {
+   "place": "Salt (1834)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1834,
+    1839
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman governor from August 1867",
+   "heldBy": [
+    {
+     "years": [
+      1834,
+      1839
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Salt (1840)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1840,
+    1866
+   ],
+   "realm": null,
+   "why": "Ottoman governor from August 1867"
+  },
+  {
+   "place": "Salt (1867)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1867,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "Ottoman governor from August 1867"
+  },
+  {
+   "place": "Salt (1918)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1918,
+    1919
+   ],
+   "realm": "Arab Kingdom of Syria",
+   "why": "Ottoman governor from August 1867"
+  },
+  {
+   "place": "Salt (1920)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1920,
+    1920
+   ],
+   "realm": "Local governments of Transjordan",
+   "why": "Ottoman governor from August 1867",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1920
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Salt (1921)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1921,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Ottoman governor from August 1867",
+   "heldBy": [
+    {
+     "years": [
+      1921,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Salt (1946)",
+   "lonLat": [
+    35.73,
+    32.03
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Ottoman governor from August 1867"
+  },
+  {
+   "place": "Karak (1815)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1815,
+    1833
+   ],
+   "realm": "Karak (Al Majali)",
+   "why": "The Majali until the Ottoman garrison of 1893"
+  },
+  {
+   "place": "Karak (1834)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1834,
+    1839
+   ],
+   "realm": "Turkey",
+   "why": "The Majali until the Ottoman garrison of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1834,
+      1839
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Karak (1840)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1840,
+    1892
+   ],
+   "realm": "Karak (Al Majali)",
+   "why": "The Majali until the Ottoman garrison of 1893"
+  },
+  {
+   "place": "Karak (1893)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1893,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "The Majali until the Ottoman garrison of 1893"
+  },
+  {
+   "place": "Karak (1918)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1918,
+    1919
+   ],
+   "realm": "Arab Kingdom of Syria",
+   "why": "The Majali until the Ottoman garrison of 1893"
+  },
+  {
+   "place": "Karak (1920)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1920,
+    1920
+   ],
+   "realm": "Local governments of Transjordan",
+   "why": "The Majali until the Ottoman garrison of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1920
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Karak (1921)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1921,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "The Majali until the Ottoman garrison of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1921,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Karak (1946)",
+   "lonLat": [
+    35.7,
+    31.18
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "The Majali until the Ottoman garrison of 1893"
+  },
+  {
+   "place": "Tafilah (1815)",
+   "lonLat": [
+    35.6,
+    30.84
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": null,
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Tafilah (1893)",
+   "lonLat": [
+    35.6,
+    30.84
+   ],
+   "years": [
+    1893,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Tafilah (1918)",
+   "lonLat": [
+    35.6,
+    30.84
+   ],
+   "years": [
+    1918,
+    1919
+   ],
+   "realm": "Arab Kingdom of Syria",
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Tafilah (1920)",
+   "lonLat": [
+    35.6,
+    30.84
+   ],
+   "years": [
+    1920,
+    1920
+   ],
+   "realm": "Local governments of Transjordan",
+   "why": "In the new Ottoman district of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1920,
+      1920
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Tafilah (1921)",
+   "lonLat": [
+    35.6,
+    30.84
+   ],
+   "years": [
+    1921,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "In the new Ottoman district of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1921,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Tafilah (1946)",
+   "lonLat": [
+    35.6,
+    30.84
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Petra (1815)",
+   "lonLat": [
+    35.45,
+    30.32
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": null,
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Petra (1893)",
+   "lonLat": [
+    35.45,
+    30.32
+   ],
+   "years": [
+    1893,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Petra (1918)",
+   "lonLat": [
+    35.45,
+    30.32
+   ],
+   "years": [
+    1918,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Petra (1925)",
+   "lonLat": [
+    35.45,
+    30.32
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "In the new Ottoman district of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Petra (1946)",
+   "lonLat": [
+    35.45,
+    30.32
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "In the new Ottoman district of 1893"
+  },
+  {
+   "place": "Ma’an (1815)",
+   "lonLat": [
+    35.73,
+    30.19
+   ],
+   "years": [
+    1815,
+    1831
+   ],
+   "realm": "Turkey",
+   "why": "A halt on the pilgrim road"
+  },
+  {
+   "place": "Ma’an (1832)",
+   "lonLat": [
+    35.73,
+    30.19
+   ],
+   "years": [
+    1832,
+    1839
+   ],
+   "realm": "Turkey",
+   "why": "A halt on the pilgrim road",
+   "heldBy": [
+    {
+     "years": [
+      1832,
+      1839
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Ma’an (1840)",
+   "lonLat": [
+    35.73,
+    30.19
+   ],
+   "years": [
+    1840,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "A halt on the pilgrim road"
+  },
+  {
+   "place": "Ma’an (1918)",
+   "lonLat": [
+    35.73,
+    30.19
+   ],
+   "years": [
+    1918,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "A halt on the pilgrim road"
+  },
+  {
+   "place": "Ma’an (1925)",
+   "lonLat": [
+    35.73,
+    30.19
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "A halt on the pilgrim road",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Ma’an (1946)",
+   "lonLat": [
+    35.73,
+    30.19
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "A halt on the pilgrim road"
+  },
+  {
+   "place": "Mudawwara (1815)",
+   "lonLat": [
+    36.0,
+    29.33
+   ],
+   "years": [
+    1815,
+    1831
+   ],
+   "realm": "Turkey",
+   "why": "Two miles north of Britain’s line of 1925"
+  },
+  {
+   "place": "Mudawwara (1840)",
+   "lonLat": [
+    36.0,
+    29.33
+   ],
+   "years": [
+    1840,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "Two miles north of Britain’s line of 1925"
+  },
+  {
+   "place": "Mudawwara (1918)",
+   "lonLat": [
+    36.0,
+    29.33
+   ],
+   "years": [
+    1918,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "Two miles north of Britain’s line of 1925"
+  },
+  {
+   "place": "Mudawwara (1925)",
+   "lonLat": [
+    36.0,
+    29.33
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Two miles north of Britain’s line of 1925",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Mudawwara (1946)",
+   "lonLat": [
+    36.0,
+    29.33
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Two miles north of Britain’s line of 1925"
+  },
+  {
+   "place": "Aqaba (1815)",
+   "lonLat": [
+    35.01,
+    29.53
+   ],
+   "years": [
+    1815,
+    1891
+   ],
+   "realm": "Turkey",
+   "why": "Egyptian fort until 1892, taken by the Arabs in July 1917",
+   "heldBy": [
+    {
+     "years": [
+      1815,
+      1891
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Aqaba (1892)",
+   "lonLat": [
+    35.01,
+    29.53
+   ],
+   "years": [
+    1892,
+    1916
+   ],
+   "realm": "Turkey",
+   "why": "Egyptian fort until 1892, taken by the Arabs in July 1917"
+  },
+  {
+   "place": "Aqaba (1917)",
+   "lonLat": [
+    35.01,
+    29.53
+   ],
+   "years": [
+    1917,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "Egyptian fort until 1892, taken by the Arabs in July 1917"
+  },
+  {
+   "place": "Aqaba (1925)",
+   "lonLat": [
+    35.01,
+    29.53
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Egyptian fort until 1892, taken by the Arabs in July 1917",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Aqaba (1946)",
+   "lonLat": [
+    35.01,
+    29.53
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Egyptian fort until 1892, taken by the Arabs in July 1917"
+  },
+  {
+   "place": "Wadi Rum (1815)",
+   "lonLat": [
+    35.42,
+    29.58
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": null,
+   "why": "Bedouin desert until the Ottoman district of 1893"
+  },
+  {
+   "place": "Wadi Rum (1893)",
+   "lonLat": [
+    35.42,
+    29.58
+   ],
+   "years": [
+    1893,
+    1916
+   ],
+   "realm": "Turkey",
+   "why": "Bedouin desert until the Ottoman district of 1893"
+  },
+  {
+   "place": "Wadi Rum (1917)",
+   "lonLat": [
+    35.42,
+    29.58
+   ],
+   "years": [
+    1917,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "Bedouin desert until the Ottoman district of 1893"
+  },
+  {
+   "place": "Wadi Rum (1925)",
+   "lonLat": [
+    35.42,
+    29.58
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Bedouin desert until the Ottoman district of 1893",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Wadi Rum (1946)",
+   "lonLat": [
+    35.42,
+    29.58
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Bedouin desert until the Ottoman district of 1893"
+  },
+  {
+   "place": "Al-Jafr (1815)",
+   "lonLat": [
+    36.4,
+    30.3
+   ],
+   "years": [
+    1815,
+    1917
+   ],
+   "realm": null,
+   "why": "Land of the Howeitat"
+  },
+  {
+   "place": "Al-Jafr (1918)",
+   "lonLat": [
+    36.4,
+    30.3
+   ],
+   "years": [
+    1918,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "Land of the Howeitat"
+  },
+  {
+   "place": "Al-Jafr (1925)",
+   "lonLat": [
+    36.4,
+    30.3
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Land of the Howeitat",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Al-Jafr (1946)",
+   "lonLat": [
+    36.4,
+    30.3
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Land of the Howeitat"
+  },
+  {
+   "place": "Azraq (1815)",
+   "lonLat": [
+    36.82,
+    31.84
+   ],
+   "years": [
+    1815,
+    1921
+   ],
+   "realm": null,
+   "why": "Bedouin desert until Transjordan took Kaf"
+  },
+  {
+   "place": "Azraq (1922)",
+   "lonLat": [
+    36.82,
+    31.84
+   ],
+   "years": [
+    1922,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "Bedouin desert until Transjordan took Kaf",
+   "heldBy": [
+    {
+     "years": [
+      1922,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Azraq (1946)",
+   "lonLat": [
+    36.82,
+    31.84
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "Bedouin desert until Transjordan took Kaf"
+  },
+  {
+   "place": "Ruwayshid (1815)",
+   "lonLat": [
+    38.2,
+    32.5
+   ],
+   "years": [
+    1815,
+    1924
+   ],
+   "realm": null,
+   "why": "The corridor to Iraq, from the Hadda Agreement"
+  },
+  {
+   "place": "Ruwayshid (1925)",
+   "lonLat": [
+    38.2,
+    32.5
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "The corridor to Iraq, from the Hadda Agreement",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Ruwayshid (1946)",
+   "lonLat": [
+    38.2,
+    32.5
+   ],
+   "years": [
+    1946,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "The corridor to Iraq, from the Hadda Agreement"
+  },
+  {
+   "place": "Corner given to Jordan in 1984 (1932)",
+   "lonLat": [
+    39.22,
+    32.28
+   ],
+   "years": [
+    1932,
+    1940
+   ],
+   "realm": "Iraq",
+   "why": "On the Iraqi side of the straight line of 1932"
+  },
+  {
+   "place": "Corner given to Jordan in 1984 (1948)",
+   "lonLat": [
+    39.22,
+    32.28
+   ],
+   "years": [
+    1948,
+    1983
+   ],
+   "realm": "Iraq",
+   "why": "On the Iraqi side of the straight line of 1932"
+  },
+  {
+   "place": "Corner given to Jordan in 1984 (1984)",
+   "lonLat": [
+    39.22,
+    32.28
+   ],
+   "years": [
+    1984,
+    2026
+   ],
+   "realm": "Jordan",
+   "why": "On the Iraqi side of the straight line of 1932"
+  },
+  {
+   "place": "Corner given to Iraq in 1984 (1815)",
+   "lonLat": [
+    39.03,
+    32.42
+   ],
+   "years": [
+    1815,
+    1924
+   ],
+   "realm": null,
+   "why": "On the Jordanian side of the straight line of 1932"
+  },
+  {
+   "place": "Corner given to Iraq in 1984 (1925)",
+   "lonLat": [
+    39.03,
+    32.42
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "On the Jordanian side of the straight line of 1932",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Corner given to Iraq in 1984 (1946)",
+   "lonLat": [
+    39.03,
+    32.42
+   ],
+   "years": [
+    1946,
+    1983
+   ],
+   "realm": "Jordan",
+   "why": "On the Jordanian side of the straight line of 1932"
+  },
+  {
+   "place": "Corner given to Iraq in 1984 (1984)",
+   "lonLat": [
+    39.03,
+    32.42
+   ],
+   "years": [
+    1984,
+    2002
+   ],
+   "realm": "Iraq",
+   "why": "On the Jordanian side of the straight line of 1932"
+  },
+  {
+   "place": "Desert north of Tabuk (1815)",
+   "lonLat": [
+    37.0,
+    29.6
+   ],
+   "years": [
+    1815,
+    1917
+   ],
+   "realm": null,
+   "why": "On the Jordanian side of Britain’s line of 1925"
+  },
+  {
+   "place": "Desert north of Tabuk (1918)",
+   "lonLat": [
+    37.0,
+    29.6
+   ],
+   "years": [
+    1918,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "On the Jordanian side of Britain’s line of 1925"
+  },
+  {
+   "place": "Desert north of Tabuk (1925)",
+   "lonLat": [
+    37.0,
+    29.6
+   ],
+   "years": [
+    1925,
+    1945
+   ],
+   "realm": "Emirate of Transjordan",
+   "why": "On the Jordanian side of Britain’s line of 1925",
+   "heldBy": [
+    {
+     "years": [
+      1925,
+      1945
+     ],
+     "by": "League of Nations"
+    }
+   ]
+  },
+  {
+   "place": "Desert north of Tabuk (1946)",
+   "lonLat": [
+    37.0,
+    29.6
+   ],
+   "years": [
+    1946,
+    1964
+   ],
+   "realm": "Jordan",
+   "why": "On the Jordanian side of Britain’s line of 1925"
+  },
+  {
+   "place": "Desert north of Tabuk (1965)",
+   "lonLat": [
+    37.0,
+    29.6
+   ],
+   "years": [
+    1965,
+    2026
+   ],
+   "realm": "Saudi Arabia",
+   "why": "On the Jordanian side of Britain’s line of 1925"
+  },
+  {
+   "place": "Haql (1840)",
+   "lonLat": [
+    35.0,
+    29.2
+   ],
+   "years": [
+    1840,
+    1891
+   ],
+   "realm": "Turkey",
+   "why": "On the road of the Egyptian pilgrims",
+   "heldBy": [
+    {
+     "years": [
+      1840,
+      1891
+     ],
+     "by": "Egypt"
+    }
+   ]
+  },
+  {
+   "place": "Haql (1892)",
+   "lonLat": [
+    35.0,
+    29.2
+   ],
+   "years": [
+    1892,
+    1916
+   ],
+   "realm": "Turkey",
+   "why": "On the road of the Egyptian pilgrims"
+  },
+  {
+   "place": "Haql (1917)",
+   "lonLat": [
+    35.0,
+    29.2
+   ],
+   "years": [
+    1917,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "On the road of the Egyptian pilgrims"
+  },
+  {
+   "place": "Haql (1925)",
+   "lonLat": [
+    35.0,
+    29.2
+   ],
+   "years": [
+    1925,
+    2026
+   ],
+   "realm": "Saudi Arabia",
+   "why": "On the road of the Egyptian pilgrims"
+  },
+  {
+   "place": "Railway north of Tabuk (1840)",
+   "lonLat": [
+    36.15,
+    28.95
+   ],
+   "years": [
+    1840,
+    1917
+   ],
+   "realm": "Turkey",
+   "why": "Between Mudawwara and Tabuk"
+  },
+  {
+   "place": "Railway north of Tabuk (1918)",
+   "lonLat": [
+    36.15,
+    28.95
+   ],
+   "years": [
+    1918,
+    1924
+   ],
+   "realm": "Kingdom of Hejaz",
+   "why": "Between Mudawwara and Tabuk"
+  },
+  {
+   "place": "Railway north of Tabuk (1925)",
+   "lonLat": [
+    36.15,
+    28.95
+   ],
+   "years": [
+    1925,
+    2026
+   ],
+   "realm": "Saudi Arabia",
+   "why": "Between Mudawwara and Tabuk"
   }
  ]
 }
