@@ -92,7 +92,6 @@
     "btog-volta",
     "btog-northern",
     "btog-upper-east",
-    "SDN",
     "SDS",
     "ERI",
     "ETH"
@@ -1870,7 +1869,6 @@
    "before": [
     {
      "pieces": [
-      "SDN",
       "SDS"
      ],
      "owner": "Anglo-Egyptian Sudan",
@@ -3142,31 +3140,6 @@
    ]
   },
   {
-   "date": "1916-05-23",
-   "what": "Anglo-Egyptian troops take El Fasher: the Sultanate of Darfur is joined to the Sudan",
-   "source": {
-    "title": "Invasion of Darfur (1916) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Invasion_of_Darfur_(1916)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-881",
-      "SDN-5858",
-      "SDN-5859",
-      "SDN-5856",
-      "SDN-5857"
-     ],
-     "owner": "Sultanate of Darfur",
-     "source": {
-      "title": "Sultanate of Darfur (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Darfur"
-     }
-    }
-   ]
-  },
-  {
    "date": "1916-02-18",
    "what": "The last German garrison in Kamerun, at Mora, surrenders",
    "source": {
@@ -3904,28 +3877,6 @@
    ]
   },
   {
-   "date": "1899-11-24",
-   "what": "The Khalifa is killed at Umm Diwaykarat: Kordofan, the last Mahdist land, falls to the Anglo-Egyptian army",
-   "source": {
-    "title": "Battle of Umm Diwaykarat (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Umm_Diwaykarat"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDN-882",
-      "SDN-883"
-     ],
-     "owner": "Mahdist State",
-     "source": {
-      "title": "Mahdist State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
-     }
-    }
-   ]
-  },
-  {
    "date": "1899-09-01",
    "what": "The Dervish rising of Mohammed Abdullah Hassan takes the Nugaal valley out of British hands",
    "source": {
@@ -4007,66 +3958,6 @@
       "url": "https://en.wikipedia.org/wiki/Lado_Enclave"
      },
      "territory": "Lado Enclave"
-    },
-    {
-     "pieces": [
-      "SDN-878",
-      "SDN-877",
-      "SDN-874",
-      "SDN-875",
-      "SDN-879",
-      "SDN-880",
-      "SDN-148",
-      "SDN-876",
-      "SDN-884",
-      "SDN-149",
-      "suakin"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Mahdist War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1882-09-13",
-      "note": "Occupied by British troops since 1882 (Tel el-Kebir); the khedive remained a vassal of the Ottoman sultan",
-      "source": {
-       "title": "British occupation of Egypt (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/British_occupation_of_Egypt"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1898-09-02",
-   "what": "Kitchener’s army destroys the Mahdist army at Omdurman and takes Khartoum; Ali Dinar retakes Darfur",
-   "source": {
-    "title": "Battle of Omdurman (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Omdurman"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SDN-874",
-      "SDN-875",
-      "SDN-879",
-      "SDN-880",
-      "SDN-148",
-      "SDN-876",
-      "SDN-5856",
-      "SDN-5857",
-      "SDN-5858",
-      "SDN-5859",
-      "SDN-881"
-     ],
-     "owner": "Mahdist State",
-     "source": {
-      "title": "Mahdist State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
-     }
     }
    ]
   },
@@ -4122,28 +4013,6 @@
    ]
   },
   {
-   "date": "1897-12-25",
-   "what": "Italy hands Kassala over to Egypt",
-   "source": {
-    "title": "Kassala (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kassala"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-884"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Eritrea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Eritrea"
-     },
-     "territory": "Italian Eritrea"
-    }
-   ]
-  },
-  {
    "date": "1897-10-20",
    "what": "Robert Coryndon arrives as the company’s resident with Lewanika: Barotseland comes under British South Africa Company rule",
    "source": {
@@ -4174,27 +4043,6 @@
      "source": {
       "title": "North-Western Rhodesia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/North-Western_Rhodesia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1897-09-06",
-   "what": "Anglo-Egyptian forces take Berber, after Abu Hamed in August",
-   "source": {
-    "title": "Mahdist War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDN-877"
-     ],
-     "owner": "Mahdist State",
-     "source": {
-      "title": "Mahdist State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
      }
     }
    ]
@@ -4310,27 +4158,6 @@
       "url": "https://en.wikipedia.org/wiki/Togoland"
      },
      "territory": "Togoland"
-    }
-   ]
-  },
-  {
-   "date": "1896-09-23",
-   "what": "Anglo-Egyptian forces retake Dongola",
-   "source": {
-    "title": "Dongola Expedition (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dongola_Expedition"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SDN-878"
-     ],
-     "owner": "Mahdist State",
-     "source": {
-      "title": "Mahdist State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
-     }
     }
    ]
   },
@@ -4525,27 +4352,6 @@
      "source": {
       "title": "Weihaiwei under British rule (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Weihaiwei_under_British_rule"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1894-07-17",
-   "what": "Italian troops take Kassala from the Mahdists",
-   "source": {
-    "title": "Battle of Kassala (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Kassala"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-884"
-     ],
-     "owner": "Mahdist State",
-     "source": {
-      "title": "Mahdist State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
      }
     }
    ]
@@ -5204,70 +5010,6 @@
    ]
   },
   {
-   "date": "1885-08-14",
-   "what": "Sennar falls to the Mahdists",
-   "source": {
-    "title": "Mahdist War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDN-880",
-      "SDN-148"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Mahdist War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-07-30",
-   "what": "Kassala falls to the Mahdists after a long siege",
-   "source": {
-    "title": "Mahdist War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-884"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Mahdist War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-07-01",
-   "what": "The Anglo-Egyptian army leaves Dongola after the failed Gordon relief expedition",
-   "source": {
-    "title": "Nile Expedition (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Nile_Expedition"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SDN-878"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Nile Expedition (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nile_Expedition"
-     }
-    }
-   ]
-  },
-  {
    "date": "1885-06-05",
    "what": "Britain declares the Oil Rivers Protectorate on the Niger delta",
    "source": {
@@ -5379,29 +5121,6 @@
    ]
   },
   {
-   "date": "1885-01-26",
-   "what": "Khartoum falls to the Mahdi and Gordon is killed",
-   "source": {
-    "title": "Siege of Khartoum (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Siege_of_Khartoum"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDN-874",
-      "SDN-875",
-      "SDN-879"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Siege of Khartoum (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Siege_of_Khartoum"
-     }
-    }
-   ]
-  },
-  {
    "date": "1884-07-14",
    "what": "The first British protection treaties are signed with the Somali clans as Egypt leaves the coast",
    "source": {
@@ -5419,28 +5138,6 @@
      "source": {
       "title": "British Somaliland (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1884-05-26",
-   "what": "Berber falls to the Mahdists",
-   "source": {
-    "title": "Mahdist War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDN-877",
-      "SDN-876"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Mahdist War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_War"
      }
     }
    ]
@@ -5468,75 +5165,6 @@
      "source": {
       "title": "Mahdist War (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1883-12-23",
-   "what": "Slatin surrenders Darfur to the Mahdists",
-   "source": {
-    "title": "Mahdist War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-5856",
-      "SDN-5857",
-      "SDN-5858",
-      "SDN-5859",
-      "SDN-881"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Mahdist War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1883-01-19",
-   "what": "El Obeid falls to the Mahdi: Kordofan is lost to Egypt",
-   "source": {
-    "title": "Siege of El Obeid (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Siege_of_El_Obeid"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-882",
-      "SDN-883"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Siege of El Obeid (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Siege_of_El_Obeid"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1882-09-13",
-   "what": "British troops defeat Urabi at Tel el-Kebir and occupy Egypt",
-   "source": {
-    "title": "Anglo-Egyptian War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDN-149",
-      "suakin"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Khedivate of Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
      }
     }
    ]
@@ -5604,31 +5232,6 @@
      "source": {
       "title": "Somali clans (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Somali_clans"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1874-11-02",
-   "what": "Al-Zubayr Rahma Mansur takes El Fasher: Darfur is annexed to the Egyptian Sudan",
-   "source": {
-    "title": "Sultanate of Darfur (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Darfur"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDN-5856",
-      "SDN-5857",
-      "SDN-5858",
-      "SDN-5859",
-      "SDN-881"
-     ],
-     "owner": "Sultanate of Darfur",
-     "source": {
-      "title": "Sultanate of Darfur (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Darfur"
      }
     }
    ]
@@ -5780,8 +5383,7 @@
    "before": [
     {
      "pieces": [
-      "massawa",
-      "suakin"
+      "massawa"
      ],
      "owner": "Turkey",
      "source": {
