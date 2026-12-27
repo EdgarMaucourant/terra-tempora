@@ -109,15 +109,6 @@
   },
   {
    "pieces": [
-    "EGY-1558",
-    "EGY-1557",
-    "EGY"
-   ],
-   "from": 1815,
-   "why": "Egypt, a British protectorate until 1922 and part of the United Arab Republic in 1958-61"
-  },
-  {
-   "pieces": [
     "GRC-2883",
     "kythira"
    ],
@@ -1446,27 +1437,6 @@
    ]
   },
   {
-   "date": "1961-09-28",
-   "what": "Syria leaves the United Arab Republic; Egypt keeps the name until 1971",
-   "source": {
-    "title": "United Arab Republic (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "EGY"
-     ],
-     "owner": "United Arab Republic",
-     "source": {
-      "title": "United Arab Republic (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
-     }
-    }
-   ]
-  },
-  {
    "date": "1961-06-18",
    "what": "Fuvahmulah rises against Malé again and rejoins the United Suvadive Republic",
    "source": {
@@ -1712,27 +1682,6 @@
       "url": "https://en.wikipedia.org/wiki/Maldives"
      },
      "territory": "Maldives"
-    }
-   ]
-  },
-  {
-   "date": "1958-02-22",
-   "what": "Egypt and Syria unite as the United Arab Republic",
-   "source": {
-    "title": "United Arab Republic (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Arab_Republic"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "EGY"
-     ],
-     "owner": "Egypt",
-     "source": {
-      "title": "Republic of Egypt (1953–1958) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Republic_of_Egypt_(1953–1958)"
-     }
     }
    ]
   },
@@ -2924,28 +2873,6 @@
    ]
   },
   {
-   "date": "1922-02-28",
-   "what": "The United Kingdom ends its protectorate over Egypt, which becomes a kingdom",
-   "source": {
-    "title": "Unilateral Declaration of Egyptian Independence (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Unilateral_Declaration_of_Egyptian_Independence"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "EGY"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Sultanate of Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Egypt"
-     },
-     "territory": "Sultanate of Egypt"
-    }
-   ]
-  },
-  {
    "date": "1920-07-23",
    "what": "The East Africa Protectorate becomes the Kenya Colony and Protectorate",
    "source": {
@@ -3172,41 +3099,6 @@
    ]
   },
   {
-   "date": "1916-12-21",
-   "what": "British forces enter El Arish and clear the Ottoman army from Sinai",
-   "source": {
-    "title": "Battle of Magdhaba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Magdhaba"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "EGY-1558",
-      "abu-ageila",
-      "sinai-passes",
-      "el-arish",
-      "sinai-centre"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Sinai and Palestine campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sinai_and_Palestine_campaign"
-     },
-     "territory": "Sultanate of Egypt",
-     "hatch": {
-      "by": "Turkey",
-      "since": "1914-12-01",
-      "note": "Held by Ottoman troops from late 1914, after the British fell back to the Suez Canal, until December 1916",
-      "source": {
-       "title": "Sinai and Palestine campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Sinai_and_Palestine_campaign"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1916-09-04",
    "what": "British forces take Dar es Salaam; most of German East Africa is now in Allied hands",
    "source": {
@@ -3296,70 +3188,6 @@
       "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
      },
      "territory": "Kamerun"
-    }
-   ]
-  },
-  {
-   "date": "1914-12-18",
-   "what": "The United Kingdom makes Egypt a protectorate and deposes the khedive; Egypt is cut off from the Ottoman Empire",
-   "source": {
-    "title": "Sultanate of Egypt (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Egypt"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "EGY"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Khedivate of Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1882-09-13",
-      "note": "Occupied by British troops since 1882 (Tel el-Kebir); the khedive remained a vassal of the Ottoman sultan",
-      "source": {
-       "title": "British occupation of Egypt (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/British_occupation_of_Egypt"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1914-12-01",
-   "what": "Ottoman troops cross Sinai to El Arish as the British fall back to the Suez Canal",
-   "source": {
-    "title": "Raid on the Suez Canal (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Raid_on_the_Suez_Canal"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "EGY-1558",
-      "abu-ageila",
-      "sinai-passes",
-      "el-arish",
-      "sinai-centre"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Khedivate of Egypt (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1882-09-13",
-      "note": "Occupied by British troops since 1882 (Tel el-Kebir); the khedive remained a vassal of the Ottoman sultan",
-      "source": {
-       "title": "British occupation of Egypt (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/British_occupation_of_Egypt"
-      }
-     }
     }
    ]
   },
@@ -5702,14 +5530,8 @@
    "before": [
     {
      "pieces": [
-      "EGY",
-      "EGY-1558",
       "SDN-149",
-      "suakin",
-      "abu-ageila",
-      "sinai-passes",
-      "el-arish",
-      "sinai-centre"
+      "suakin"
      ],
      "owner": "Khedivate of Egypt",
      "source": {
