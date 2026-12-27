@@ -9058,7 +9058,31 @@
   "wikipedia": "Palau",
   "wikidata": "Q695",
   "fr": "Palaos",
-  "es": "Palaos"
+  "es": "Palaos",
+  "periods": [
+   {
+    "from": "1981-01-01",
+    "name": "Palau",
+    "wikipedia": "Constitution of Palau",
+    "fr": "Palaos",
+    "es": "Palaos",
+    "detail": "Self-governing republic under US trusteeship",
+    "detailFr": "République autonome sous tutelle américaine",
+    "detailEs": "República autónoma bajo fideicomiso estadounidense",
+    "note": "Voters elect the president and a congress of two houses, and each of the sixteen states has its own government. The United States keeps control of defence and foreign affairs"
+   },
+   {
+    "from": "1994-10-01",
+    "name": "Palau",
+    "wikipedia": "Politics of Palau",
+    "fr": "Palaos",
+    "es": "Palaos",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Voters elect the president, who leads both the state and the government. A council of the sixteen traditional chiefs advises the president. The United States sees to defence under the Compact of Free Association"
+   }
+  ]
  },
  "Palestine": {
   "wikipedia": "Palestine",
@@ -21032,5 +21056,55 @@
     "note": "The king, the tokosra, lives behind stone walls on the islet of Lelu, holds all the land and names the chiefs under him"
    }
   ]
+ },
+ "Chiefs of Koror": {
+  "wikipedia": "Koror",
+  "fr": "Chefs de Koror",
+  "es": "Jefes de Koror",
+  "notACountry": true,
+  "note": "Koror and the islands south of it, Peleliu and Angaur. Foreign ships call here first, and Koror gets guns before its rivals",
+  "indigenous": true,
+  "periods": [
+   {
+    "from": "1815-01-01",
+    "name": "Chiefs of Koror",
+    "wikipedia": "Traditional chiefs of Palau",
+    "fr": "Chefs de Koror",
+    "es": "Jefes de Koror",
+    "detail": "Alliance of villages under the ibedul",
+    "detailFr": "Alliance de villages sous l’ibedul",
+    "detailEs": "Alianza de aldeas bajo el ibedul",
+    "note": "The ibedul, high chief of Koror, leads one of the two great alliances of Palau. Foreigners call him king, but he does not rule all of the islands"
+   }
+  ]
+ },
+ "Chiefs of Babeldaob": {
+  "wikipedia": "Babeldaob",
+  "fr": "Chefs de Babeldaob",
+  "es": "Jefes de Babeldaob",
+  "notACountry": true,
+  "note": "The largest island of Palau, with Kayangel to its north. Its villages belong to rival alliances",
+  "indigenous": true,
+  "periods": [
+   {
+    "from": "1815-01-01",
+    "name": "Chiefs of Babeldaob",
+    "wikipedia": "Melekeok",
+    "fr": "Chefs de Babeldaob",
+    "es": "Jefes de Babeldaob",
+    "detail": "Rival alliances of villages",
+    "detailFr": "Alliances rivales de villages",
+    "detailEs": "Alianzas rivales de aldeas",
+    "note": "The reklai of Melekeok leads the alliance of the east coast, with Ngiwal and Ngchesar, against Koror. Others, such as Ngeremlengui in the west, follow their own chiefs and change sides"
+   }
+  ]
+ },
+ "Peoples of Sonsorol and Tobi": {
+  "wikipedia": "Southwest Islands (Palau)",
+  "fr": "Peuples de Sonsorol et de Tobi",
+  "es": "Pueblos de Sonsorol y Tobi",
+  "notACountry": true,
+  "note": "Small low islands far south-west of Palau, each with its own chief. Their languages are close to those of the atolls near Yap and Chuuk, not to Palauan",
+  "indigenous": true
  }
 }

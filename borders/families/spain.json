@@ -28,11 +28,10 @@
   },
   {
    "pieces": [
-    "PLW",
     "MNP"
    ],
    "from": 1815,
-   "why": "Palau and the Northern Mariana Islands: Spanish until 1899, then German, Japanese (a League of Nations mandate) and a US-administered UN trust territory"
+   "why": "The Northern Mariana Islands: Spanish until 1899, then German, Japanese (a League of Nations mandate) and a US-administered UN trust territory"
   },
   {
    "pieces": [
@@ -50,38 +49,6 @@
   }
  ],
  "changes": [
-  {
-   "date": "1994-10-01",
-   "what": "Palau becomes independent in free association with the United States, ending the last UN trust territory",
-   "source": {
-    "title": "Palau (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Palau"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "PLW"
-     ],
-     "owner": "United States",
-     "source": {
-      "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
-     },
-     "territory": "Trust Territory of the Pacific Islands",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1947-07-18",
-      "note": "A UN strategic trust territory administered by the United States from 18 July 1947",
-      "source": {
-       "title": "Trust Territory of the Pacific Islands (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_the_Pacific_Islands"
-      },
-      "trust": true
-     }
-    }
-   ]
-  },
   {
    "date": "1986-11-03",
    "what": "The trusteeship ends for the Federated States of Micronesia, independent in free association with the United States, and for the Northern Mariana Islands, a US commonwealth",
@@ -300,29 +267,6 @@
     },
     {
      "pieces": [
-      "PLW-5258",
-      "PLW-5246"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "United States",
-      "since": "1944-11-27",
-      "note": "Peleliu and Angaur, taken by US forces in September-November 1944",
-      "source": {
-       "title": "Mariana and Palau Islands campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mariana_and_Palau_Islands_campaign"
-      },
-      "occupied": true
-     }
-    },
-    {
-     "pieces": [
-      "PLW",
       "MNP-4937",
       "MNP-4940"
      ],
@@ -347,7 +291,7 @@
   },
   {
    "date": "1945-09-02",
-   "what": "Japan surrenders; its garrisons on the islands the US had bypassed (Chuuk, Pohnpei, Yap, Palau, Rota) give up",
+   "what": "Japan surrenders; its garrison on Rota, which the US had bypassed, gives up",
    "source": {
     "title": "Surrender of Japan (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Surrender_of_Japan"
@@ -356,7 +300,6 @@
    "before": [
     {
      "pieces": [
-      "PLW",
       "MNP-4937",
       "MNP-4940"
      ],
@@ -418,62 +361,6 @@
        "url": "https://en.wikipedia.org/wiki/Mariana_and_Palau_Islands_campaign"
       },
       "occupied": true
-     }
-    },
-    {
-     "pieces": [
-      "PLW-5258",
-      "PLW-5246"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "United States",
-      "since": "1944-11-27",
-      "note": "Peleliu and Angaur, taken by US forces in September-November 1944",
-      "source": {
-       "title": "Mariana and Palau Islands campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Mariana_and_Palau_Islands_campaign"
-      },
-      "occupied": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1944-11-27",
-   "what": "US forces complete the capture of Peleliu and Angaur in Palau",
-   "source": {
-    "title": "Battle of Peleliu (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Peleliu"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "PLW-5258",
-      "PLW-5246"
-     ],
-     "owner": "Japan",
-     "source": {
-      "title": "South Seas Mandate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-     },
-     "territory": "South Seas Mandate",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "note": "Administered by Japan under a League of Nations class C mandate, given out under the Treaty of Versailles",
-      "source": {
-       "title": "South Seas Mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/South_Seas_Mandate"
-      },
-      "trust": true,
-      "confirmed": "1920-12-17"
      }
     }
    ]
@@ -3008,7 +2895,6 @@
    "before": [
     {
      "pieces": [
-      "PLW",
       "MNP"
      ],
      "owner": "Germany",
@@ -3041,7 +2927,6 @@
    "before": [
     {
      "pieces": [
-      "PLW",
       "MNP"
      ],
      "owner": "Germany",
@@ -3088,7 +2973,6 @@
    "before": [
     {
      "pieces": [
-      "PLW",
       "MNP"
      ],
      "owner": "Spain",
@@ -3205,27 +3089,6 @@
       "url": "https://en.wikipedia.org/wiki/Spanish_East_Indies"
      },
      "territory": "Spanish East Indies"
-    }
-   ]
-  },
-  {
-   "date": "1885-12-17",
-   "what": "After papal mediation in the Carolines Question, Germany recognises Spanish sovereignty over the Caroline Islands and Palau, which Spain then occupies",
-   "source": {
-    "title": "Carolines Question (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Carolines_Question"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "PLW"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Carolines Question (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Carolines_Question"
-     }
     }
    ]
   },
