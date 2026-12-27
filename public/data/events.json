@@ -3199,7 +3199,9 @@
     "spanish-morocco",
     "french-morocco",
     "spain",
-    "france"
+    "france",
+    "rif-republic",
+    "rif-tribes"
    ],
    "summary": "The Berber tribes of the Rif, led by Abd el-Krim, rise against Spain and crush its army at Annual in 1921, then found a Republic of the Rif. In 1925 they attack the French zone; France sends Marshal Pétain with a large army and, with Spain, which lands at Al Hoceima, defeats them. Abd el-Krim surrenders to the French in May 1926.",
    "wikipedia": "Rif_War",
@@ -3358,7 +3360,8 @@
    "civs": [
     "ifni",
     "french-morocco",
-    "spain"
+    "spain",
+    "ait-ba-amrane"
    ],
    "summary": "Morocco promised Spain a fishing post on this coast in 1860, and France recognised Ifni as Spanish in 1912, but Spain had never gone there. In April 1934 Colonel Fernando Osvaldo Capaz lands with a few men and takes possession of Ifni peacefully, after talks with the local tribes. Spain founds Sidi Ifni and keeps the enclave until 1969.",
    "wikipedia": "Ifni",
@@ -3501,7 +3504,8 @@
    "civs": [
     "french-morocco",
     "morocco",
-    "france"
+    "france",
+    "zaian-confederation"
    ],
    "summary": "In 1914 France takes Khénifra, the stronghold of the Zayanes, a Berber confederation of the Middle Atlas led by Mouha ou Hammou Zayani. In November, at El Herri, the Berbers kill over 600 French soldiers. Although France needs its troops in Europe, General Lyautey holds on to his posts in Morocco throughout the world war. Mouha ou Hammou is killed in 1921, and most Zayanes then submit.",
    "wikipedia": "Zaian_War",
@@ -12532,7 +12536,8 @@
    ],
    "civs": [
     "spain",
-    "cape-juby"
+    "cape-juby",
+    "tekna"
    ],
    "summary": "Assigned to Spain in 1912 as the southern zone of its Moroccan protectorate, Cape Juby is occupied on 29 July 1916 by Colonel Francisco Bens, who founds the post later named Villa Bens. Its airfield becomes a stop on the French airmail line to Dakar.",
    "wikipedia": "Cape_Juby",
@@ -12698,7 +12703,8 @@
    ],
    "civs": [
     "spain",
-    "morocco"
+    "morocco",
+    "rif-tribes"
    ],
    "summary": "In July 1909 Rif tribesmen attack the workers of a Spanish mining railway near Melilla, and Spain calls up reservists, many of them fathers from Barcelona. Their departure sets off the Tragic Week in Barcelona, a week of riots and burnt churches, harshly put down. Spain loses over a thousand men at the Barranco del Lobo before taking the hills around Melilla, and the execution of the educator Francisco Ferrer brings down Maura's government.",
    "wikipedia": "Second_Melillan_campaign",
@@ -50962,6 +50968,280 @@
    "summary": "On 12 July 1978 Palau votes by 55% against joining the Federated States of Micronesia. It writes a constitution of its own, which bans nuclear weapons. The United States objects, and it takes three referendums before the text is settled in July 1980. It comes into force on 1 January 1981, and Haruo Remeliik is the first president. Palau now governs itself, but the United States keeps control of defence and foreign affairs under the UN trusteeship. The quarrel over nuclear weapons delays independence until 1994.",
    "wikipedia": "Constitution_of_Palau",
    "search": "Republic of Palau constitution 1 January 1981 self-government Haruo Remeliik first president referendum 12 July 1978 Micronesia rejected 9 July 1979 nuclear-free constitution"
+  },
+  {
+   "id": "morocco-holds-tlemcen-1830",
+   "kind": "empire",
+   "year": 1830,
+   "to": 1832,
+   "title": "Tlemcen turns to the sultan of Morocco, 1830 – 1832",
+   "place": "Tlemcen",
+   "lonLat": [
+    -1.32,
+    34.88
+   ],
+   "civs": [
+    "morocco",
+    "regency-of-algiers",
+    "france"
+   ],
+   "summary": "Algiers falls to the French in July 1830 and the Ottoman regency collapses. Fearing chaos, the people of Tlemcen, close to the Moroccan border, ask Sultan Abd al-Rahman for protection. In October he sends a young relative, Moulay Ali, to govern the city, but part of the garrison holds out in the citadel. The sultan’s troops plunder the country, and France threatens war. By spring 1832 Morocco has called its men back. That year the tribes of the region choose their own leader, Abd al-Qadir.",
+   "wikipedia": "Tlemcen",
+   "search": "Tlemcen Morocco occupation 1830 1832 Abd al-Rahman Moulay Ali regency of Algiers fall Kouloughlis Mechouar"
+  },
+  {
+   "id": "treaty-of-lalla-maghnia-1845",
+   "kind": "treaty",
+   "year": 1845,
+   "title": "The Treaty of Lalla Maghnia draws a border, March 1845",
+   "place": "Lalla Maghnia",
+   "lonLat": [
+    -2.1,
+    34.2
+   ],
+   "civs": [
+    "morocco",
+    "france",
+    "french-algeria"
+   ],
+   "summary": "After its defeat at Isly, Morocco agrees on a border with French Algeria. The treaty of 18 March 1845 fixes a line for about 165 km only, from the Mediterranean to the pass of Teniet el-Sassi. Further south it just shares out tribes and villages: Figuig and Ich go to Morocco. The desert beyond is called uninhabitable and left without a border. France later uses that gap to advance, and independent Morocco and Algeria fight over it in 1963.",
+   "wikipedia": "Algeria–Morocco_border",
+   "search": "Treaty of Lalla Maghnia 18 March 1845 border Morocco Algeria Teniet el-Sassi Figuig Ich"
+  },
+  {
+   "id": "hassan-i-sous-expeditions-1882",
+   "kind": "empire",
+   "year": 1882,
+   "to": 1886,
+   "title": "Sultan Hassan I takes the Sous in hand, 1882 – 1886",
+   "place": "Tiznit",
+   "lonLat": [
+    -9.73,
+    29.7
+   ],
+   "civs": [
+    "morocco",
+    "kingdom-of-tazeroualt",
+    "wad-noun",
+    "sous-tribes"
+   ],
+   "summary": "The Sous and the lands south of it obey the sultan only in name. The house of Iligh and the sheikhs of Wad Noun trade with Europeans on their own account, and Hassan I fears that a foreign power will settle on the coast. In 1882 he leads his army over the Atlas, names new caids and fortifies Tiznit. In 1886 he comes back, marches on to Guelmim and builds a fort there. Local chiefs keep their power, now as the sultan’s officials.",
+   "wikipedia": "Sous_expedition",
+   "search": "Hassan I Sous expedition 1882 1886 Tiznit Tazeroualt Iligh Husayn Guelmim Wad Noun Beyrouk caid"
+  },
+  {
+   "id": "sultan-buys-cape-juby-1895",
+   "kind": "treaty",
+   "year": 1895,
+   "title": "Morocco buys out the British at Cape Juby, 1895",
+   "place": "Cape Juby (Tarfaya)",
+   "lonLat": [
+    -12.9,
+    27.94
+   ],
+   "civs": [
+    "morocco",
+    "united-kingdom",
+    "tekna"
+   ],
+   "summary": "Around 1880 a Scottish trader, Donald Mackenzie, sets up a post at Cape Juby to draw the caravans of the Sahara to the sea. It never pays, and the sultan sees it as a threat. In March 1895 Morocco buys the buildings for £50,000. In return Britain agrees that no one may claim the coast between the Dra and Cape Bojador without the sultan’s consent. A Moroccan official moves in, but the Tekna tribes stay masters of the desert behind.",
+   "wikipedia": "Tarfaya",
+   "search": "Cape Juby treaty 13 March 1895 Donald Mackenzie North West Africa Company Port Victoria Casa del Mar Morocco Britain"
+  },
+  {
+   "id": "bou-hmara-rebellion-1902",
+   "kind": "war",
+   "year": 1902,
+   "to": 1909,
+   "title": "Bou Hmara sets up a rival sultanate, 1902 – 1909",
+   "place": "Taza",
+   "lonLat": [
+    -3.7,
+    34.25
+   ],
+   "civs": [
+    "morocco",
+    "bou-hmara",
+    "rif-tribes"
+   ],
+   "summary": "In late 1902 a man riding a donkey wins over the tribes around Taza by claiming to be the elder brother of Sultan Abdelaziz. He is Jilali ben Driss, a former official, and people call him Bou Hmara, the man with the she-donkey. From Taza and Selouane he rules the north-east and beats the sultan’s armies. He then sells mines near Melilla to foreign companies, and the tribes of the Rif drive him out in 1908. The new sultan captures him in August 1909 and has him put to death in Fez.",
+   "wikipedia": "Bou_Hmara",
+   "search": "Bou Hmara El Rogui Jilali Zerhouni Taza Selouane 1902 1909 pretender Abdelaziz Abd al-Hafid mining concessions Melilla"
+  },
+  {
+   "id": "hafidiya-1907",
+   "kind": "empire",
+   "year": 1907,
+   "to": 1908,
+   "title": "Abd al-Hafid overthrows his brother, 1907 – 1908",
+   "place": "Marrakesh",
+   "lonLat": [
+    -7.99,
+    31.63
+   ],
+   "civs": [
+    "morocco",
+    "france"
+   ],
+   "summary": "Sultan Abdelaziz has agreed to foreign control of Morocco’s ports and finances, and French troops hold Oujda and Casablanca. On 16 August 1907 his brother Abd al-Hafid is proclaimed sultan in Marrakesh, with the backing of Madani El Glaoui, a lord of the High Atlas. The scholars of Fez follow in January 1908. Abdelaziz is beaten near Marrakesh on 19 August 1908 and gives up the throne. The new sultan has promised to drive out the French; four years later he signs their protectorate.",
+   "wikipedia": "Hafidiya",
+   "search": "Hafidiya Abd al-Hafid Abdelaziz Marrakesh 16 August 1907 Madani El Glaoui 19 August 1908 civil war sultan"
+  },
+  {
+   "id": "ahmed-al-hiba-1912",
+   "kind": "war",
+   "year": 1912,
+   "to": 1913,
+   "title": "Ahmed al-Hiba, the sultan of the south, 1912 – 1913",
+   "place": "Taroudant",
+   "lonLat": [
+    -8.88,
+    30.47
+   ],
+   "civs": [
+    "morocco",
+    "ahmed-al-hiba",
+    "france",
+    "french-morocco"
+   ],
+   "summary": "When the sultan accepts the French protectorate, Ahmed al-Hiba, son of the Saharan religious leader Ma al-Aynayn, has himself proclaimed sultan at Tiznit. The tribes of the south join him, and on 18 August 1912 he enters Marrakesh. Colonel Mangin’s cannon and machine guns break his army at Sidi Bou Othman on 6 September. He falls back on Taroudant, which the caids allied to France take from him in January 1913. He fights on from the Anti-Atlas until his death in 1919.",
+   "wikipedia": "Ahmed_al-Hiba",
+   "search": "Ahmed al-Hiba Blue Sultan Tiznit Marrakesh Sidi Bou Othman 6 September 1912 Mangin Taroudant Ma al-Aynayn"
+  },
+  {
+   "id": "french-lose-tafilalt-1918",
+   "kind": "war",
+   "year": 1918,
+   "to": 1932,
+   "title": "The French lose the Tafilalt, 1918 – 1932",
+   "place": "Rissani, in the Tafilalt",
+   "lonLat": [
+    -4.26,
+    31.28
+   ],
+   "civs": [
+    "french-morocco",
+    "tafilalt-belkacem-ngadi",
+    "france"
+   ],
+   "summary": "The Tafilalt, a great oasis on the edge of the desert, is the home of Morocco’s royal family. French soldiers settle there in late 1917, but the oasis and the Aït Atta rise against them in the summer of 1918 and they pull out in October. Power passes to Belkacem Ngadi, who rules the palm groves for more than thirteen years. On 15 January 1932 General Giraud’s troops, with planes and armoured cars, take the oasis back. Ngadi escapes into the desert.",
+   "wikipedia": "Tafilalt",
+   "search": "Tafilalt Tafilalet Belkacem Ngadi 1918 evacuation Tighmart 15 January 1932 Giraud Rissani"
+  },
+  {
+   "id": "battle-of-bougafer-1933",
+   "kind": "war",
+   "year": 1933,
+   "title": "The last tribes of the High Atlas submit, 1933",
+   "place": "Jebel Saghro",
+   "lonLat": [
+    -5.75,
+    31.15
+   ],
+   "civs": [
+    "french-morocco",
+    "ait-atta",
+    "ait-yafelman",
+    "france"
+   ],
+   "summary": "In February 1933 the Aït Atta, led by Assou Oubasslam, entrench themselves with their families on the peaks of Bougafer in Jebel Saghro. A few hundred or thousand fighters hold off a large French army with artillery and planes for six weeks. Hunger and thirst force them to surrender on 25 March, on terms that let them keep their customs. In August and September the last strongholds of the High Atlas, Jebel Baddou and the Koucer plateau, fall as well.",
+   "wikipedia": "Assou_Oubasslam",
+   "search": "Bougafer Bou Gafer Assou Oubasslam Aït Atta Saghro 13 February 25 March 1933 Baddou Koucer High Atlas Huré Catroux Giraud"
+  },
+  {
+   "id": "anti-atlas-campaign-1934",
+   "kind": "empire",
+   "year": 1934,
+   "title": "The Anti-Atlas falls: the French conquest of Morocco ends, 1934",
+   "place": "Anti-Atlas",
+   "lonLat": [
+    -8.6,
+    29.75
+   ],
+   "civs": [
+    "french-morocco",
+    "tribes-of-the-anti-atlas",
+    "tekna",
+    "france"
+   ],
+   "summary": "The mountains and oases of the far south have kept France out for more than twenty years. Merebbi Rebbo, brother of Ahmed al-Hiba, leads them from the village of Kerdous. In February 1934 two French army groups move in with trucks, armoured vehicles and planes. One of them goes round the mountains through the desert, by Akka, and enters Guelmim on 6 March. The tribes surrender one after another and Merebbi Rebbo flees to the Spanish zone. France’s conquest, begun at Oujda in 1907, is over.",
+   "wikipedia": "French_conquest_of_Morocco",
+   "search": "Anti-Atlas campaign February March 1934 Huré Giraud Catroux Akka Goulimine 6 March 1934 Kerdous Merebbi Rebbo"
+  },
+  {
+   "id": "mohammed-v-deposed-1953",
+   "kind": "empire",
+   "year": 1953,
+   "to": 1955,
+   "title": "France deposes Sultan Mohammed V, 1953 – 1955",
+   "place": "Rabat",
+   "lonLat": [
+    -6.6,
+    33.75
+   ],
+   "civs": [
+    "french-morocco",
+    "morocco",
+    "france"
+   ],
+   "summary": "Sultan Mohammed V backs the independence movement and refuses to sign France’s decrees. On 20 August 1953 the resident-general, with the help of Thami El Glaoui, the pasha of Marrakesh, removes him and sends him with his family to Corsica, then Madagascar. An elderly relative, Mohammed Ben Arafa, takes his place, but few Moroccans accept him. Attacks and strikes spread. Ben Arafa leaves in October 1955, and on 16 November Mohammed V comes home to huge crowds. Independence follows in March.",
+   "wikipedia": "Revolution_of_the_King_and_the_People",
+   "search": "Mohammed V deposed 20 August 1953 Ben Arafa Thami El Glaoui Corsica Madagascar 16 November 1955 La Celle-Saint-Cloud"
+  },
+  {
+   "id": "kingdom-of-morocco-1957",
+   "kind": "empire",
+   "year": 1957,
+   "to": 1962,
+   "title": "The sultan becomes king, 1957 – 1962",
+   "place": "Rabat",
+   "lonLat": [
+    -6.0,
+    33.3
+   ],
+   "civs": [
+    "morocco"
+   ],
+   "summary": "On 14 August 1957, a year after independence, Mohammed V drops the title of sultan and becomes king of Morocco, to mark the start of a modern state. He names his son Hassan as heir. Hassan II succeeds him in 1961 and has the country’s first constitution approved by referendum in December 1962. It creates an elected parliament and several parties may compete, but the king appoints the ministers and can dissolve the assembly.",
+   "wikipedia": "Mohammed_V_of_Morocco",
+   "search": "Mohammed V king 14 August 1957 sultan title Hassan II constitution December 1962 kingdom of Morocco"
+  },
+  {
+   "id": "sand-war-1963",
+   "kind": "war",
+   "year": 1963,
+   "to": 1964,
+   "title": "The Sand War, 1963 – 1964",
+   "place": "Hassi Beida",
+   "lonLat": [
+    -5.7,
+    29.3
+   ],
+   "civs": [
+    "morocco",
+    "algeria"
+   ],
+   "summary": "France never settled the desert border between Morocco and Algeria. King Hassan II claims Tindouf and Béchar; newly independent Algeria keeps the borders it inherited. In autumn 1963 Moroccan troops take the wells of Hassi Beida and Tinjoub, lose them on 8 October and win them back days later. Algeria attacks Ich and Figuig, and Cuba sends it tanks. A truce is agreed at Bamako on 30 October through the new Organisation of African Unity. On 20 February 1964 both sides return to the old line.",
+   "wikipedia": "Sand_War",
+   "search": "Sand War 1963 Hassi Beida Tinjoub Figuig Ich Bamako ceasefire 30 October 20 February 1964 Hassan II Ben Bella OAU Cuba"
+  },
+  {
+   "id": "morocco-algeria-border-treaty-1972",
+   "kind": "treaty",
+   "year": 1972,
+   "title": "Morocco and Algeria agree on their border, 15 June 1972",
+   "place": "The border south of the Tafilalt",
+   "lonLat": [
+    -3.4,
+    31.0
+   ],
+   "civs": [
+    "morocco",
+    "algeria"
+   ],
+   "summary": "Nine years after the Sand War, King Hassan II and President Boumédiène sign a border treaty in Rabat on 15 June 1972. It follows, with small changes, the line that France used, and Tindouf stays Algerian. The two countries also plan to share the iron ore of Gara Djebilet, near Tindouf. Algeria ratifies the treaty in 1973, but the conflict over Western Sahara soon sets the neighbours against each other, and Morocco exchanges ratifications only in 1989.",
+   "wikipedia": "Algeria–Morocco_border",
+   "search": "Morocco Algeria border convention Rabat 15 June 1972 Tindouf ratified 1989 1992 Gara Djebilet"
   }
  ]
 }
