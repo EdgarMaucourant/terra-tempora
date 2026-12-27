@@ -118,13 +118,6 @@
   },
   {
    "pieces": [
-    "LBY"
-   ],
-   "from": 1930,
-   "why": "Libya, an Italian colony until the Second World War, from the end of the Italian reconquest (Kufra, January 1931). The reconquest of the 1920s is left to the rebuild of Italy"
-  },
-  {
-   "pieces": [
     "GRC-2883",
     "kythira"
    ],
@@ -2016,69 +2009,6 @@
    ]
   },
   {
-   "date": "1951-12-24",
-   "what": "Libya becomes independent as a kingdom uniting Tripolitania and Cyrenaica, run by Britain, and the Fezzan, run by France",
-   "source": {
-    "title": "Kingdom of Libya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Libya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2974",
-      "LBY-2985",
-      "LBY-2970",
-      "LBY-2966",
-      "LBY-2978",
-      "LBY-2975",
-      "LBY-2973",
-      "LBY-2976",
-      "LBY-2964"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Military Administration (Libya) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
-     },
-     "territory": "Tripolitania"
-    },
-    {
-     "pieces": [
-      "LBY-2987",
-      "LBY-2983",
-      "LBY-2986",
-      "LBY-2982",
-      "LBY-2981",
-      "LBY-2984",
-      "LBY-2965"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Emirate of Cyrenaica (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Emirate_of_Cyrenaica"
-     },
-     "territory": "Cyrenaica"
-    },
-    {
-     "pieces": [
-      "LBY-2882",
-      "LBY-2967",
-      "LBY-5488",
-      "LBY-2971",
-      "LBY-2969",
-      "LBY-2968"
-     ],
-     "owner": "France",
-     "source": {
-      "title": "Fezzan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Fezzan"
-     },
-     "territory": "Fezzan"
-    }
-   ]
-  },
-  {
    "date": "1950-04-01",
    "what": "Britain hands Somalia to Italy as a UN trust territory",
    "source": {
@@ -2123,92 +2053,13 @@
   },
   {
    "date": "1947-09-15",
-   "what": "The peace treaty with Italy comes into force: Italy gives up Libya, Eritrea and Somalia, which Britain and France have occupied since 1941–43",
+   "what": "The peace treaty with Italy comes into force: Italy gives up Eritrea and Somalia, which Britain has occupied since 1941",
    "source": {
     "title": "Treaty of Paris between Italy and the Allied Powers (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_between_Italy_and_the_Allied_Powers"
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "LBY-2974",
-      "LBY-2985",
-      "LBY-2970",
-      "LBY-2966",
-      "LBY-2978",
-      "LBY-2975",
-      "LBY-2973",
-      "LBY-2976",
-      "LBY-2964"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1943-01-23",
-      "note": "Occupied by Britain in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
-      "source": {
-       "title": "British Military Administration (Libya) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "LBY-2987",
-      "LBY-2983",
-      "LBY-2986",
-      "LBY-2982",
-      "LBY-2981",
-      "LBY-2984",
-      "LBY-2965"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1942-11-20",
-      "note": "Occupied by Britain in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
-      "source": {
-       "title": "British Military Administration (Libya) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "LBY-2882",
-      "LBY-2967",
-      "LBY-5488",
-      "LBY-2971",
-      "LBY-2969",
-      "LBY-2968"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya",
-     "hatch": {
-      "by": "France",
-      "since": "1943-01-12",
-      "note": "Occupied by Free French forces in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
-      "source": {
-       "title": "Fezzan (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Fezzan"
-      }
-     }
-    },
     {
      "pieces": [
       "ERI"
@@ -2577,110 +2428,6 @@
    ]
   },
   {
-   "date": "1943-01-23",
-   "what": "The British Eighth Army takes Tripoli; all of Libya is in Allied hands",
-   "source": {
-    "title": "Western Desert campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2974",
-      "LBY-2985",
-      "LBY-2970",
-      "LBY-2966",
-      "LBY-2978",
-      "LBY-2975",
-      "LBY-2973",
-      "LBY-2976",
-      "LBY-2964"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya"
-    }
-   ]
-  },
-  {
-   "date": "1943-01-12",
-   "what": "Free French forces from Chad take the Fezzan",
-   "source": {
-    "title": "Fezzan campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Fezzan_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2882",
-      "LBY-2967",
-      "LBY-5488",
-      "LBY-2971",
-      "LBY-2969",
-      "LBY-2968"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya"
-    }
-   ]
-  },
-  {
-   "date": "1942-11-20",
-   "what": "After El Alamein, the British take Benghazi and Cyrenaica for good",
-   "source": {
-    "title": "Second Battle of El Alamein (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2987",
-      "LBY-2983",
-      "LBY-2986",
-      "LBY-2982",
-      "LBY-2981",
-      "LBY-2984"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya"
-    },
-    {
-     "pieces": [
-      "LBY-2965"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Capture of Kufra (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Capture_of_Kufra"
-     },
-     "territory": "Italian Libya",
-     "hatch": {
-      "by": "France",
-      "since": "1941-03-01",
-      "note": "Taken by Free French forces from Chad under Leclerc on 1 March 1941; held by the Allies for the rest of the war",
-      "source": {
-       "title": "Capture of Kufra (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Capture_of_Kufra"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1942-02-15",
    "what": "Singapore surrenders to Japan; all of Malaya is occupied",
    "source": {
@@ -2703,42 +2450,6 @@
    ]
   },
   {
-   "date": "1942-01-29",
-   "what": "Rommel retakes Benghazi; Cyrenaica is back in Axis hands",
-   "source": {
-    "title": "Western Desert campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2987",
-      "LBY-2983",
-      "LBY-2986",
-      "LBY-2982",
-      "LBY-2981",
-      "LBY-2984"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Operation Crusader (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Operation_Crusader"
-     },
-     "territory": "Italian Libya",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1941-12-24",
-      "note": "Taken by British forces in Operation Crusader in December 1941, lost again in January 1942",
-      "source": {
-       "title": "Operation Crusader (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Operation_Crusader"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1941-12-25",
    "what": "Hong Kong surrenders to Japan on Christmas Day",
    "source": {
@@ -2757,33 +2468,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Hong_Kong"
      },
      "territory": "British Hong Kong"
-    }
-   ]
-  },
-  {
-   "date": "1941-12-24",
-   "what": "British troops take Benghazi in Operation Crusader",
-   "source": {
-    "title": "Operation Crusader (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Operation_Crusader"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2987",
-      "LBY-2983",
-      "LBY-2986",
-      "LBY-2982",
-      "LBY-2981",
-      "LBY-2984"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya"
     }
    ]
   },
@@ -2911,28 +2595,6 @@
        "url": "https://en.wikipedia.org/wiki/Italian_conquest_of_British_Somaliland"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1941-03-01",
-   "what": "Free French forces from Chad take the Kufra oases from Italy",
-   "source": {
-    "title": "Capture of Kufra (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Capture_of_Kufra"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2965"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
-     },
-     "territory": "Italian Libya"
     }
    ]
   },
@@ -3104,27 +2766,6 @@
      "source": {
       "title": "Ethiopian Empire (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1931-01-20",
-   "what": "Italian troops take the Kufra oases, the last stronghold of the Senussi resistance in Libya",
-   "source": {
-    "title": "Italian colonization of Libya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Italian_colonization_of_Libya"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "LBY-2965"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Italian colonization of Libya (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_colonization_of_Libya"
      }
     }
    ]
