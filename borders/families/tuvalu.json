@@ -1,0 +1,138 @@
+{
+ "family": "Tuvalu",
+ "note": "Tuvalu walked back from 2026 to 1815. Not drawn: Niulakita, which Natural Earth leaves out. It had no settled people, was planted by traders from about 1880, and is said to have come under the British flag apart from the rest. The British captain declared the protectorate island by island between 9 and 16 October 1892; the date on each island was not found, so the last day stands for all. Before that every island ruled itself. They are grouped here by speech and old ties: the three northern islands, Nui with its Gilbertese language, and the four southern atolls. The American claims to Funafuti, Nukufetau, Nukulaelae and Niulakita under the Guano Islands Act, given up in 1983, were never acted on and are not drawn. Japan did not land here in the Second World War; the American bases of 1942-45 were those of an ally.",
+ "reviewed": [
+  {
+   "pieces": [
+    "TUV+00?",
+    "tuvalu-nanumea",
+    "tuvalu-nanumanga",
+    "tuvalu-niutao",
+    "tuvalu-nui",
+    "tuvalu-vaitupu",
+    "tuvalu-nukufetau",
+    "tuvalu-funafuti",
+    "tuvalu-nukulaelae-west",
+    "tuvalu-nukulaelae-east"
+   ],
+   "from": 1815,
+   "why": "Tuvalu, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1978-10-01",
+   "what": "Tuvalu, formerly the Ellice Islands, becomes independent",
+   "source": {
+    "title": "Tuvalu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tuvalu"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "TUV+00?",
+      "tuvalu-nanumea",
+      "tuvalu-nanumanga",
+      "tuvalu-niutao",
+      "tuvalu-nui",
+      "tuvalu-vaitupu",
+      "tuvalu-nukufetau",
+      "tuvalu-funafuti",
+      "tuvalu-nukulaelae-west",
+      "tuvalu-nukulaelae-east"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "History of Tuvalu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+     },
+     "territory": "Tuvalu",
+     "map": "https://commons.wikimedia.org/wiki/File:LocationGilbertandEllice.png"
+    }
+   ],
+   "map": "https://commons.wikimedia.org/wiki/File:Tuvalu on the globe (Polynesia centered).svg"
+  },
+  {
+   "date": "1975-10-01",
+   "what": "The Ellice Islands leave the Gilbert and Ellice Islands colony and become the separate colony of Tuvalu",
+   "source": {
+    "title": "History of Tuvalu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "TUV+00?",
+      "tuvalu-nanumea",
+      "tuvalu-nanumanga",
+      "tuvalu-niutao",
+      "tuvalu-nui",
+      "tuvalu-vaitupu",
+      "tuvalu-nukufetau",
+      "tuvalu-funafuti",
+      "tuvalu-nukulaelae-west",
+      "tuvalu-nukulaelae-east"
+     ],
+     "owner": "United Kingdom",
+     "source": {
+      "title": "Gilbert and Ellice Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gilbert_and_Ellice_Islands"
+     },
+     "territory": "Gilbert and Ellice Islands",
+     "map": "https://commons.wikimedia.org/wiki/File:LocationGilbertandEllice.png"
+    }
+   ],
+   "map": "https://commons.wikimedia.org/wiki/File:LocationGilbertandEllice.png"
+  },
+  {
+   "date": "1892-10-16",
+   "what": "Britain completes its protectorate over the Ellice Islands: HMS Curacoa has called at each of them since 9 October",
+   "source": {
+    "title": "History of Tuvalu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUV+00?",
+      "tuvalu-vaitupu",
+      "tuvalu-nukufetau",
+      "tuvalu-funafuti",
+      "tuvalu-nukulaelae-west",
+      "tuvalu-nukulaelae-east"
+     ],
+     "owner": "Chiefs of the southern Ellice Islands",
+     "source": {
+      "title": "History of Tuvalu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+     }
+    },
+    {
+     "pieces": [
+      "tuvalu-nanumea",
+      "tuvalu-nanumanga",
+      "tuvalu-niutao"
+     ],
+     "owner": "Chiefs of the northern Ellice Islands",
+     "source": {
+      "title": "History of Tuvalu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Tuvalu"
+     }
+    },
+    {
+     "pieces": [
+      "tuvalu-nui"
+     ],
+     "owner": "Chiefs of Nui",
+     "source": {
+      "title": "Nui (atoll) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nui_(atoll)"
+     }
+    }
+   ]
+  }
+ ]
+}
