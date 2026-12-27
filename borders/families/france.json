@@ -49,34 +49,10 @@
   },
   {
    "pieces": [
-    "MAR-1446",
-    "MAR-1447",
-    "MAR-1448",
-    "MAR-1449",
-    "MAR-1450",
-    "MAR-1451",
-    "MAR-1452",
-    "MAR-1453",
-    "MAR-1454",
-    "MAR-1455",
-    "MAR-1456",
-    "MAR-1457",
-    "MAR-3457",
-    "MAR-1445",
-    "spanish-morocco-taza",
-    "spanish-morocco-oriental",
-    "tangier-zone",
-    "ifni-guelmim",
-    "ifni-souss",
-    "cape-juby-guelmim",
-    "MAR-3456",
-    "TUN",
-    "sidi-ifni",
-    "rif-jebala",
-    "tetouan-1860"
+    "TUN"
    ],
    "from": 1815,
-   "why": "Morocco (without Western Sahara) and Tunisia: the French protectorates until 1956, with Spain's northern zone, the Tangier International Zone, Cape Juby (Spanish until 1958) and Ifni (Spanish until 1969)"
+   "why": "Tunisia, the French protectorate until 1956"
   },
   {
    "pieces": [
@@ -205,30 +181,6 @@
       "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Comoros-CIA WFB Map.png"
-    }
-   ]
-  },
-  {
-   "date": "1969-06-30",
-   "what": "Spain hands Sidi Ifni, all it had kept of Ifni since the Ifni War, back to Morocco",
-   "source": {
-    "title": "Ifni (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ifni"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mapa-Territorio-Ifni-57-58.svg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "sidi-ifni"
-     ],
-     "owner": "Spain",
-     "territory": "Ifni",
-     "source": {
-      "title": "Ifni (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ifni"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Ifni txu-oclc-6949452-nh29-10.jpg"
     }
    ]
   },
@@ -716,31 +668,6 @@
    ]
   },
   {
-   "date": "1958-04-10",
-   "what": "Spain hands the Cape Juby Strip, the southern zone of its protectorate, to Morocco (Angra de Cintra agreement)",
-   "source": {
-    "title": "Cape Juby (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Cape_Juby"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Protectorado español en Marruecos.svg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "cape-juby-guelmim",
-      "MAR-3456"
-     ],
-     "owner": "Spain",
-     "territory": "Cape Juby",
-     "source": {
-      "title": "Cape Juby (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Cape_Juby"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Protectorado español en Marruecos.svg"
-    }
-   ]
-  },
-  {
    "date": "1957-01-01",
    "what": "The Saar joins West Germany after its people reject the Saar Statute in 1955",
    "source": {
@@ -766,56 +693,6 @@
    ]
   },
   {
-   "date": "1956-10-29",
-   "what": "The Tangier International Zone ends and Tangier joins Morocco",
-   "source": {
-    "title": "Tangier (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tangier"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "tangier-zone"
-     ],
-     "owner": "Tangier International Zone",
-     "source": {
-      "title": "Tangier International Zone (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Tangier Zone txu-oclc-6949452-ni30-1.jpg"
-    }
-   ]
-  },
-  {
-   "date": "1956-04-07",
-   "what": "Spain recognises Morocco's independence and ends its northern protectorate",
-   "source": {
-    "title": "Morocco (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Morocco"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Morocco-spanish-protectorate-1955-a.svg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MAR-1445",
-      "spanish-morocco-taza",
-      "spanish-morocco-oriental",
-      "rif-jebala",
-      "tetouan-1860"
-     ],
-     "owner": "Spain",
-     "territory": "Spanish Morocco",
-     "source": {
-      "title": "Spanish protectorate in Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Spanish_protectorate_in_Morocco"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Morocco-spanish-protectorate-1955-a.svg"
-    }
-   ]
-  },
-  {
    "date": "1956-03-20",
    "what": "Tunisia becomes independent",
    "source": {
@@ -834,41 +711,6 @@
      "source": {
       "title": "French protectorate of Tunisia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1956-03-02",
-   "what": "Morocco becomes independent from France",
-   "source": {
-    "title": "Morocco (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Morocco"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Morocco-spanish-protectorate-1955-a.svg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MAR-1446",
-      "MAR-1447",
-      "MAR-1448",
-      "MAR-1449",
-      "MAR-1450",
-      "MAR-1451",
-      "MAR-1452",
-      "MAR-1453",
-      "MAR-1454",
-      "MAR-1455",
-      "MAR-1456",
-      "MAR-1457",
-      "MAR-3457"
-     ],
-     "owner": "France",
-     "territory": "French Morocco",
-     "source": {
-      "title": "French protectorate in Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_in_Morocco"
      }
     }
    ]
@@ -1241,36 +1083,6 @@
      "source": {
       "title": "French Congo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Congo"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1945-10-11",
-   "what": "Spanish troops leave Tangier and the international zone is restored",
-   "source": {
-    "title": "Tangier International Zone (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "tangier-zone"
-     ],
-     "owner": "Tangier International Zone",
-     "source": {
-      "title": "Tangier International Zone (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-     },
-     "hatch": {
-      "by": "Spain",
-      "since": "1940-06-14",
-      "note": "Occupied by Spain from 14 June 1940 to 11 October 1945",
-      "source": {
-       "title": "Tangier International Zone (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-      }
      }
     }
    ]
@@ -2027,27 +1839,6 @@
    ]
   },
   {
-   "date": "1940-06-14",
-   "what": "Spain occupies Tangier",
-   "source": {
-    "title": "Tangier International Zone (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "tangier-zone"
-     ],
-     "owner": "Tangier International Zone",
-     "source": {
-      "title": "Tangier International Zone (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-     }
-    }
-   ]
-  },
-  {
    "date": "1939-06-29",
    "what": "Turkey annexes Hatay State",
    "source": {
@@ -2176,30 +1967,6 @@
    ]
   },
   {
-   "date": "1934-04-06",
-   "what": "Spain takes possession of Ifni, assigned to it in 1912",
-   "source": {
-    "title": "Ifni (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ifni"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "ifni-guelmim",
-      "ifni-souss",
-      "sidi-ifni"
-     ],
-     "owner": "France",
-     "territory": "French Morocco",
-     "source": {
-      "title": "French protectorate in Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_in_Morocco"
-     }
-    }
-   ]
-  },
-  {
    "date": "1932-09-05",
    "what": "Upper Volta is dissolved and shared out between Ivory Coast, French Sudan and Niger",
    "source": {
@@ -2257,28 +2024,6 @@
       "TCD-5578"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1925-06-01",
-   "what": "The Tangier Convention of 1923 comes into force: Tangier becomes an international zone",
-   "source": {
-    "title": "Tangier International Zone (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tangier_International_Zone"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "tangier-zone"
-     ],
-     "owner": "France",
-     "territory": "French Morocco",
-     "source": {
-      "title": "French protectorate in Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_in_Morocco"
-     }
     }
    ]
   },
@@ -2870,29 +2615,6 @@
    ]
   },
   {
-   "date": "1916-07-29",
-   "what": "Spain occupies Cape Juby, assigned to it in 1912",
-   "source": {
-    "title": "Cape Juby (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Cape_Juby"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "cape-juby-guelmim",
-      "MAR-3456"
-     ],
-     "owner": "France",
-     "territory": "French Morocco",
-     "source": {
-      "title": "French protectorate in Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_in_Morocco"
-     }
-    }
-   ]
-  },
-  {
    "date": "1916-02-18",
    "what": "The last German garrison in Kamerun, at Mora, surrenders",
    "source": {
@@ -3077,32 +2799,6 @@
    ]
   },
   {
-   "date": "1912-11-27",
-   "what": "By the Treaty of Madrid, France gives Spain a zone of its protectorate in the north of Morocco",
-   "source": {
-    "title": "Spanish protectorate in Morocco (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Spanish_protectorate_in_Morocco"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MAR-1445",
-      "spanish-morocco-taza",
-      "spanish-morocco-oriental",
-      "rif-jebala",
-      "tetouan-1860"
-     ],
-     "owner": "France",
-     "territory": "French Morocco",
-     "source": {
-      "title": "French protectorate in Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_in_Morocco"
-     }
-    }
-   ]
-  },
-  {
    "date": "1912-07-25",
    "what": "Mayotte and the Comoros protectorates are annexed and joined to the colony of Madagascar",
    "source": {
@@ -3121,86 +2817,6 @@
      "source": {
       "title": "Colonie de Mayotte et dépendances (French Wikipedia)",
       "url": "https://fr.wikipedia.org/wiki/Colonie_de_Mayotte_et_d%C3%A9pendances"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1912-03-30",
-   "what": "By the Treaty of Fes, the Sultan of Morocco accepts a French protectorate",
-   "source": {
-    "title": "Treaty of Fes (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Fes"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MAR-1445",
-      "MAR-1446",
-      "MAR-1447",
-      "MAR-1448",
-      "MAR-1451",
-      "MAR-1452",
-      "MAR-1453",
-      "MAR-1455",
-      "MAR-1456",
-      "MAR-1457",
-      "MAR-3457",
-      "cape-juby-guelmim",
-      "ifni-guelmim",
-      "ifni-souss",
-      "spanish-morocco-oriental",
-      "spanish-morocco-taza",
-      "tangier-zone",
-      "MAR-3456",
-      "sidi-ifni",
-      "rif-jebala",
-      "tetouan-1860"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Morocco"
-     }
-    },
-    {
-     "pieces": [
-      "MAR-1449",
-      "MAR-1450"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Morocco"
-     },
-     "hatch": {
-      "by": "France",
-      "since": "1907-08-07",
-      "note": "Occupied by France after the bombardment of Casablanca in August 1907",
-      "source": {
-       "title": "Bombardment of Casablanca (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Bombardment_of_Casablanca"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "MAR-1454"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "French conquest of Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_conquest_of_Morocco"
-     },
-     "hatch": {
-      "by": "France",
-      "since": "1907-03-29",
-      "note": "Oujda occupied by France in March 1907, then the rest of eastern Morocco from Algeria",
-      "source": {
-       "title": "French conquest of Morocco (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/French_conquest_of_Morocco"
-      }
      }
     }
    ]
@@ -3376,49 +2992,6 @@
       "MLI-2689"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1907-08-07",
-   "what": "France bombards Casablanca and lands troops, then occupies the Chaouia plain around it",
-   "source": {
-    "title": "Bombardment of Casablanca (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bombardment_of_Casablanca"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MAR-1449",
-      "MAR-1450"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Morocco"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1907-03-29",
-   "what": "French troops from Algeria occupy Oujda, then spread over eastern Morocco",
-   "source": {
-    "title": "French conquest of Morocco (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_conquest_of_Morocco"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MAR-1454"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Morocco"
-     }
     }
    ]
   },
@@ -3675,7 +3248,8 @@
      "pieces": [
       "tidikelt",
       "DZA-2143",
-      "DZA-2148"
+      "DZA-2148",
+      "hassi-beida"
      ],
      "owner": null
     }
@@ -5189,37 +4763,6 @@
    ]
   },
   {
-   "date": "1862-05-02",
-   "what": "Spain hands Tetouan back to Morocco once the war indemnity is paid",
-   "source": {
-    "title": "Hispano-Moroccan War (1859–1860) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Hispano-Moroccan_War_(1859–1860)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "tetouan-1860"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "Hispano-Moroccan War (1859–1860) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Hispano-Moroccan_War_(1859–1860)"
-     },
-     "hatch": {
-      "by": "Spain",
-      "since": "1860-02-06",
-      "note": "Taken by the Spanish army on 6 February 1860 and held until the indemnity of the Treaty of Wad-Ras was paid",
-      "source": {
-       "title": "Hispano-Moroccan War (1859–1860) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Hispano-Moroccan_War_(1859–1860)"
-      },
-      "occupied": true
-     }
-    }
-   ]
-  },
-  {
    "date": "1862-01-01",
    "what": "Chiefs of Cape Lopez and the Ogooué mouth sign treaties placing the coast south of the Gabon estuary under France",
    "source": {
@@ -5289,27 +4832,6 @@
      "source": {
       "title": "Treaty of Turin (1860) (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Treaty_of_Turin_(1860)"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1860-02-06",
-   "what": "The Spanish army takes Tetouan",
-   "source": {
-    "title": "Hispano-Moroccan War (1859–1860) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Hispano-Moroccan_War_(1859–1860)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "tetouan-1860"
-     ],
-     "owner": "Morocco",
-     "source": {
-      "title": "Morocco (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Morocco"
      }
     }
    ]
