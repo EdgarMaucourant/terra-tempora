@@ -18579,45 +18579,6 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "gilbert-islands",
-    "from": "KIR+00?",
-    "note": "The Gilbert Islands with Banaba (Ocean Island), west of 177°E, apart from the Phoenix and Line Islands",
-    "source": {
-     "title": "Gilbert Islands (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Gilbert_Islands"
-    }
-   },
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       169.0,
-       -3.5
-      ],
-      [
-       177.5,
-       -3.5
-      ],
-      [
-       177.5,
-       3.6
-      ],
-      [
-       169.0,
-       3.6
-      ],
-      [
-       169.0,
-       -3.5
-      ]
-     ]
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
     "id": "weihaiwei",
     "from": "CHN-1814",
     "note": "Rough outline of the leased territory of Weihaiwei (about 740 km² around Weihai Bay, with Liugong Island), British from 1898 to 1930",
@@ -133885,6 +133846,1046 @@
       [
        131.7,
        2.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-butaritari-south",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Butaritari, the south of the atoll",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       172.6,
+       2.9
+      ],
+      [
+       172.95,
+       2.9
+      ],
+      [
+       172.95,
+       3.085
+      ],
+      [
+       172.6,
+       3.085
+      ],
+      [
+       172.6,
+       2.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-butaritari-north",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Butaritari, the north-east of the atoll",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       172.8,
+       3.085
+      ],
+      [
+       173.2,
+       3.085
+      ],
+      [
+       173.2,
+       3.5
+      ],
+      [
+       172.8,
+       3.5
+      ],
+      [
+       172.8,
+       3.085
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-abaiang-south",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Abaiang, the south of the atoll",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       172.8,
+       1.65
+      ],
+      [
+       173.15,
+       1.65
+      ],
+      [
+       173.15,
+       1.815
+      ],
+      [
+       172.8,
+       1.815
+      ],
+      [
+       172.8,
+       1.65
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-abaiang-north",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Abaiang, the north of the atoll",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       172.8,
+       1.815
+      ],
+      [
+       173.15,
+       1.815
+      ],
+      [
+       173.15,
+       2.1
+      ],
+      [
+       172.8,
+       2.1
+      ],
+      [
+       172.8,
+       1.815
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-marakei",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Marakei",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       173.15,
+       1.85
+      ],
+      [
+       173.4,
+       1.85
+      ],
+      [
+       173.4,
+       2.2
+      ],
+      [
+       173.15,
+       2.2
+      ],
+      [
+       173.15,
+       1.85
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-abemama",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Abemama",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       173.7,
+       0.3
+      ],
+      [
+       174.1,
+       0.3
+      ],
+      [
+       174.1,
+       0.6
+      ],
+      [
+       173.7,
+       0.6
+      ],
+      [
+       173.7,
+       0.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-aranuka",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Aranuka",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       173.3,
+       0.05
+      ],
+      [
+       173.7,
+       0.05
+      ],
+      [
+       173.7,
+       0.3
+      ],
+      [
+       173.3,
+       0.3
+      ],
+      [
+       173.3,
+       0.05
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-tabiteuea-north",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Tabiteuea, the north of the atoll",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       174.6,
+       -1.35
+      ],
+      [
+       174.9,
+       -1.35
+      ],
+      [
+       174.9,
+       -1.05
+      ],
+      [
+       174.6,
+       -1.05
+      ],
+      [
+       174.6,
+       -1.35
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-tabiteuea-south",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Tabiteuea, the south of the atoll",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       174.9,
+       -1.7
+      ],
+      [
+       175.2,
+       -1.7
+      ],
+      [
+       175.2,
+       -1.35
+      ],
+      [
+       174.9,
+       -1.35
+      ],
+      [
+       174.9,
+       -1.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-beru",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Beru",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       175.8,
+       -1.5
+      ],
+      [
+       176.2,
+       -1.5
+      ],
+      [
+       176.2,
+       -1.15
+      ],
+      [
+       175.8,
+       -1.15
+      ],
+      [
+       175.8,
+       -1.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-nikunau",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Nikunau",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       176.25,
+       -1.55
+      ],
+      [
+       176.6,
+       -1.55
+      ],
+      [
+       176.6,
+       -1.2
+      ],
+      [
+       176.25,
+       -1.2
+      ],
+      [
+       176.25,
+       -1.55
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-onotoa",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Onotoa",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       175.4,
+       -2.1
+      ],
+      [
+       175.75,
+       -2.1
+      ],
+      [
+       175.75,
+       -1.7
+      ],
+      [
+       175.4,
+       -1.7
+      ],
+      [
+       175.4,
+       -2.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-tamana",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Tamana",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       175.85,
+       -2.6
+      ],
+      [
+       176.15,
+       -2.6
+      ],
+      [
+       176.15,
+       -2.4
+      ],
+      [
+       175.85,
+       -2.4
+      ],
+      [
+       175.85,
+       -2.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-arorae",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Arorae",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       176.6,
+       -2.8
+      ],
+      [
+       177.0,
+       -2.8
+      ],
+      [
+       177.0,
+       -2.5
+      ],
+      [
+       176.6,
+       -2.5
+      ],
+      [
+       176.6,
+       -2.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-tarawa-maiana",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Tarawa and Maiana",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       172.8,
+       0.75
+      ],
+      [
+       173.3,
+       0.75
+      ],
+      [
+       173.3,
+       1.65
+      ],
+      [
+       172.8,
+       1.65
+      ],
+      [
+       172.8,
+       0.75
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-nonouti",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Nonouti",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       174.2,
+       -0.95
+      ],
+      [
+       174.65,
+       -0.95
+      ],
+      [
+       174.65,
+       -0.5
+      ],
+      [
+       174.2,
+       -0.5
+      ],
+      [
+       174.2,
+       -0.95
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-banaba",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Banaba (Ocean Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       169.3,
+       -1.0
+      ],
+      [
+       169.8,
+       -1.0
+      ],
+      [
+       169.8,
+       -0.7
+      ],
+      [
+       169.3,
+       -0.7
+      ],
+      [
+       169.3,
+       -1.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-fanning",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Tabuaeran (Fanning Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -159.6,
+       3.6
+      ],
+      [
+       -159.0,
+       3.6
+      ],
+      [
+       -159.0,
+       4.1
+      ],
+      [
+       -159.6,
+       4.1
+      ],
+      [
+       -159.6,
+       3.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-washington",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Teraina (Washington Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -160.6,
+       4.5
+      ],
+      [
+       -160.2,
+       4.5
+      ],
+      [
+       -160.2,
+       4.9
+      ],
+      [
+       -160.6,
+       4.9
+      ],
+      [
+       -160.6,
+       4.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-christmas",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Kiritimati (Christmas Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -157.8,
+       1.5
+      ],
+      [
+       -157.0,
+       1.5
+      ],
+      [
+       -157.0,
+       2.2
+      ],
+      [
+       -157.8,
+       2.2
+      ],
+      [
+       -157.8,
+       1.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-malden",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Malden Island",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -155.2,
+       -4.3
+      ],
+      [
+       -154.8,
+       -4.3
+      ],
+      [
+       -154.8,
+       -3.9
+      ],
+      [
+       -155.2,
+       -3.9
+      ],
+      [
+       -155.2,
+       -4.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-flint",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Flint Island",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -152.0,
+       -11.6
+      ],
+      [
+       -151.6,
+       -11.6
+      ],
+      [
+       -151.6,
+       -11.2
+      ],
+      [
+       -152.0,
+       -11.2
+      ],
+      [
+       -152.0,
+       -11.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-orona",
+    "from": "KIR+00?",
+    "keep": true,
+    "note": "Orona (Hull Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -172.4,
+       -4.7
+      ],
+      [
+       -172.0,
+       -4.7
+      ],
+      [
+       -172.0,
+       -4.3
+      ],
+      [
+       -172.4,
+       -4.3
+      ],
+      [
+       -172.4,
+       -4.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-starbuck",
+    "from": "KIR+99?",
+    "keep": true,
+    "note": "Starbuck Island",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -156.1,
+       -5.8
+      ],
+      [
+       -155.7,
+       -5.8
+      ],
+      [
+       -155.7,
+       -5.4
+      ],
+      [
+       -156.1,
+       -5.4
+      ],
+      [
+       -156.1,
+       -5.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-manra",
+    "from": "KIR+99?",
+    "keep": true,
+    "note": "Manra (Sydney Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -171.4,
+       -4.6
+      ],
+      [
+       -171.1,
+       -4.6
+      ],
+      [
+       -171.1,
+       -4.3
+      ],
+      [
+       -171.4,
+       -4.3
+      ],
+      [
+       -171.4,
+       -4.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "kiribati-nikumaroro",
+    "from": "KIR+99?",
+    "keep": true,
+    "note": "Nikumaroro (Gardner Island)",
+    "source": {
+     "title": "Natural Earth 1:10m Admin 1 – States, Provinces (cut drawn by hand, rough)",
+     "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -174.7,
+       -4.9
+      ],
+      [
+       -174.3,
+       -4.9
+      ],
+      [
+       -174.3,
+       -4.5
+      ],
+      [
+       -174.7,
+       -4.5
+      ],
+      [
+       -174.7,
+       -4.9
       ]
      ]
     ]

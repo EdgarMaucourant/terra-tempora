@@ -22,7 +22,6 @@
     "ESB",
     "WSB",
     "IOT",
-    "gilbert-islands",
     "IRL",
     "heligoland"
    ],
@@ -38,7 +37,6 @@
     "BLZ",
     "ZWE",
     "VCT",
-    "KIR",
     "LCA",
     "DMA",
     "TUV",
@@ -460,54 +458,6 @@
    ]
   },
   {
-   "date": "1979-07-12",
-   "what": "The Gilbert Islands become independent as Kiribati, with Canton and Enderbury, until then an Anglo-American condominium",
-   "source": {
-    "title": "Kiribati (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kiribati"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Kiribati on the globe (Polynesia centered).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KIR+00?",
-      "KIR+99?",
-      "gilbert-islands"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Gilbert Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gilbert_Islands"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:LocationGilbert.png",
-     "territory": "Gilbert Islands"
-    },
-    {
-     "pieces": [
-      "canton-island",
-      "enderbury-island"
-     ],
-     "owner": "Canton and Enderbury Islands",
-     "source": {
-      "title": "Canton and Enderbury Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Canton_and_Enderbury_Islands"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:LocationCantonIsl.png",
-     "hatch": {
-      "by": "United Kingdom",
-      "with": "United States",
-      "since": "1939-04-06",
-      "note": "An Anglo-American condominium, agreed in 1939 after both powers had claimed the islands",
-      "source": {
-       "title": "Canton and Enderbury Islands (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Canton_and_Enderbury_Islands"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1979-02-22",
    "what": "Saint Lucia becomes independent",
    "source": {
@@ -627,10 +577,7 @@
    "before": [
     {
      "pieces": [
-      "TUV",
-      "KIR+00?",
-      "KIR+99?",
-      "gilbert-islands"
+      "TUV"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2648,37 +2595,6 @@
    ]
   },
   {
-   "date": "1943-11-23",
-   "what": "American forces take Tarawa and Makin; the Gilbert Islands are free of Japan (except Banaba)",
-   "source": {
-    "title": "Battle of Tarawa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Tarawa"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "gilbert-islands"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Japanese occupation of the Gilbert Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands"
-     },
-     "territory": "Gilbert and Ellice Islands",
-     "hatch": {
-      "by": "Japan",
-      "since": "1942-09-15",
-      "note": "Occupied by Japan in 1942; the Americans retook Tarawa and Makin in November 1943, but Japan held Banaba until 1945",
-      "source": {
-       "title": "Japanese occupation of the Gilbert Islands (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1943-09-25",
    "what": "German troops take the Ionian Islands from their former Italian allies",
    "source": {
@@ -2810,28 +2726,6 @@
        "url": "https://en.wikipedia.org/wiki/Capture_of_Kufra"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1942-09-15",
-   "what": "Japan garrisons Tarawa and the Gilbert Islands, and takes Banaba (Ocean Island)",
-   "source": {
-    "title": "Japanese occupation of the Gilbert Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "gilbert-islands"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Gilbert and Ellice Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gilbert_and_Ellice_Islands"
-     },
-     "territory": "Gilbert and Ellice Islands"
     }
    ]
   },
@@ -3199,29 +3093,6 @@
      },
      "territory": "British Leeward Islands",
      "note": "Under the governor of the Leeward Islands from 1833, a presidency of the federal colony from 1871 under an administrator at Roseau"
-    }
-   ]
-  },
-  {
-   "date": "1939-04-06",
-   "what": "The United Kingdom and the United States agree to rule Canton and Enderbury jointly",
-   "source": {
-    "title": "Canton and Enderbury Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Canton_and_Enderbury_Islands"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "canton-island",
-      "enderbury-island"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Canton and Enderbury Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Canton_and_Enderbury_Islands"
-     },
-     "territory": "Gilbert and Ellice Islands"
     }
    ]
   },
@@ -5411,27 +5282,6 @@
     {
      "pieces": [
       "TUV"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Gilbert and Ellice Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gilbert_and_Ellice_Islands"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1892-05-27",
-   "what": "Britain declares a protectorate over the Gilbert Islands",
-   "source": {
-    "title": "Gilbert and Ellice Islands (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Gilbert_and_Ellice_Islands"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "gilbert-islands"
      ],
      "owner": null,
      "source": {

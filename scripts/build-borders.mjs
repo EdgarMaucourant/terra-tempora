@@ -651,6 +651,18 @@ const keptPoint = new Map(
     .map(({ p, polys, tiny }) => [p.id, (tiny ? polys : polys.slice(0, 1)).map((poly) => polylabel(poly, 0.001))]),
 );
 
+/** Whether two points are within 0.05° of each other. */
+const beside = (a, b) => Math.abs(a[0] - b[0]) < 0.05 && Math.abs(a[1] - b[1]) < 0.05;
+
+/** The marks that fall outside what simplifying leaves of their piece (Marakei, a thin ring round a lagoon). */
+const wornAway = new Map();
+for (const [id, marks] of keptPoint) {
+  const g = topo.objects.pieces.geometries[indexOf.get(id)];
+  const left = g.type ? polygonsOf(merge(topo, [g])).filter((poly) => poly[0].length >= 4) : [];
+  const lost = marks.filter((m) => !left.some((poly) => atRing(m, poly[0])));
+  if (lost.length) wornAway.set(id, lost);
+}
+
 const allMarks = [...keptPoint.values()].flat();
 
 /** Whether a point lies in a ring, or by it when the ring is a few points only (Diu once simplified). */
@@ -690,6 +702,11 @@ function outline(ids, { bands = false } = {}) {
   const kept = outers.filter(
     (o) => o === largest || o.area >= Math.min(MIN_PART_AREA, largest.area) || marks.find((m) => atRing(m, o.ring)),
   );
+  // An islet simplifying has all but worn away, with no land of the group beside it,
+  // is drawn as a small square.
+  const lost = ids
+    .flatMap((id) => wornAway.get(id) ?? [])
+    .filter((m) => !kept.some((o) => atRing(m, o.ring) || o.ring.some((p) => beside(m, p))));
   const square = (ring) => {
     const [x, y] = ring[0].map((v) => Math.round(v * 100));
     return [x - 1, y - 1, 2, 0, 0, 2, -2, 0];
@@ -704,9 +721,12 @@ function outline(ids, { bands = false } = {}) {
       const r = encodeRing(ring);
       return mark && (r.length < 6 || (!largest && !inRing(mark, ring))) ? { r: square([mark]), holes: [] } : { r, holes };
     })
-    .filter(({ r }) => r.length >= 6);
+    .filter(({ r }) => r.length >= 6)
+    // Islets side by side can end up as the same small square: draw it once.
+    .filter(({ r }, i, all) => all.findIndex((p) => p.r.join() === r.join()) === i);
   // A part too small to keep three points at 0.01° is drawn as a small square.
   if (!parts.length) parts.push({ r: square(largest.ring), holes: [] });
+  for (const m of lost) parts.push({ r: square([m]), holes: [] });
   const rings = parts.map((p) => p.r);
   const holes = parts.some((p) => p.holes.length) ? parts.map((p) => p.holes) : undefined;
   // True areas, from the unsimplified pieces, sum over the group.
