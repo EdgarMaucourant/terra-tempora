@@ -48,13 +48,6 @@
   },
   {
    "pieces": [
-    "TUN"
-   ],
-   "from": 1815,
-   "why": "Tunisia, the French protectorate until 1956"
-  },
-  {
-   "pieces": [
     "IND-3262",
     "mahe",
     "chandernagore"
@@ -664,29 +657,6 @@
       "url": "https://en.wikipedia.org/wiki/Saar_Protectorate"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Saar_Protectorate.svg"
-    }
-   ]
-  },
-  {
-   "date": "1956-03-20",
-   "what": "Tunisia becomes independent",
-   "source": {
-    "title": "Tunisia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tunisia"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Tunisia (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TUN"
-     ],
-     "owner": "France",
-     "territory": "French Tunisia",
-     "source": {
-      "title": "French protectorate of Tunisia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
-     }
     }
    ]
   },
@@ -1445,49 +1415,6 @@
    ]
   },
   {
-   "date": "1943-05-13",
-   "what": "The Axis forces in Tunisia surrender",
-   "source": {
-    "title": "Tunisian campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TUN-108",
-      "TUN-104",
-      "TUN-102",
-      "TUN-105",
-      "TUN-107",
-      "TUN-120",
-      "TUN-119",
-      "TUN-117",
-      "TUN-116",
-      "TUN-114",
-      "TUN-118",
-      "TUN-111",
-      "TUN-96"
-     ],
-     "owner": "France",
-     "territory": "French Tunisia",
-     "source": {
-      "title": "French protectorate of Tunisia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
-     },
-     "hatch": {
-      "by": "Germany",
-      "since": "1942-11-09",
-      "note": "Held by German and Italian forces from November 1942 to May 1943",
-      "source": {
-       "title": "Tunisian campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1943-02-21",
    "what": "Japan occupies Guangzhouwan",
    "source": {
@@ -1627,40 +1554,6 @@
      "source": {
       "title": "Vichy France (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Vichy_France"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1942-11-09",
-   "what": "German and Italian forces land in Tunisia",
-   "source": {
-    "title": "Tunisian campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TUN-108",
-      "TUN-104",
-      "TUN-102",
-      "TUN-105",
-      "TUN-107",
-      "TUN-120",
-      "TUN-119",
-      "TUN-117",
-      "TUN-116",
-      "TUN-114",
-      "TUN-118",
-      "TUN-111",
-      "TUN-96"
-     ],
-     "owner": "France",
-     "territory": "French Tunisia",
-     "source": {
-      "title": "French protectorate of Tunisia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
      }
     }
    ]
@@ -4189,27 +4082,6 @@
      "source": {
       "title": "Porto-Novo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Porto-Novo"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1881-05-12",
-   "what": "By the Treaty of Bardo, the Bey of Tunis accepts a French protectorate",
-   "source": {
-    "title": "Treaty of Bardo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Bardo"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TUN"
-     ],
-     "owner": "Tunisia",
-     "source": {
-      "title": "Beylik of Tunis (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Beylik_of_Tunis"
      }
     }
    ]

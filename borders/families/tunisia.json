@@ -1,0 +1,625 @@
+{
+ "family": "Tunisia",
+ "note": "Tunisia walked back from 2026 to 1815, taken over from the France rebuild. The beys of Tunis ruled the north, the coast and the oases, but not the mountains of Khroumirie, whose tribes paid them no taxes, nor the far south, where the Ouerghemma guarded the border with Tripoli and lived under their own law. These lands are drawn with dashed borders until the French army came to stay, between 1881 and 1894. The lines between tribes are rough. Not drawn: the uprising of 1864; the land out of French hands in the summer and autumn of 1881; the siege of Dehiba in autumn 1915 and the desert posts left empty from 1914 to about 1920; French bases kept by agreement from 1956 to 1958 and at Bizerte until July 1961; the line with Algeria south of Bir Romane, agreed in 1970, where Tunisia gave up a claim to land it did not hold.",
+ "reviewed": [
+  {
+   "pieces": [
+    "TUN-101",
+    "TUN-102",
+    "TUN-103",
+    "TUN-104",
+    "TUN-105",
+    "TUN-106",
+    "TUN-107",
+    "TUN-108",
+    "TUN-109",
+    "TUN-110",
+    "TUN-111",
+    "TUN-112",
+    "TUN-113",
+    "TUN-114",
+    "TUN-115",
+    "TUN-116",
+    "TUN-117",
+    "TUN-118",
+    "TUN-119",
+    "TUN-120",
+    "TUN-96",
+    "TUN-97",
+    "TUN-98",
+    "ben-gardane",
+    "bizerte-base",
+    "dehiba-remada",
+    "djerba",
+    "fort-saint",
+    "khroumirie",
+    "nefzaoua-desert",
+    "tabarka"
+   ],
+   "from": 1815,
+   "why": "Tunisia, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1963-10-15",
+   "what": "The last French troops leave the base at Bizerte (rough outline of the base)",
+   "source": {
+    "title": "Bizerte crisis (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bizerte_crisis"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bizerte-base"
+     ],
+     "owner": "Tunisia",
+     "source": {
+      "title": "Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tunisia"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1961-07-23",
+      "occupied": true,
+      "note": "France kept its base at Bizerte by force in July 1961, against the will of Tunisia. Its troops left the town in October 1961 and the base on 15 October 1963",
+      "source": {
+       "title": "Bizerte crisis (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Bizerte_crisis"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1961-07-23",
+   "what": "After four days of fighting France holds its base at Bizerte, which Tunisia wants closed, and the town, given back in the first days of October (rough outline of the base)",
+   "source": {
+    "title": "Foreign Relations of the United States, 1961-1963, vol. XXI",
+    "url": "https://history.state.gov/historicaldocuments/frus1961-63v21/d178"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bizerte-base"
+     ],
+     "owner": "Tunisia",
+     "source": {
+      "title": "Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tunisia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1956-03-20",
+   "what": "Tunisia becomes independent",
+   "source": {
+    "title": "Tunisian independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_independence"
+   },
+   "map": "https://commons.wikimedia.org/wiki/File:Tunisia (orthographic projection).svg",
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "TUN-101",
+      "TUN-102",
+      "TUN-103",
+      "TUN-104",
+      "TUN-105",
+      "TUN-106",
+      "TUN-107",
+      "TUN-108",
+      "TUN-109",
+      "TUN-110",
+      "TUN-111",
+      "TUN-112",
+      "TUN-113",
+      "TUN-114",
+      "TUN-115",
+      "TUN-116",
+      "TUN-117",
+      "TUN-118",
+      "TUN-119",
+      "TUN-120",
+      "TUN-96",
+      "TUN-97",
+      "TUN-98",
+      "ben-gardane",
+      "bizerte-base",
+      "dehiba-remada",
+      "djerba",
+      "fort-saint",
+      "khroumirie",
+      "nefzaoua-desert",
+      "tabarka"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-05-13",
+   "what": "The Axis forces in Tunisia surrender",
+   "source": {
+    "title": "Tunisian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "TUN-102",
+      "TUN-104",
+      "TUN-105",
+      "TUN-107",
+      "TUN-108",
+      "TUN-120",
+      "bizerte-base"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "with": "Italy",
+      "since": "1942-11-09",
+      "occupied": true,
+      "note": "Held by German and Italian forces from November 1942 until their surrender in May 1943",
+      "source": {
+       "title": "Tunisian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-04-12",
+   "what": "The British Eighth Army takes Sousse",
+   "source": {
+    "title": "Tunisian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUN-116",
+      "TUN-117",
+      "TUN-119"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "with": "Italy",
+      "since": "1942-11-20",
+      "occupied": true,
+      "note": "Held by German and Italian forces from November 1942 until the British Eighth Army took Sousse on 12 April 1943",
+      "source": {
+       "title": "Tunisian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-04-11",
+   "what": "The Allies take Kairouan",
+   "source": {
+    "title": "Tunisian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUN-118"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "with": "Italy",
+      "since": "1942-11-20",
+      "occupied": true,
+      "note": "Held by German and Italian forces from November 1942 until the Allies took Kairouan on 11 April 1943",
+      "source": {
+       "title": "Tunisian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-04-10",
+   "what": "The British Eighth Army takes Sfax",
+   "source": {
+    "title": "Tunisian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUN-114"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "with": "Italy",
+      "since": "1942-11-20",
+      "occupied": true,
+      "note": "Held by German and Italian forces from November 1942 until the British Eighth Army took Sfax on 10 April 1943",
+      "source": {
+       "title": "Tunisian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-03-29",
+   "what": "The Axis forces give up the Mareth Line and Gabès",
+   "source": {
+    "title": "Battle of the Mareth Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Mareth_Line"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUN-111"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "with": "Italy",
+      "since": "1942-11-20",
+      "occupied": true,
+      "note": "Held by German and Italian forces from November 1942 until the Mareth Line fell in the last days of March 1943",
+      "source": {
+       "title": "Tunisian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-02-20",
+   "what": "The British Eighth Army takes Médenine (rough day)",
+   "source": {
+    "title": "Battle of Medenine (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Medenine"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TUN-96",
+      "ben-gardane",
+      "djerba"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Germany",
+      "with": "Italy",
+      "since": "1942-11-20",
+      "occupied": true,
+      "note": "Held by German and Italian forces from November 1942 until the British Eighth Army took Médenine in February 1943",
+      "source": {
+       "title": "Tunisian campaign (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-02-18",
+   "what": "The British Eighth Army takes Tataouine, and the Axis forces have left the far south (rough day)",
+   "source": {
+    "title": "Eighth Army takes Foum Tatahouine, Wairarapa Times-Age, 20 February 1943 (Papers Past)",
+    "url": "https://paperspast.natlib.govt.nz/newspapers/WAITA19430220.2.27"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TUN-98",
+      "dehiba-remada",
+      "fort-saint"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1942-12-30",
+      "occupied": true,
+      "note": "The Italians moved into the far south in December 1942 and took Fort-Saint, opposite Ghadames, at the end of the month. The British Eighth Army reached Tataouine in February 1943",
+      "source": {
+       "title": "En marge des évènements de Bizerte (Réalités Magazine), on the fall of Fort-Saint in December 1942",
+       "url": "https://realites.com.tn/fr/en-marge-des-evenements-de-bizerte-19-23-juillet-1961-servir-la-republique/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-12-30",
+   "what": "Italian troops from Ghadames take Fort-Saint; the French posts of the far south have been given up (rough lines)",
+   "source": {
+    "title": "En marge des évènements de Bizerte (Réalités Magazine), on the fall of Fort-Saint in December 1942",
+    "url": "https://realites.com.tn/fr/en-marge-des-evenements-de-bizerte-19-23-juillet-1961-servir-la-republique/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TUN-98",
+      "dehiba-remada",
+      "fort-saint"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-11-20",
+   "what": "German and Italian troops spread along the coast as far as Gabès and the border with Libya (rough day)",
+   "source": {
+    "title": "Tunisian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TUN-111",
+      "TUN-114",
+      "TUN-116",
+      "TUN-117",
+      "TUN-118",
+      "TUN-119",
+      "TUN-96",
+      "ben-gardane",
+      "djerba"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-11-09",
+   "what": "German forces land at Tunis, followed by the Italians",
+   "source": {
+    "title": "Tunisian campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tunisian_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUN-102",
+      "TUN-104",
+      "TUN-105",
+      "TUN-107",
+      "TUN-108",
+      "TUN-120",
+      "bizerte-base"
+     ],
+     "owner": "France",
+     "territory": "French Tunisia",
+     "source": {
+      "title": "French protectorate of Tunisia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_protectorate_of_Tunisia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-07-01",
+   "what": "French posts now reach into the desert, towards Djeneien and Ghadames (the year is an estimate, rough line)",
+   "source": {
+    "title": "Libya–Tunisia border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libya–Tunisia_border"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "fort-saint",
+      "nefzaoua-desert"
+     ],
+     "owner": "Tribes of the Nefzaoua desert",
+     "source": {
+      "title": "Nefzaoua (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nefzaoua"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-06-30",
+   "what": "The French army occupies Dehiba, in land also claimed from Tripoli (1890-91, rough line)",
+   "source": {
+    "title": "E. G. H. Joffé, The French occupation of the western Jafara and the village of Dahibat, 1890-1891 (Libyan Studies 15, 1984)",
+    "url": "https://www.cambridge.org/core/journals/libyan-studies/article/french-occupation-of-the-western-jafara-and-the-village-of-dahibat-18901891/9938B1B6150C1E6A16C4AEBB014F3A56"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dehiba-remada"
+     ],
+     "owner": "Ouerghemma",
+     "source": {
+      "title": "Ouerghemma (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Ouerghemma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-07-01",
+   "what": "The plain and hills of the far south become a military territory; the French set up a post at Tataouine in place of Douiret (year only, rough lines)",
+   "source": {
+    "title": "Ouerghemma (French Wikipedia)",
+    "url": "https://fr.wikipedia.org/wiki/Ouerghemma"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "TUN-98",
+      "ben-gardane"
+     ],
+     "owner": "Ouerghemma",
+     "source": {
+      "title": "Ouerghemma (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Ouerghemma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-02-05",
+   "what": "After the campaigns of 1882, a French company stays at Métameur, next to Médenine",
+   "source": {
+    "title": "South-east Tunisia at the end of the 19th century (Dahar GMG)",
+    "url": "https://www.dahargmg.info/fr/histoire-de-l-homme/traces-historiques/le-sud-est-tunisien-a-la-fin-du-xixe-siecle/le-sud-est-tunisien-a-la-fin-du-xixe-siecle"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "TUN-96"
+     ],
+     "owner": "Ouerghemma",
+     "source": {
+      "title": "Ouerghemma (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Ouerghemma"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-05-31",
+   "what": "The French army has crossed Khroumirie, and its tribes submit (rough day and line)",
+   "source": {
+    "title": "Conquête de la Tunisie par la France (French Wikipedia)",
+    "url": "https://fr.wikipedia.org/wiki/Conquête_de_la_Tunisie_par_la_France"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "khroumirie"
+     ],
+     "owner": "Khroumir",
+     "source": {
+      "title": "Kroumirie (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Kroumirie"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-05-12",
+   "what": "By the Treaty of Bardo, the Bey of Tunis accepts a French protectorate",
+   "source": {
+    "title": "Treaty of Bardo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Bardo"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "TUN-101",
+      "TUN-102",
+      "TUN-103",
+      "TUN-104",
+      "TUN-105",
+      "TUN-106",
+      "TUN-107",
+      "TUN-108",
+      "TUN-109",
+      "TUN-110",
+      "TUN-111",
+      "TUN-112",
+      "TUN-113",
+      "TUN-114",
+      "TUN-115",
+      "TUN-116",
+      "TUN-117",
+      "TUN-118",
+      "TUN-119",
+      "TUN-120",
+      "TUN-97",
+      "bizerte-base",
+      "djerba",
+      "tabarka"
+     ],
+     "owner": "Tunisia",
+     "source": {
+      "title": "Beylik of Tunis (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Beylik_of_Tunis"
+     }
+    }
+   ]
+  }
+ ]
+}
