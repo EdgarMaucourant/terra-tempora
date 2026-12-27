@@ -1,0 +1,2762 @@
+{
+ "family": "Libya",
+ "note": "Libya walked back from 2026 to 1815, taken over from the Ottoman and British rebuilds. Since 2014 two governments share the country: the land is Libya’s, and the part out of the hands of the government recognised abroad is hatched (Libya Dawn in the west until March 2016, then Haftar’s army in the east and south). Italy got Libya by treaty in 1912, but the inland is drawn under those who held it until Italian troops came. Land Italy held in 1913-15, lost and took back in 1922-28 stays Italian, hatched; the Fezzan, held for less than a year, does not. Land held by tribes only has dashed borders. The lines between tribes, and most lines inside a district, are rough. Not drawn: the front lines of 2011, over within the year; Benghazi, fought over from 2014 to 2017; Bani Walid and Zintan, on neither side for long; the Tuareg and Teda fighters of the far south; Omar al-Mukhtar’s men in the hills of Cyrenaica from 1923 to 1931; Ottoman officials at Kufra in 1910-12; the lines agreed with French Algeria in 1919 and 1956, which moved empty desert.",
+ "reviewed": [
+  {
+   "pieces": [
+    "LBY-2882",
+    "LBY-2964",
+    "LBY-2965",
+    "LBY-2966",
+    "LBY-2967",
+    "LBY-2968",
+    "LBY-2969",
+    "LBY-2970",
+    "LBY-2971",
+    "LBY-2973",
+    "LBY-2974",
+    "LBY-2975",
+    "LBY-2976",
+    "LBY-2978",
+    "LBY-2981",
+    "LBY-2982",
+    "LBY-2983",
+    "LBY-2984",
+    "LBY-2985",
+    "LBY-2986",
+    "LBY-2987",
+    "LBY-5488",
+    "ajdabiya-desert",
+    "al-watiya",
+    "awjila-jalu",
+    "bani-walid",
+    "derna",
+    "derna-inland",
+    "fezzan-south",
+    "ghadames-desert",
+    "gharyan",
+    "ghat-oasis",
+    "hamada",
+    "jabal-inland",
+    "jabal-nafusa",
+    "jaghbub",
+    "khoms",
+    "kufra-south",
+    "marj-inland",
+    "marmarica-inland",
+    "misrata-south",
+    "nalut",
+    "sabratha",
+    "sarra-triangle",
+    "sirte-coast",
+    "tarhuna",
+    "zintan",
+    "zuwara"
+   ],
+   "from": 1815,
+   "why": "Libya, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2020-06-05",
+   "what": "The forces of the government in Tripoli take Tarhuna; Haftar’s army falls back from the west to Sirte and Jufra (rough lines)",
+   "source": {
+    "title": "Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tarhuna"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Libyan National Army",
+      "since": "2019-04-04",
+      "occupied": true,
+      "note": "Held by the Libyan National Army and its allies during Khalifa Haftar’s attack on Tripoli, from April 2019 until 5 June 2020",
+      "source": {
+       "title": "Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2976"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Libyan National Army",
+      "since": "2019-04-03",
+      "occupied": true,
+      "note": "Held by the Libyan National Army and its allies during Khalifa Haftar’s attack on Tripoli, from April 2019 until June 2020",
+      "source": {
+       "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-05-18",
+   "what": "The forces of the government in Tripoli take the al-Watiya air base",
+   "source": {
+    "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "al-watiya"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Libyan National Army",
+      "since": "2019-04-08",
+      "occupied": true,
+      "note": "Held by the Libyan National Army and its allies during Khalifa Haftar’s attack on Tripoli, from April 2019 until 18 May 2020",
+      "source": {
+       "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-04-13",
+   "what": "The forces of the government in Tripoli take Sabratha and Surman",
+   "source": {
+    "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sabratha"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Libyan National Army",
+      "since": "2019-04-04",
+      "occupied": true,
+      "note": "Held by the Libyan National Army and its allies during Khalifa Haftar’s attack on Tripoli, from April 2019 until 13 April 2020",
+      "source": {
+       "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-01-06",
+   "what": "The Libyan National Army takes Sirte",
+   "source": {
+    "title": "Battle of Sirte (2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sirte_(2020)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2985",
+      "sirte-coast"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-04-08",
+   "what": "The Libyan National Army takes the al-Watiya air base (rough outline)",
+   "source": {
+    "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "al-watiya"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-04-04",
+   "what": "Khalifa Haftar orders the attack on Tripoli; the militia of Tarhuna and the towns of Sabratha and Surman side with him (rough lines)",
+   "source": {
+    "title": "Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sabratha",
+      "tarhuna"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-04-03",
+   "what": "The Libyan National Army takes Mizda",
+   "source": {
+    "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2976"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-03-01",
+   "what": "The Libyan National Army reaches Ghat, on the Algerian border (rough day)",
+   "source": {
+    "title": "Ghat, Libya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ghat,_Libya"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2968",
+      "ghat-oasis"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-02-22",
+   "what": "The Libyan National Army takes Murzuq",
+   "source": {
+    "title": "Southern Libya offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Southern_Libya_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2969",
+      "fezzan-south"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-02-11",
+   "what": "The Libyan National Army secures the Sharara oil field, near Ubari",
+   "source": {
+    "title": "Southern Libya offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Southern_Libya_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-5488"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2019-01-24",
+   "what": "The Libyan National Army takes the last parts of Sabha",
+   "source": {
+    "title": "Battle of Sabha (2019) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sabha_(2019)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2971"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2018-06-28",
+   "what": "The Libyan National Army takes Derna from the Shura Council of Mujahideen",
+   "source": {
+    "title": "Battle of Derna (2018–2019) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Derna_(2018–2019)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "derna"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Shura Council of Mujahideen in Derna",
+      "since": "2015-07-01",
+      "occupied": true,
+      "note": "Held by the Shura Council of Mujahideen, jihadists who had driven out the Islamic State, and besieged by the Libyan National Army",
+      "source": {
+       "title": "Battle of Derna (2018–2019) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Derna_(2018–2019)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2017-06-03",
+   "what": "The Libyan National Army takes the oases and the air base of Jufra",
+   "source": {
+    "title": "LNA takes key Jufra airbase (Libya Herald)",
+    "url": "https://www.libyaherald.com/2017/06/03/lna-takes-key-jufra-airbase/"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-12-07",
+   "what": "The Libyan National Army takes the air base of Brak, in the Wadi al-Shati (rough day)",
+   "source": {
+    "title": "LNA takes Tamenhint airbase as Misratans withdraw north (Libya Herald)",
+    "url": "https://www.libyaherald.com/2017/05/lna-takes-tamenhint-airbase-as-misratans-withdraw-north"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2967"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-12-06",
+   "what": "The brigades of Misrata, for the government in Tripoli, take the last streets of Sirte from the Islamic State",
+   "source": {
+    "title": "Battle of Sirte (2016) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Sirte_(2016)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "sirte-coast"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2015-02-13",
+      "occupied": true,
+      "note": "Held by the Islamic State, its main stronghold outside Iraq and Syria, until the brigades of Misrata took Sirte in December 2016 after a siege of seven months",
+      "source": {
+       "title": "Battle of Sirte (2016) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Sirte_(2016)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-09-11",
+   "what": "The Libyan National Army takes the oil ports east of Sirte from the Petroleum Facilities Guard",
+   "source": {
+    "title": "Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2983",
+      "ajdabiya-desert",
+      "awjila-jalu"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2016-03-30",
+   "what": "The Government of National Accord, recognised by the United Nations, starts work in Tripoli; the east and Haftar’s army do not accept it",
+   "source": {
+    "title": "Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2971",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2978",
+      "LBY-2985",
+      "gharyan",
+      "jabal-nafusa",
+      "khoms",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "tarhuna",
+      "zuwara"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Libya Dawn",
+      "since": "2014-08-24",
+      "occupied": true,
+      "note": "Held by Libya Dawn, the militias of Misrata, Tripoli and their allies, who drove out the elected parliament and brought back the General National Congress",
+      "source": {
+       "title": "Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2965",
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "kufra-south",
+      "marj-inland",
+      "marmarica-inland",
+      "sarra-triangle"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-07-01",
+   "what": "The Shura Council of Mujahideen drives the Islamic State out of Derna (rough day)",
+   "source": {
+    "title": "Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "derna"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Islamic State",
+      "since": "2014-10-05",
+      "occupied": true,
+      "note": "Held by fighters who joined the Islamic State in October 2014; other jihadists drove them out in the summer of 2015",
+      "source": {
+       "title": "Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2015-02-13",
+   "what": "Fighters of the Islamic State take over Sirte (rough outline of the coast they came to hold)",
+   "source": {
+    "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sirte-coast"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     },
+     "hatch": {
+      "by": "Libya Dawn",
+      "since": "2014-08-24",
+      "occupied": true,
+      "note": "Held by Libya Dawn, the militias of Misrata, Tripoli and their allies, who drove out the elected parliament and brought back the General National Congress",
+      "source": {
+       "title": "Libyan civil war (2014–2020) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-10-05",
+   "what": "The jihadists who hold Derna join the Islamic State",
+   "source": {
+    "title": "Timeline of the Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timeline_of_the_Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "derna"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-08-24",
+   "what": "Libya Dawn takes Tripoli; the elected parliament, recognised abroad, sits in Tobruk (rough lines)",
+   "source": {
+    "title": "Libyan civil war (2014–2020) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Libyan_civil_war_(2014–2020)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2971",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2978",
+      "LBY-2985",
+      "gharyan",
+      "jabal-nafusa",
+      "khoms",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zuwara"
+     ],
+     "owner": "Libya",
+     "source": {
+      "title": "Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1951-12-24",
+   "what": "Libya becomes independent as a kingdom uniting Tripolitania and Cyrenaica, run by Britain, and the Fezzan, run by France",
+   "source": {
+    "title": "Kingdom of Libya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Libya"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2978",
+      "LBY-2985",
+      "al-watiya",
+      "bani-walid",
+      "gharyan",
+      "hamada",
+      "jabal-nafusa",
+      "khoms",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Tripolitania",
+     "source": {
+      "title": "British Military Administration (Libya) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2967",
+      "LBY-2968",
+      "LBY-2969",
+      "LBY-2971",
+      "LBY-5488",
+      "fezzan-south",
+      "ghadames-desert",
+      "ghat-oasis"
+     ],
+     "owner": "France",
+     "territory": "Fezzan",
+     "source": {
+      "title": "Fezzan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fezzan"
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2965",
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "ajdabiya-desert",
+      "awjila-jalu",
+      "derna",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "kufra-south",
+      "marj-inland",
+      "marmarica-inland",
+      "sarra-triangle"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Cyrenaica",
+     "source": {
+      "title": "Emirate of Cyrenaica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Cyrenaica"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-09-15",
+   "what": "The peace treaty with Italy comes into force: Italy gives up Libya, which Britain and France have occupied since 1941–43",
+   "source": {
+    "title": "Treaty of Paris between Italy and the Allied Powers (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_between_Italy_and_the_Allied_Powers"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2978",
+      "al-watiya",
+      "bani-walid",
+      "gharyan",
+      "hamada",
+      "jabal-nafusa",
+      "khoms",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1943-01-23",
+      "note": "Occupied by Britain in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
+      "source": {
+       "title": "British Military Administration (Libya) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2985",
+      "sirte-coast"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1942-12-25",
+      "note": "Occupied by Britain in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
+      "source": {
+       "title": "British Military Administration (Libya) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2967",
+      "LBY-2968",
+      "LBY-2969",
+      "LBY-2971",
+      "LBY-5488",
+      "fezzan-south",
+      "ghadames-desert",
+      "ghat-oasis"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1943-01-12",
+      "note": "Occupied by Free French forces in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
+      "source": {
+       "title": "Fezzan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Fezzan"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2965",
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "ajdabiya-desert",
+      "awjila-jalu",
+      "derna",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "kufra-south",
+      "marj-inland",
+      "marmarica-inland",
+      "sarra-triangle"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1942-11-20",
+      "note": "Occupied by Britain in the Second World War; Italy gave up its colonies in the 1947 peace treaty",
+      "source": {
+       "title": "British Military Administration (Libya) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Libya)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-01-23",
+   "what": "The British Eighth Army takes Tripoli; all of Libya is in Allied hands",
+   "source": {
+    "title": "Western Desert campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2978",
+      "al-watiya",
+      "bani-walid",
+      "gharyan",
+      "hamada",
+      "jabal-nafusa",
+      "khoms",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-01-12",
+   "what": "Free French forces from Chad take the Fezzan; Ghadames follows within weeks",
+   "source": {
+    "title": "Fezzan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fezzan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2967",
+      "LBY-2968",
+      "LBY-2969",
+      "LBY-2971",
+      "LBY-5488",
+      "fezzan-south",
+      "ghadames-desert",
+      "ghat-oasis"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-12-25",
+   "what": "The British Eighth Army takes Sirte",
+   "source": {
+    "title": "Western Desert campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2985",
+      "sirte-coast"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-11-20",
+   "what": "After El Alamein, the British take Benghazi and Cyrenaica for good",
+   "source": {
+    "title": "Second Battle of El Alamein (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_El_Alamein"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "ajdabiya-desert",
+      "awjila-jalu",
+      "derna",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "marj-inland",
+      "marmarica-inland"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2965",
+      "kufra-south",
+      "sarra-triangle"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1941-03-01",
+      "note": "Taken by Free French forces from Chad under Leclerc on 1 March 1941; held by the Allies for the rest of the war",
+      "source": {
+       "title": "Capture of Kufra (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Capture_of_Kufra"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-01-29",
+   "what": "Rommel retakes Benghazi; Cyrenaica is back in Axis hands",
+   "source": {
+    "title": "Western Desert campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Western_Desert_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "ajdabiya-desert",
+      "awjila-jalu",
+      "derna",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "marj-inland",
+      "marmarica-inland"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-12-24",
+      "note": "Taken by British forces in Operation Crusader in December 1941, lost again in January 1942",
+      "source": {
+       "title": "Operation Crusader (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Operation_Crusader"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-12-24",
+   "what": "British troops take Benghazi in Operation Crusader",
+   "source": {
+    "title": "Operation Crusader (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Crusader"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "ajdabiya-desert",
+      "awjila-jalu",
+      "derna",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "marj-inland",
+      "marmarica-inland"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-03-01",
+   "what": "Free French forces from Chad take the Kufra oases from Italy",
+   "source": {
+    "title": "Capture of Kufra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Kufra"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2965",
+      "kufra-south",
+      "sarra-triangle"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Libya",
+     "source": {
+      "title": "Italian Libya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-07-20",
+   "what": "Britain gives up the Sarra Triangle, which it had claimed for Sudan but never held, to Italy",
+   "source": {
+    "title": "Sarra Triangle (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sarra_Triangle"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sarra-triangle"
+     ],
+     "owner": "Teda",
+     "source": {
+      "title": "Toubou people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Toubou_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-01-01",
+   "what": "Italian Tripolitania and Italian Cyrenaica are united as the colony of Libya",
+   "source": {
+    "title": "Italian Libya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_Libya"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2967",
+      "LBY-2968",
+      "LBY-2969",
+      "LBY-2970",
+      "LBY-2971",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2978",
+      "LBY-2985",
+      "LBY-5488",
+      "al-watiya",
+      "bani-walid",
+      "fezzan-south",
+      "ghadames-desert",
+      "gharyan",
+      "ghat-oasis",
+      "hamada",
+      "jabal-nafusa",
+      "khoms",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2965",
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2986",
+      "LBY-2987",
+      "ajdabiya-desert",
+      "awjila-jalu",
+      "derna",
+      "derna-inland",
+      "jabal-inland",
+      "jaghbub",
+      "kufra-south",
+      "marj-inland",
+      "marmarica-inland"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Cyrenaica",
+     "source": {
+      "title": "Italian Cyrenaica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Cyrenaica"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1931-01-20",
+   "what": "Italian troops take the Kufra oases, the last stronghold of the Senussi in Libya",
+   "source": {
+    "title": "Battle of Kufra (1931) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Kufra_(1931)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2965"
+     ],
+     "owner": "Senussi Order",
+     "source": {
+      "title": "Senusiyya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senusiyya"
+     }
+    },
+    {
+     "pieces": [
+      "kufra-south"
+     ],
+     "owner": "Teda",
+     "source": {
+      "title": "Toubou people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Toubou_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-02-20",
+   "what": "Italian soldiers raise the flag at Tummo, on the edge of the Fezzan",
+   "source": {
+    "title": "Battles for Murzuch (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battles_for_Murzuch"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "fezzan-south"
+     ],
+     "owner": "Teda",
+     "source": {
+      "title": "Toubou people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Toubou_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-02-15",
+   "what": "Italian troops take Ghat",
+   "source": {
+    "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2968",
+      "ghadames-desert",
+      "ghat-oasis"
+     ],
+     "owner": "Kel Ajjer",
+     "source": {
+      "title": "Kel Ajjer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Ajjer"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-01-15",
+   "what": "Italian troops under Amedeo d’Aosta take Murzuq (middle of January)",
+   "source": {
+    "title": "Battles for Murzuch (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battles_for_Murzuch"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2969",
+      "LBY-5488"
+     ],
+     "owner": "Tribes of the Fezzan",
+     "source": {
+      "title": "Battles for Murzuch (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battles_for_Murzuch"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1929-12-14",
+   "what": "Italian troops take Sabha, nine days after Brak",
+   "source": {
+    "title": "Battles for Murzuch (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battles_for_Murzuch"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2967",
+      "LBY-2971"
+     ],
+     "owner": "Tribes of the Fezzan",
+     "source": {
+      "title": "Battles for Murzuch (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battles_for_Murzuch"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1928-02-05",
+   "what": "Italian columns take the oases of Jufra, Jalu and Awjila along the 29th parallel, which joins Tripolitania to Cyrenaica (first days of February; the desert around them by the end of the year)",
+   "source": {
+    "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "hamada"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ajdabiya-desert",
+      "awjila-jalu"
+     ],
+     "owner": "Senussi Order",
+     "source": {
+      "title": "Senusiyya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senusiyya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1926-02-07",
+   "what": "Italian troops take Jaghbub, given up by Egypt in December 1925",
+   "source": {
+    "title": "Jaghbub (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jaghbub"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "jaghbub"
+     ],
+     "owner": "Senussi Order",
+     "source": {
+      "title": "Senusiyya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senusiyya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-11-23",
+   "what": "Italian troops take Sirte",
+   "source": {
+    "title": "Sirtica campaign (1924) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sirtica_campaign_(1924)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2985",
+      "sirte-coast"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-06-30",
+   "what": "Italian troops now hold the steppe south of the Jabal Akhdar by day, while Omar al-Mukhtar’s men fight on in the hills until 1931 (1923-24, rough line)",
+   "source": {
+    "title": "Second Italo-Senussi War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Italo-Senussi_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "derna-inland",
+      "jabal-inland",
+      "marj-inland",
+      "marmarica-inland"
+     ],
+     "owner": "Senussi Order",
+     "source": {
+      "title": "Senusiyya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senusiyya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-05-15",
+   "what": "Italian troops take Mizda (sources give April, May or June)",
+   "source": {
+    "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+    "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2976"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-02-15",
+   "what": "Italian troops take Ghadames",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-12-27",
+   "what": "Italian troops under Rodolfo Graziani take Bani Walid",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bani-walid",
+      "misrata-south"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-04-21",
+   "what": "Italian troops take Ajdabiya, seat of the Senussi emir Idris, who has gone into exile in Egypt",
+   "source": {
+    "title": "Senusiyya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Senusiyya"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2983"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Cyrenaica",
+     "source": {
+      "title": "Italian Cyrenaica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Cyrenaica"
+     },
+     "hatch": {
+      "by": "Senussi Order",
+      "since": "1915-07-19",
+      "occupied": true,
+      "note": "Given up by Italy in 1915 and held by the Senussi order; seat of the emir Idris, whom Italy recognised in 1920",
+      "source": {
+       "title": "Senusiyya (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Senusiyya"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-02-26",
+   "what": "Italian troops enter the town of Misrata, a year after landing at its port",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2970"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-02-23",
+   "what": "Italian troops take Zliten and the coast of Khoms",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2966"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-02-06",
+   "what": "Italian troops under Rodolfo Graziani take Tarhuna",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "tarhuna"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1922-12-31",
+      "occupied": true,
+      "note": "Held by the chiefs of the tribes after the fall of the Tripolitanian Republic, until the Italian army came back",
+      "source": {
+       "title": "Zweiter Italienisch-Libyscher Krieg (German Wikipedia)",
+       "url": "https://de.wikipedia.org/wiki/Zweiter_Italienisch-Libyscher_Krieg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-12-31",
+   "what": "The Tripolitanian Republic is over; its last leaders leave the country (rough day)",
+   "source": {
+    "title": "Tripolitanian Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tripolitanian_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2976",
+      "LBY-2985",
+      "bani-walid",
+      "hamada",
+      "misrata-south",
+      "sirte-coast",
+      "tarhuna"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tripolitanian Republic",
+      "since": "1918-11-16",
+      "occupied": true,
+      "note": "Held by the Tripolitanian Republic, proclaimed in November 1918 after the Italians had fallen back to the coast in 1915, and by the committee that followed it",
+      "source": {
+       "title": "Tripolitanian Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tripolitanian_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-11-30",
+   "what": "Italian columns retake Yafran and Gharyan (autumn 1922, rough day)",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gharyan",
+      "jabal-nafusa",
+      "zintan"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tripolitanian Republic",
+      "since": "1918-11-16",
+      "occupied": true,
+      "note": "Held by the Tripolitanian Republic, proclaimed in November 1918 after the Italians had fallen back to the coast in 1915, and by the committee that followed it",
+      "source": {
+       "title": "Tripolitanian Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tripolitanian_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-06-01",
+   "what": "Italian columns take Nalut",
+   "source": {
+    "title": "Riconquista della Tripolitania (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Tripolitania"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "nalut"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tripolitanian Republic",
+      "since": "1918-11-16",
+      "occupied": true,
+      "note": "Held by the Tripolitanian Republic, proclaimed in November 1918 after the Italians had fallen back to the coast in 1915, and by the committee that followed it",
+      "source": {
+       "title": "Tripolitanian Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tripolitanian_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1922-04-30",
+   "what": "Italian troops break the siege of al-Aziziya and retake the plain west of Tripoli (spring 1922, rough)",
+   "source": {
+    "title": "Riconquista della Libia (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Riconquista_della_Libia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "al-watiya",
+      "sabratha"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tripolitanian Republic",
+      "since": "1918-11-16",
+      "occupied": true,
+      "note": "Held by the Tripolitanian Republic, proclaimed in November 1918 after the Italians had fallen back to the coast in 1915, and by the committee that followed it",
+      "source": {
+       "title": "Tripolitanian Republic (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tripolitanian_Republic"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-11-16",
+   "what": "Tripolitanian leaders proclaim the Tripolitanian Republic in the inland they have held since 1915",
+   "source": {
+    "title": "Tripolitanian Republic (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tripolitanian_Republic"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2985",
+      "al-watiya",
+      "bani-walid",
+      "gharyan",
+      "jabal-nafusa",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zintan"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1915-07-19",
+      "occupied": true,
+      "note": "Lost by Italy in the great rising of 1915 and held by the chiefs of the tribes",
+      "source": {
+       "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+       "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2964",
+      "hamada"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1915-02-15",
+      "occupied": true,
+      "note": "Lost by Italy in the great rising of 1915 and held by the chiefs of the tribes",
+      "source": {
+       "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+       "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-05-31",
+   "what": "Italian troops land again at Zuwara (May 1916, rough day)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zuwara"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     },
+     "hatch": {
+      "by": "Tribes of Tripolitania",
+      "since": "1915-07-19",
+      "occupied": true,
+      "note": "Lost by Italy in the great rising of 1915 and held by the chiefs of the tribes",
+      "source": {
+       "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+       "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-07-19",
+   "what": "The great rising of 1915: Italy gives up the inland and most of the coast, and keeps Tripoli, Khoms and the ports of Cyrenaica (July 1915; Ghadames falls on the 19th)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2985",
+      "al-watiya",
+      "bani-walid",
+      "gharyan",
+      "jabal-nafusa",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2983"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Cyrenaica",
+     "source": {
+      "title": "Italian Cyrenaica (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Cyrenaica"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-02-15",
+   "what": "The Italians leave Jufra and the desert south of Mizda (February 1915)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "hamada"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-11-28",
+   "what": "A rising drives the Italians out of the Fezzan: Sabha falls at the end of November 1914 (rough day)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2967",
+      "LBY-2971"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Tripolitania",
+     "source": {
+      "title": "Italian Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1914-03-01",
+   "what": "Italian troops take Ajdabiya for good (early 1914, rough day)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2983"
+     ],
+     "owner": "Senussi Order",
+     "source": {
+      "title": "Senusiyya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senusiyya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-12-24",
+   "what": "After the battle of Mahrugah, the Italian column of Colonel Miani holds Brak and Sabha",
+   "source": {
+    "title": "Battle of Mahrugah (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mahrugah"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2967",
+      "LBY-2971"
+     ],
+     "owner": "Tribes of the Fezzan",
+     "source": {
+      "title": "Battles for Murzuch (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Battles_for_Murzuch"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-07-22",
+   "what": "Italian troops take Socna, in the Jufra oases",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964"
+     ],
+     "owner": "Tribes of Tripolitania",
+     "source": {
+      "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-07-05",
+   "what": "Italian troops take Mizda",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2976",
+      "hamada"
+     ],
+     "owner": "Tribes of Tripolitania",
+     "source": {
+      "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-05-31",
+   "what": "Italian troops hold Marj, Cyrene and the green plateau of Cyrenaica (April and May 1913, rough lines)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2986"
+     ],
+     "owner": "Senussi Order",
+     "source": {
+      "title": "Senusiyya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Senusiyya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-04-27",
+   "what": "Italian troops take Ghadames (April 1913, rough day)",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882"
+     ],
+     "owner": "Tribes of Tripolitania",
+     "source": {
+      "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-03-31",
+   "what": "Beaten at al-Asabaa on 23 March, Sulayman al-Baruni flees to Tunisia; Italian troops take Yafran and Nalut",
+   "source": {
+    "title": "Battle of Al-Asaba'a (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Al-Asaba'a"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jabal-nafusa",
+      "nalut",
+      "zintan"
+     ],
+     "owner": "Berbers of the Jabal Nafusa",
+     "source": {
+      "title": "Sulayman al-Baruni (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sulayman_al-Baruni"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-02-15",
+   "what": "Italian troops take Bani Walid (February 1913) and hold Sirte",
+   "source": {
+    "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+    "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2985",
+      "bani-walid",
+      "misrata-south",
+      "sirte-coast"
+     ],
+     "owner": "Tribes of Tripolitania",
+     "source": {
+      "title": "Campagna di Libia (1913-1921) (Italian Wikipedia)",
+      "url": "https://it.wikipedia.org/wiki/Campagna_di_Libia_(1913-1921)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-10-18",
+   "what": "By the Treaty of Ouchy the Ottoman Empire gives up Tripolitania and Cyrenaica. Italy holds only the coast; the inland is in the hands of its people",
+   "source": {
+    "title": "Treaty of Ouchy (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Ouchy"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2964",
+      "LBY-2966",
+      "LBY-2967",
+      "LBY-2969",
+      "LBY-2970",
+      "LBY-2971",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2985",
+      "LBY-2986",
+      "LBY-5488",
+      "al-watiya",
+      "awjila-jalu",
+      "bani-walid",
+      "derna-inland",
+      "gharyan",
+      "ghat-oasis",
+      "hamada",
+      "jabal-inland",
+      "jabal-nafusa",
+      "marj-inland",
+      "marmarica-inland",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2978"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1911-10-05",
+      "note": "Tripoli, taken by Italian troops in the Italo-Turkish War and held until the Treaty of Ouchy (October 1912) gave Libya to Italy",
+      "source": {
+       "title": "Italo-Turkish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "khoms"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1911-10-21",
+      "note": "Khoms, taken by Italian troops in the Italo-Turkish War and held until the Treaty of Ouchy (October 1912) gave Libya to Italy",
+      "source": {
+       "title": "Italo-Turkish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2984"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1911-10-20",
+      "note": "Benghazi, taken by Italian troops in the Italo-Turkish War and held until the Treaty of Ouchy (October 1912) gave Libya to Italy",
+      "source": {
+       "title": "Italo-Turkish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "derna"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1911-10-18",
+      "note": "Derna, taken by Italian troops in the Italo-Turkish War and held until the Treaty of Ouchy (October 1912) gave Libya to Italy",
+      "source": {
+       "title": "Italo-Turkish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "LBY-2987"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1911-10-04",
+      "note": "Tobruk, taken by Italian troops in the Italo-Turkish War and held until the Treaty of Ouchy (October 1912) gave Libya to Italy",
+      "source": {
+       "title": "Italo-Turkish War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ajdabiya-desert"
+     ],
+     "owner": "Zuwayya",
+     "source": {
+      "title": "Zuwayya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zuwayya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-21",
+   "what": "Italian troops land at Khoms",
+   "source": {
+    "title": "Italo-Turkish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "khoms"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-20",
+   "what": "Italian troops land at Benghazi",
+   "source": {
+    "title": "Italo-Turkish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2984"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-18",
+   "what": "Italian troops land at Derna",
+   "source": {
+    "title": "Italo-Turkish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "derna"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-05",
+   "what": "Italian sailors land at Tripoli",
+   "source": {
+    "title": "Italo-Turkish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2978"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1911-10-04",
+   "what": "Italian sailors land at Tobruk",
+   "source": {
+    "title": "Italo-Turkish War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italo-Turkish_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2987"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-07-01",
+   "what": "The Senussi order moves its seat from Jaghbub to the Kufra oases (year only)",
+   "source": {
+    "title": "Kufra (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kufra"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2965"
+     ],
+     "owner": "Zuwayya",
+     "source": {
+      "title": "Zuwayya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zuwayya"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-01-01",
+   "what": "An Ottoman garrison takes over the oasis of Ghat from its Tuareg rulers",
+   "source": {
+    "title": "Ghat, Libya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ghat,_Libya"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ghat-oasis"
+     ],
+     "owner": "Kel Ajjer",
+     "source": {
+      "title": "Kel Ajjer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Ajjer"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-03-01",
+   "what": "Ghuma al-Mahmudi is killed; the Ottomans hold the Jabal Nafusa again (year only)",
+   "source": {
+    "title": "1835–1858 revolt in Ottoman Tripolitania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1835–1858_revolt_in_Ottoman_Tripolitania"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jabal-nafusa",
+      "nalut",
+      "zintan"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     },
+     "hatch": {
+      "by": "Mahamid",
+      "since": "1855-07-01",
+      "occupied": true,
+      "note": "Held by Ghuma al-Mahmudi, chief of the Mahamid, who came back from exile in 1855 and led the mountains against the Ottomans until he was killed in 1858",
+      "source": {
+       "title": "1835–1858 revolt in Ottoman Tripolitania (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1835–1858_revolt_in_Ottoman_Tripolitania"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-07-01",
+   "what": "The Senussi order founds its lodge and seat at Jaghbub (year only)",
+   "source": {
+    "title": "Jaghbub (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jaghbub"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jaghbub"
+     ],
+     "owner": "Awlad Ali",
+     "source": {
+      "title": "Jaghbub (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jaghbub"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-07-01",
+   "what": "Ghuma al-Mahmudi comes back from exile and raises the Jabal Nafusa against the Ottomans (year only)",
+   "source": {
+    "title": "1835–1858 revolt in Ottoman Tripolitania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1835–1858_revolt_in_Ottoman_Tripolitania"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jabal-nafusa",
+      "nalut",
+      "zintan"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-01-01",
+   "what": "The Ottomans take the Jabal Nafusa, held by Ghuma al-Mahmudi since the fall of the Karamanlis (about 1843, rough)",
+   "source": {
+    "title": "1835–1858 revolt in Ottoman Tripolitania (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1835–1858_revolt_in_Ottoman_Tripolitania"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jabal-nafusa",
+      "nalut",
+      "zintan"
+     ],
+     "owner": "Mahamid",
+     "source": {
+      "title": "1835–1858 revolt in Ottoman Tripolitania (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/1835–1858_revolt_in_Ottoman_Tripolitania"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1842-01-01",
+   "what": "The Ottomans take Murzuq and the Fezzan after Abd al-Jalil, of the Awlad Sulayman, is killed",
+   "source": {
+    "title": "Fezzan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fezzan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2967",
+      "LBY-2969",
+      "LBY-2971",
+      "LBY-2985",
+      "LBY-5488",
+      "sirte-coast"
+     ],
+     "owner": "Awlad Sulayman",
+     "source": {
+      "title": "Fezzan, Encyclopædia Britannica (1911)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Fezzan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-07-01",
+   "what": "The Zuwayya of Cyrenaica take the Kufra oases from the Teda (year only; other accounts put it earlier)",
+   "source": {
+    "title": "Zuwayya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zuwayya"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2965"
+     ],
+     "owner": "Teda",
+     "source": {
+      "title": "Toubou people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Toubou_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-05-26",
+   "what": "An Ottoman fleet lands at Tripoli and ends the rule of the Karamanli pashas: Tripolitania is ruled from Constantinople again, except where Abd al-Jalil and Ghuma al-Mahmudi hold out",
+   "source": {
+    "title": "Karamanli dynasty (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karamanli_dynasty"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2882",
+      "LBY-2966",
+      "LBY-2970",
+      "LBY-2973",
+      "LBY-2974",
+      "LBY-2975",
+      "LBY-2976",
+      "LBY-2978",
+      "LBY-2981",
+      "LBY-2982",
+      "LBY-2983",
+      "LBY-2984",
+      "LBY-2985",
+      "LBY-2986",
+      "LBY-2987",
+      "al-watiya",
+      "awjila-jalu",
+      "bani-walid",
+      "derna",
+      "derna-inland",
+      "gharyan",
+      "hamada",
+      "jabal-inland",
+      "jabal-nafusa",
+      "khoms",
+      "marj-inland",
+      "marmarica-inland",
+      "misrata-south",
+      "nalut",
+      "sabratha",
+      "sirte-coast",
+      "tarhuna",
+      "zintan",
+      "zuwara"
+     ],
+     "owner": "Regency of Tripoli",
+     "source": {
+      "title": "Karamanli dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karamanli_dynasty"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-01-01",
+   "what": "Abd al-Jalil, chief of the Awlad Sulayman, throws off the rule of Tripoli in the Fezzan",
+   "source": {
+    "title": "Fezzan, Encyclopædia Britannica (1911)",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Fezzan"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "LBY-2964",
+      "LBY-2967",
+      "LBY-2969",
+      "LBY-2971",
+      "LBY-5488"
+     ],
+     "owner": "Regency of Tripoli",
+     "source": {
+      "title": "Karamanli dynasty (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Karamanli_dynasty"
+     }
+    }
+   ]
+  }
+ ]
+}
