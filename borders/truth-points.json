@@ -404,28 +404,6 @@
    "why": "Syria's, occupied by Israel since 1967 (UN Security Council resolution 497)"
   },
   {
-   "place": "Laayoune",
-   "lonLat": [
-    -13.2,
-    27.15
-   ],
-   "years": [
-    2026,
-    2026
-   ],
-   "realm": "Western Sahara",
-   "why": "A non-self-governing territory on the UN list",
-   "heldBy": [
-    {
-     "years": [
-      2026,
-      2026
-     ],
-     "by": "Morocco"
-    }
-   ]
-  },
-  {
    "place": "Nuuk",
    "lonLat": [
     -51.7,
@@ -502,19 +480,6 @@
    ],
    "realm": null,
    "why": "No state's (Antarctic Treaty)"
-  },
-  {
-   "place": "Bir Lehlou",
-   "lonLat": [
-    -9.6,
-    26.35
-   ],
-   "years": [
-    2026,
-    2026
-   ],
-   "realm": "Western Sahara",
-   "why": "East of Morocco’s sand wall, not held by Morocco"
   },
   {
    "place": "Tan-Tan",
@@ -14121,111 +14086,6 @@
    "why": "Balearic Islands, part of Spain"
   },
   {
-   "place": "Laayoune (Spanish Sahara)",
-   "lonLat": [
-    -13.2,
-    27.15
-   ],
-   "years": [
-    1939,
-    1975
-   ],
-   "realm": "Spain",
-   "why": "Capital of Spanish Sahara until Spain left on 26 February 1976"
-  },
-  {
-   "place": "Laayoune",
-   "lonLat": [
-    -13.2,
-    27.15
-   ],
-   "years": [
-    1976,
-    2025
-   ],
-   "realm": "Western Sahara",
-   "why": "Held by Morocco since 1976",
-   "heldBy": [
-    {
-     "years": [
-      1976,
-      2025
-     ],
-     "by": "Morocco"
-    }
-   ]
-  },
-  {
-   "place": "Dakhla (Spanish Sahara)",
-   "lonLat": [
-    -15.8,
-    23.6
-   ],
-   "years": [
-    1956,
-    1975
-   ],
-   "realm": "Spain",
-   "why": "Villa Cisneros, Spanish until 1976"
-  },
-  {
-   "place": "Dakhla (Western Tiris)",
-   "lonLat": [
-    -15.8,
-    23.6
-   ],
-   "years": [
-    1976,
-    1978
-   ],
-   "realm": "Western Sahara",
-   "why": "Held by Mauritania from 1976 to August 1979",
-   "heldBy": [
-    {
-     "years": [
-      1976,
-      1978
-     ],
-     "by": "Mauritania"
-    }
-   ]
-  },
-  {
-   "place": "Dakhla",
-   "lonLat": [
-    -15.8,
-    23.6
-   ],
-   "years": [
-    1979,
-    2026
-   ],
-   "realm": "Western Sahara",
-   "why": "Held by Morocco since August 1979",
-   "heldBy": [
-    {
-     "years": [
-      1979,
-      2026
-     ],
-     "by": "Morocco"
-    }
-   ]
-  },
-  {
-   "place": "Bir Lehlou (Spanish Sahara)",
-   "lonLat": [
-    -9.6,
-    26.35
-   ],
-   "years": [
-    1939,
-    1975
-   ],
-   "realm": "Spain",
-   "why": "Spanish Sahara until 1976"
-  },
-  {
    "place": "Malabo (Spanish Guinea)",
    "lonLat": [
     8.78,
@@ -14401,41 +14261,6 @@
    ],
    "realm": "Spain",
    "why": "Held by the Nationalists from July 1936",
-   "heldBy": [
-    {
-     "years": [
-      1936,
-      1938
-     ],
-     "by": "Nationalist Spain"
-    }
-   ]
-  },
-  {
-   "place": "Smara (before 1934)",
-   "lonLat": [
-    -11.67,
-    26.74
-   ],
-   "years": [
-    1931,
-    1933
-   ],
-   "realm": null,
-   "why": "Not held by Spain before May 1934"
-  },
-  {
-   "place": "Smara (Spanish Sahara)",
-   "lonLat": [
-    -11.67,
-    26.74
-   ],
-   "years": [
-    1934,
-    1975
-   ],
-   "realm": "Spain",
-   "why": "Occupied on 15 May 1934",
    "heldBy": [
     {
      "years": [
@@ -71744,6 +71569,1190 @@
    ],
    "realm": null,
    "why": "Held for the sultan of Morocco after the fall of Algiers"
+  },
+  {
+   "place": "Laayoune (1815)",
+   "lonLat": [
+    -13.2,
+    27.15
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Tekna",
+   "why": "Spanish until 26 February 1976, then Moroccan-held"
+  },
+  {
+   "place": "Laayoune (1934)",
+   "lonLat": [
+    -13.2,
+    27.15
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Spanish until 26 February 1976, then Moroccan-held",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    }
+   ]
+  },
+  {
+   "place": "Laayoune (1976)",
+   "lonLat": [
+    -13.2,
+    27.15
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Spanish until 26 February 1976, then Moroccan-held",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Smara (1815)",
+   "lonLat": [
+    -11.67,
+    26.74
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Occupied by Spain on 15 May 1934, by Morocco on 27 November 1975"
+  },
+  {
+   "place": "Smara (1934)",
+   "lonLat": [
+    -11.67,
+    26.74
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Occupied by Spain on 15 May 1934, by Morocco on 27 November 1975",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1975,
+      1975
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Smara (1976)",
+   "lonLat": [
+    -11.67,
+    26.74
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Occupied by Spain on 15 May 1934, by Morocco on 27 November 1975",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Boujdour (1815)",
+   "lonLat": [
+    -14.35,
+    26.1
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Oulad Tidrarin",
+   "why": "Inside the first sand wall"
+  },
+  {
+   "place": "Boujdour (1934)",
+   "lonLat": [
+    -14.35,
+    26.1
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Inside the first sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Boujdour (1976)",
+   "lonLat": [
+    -14.35,
+    26.1
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Inside the first sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Bou Craa (1815)",
+   "lonLat": [
+    -12.85,
+    26.35
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Oulad Tidrarin",
+   "why": "Phosphate mine inside the first sand wall"
+  },
+  {
+   "place": "Bou Craa (1934)",
+   "lonLat": [
+    -12.85,
+    26.35
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Phosphate mine inside the first sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Bou Craa (1976)",
+   "lonLat": [
+    -12.85,
+    26.35
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Phosphate mine inside the first sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Farsia (1815)",
+   "lonLat": [
+    -9.83,
+    27.32
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Abandoned in April 1977, walled in January 1985"
+  },
+  {
+   "place": "Farsia (1934)",
+   "lonLat": [
+    -9.83,
+    27.32
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Abandoned in April 1977, walled in January 1985",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1975,
+      1975
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Farsia (1976)",
+   "lonLat": [
+    -9.83,
+    27.32
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Abandoned in April 1977, walled in January 1985",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1976
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1985,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Haouza (1815)",
+   "lonLat": [
+    -11.18,
+    27.2
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Abandoned in October 1977, walled in May 1984"
+  },
+  {
+   "place": "Haouza (1934)",
+   "lonLat": [
+    -11.18,
+    27.2
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Abandoned in October 1977, walled in May 1984",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1975,
+      1975
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Haouza (1976)",
+   "lonLat": [
+    -11.18,
+    27.2
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Abandoned in October 1977, walled in May 1984",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1976
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1984,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Jdiriya (1815)",
+   "lonLat": [
+    -10.5,
+    27.35
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Abandoned in June 1979, walled in May 1984"
+  },
+  {
+   "place": "Jdiriya (1934)",
+   "lonLat": [
+    -10.5,
+    27.35
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Abandoned in June 1979, walled in May 1984",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1975,
+      1975
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Jdiriya (1976)",
+   "lonLat": [
+    -10.5,
+    27.35
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Abandoned in June 1979, walled in May 1984",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1978
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1984,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Mahbes (1815)",
+   "lonLat": [
+    -9.07,
+    27.4
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Overrun in October 1979, walled in January 1985"
+  },
+  {
+   "place": "Mahbes (1934)",
+   "lonLat": [
+    -9.07,
+    27.4
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Overrun in October 1979, walled in January 1985",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Mahbes (1976)",
+   "lonLat": [
+    -9.07,
+    27.4
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Overrun in October 1979, walled in January 1985",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1978
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1985,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Bir Lehlou (1815)",
+   "lonLat": [
+    -9.6,
+    26.35
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Abandoned in March 1978; east of the sand wall"
+  },
+  {
+   "place": "Bir Lehlou (1934)",
+   "lonLat": [
+    -9.6,
+    26.35
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Abandoned in March 1978; east of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Bir Lehlou (1976)",
+   "lonLat": [
+    -9.6,
+    26.35
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Abandoned in March 1978; east of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1977
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Tifariti (1815)",
+   "lonLat": [
+    -10.57,
+    26.3
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Abandoned in March 1979; east of the sand wall"
+  },
+  {
+   "place": "Tifariti (1934)",
+   "lonLat": [
+    -10.57,
+    26.3
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Abandoned in March 1979; east of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Tifariti (1976)",
+   "lonLat": [
+    -10.57,
+    26.3
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Abandoned in March 1979; east of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1978
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Guelta Zemmur (1815)",
+   "lonLat": [
+    -12.6,
+    25.13
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "Given up after the battle of October 1981, walled in 1985"
+  },
+  {
+   "place": "Guelta Zemmur (1934)",
+   "lonLat": [
+    -12.6,
+    25.13
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Given up after the battle of October 1981, walled in 1985",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Guelta Zemmur (1976)",
+   "lonLat": [
+    -12.6,
+    25.13
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Given up after the battle of October 1981, walled in 1985",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1980
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1985,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Bir Anzarane (1815)",
+   "lonLat": [
+    -14.5,
+    23.95
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Oulad Delim",
+   "why": "Morocco’s side of the partition; walled in 1985"
+  },
+  {
+   "place": "Bir Anzarane (1934)",
+   "lonLat": [
+    -14.5,
+    23.95
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Morocco’s side of the partition; walled in 1985",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Bir Anzarane (1976)",
+   "lonLat": [
+    -14.5,
+    23.95
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Morocco’s side of the partition; walled in 1985",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1980
+     ],
+     "by": "Morocco"
+    },
+    {
+     "years": [
+      1985,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Mijek (1815)",
+   "lonLat": [
+    -13.0,
+    23.6
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Reguibat",
+   "why": "East of the sand wall"
+  },
+  {
+   "place": "Mijek (1934)",
+   "lonLat": [
+    -13.0,
+    23.6
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "East of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Mijek (1976)",
+   "lonLat": [
+    -13.0,
+    23.6
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "East of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1980
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Aousserd (1815)",
+   "lonLat": [
+    -14.45,
+    22.55
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Oulad Delim",
+   "why": "Mauritanian until August 1979, inside the last sand wall of 1987"
+  },
+  {
+   "place": "Aousserd (1934)",
+   "lonLat": [
+    -14.45,
+    22.55
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Mauritanian until August 1979, inside the last sand wall of 1987",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Aousserd (1976)",
+   "lonLat": [
+    -14.45,
+    22.55
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Mauritanian until August 1979, inside the last sand wall of 1987",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1978
+     ],
+     "by": "Mauritania"
+    },
+    {
+     "years": [
+      1987,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Zug (1815)",
+   "lonLat": [
+    -13.8,
+    21.7
+   ],
+   "years": [
+    1815,
+    1933
+   ],
+   "realm": "Oulad Delim",
+   "why": "Mauritanian until August 1979, then east of the sand wall"
+  },
+  {
+   "place": "Zug (1934)",
+   "lonLat": [
+    -13.8,
+    21.7
+   ],
+   "years": [
+    1934,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Mauritanian until August 1979, then east of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1957,
+      1957
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "Zug (1976)",
+   "lonLat": [
+    -13.8,
+    21.7
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Mauritanian until August 1979, then east of the sand wall",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1978
+     ],
+     "by": "Mauritania"
+    }
+   ]
+  },
+  {
+   "place": "Dakhla (1815)",
+   "lonLat": [
+    -15.95,
+    23.75
+   ],
+   "years": [
+    1815,
+    1883
+   ],
+   "realm": "Oulad Delim",
+   "why": "Villa Cisneros, Spanish from 1884 to 1976"
+  },
+  {
+   "place": "Dakhla (1884)",
+   "lonLat": [
+    -15.95,
+    23.75
+   ],
+   "years": [
+    1884,
+    1923
+   ],
+   "realm": "Río de Oro",
+   "why": "Villa Cisneros, Spanish from 1884 to 1976"
+  },
+  {
+   "place": "Dakhla (1924)",
+   "lonLat": [
+    -15.95,
+    23.75
+   ],
+   "years": [
+    1924,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Villa Cisneros, Spanish from 1884 to 1976",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    }
+   ]
+  },
+  {
+   "place": "Dakhla (1976)",
+   "lonLat": [
+    -15.95,
+    23.75
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Villa Cisneros, Spanish from 1884 to 1976",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      1978
+     ],
+     "by": "Mauritania"
+    },
+    {
+     "years": [
+      1979,
+      2026
+     ],
+     "by": "Morocco"
+    }
+   ]
+  },
+  {
+   "place": "La Güera (1815)",
+   "lonLat": [
+    -17.08,
+    20.86
+   ],
+   "years": [
+    1815,
+    1919
+   ],
+   "realm": "Oulad Delim",
+   "why": "Spanish post from 1920; Mauritanian camp since 1975"
+  },
+  {
+   "place": "La Güera (1920)",
+   "lonLat": [
+    -17.08,
+    20.86
+   ],
+   "years": [
+    1920,
+    1923
+   ],
+   "realm": "La Güera",
+   "why": "Spanish post from 1920; Mauritanian camp since 1975"
+  },
+  {
+   "place": "La Güera (1924)",
+   "lonLat": [
+    -17.08,
+    20.86
+   ],
+   "years": [
+    1924,
+    1975
+   ],
+   "realm": "Spanish Sahara",
+   "why": "Spanish post from 1920; Mauritanian camp since 1975",
+   "heldBy": [
+    {
+     "years": [
+      1936,
+      1938
+     ],
+     "by": "Nationalist Spain"
+    },
+    {
+     "years": [
+      1975,
+      1975
+     ],
+     "by": "Mauritania"
+    }
+   ]
+  },
+  {
+   "place": "La Güera (1976)",
+   "lonLat": [
+    -17.08,
+    20.86
+   ],
+   "years": [
+    1976,
+    2026
+   ],
+   "realm": "Western Sahara",
+   "why": "Spanish post from 1920; Mauritanian camp since 1975",
+   "heldBy": [
+    {
+     "years": [
+      1976,
+      2026
+     ],
+     "by": "Mauritania"
+    }
+   ]
   }
  ]
 }
