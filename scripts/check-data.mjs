@@ -6,7 +6,7 @@
 // point (borders/truth-points.json). Run by `npm run check` and on every pull request.
 // Prints each problem and exits with an error if there is any.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { holdersAt, loadShapes, realmsAt, unreviewedAt } from "./shapes.mjs";
+import { holdersAt, loadShapes, realmsAt, shapeHas, unreviewedAt } from "./shapes.mjs";
 
 const DATA = "public/data";
 const errors = [];
@@ -88,17 +88,19 @@ if (truth.length && index) {
       fail(where, "needs a [longitude, latitude], years [from, to] and a realm (or null)");
       continue;
     }
+    // Only the shapes around the point matter, whatever the year: found once, not again each year.
+    const here = shapes.filter((s) => s.from <= to && from <= s.to && shapeHas(s, t.lonLat));
     for (let year = from; year <= Math.min(to, index.to); year++) {
       if (year === 0) continue;
-      const drawn = realmsAt(shapes, t.lonLat, year);
+      const drawn = realmsAt(here, t.lonLat, year);
       const ok = t.realm === null ? !drawn.length : drawn.includes(t.realm);
       if (!ok) {
-        const unreviewed = unreviewedAt(shapes, t.lonLat, year) ? " (not yet reviewed)" : "";
+        const unreviewed = unreviewedAt(here, t.lonLat, year) ? " (not yet reviewed)" : "";
         fail(where, `in ${year} the map draws ${drawn.join(", ") || "nothing"}${unreviewed}, not ${t.realm ?? "blank land"} (${t.why})`);
         break;
       }
       // Land held by another state than its owner is hatched as that state's, and only then.
-      const holders = holdersAt(shapes, t.lonLat, year);
+      const holders = holdersAt(here, t.lonLat, year);
       const held = t.heldBy?.find((h) => h.years[0] <= year && year <= h.years[1])?.by ?? null;
       if (held ? !holders.includes(held) : holders.length) {
         fail(where, `in ${year} the map hatches ${holders.join(", ") || "nothing"}, not ${held ?? "nothing"} (${t.why})`);
