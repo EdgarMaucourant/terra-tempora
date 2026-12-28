@@ -76,14 +76,11 @@
     "CYP",
     "CYN",
     "nicosia-enclave",
-    "SOL",
-    "SOM",
     "JAM",
-    "TTO",
-    "dervish-nugaal"
+    "TTO"
    ],
    "from": 1815,
-   "why": "The colonies, protectorates and trust territories Britain held in 1960 in Africa, Asia, the Mediterranean and the Caribbean, with today's borders, until their independence, with Malaya and Somalia around them"
+   "why": "The colonies, protectorates and trust territories Britain held in 1960 in Africa, Asia, the Mediterranean and the Caribbean, with today's borders, until their independence, with Malaya around them"
   },
   {
    "pieces": [
@@ -142,27 +139,6 @@
      },
      "map": "https://commons.wikimedia.org/wiki/File:Hong Kong on the globe (Hong Kong centered with inset).svg",
      "territory": "British Hong Kong"
-    }
-   ]
-  },
-  {
-   "date": "1991-05-18",
-   "what": "Somaliland declares its independence from Somalia, which no state recognises",
-   "source": {
-    "title": "Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Somaliland"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOL"
-     ],
-     "owner": "Somalia",
-     "source": {
-      "title": "Somalia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Somalia"
-     }
     }
    ]
   },
@@ -1541,60 +1517,6 @@
    ]
   },
   {
-   "date": "1960-07-01",
-   "what": "The Trust Territory of Somaliland, run by Italy, becomes independent and unites with Somaliland as Somalia",
-   "source": {
-    "title": "Trust Territory of Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_Somaliland"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOM"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Trust Territory of Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_Somaliland"
-     },
-     "territory": "Trust Territory of Somaliland",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "trust": true,
-      "note": "Administered by Italy from 1 April 1950, after British military rule",
-      "source": {
-       "title": "United Nations trust territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-06-26",
-   "what": "British Somaliland becomes independent as the State of Somaliland and joins Somalia five days later",
-   "source": {
-    "title": "British Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOL"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-     },
-     "territory": "British Somaliland"
-    }
-   ]
-  },
-  {
    "date": "1959-01-03",
    "what": "Addu Atoll breaks away from the Maldives; Huvadhu and Fuvahmulah join it in the United Suvadive Republic until July 1959",
    "source": {
@@ -1835,28 +1757,6 @@
    ]
   },
   {
-   "date": "1950-04-01",
-   "what": "Britain hands Somalia to Italy as a UN trust territory",
-   "source": {
-    "title": "Trust Territory of Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_Somaliland"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOM"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Trust Territory of Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trust_Territory_of_Somaliland"
-     },
-     "territory": "Somalia"
-    }
-   ]
-  },
-  {
    "date": "1949-03-31",
    "what": "Newfoundland joins Canada as its tenth province",
    "source": {
@@ -1873,37 +1773,6 @@
      "source": {
       "title": "Dominion of Newfoundland (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Dominion_of_Newfoundland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1947-09-15",
-   "what": "The peace treaty with Italy comes into force: Italy gives up Eritrea and Somalia, which Britain has occupied since 1941",
-   "source": {
-    "title": "Treaty of Paris between Italy and the Allied Powers (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_between_Italy_and_the_Allied_Powers"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOM"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
-     },
-     "territory": "Italian Somaliland",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1941-02-25",
-      "note": "Occupied by Britain in the Second World War",
-      "source": {
-       "title": "Italian Somaliland (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
-      }
      }
     }
    ]
@@ -2322,81 +2191,6 @@
    ]
   },
   {
-   "date": "1941-03-16",
-   "what": "British forces land at Berbera and retake British Somaliland",
-   "source": {
-    "title": "British Somaliland campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_Somaliland_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOL"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Italian conquest of British Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_conquest_of_British_Somaliland"
-     },
-     "territory": "British Somaliland",
-     "hatch": {
-      "by": "Italy",
-      "since": "1940-08-19",
-      "note": "Occupied by Italy from August 1940 until March 1941",
-      "source": {
-       "title": "Italian conquest of British Somaliland (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Italian_conquest_of_British_Somaliland"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1941-02-25",
-   "what": "British troops take Mogadishu; Italian Somaliland comes under British military rule",
-   "source": {
-    "title": "East African campaign (World War II) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_II)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOM"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Italian Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
-     },
-     "territory": "Italian Somaliland"
-    }
-   ]
-  },
-  {
-   "date": "1940-08-19",
-   "what": "Italy conquers British Somaliland",
-   "source": {
-    "title": "Italian conquest of British Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Italian_conquest_of_British_Somaliland"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOL"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-     },
-     "territory": "British Somaliland"
-    }
-   ]
-  },
-  {
    "date": "1940-07-01",
    "what": "German forces occupy Jersey",
    "source": {
@@ -2486,116 +2280,6 @@
    ]
   },
   {
-   "date": "1927-11-01",
-   "what": "Italy completes its conquest of the Majeerteen Sultanate, ending the campaign of the sultanates",
-   "source": {
-    "title": "Campaign of the Sultanates (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Campaign_of_the_Sultanates"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-1",
-      "SOM-2413"
-     ],
-     "owner": "Majeerteen Sultanate",
-     "source": {
-      "title": "Majeerteen Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
-     },
-     "hatch": {
-      "by": "Italy",
-      "since": "1889-04-07",
-      "note": "An Italian protectorate by treaty, while the sultan kept ruling his own land, until Italy conquered the sultanates in 1925-27",
-      "source": {
-       "title": "Majeerteen Sultanate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1926-06-30",
-   "what": "Trans-Juba is joined to Italian Somaliland",
-   "source": {
-    "title": "Trans-Juba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Trans-Juba"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2645",
-      "SOM-2315",
-      "SOM-2314"
-     ],
-     "owner": "Italy",
-     "source": {
-      "title": "Trans-Juba (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Trans-Juba"
-     },
-     "territory": "Trans-Juba"
-    }
-   ]
-  },
-  {
-   "date": "1925-11-01",
-   "what": "Italian troops occupy Hobyo and depose its sultan",
-   "source": {
-    "title": "Campaign of the Sultanates (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Campaign_of_the_Sultanates"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2412",
-      "SOM-2408"
-     ],
-     "owner": "Sultanate of Hobyo",
-     "source": {
-      "title": "Sultanate of Hobyo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
-     },
-     "hatch": {
-      "by": "Italy",
-      "since": "1888-12-23",
-      "note": "An Italian protectorate by treaty, while the sultan kept ruling his own land, until Italy conquered the sultanates in 1925-27",
-      "source": {
-       "title": "Sultanate of Hobyo (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1925-06-29",
-   "what": "The United Kingdom hands Jubaland, the part of Kenya west of the Juba river, to Italy as Trans-Juba",
-   "source": {
-    "title": "Trans-Juba (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Trans-Juba"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2645",
-      "SOM-2315",
-      "SOM-2314"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Jubaland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Jubaland"
-     },
-     "territory": "Kenya Colony"
-    }
-   ]
-  },
-  {
    "date": "1922-12-06",
    "what": "The Irish Free State is founded under the Anglo-Irish Treaty; Northern Ireland opts out the next day and stays in the United Kingdom",
    "source": {
@@ -2627,10 +2311,7 @@
    "before": [
     {
      "pieces": [
-      "KEN",
-      "SOM-2645",
-      "SOM-2315",
-      "SOM-2314"
+      "KEN"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -2638,27 +2319,6 @@
       "url": "https://en.wikipedia.org/wiki/East_Africa_Protectorate"
      },
      "territory": "East Africa Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1920-02-09",
-   "what": "British air and ground forces take Taleh, the Dervish capital: the Dervish State in the Somaliland interior falls",
-   "source": {
-    "title": "Somaliland campaign (1920) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Somaliland_campaign_(1920)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "dervish-nugaal"
-     ],
-     "owner": "Dervish State",
-     "source": {
-      "title": "Dervish movement (Somali) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dervish_movement_(Somali)"
-     }
     }
    ]
   },
@@ -3087,28 +2747,6 @@
    ]
   },
   {
-   "date": "1913-01-01",
-   "what": "Italian posts reach Baidoa and the Bay and Bakool country",
-   "source": {
-    "title": "Italian Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2313",
-      "SOM-2312"
-     ],
-     "owner": "Somali clans",
-     "source": {
-      "title": "Somali clans (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Somali_clans"
-     }
-    }
-   ]
-  },
-  {
    "date": "1911-08-17",
    "what": "North-Western and North-Eastern Rhodesia are joined as Northern Rhodesia",
    "source": {
@@ -3178,49 +2816,6 @@
    ]
   },
   {
-   "date": "1910-03-15",
-   "what": "British troops withdraw to the Somaliland coast (“coastal concentration”), leaving the interior to the Dervishes",
-   "source": {
-    "title": "Dervish movement (Somali) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dervish_movement_(Somali)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "dervish-nugaal"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-     },
-     "territory": "British Somaliland"
-    }
-   ]
-  },
-  {
-   "date": "1910-01-01",
-   "what": "Italian posts reach the middle Shabelle at Beledweyne",
-   "source": {
-    "title": "Italian Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2409"
-     ],
-     "owner": "Somali clans",
-     "source": {
-      "title": "Somali clans (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Somali_clans"
-     }
-    }
-   ]
-  },
-  {
    "date": "1908-11-15",
    "what": "Belgium annexes the Congo Free State, with the Lado Enclave",
    "source": {
@@ -3245,37 +2840,6 @@
       "url": "https://en.wikipedia.org/wiki/Lado_Enclave"
      },
      "territory": "Lado Enclave"
-    }
-   ]
-  },
-  {
-   "date": "1908-07-01",
-   "what": "After the fighting at Danane and Afgooye, Italy takes over the lower and middle Shabelle; the colony of Italian Somaliland is set up",
-   "source": {
-    "title": "Italian Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Italian_Somaliland"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2316"
-     ],
-     "owner": "Geledi Sultanate",
-     "source": {
-      "title": "Geledi Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Geledi_Sultanate"
-     }
-    },
-    {
-     "pieces": [
-      "SOM-2410"
-     ],
-     "owner": "Somali clans",
-     "source": {
-      "title": "Somali clans (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Somali_clans"
-     }
     }
    ]
   },
@@ -3347,57 +2911,6 @@
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
      },
      "territory": "Lagos Colony"
-    }
-   ]
-  },
-  {
-   "date": "1905-01-13",
-   "what": "Italy buys the Benadir ports, Mogadishu among them, from the Sultan of Zanzibar",
-   "source": {
-    "title": "Benadir (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Benadir"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2407"
-     ],
-     "owner": "Sultanate of Zanzibar",
-     "source": {
-      "title": "Benadir (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Benadir"
-     },
-     "hatch": {
-      "by": "Italy",
-      "since": "1893-07-16",
-      "note": "The Benadir ports, leased by the Sultan of Zanzibar to Italy and run for it by chartered companies, until Italy bought them in 1905",
-      "source": {
-       "title": "Benadir (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Benadir"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1904-01-10",
-   "what": "British forces defeat the Dervishes at Jidballi and drive them out of the Somaliland interior",
-   "source": {
-    "title": "Somaliland campaign (1903–1904) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Somaliland_campaign_(1903–1904)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "dervish-nugaal"
-     ],
-     "owner": "Dervish State",
-     "source": {
-      "title": "Dervish movement (Somali) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dervish_movement_(Somali)"
-     }
     }
    ]
   },
@@ -3617,28 +3130,6 @@
       "url": "https://en.wikipedia.org/wiki/Niger_Coast_Protectorate"
      },
      "territory": "Niger Coast Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1899-09-01",
-   "what": "The Dervish rising of Mohammed Abdullah Hassan takes the Nugaal valley out of British hands",
-   "source": {
-    "title": "Dervish movement (Somali) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dervish_movement_(Somali)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "dervish-nugaal"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-     },
-     "territory": "British Somaliland"
     }
    ]
   },
@@ -4023,10 +3514,7 @@
       "KEN",
       "KEN-891",
       "KEN-1197",
-      "KEN-890",
-      "SOM-2314",
-      "SOM-2315",
-      "SOM-2645"
+      "KEN-890"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -4103,27 +3591,6 @@
      "source": {
       "title": "Mthwakazi (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mthwakazi"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1893-07-16",
-   "what": "The Sultan of Zanzibar's Benadir ports pass to Italian management under the lease of 1892",
-   "source": {
-    "title": "Benadir (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Benadir"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2407"
-     ],
-     "owner": "Sultanate of Zanzibar",
-     "source": {
-      "title": "Benadir (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Benadir"
      }
     }
    ]
@@ -4432,28 +3899,6 @@
    ]
   },
   {
-   "date": "1889-04-07",
-   "what": "The Majeerteen Sultanate becomes an Italian protectorate by treaty",
-   "source": {
-    "title": "Majeerteen Sultanate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SOM-1",
-      "SOM-2413"
-     ],
-     "owner": "Majeerteen Sultanate",
-     "source": {
-      "title": "Majeerteen Sultanate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
-     }
-    }
-   ]
-  },
-  {
    "date": "1889-01-01",
    "what": "Tobago, a crown colony in the Windward Islands government, is joined to Trinidad as the colony of Trinidad and Tobago",
    "source": {
@@ -4503,28 +3948,6 @@
    ]
   },
   {
-   "date": "1888-12-23",
-   "what": "The Sultanate of Hobyo becomes an Italian protectorate by treaty",
-   "source": {
-    "title": "Sultanate of Hobyo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2412",
-      "SOM-2408"
-     ],
-     "owner": "Sultanate of Hobyo",
-     "source": {
-      "title": "Sultanate of Hobyo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
-     }
-    }
-   ]
-  },
-  {
    "date": "1888-09-17",
    "what": "Brunei becomes a British protectorate",
    "source": {
@@ -4570,24 +3993,12 @@
     {
      "pieces": [
       "KEN-1193",
-      "lamu",
-      "SOM-2645"
+      "lamu"
      ],
      "owner": "Sultanate of Zanzibar",
      "source": {
       "title": "Sultanate of Zanzibar (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     }
-    },
-    {
-     "pieces": [
-      "SOM-2314",
-      "SOM-2315"
-     ],
-     "owner": "Somali clans",
-     "source": {
-      "title": "History of Somalia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/History_of_Somalia"
      }
     }
    ]
@@ -4752,28 +4163,6 @@
    ]
   },
   {
-   "date": "1884-07-14",
-   "what": "The first British protection treaties are signed with the Somali clans as Egypt leaves the coast",
-   "source": {
-    "title": "British Somaliland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOL",
-      "dervish-nugaal"
-     ],
-     "owner": null,
-     "source": {
-      "title": "British Somaliland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Somaliland"
-     }
-    }
-   ]
-  },
-  {
    "date": "1878-07-12",
    "what": "Britain takes over the administration of Cyprus under the Cyprus Convention; the island stays Ottoman",
    "source": {
@@ -4793,28 +4182,6 @@
      "source": {
       "title": "Cyprus Convention (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cyprus_Convention"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1878-01-01",
-   "what": "Yusuf Ali Kenadid founds the Sultanate of Hobyo",
-   "source": {
-    "title": "Sultanate of Hobyo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SOM-2412",
-      "SOM-2408"
-     ],
-     "owner": "Somali clans",
-     "source": {
-      "title": "Somali clans (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Somali_clans"
      }
     }
    ]

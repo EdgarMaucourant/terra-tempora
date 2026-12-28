@@ -11339,7 +11339,75 @@
   "wikipedia": "Somalia",
   "wikidata": "Q1045",
   "fr": "Somalie",
-  "es": "Somalia"
+  "es": "Somalia",
+  "periods": [
+   {
+    "from": "1960-07-01",
+    "name": "Somalia",
+    "wikipedia": "Somalia",
+    "fr": "Somalie",
+    "es": "Somalia",
+    "detail": "Republic",
+    "detailFr": "République",
+    "detailEs": "República",
+    "note": "The Somali Republic, with an elected parliament"
+   },
+   {
+    "from": "1969-10-21",
+    "name": "Somalia",
+    "wikipedia": "Somalia",
+    "fr": "Somalie",
+    "es": "Somalia",
+    "detail": "Military government",
+    "detailFr": "Gouvernement militaire",
+    "detailEs": "Gobierno militar",
+    "note": "The army takes power after the murder of the president; General Mohamed Siad Barre rules"
+   },
+   {
+    "from": "1976-07-01",
+    "name": "Somalia",
+    "wikipedia": "Somalia",
+    "fr": "Somalie",
+    "es": "Somalia",
+    "detail": "One-party state",
+    "detailFr": "État à parti unique",
+    "detailEs": "Estado de partido único",
+    "note": "Siad Barre’s Somali Revolutionary Socialist Party is the only party allowed"
+   },
+   {
+    "from": "1991-01-26",
+    "name": "Somalia",
+    "wikipedia": "Somalia",
+    "fr": "Somalie",
+    "es": "Somalia",
+    "detail": "No central government",
+    "detailFr": "Sans gouvernement central",
+    "detailEs": "Sin gobierno central",
+    "note": "Siad Barre flees Mogadishu, and warlords and clans share the country"
+   },
+   {
+    "from": "2000-08-27",
+    "name": "Somalia",
+    "wikipedia": "Somalia",
+    "fr": "Somalie",
+    "es": "Somalia",
+    "detail": "Transitional government",
+    "detailFr": "Gouvernement de transition",
+    "detailEs": "Gobierno de transición",
+    "note": "Governments formed at peace talks abroad, which hold little of the country"
+   },
+   {
+    "from": "2012-08-20",
+    "name": "Somalia",
+    "wikipedia": "Somalia",
+    "fr": "Somalie",
+    "es": "Somalia",
+    "detail": "Federal republic",
+    "detailFr": "République fédérale",
+    "detailEs": "República federal",
+    "note": "The first permanent government since 1991, with member states such as Puntland and Jubaland"
+   }
+  ]
  },
  "Somaliland": {
   "wikipedia": "Somaliland",
@@ -14949,7 +15017,8 @@
   "wikipedia": "Dervish movement (Somali)",
   "wikidata": "Q1106424",
   "fr": "État derviche",
-  "es": "Estado derviche"
+  "es": "Estado derviche",
+  "note": "The fighters of Mohammed Abdullah Hassan, poet and preacher, who held out against Britain, Italy and Ethiopia for twenty years. Their land moved with them"
  },
  "East Africa Protectorate": {
   "wikipedia": "East Africa Protectorate",
@@ -17575,7 +17644,7 @@
   "fr": "Clans somalis",
   "es": "Clanes somalíes",
   "notACountry": true,
-  "note": "Land held by Somali clans outside any state, until Italy, Britain or Ethiopia ruled it. In the Ogaden, Ethiopian columns took cattle as tribute from the 1890s, but no administration followed until the 1930s",
+  "note": "Land held by Somali clans outside any state, until Italy, Britain, France or Ethiopia ruled it. In the Ogaden, Ethiopian columns took cattle as tribute from the 1890s, but no administration followed until the 1930s",
   "tribal": true
  },
  "Danish Gold Coast": {
@@ -23399,5 +23468,73 @@
   "fr": "Sultanat de Tadjourah",
   "es": "Sultanato de Tadjoura",
   "note": "An Afar sultanate that lived from the caravans between Shewa and the sea. Its sultan, the dardar, claimed all the northern Afar, but travellers of the 1840s found that he was obeyed only as far as Lake Assal"
+ },
+ "Al-Shabaab": {
+  "wikipedia": "Al-Shabaab (militant group)",
+  "fr": "Al-Chabab",
+  "es": "Al-Shabab",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Jihadist fighters who came out of the Islamic Courts and joined al-Qaeda in 2012. They tax and judge the people of the countryside they hold in the south"
+ },
+ "Islamic Courts Union": {
+  "wikipedia": "Islamic Courts Union",
+  "fr": "Union des tribunaux islamiques",
+  "es": "Unión de Tribunales Islámicos",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Law courts of Mogadishu that joined forces, drove out the warlords in June 2006 and ruled most of the south for half a year"
+ },
+ "Somali National Movement": {
+  "wikipedia": "Somali National Movement",
+  "fr": "Mouvement national somalien",
+  "es": "Movimiento Nacional Somalí",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Rebels of the Isaaq clans, founded in London in 1981. They declared the independence of Somaliland in 1991"
+ },
+ "Forces of Abdiaziz Laftagareen": {
+  "wikipedia": "South West State of Somalia",
+  "fr": "Forces d’Abdiaziz Laftagareen",
+  "es": "Fuerzas de Abdiaziz Laftagareen",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Fighters of the president of the South West State of Somalia, whom federal troops forced out of Baidoa in March 2026"
+ },
+ "Isaaq Sultanate": {
+  "wikipedia": "Isaaq Sultanate",
+  "fr": "Sultanat des Isaaq",
+  "es": "Sultanato Isaaq",
+  "note": "The Isaaq clans of the north under the sultans of the Guled family, who lived near Hargeisa. The traders of the Habr Awal ran the port of Berbera and its great fair"
+ },
+ "Habr Yunis Sultanate": {
+  "wikipedia": "Habr Yunis Sultanate",
+  "fr": "Sultanat des Habr Yunis",
+  "es": "Sultanato Habr Yunis",
+  "note": "An Isaaq clan with its own sultans at Burao and in the pastures of the Haud. The land of the Habr Je’lo, further east, is shown with it"
+ },
+ "Warsangali Sultanate": {
+  "wikipedia": "Warsangali Sultanate",
+  "fr": "Sultanat des Warsangali",
+  "es": "Sultanato Warsangali",
+  "note": "A small state on the frankincense coast, with its capital at Las Khorey"
+ },
+ "Hiraab Imamate": {
+  "wikipedia": "Hiraab Imamate",
+  "fr": "Imamat hiraab",
+  "es": "Imamato Hiraab",
+  "note": "The imams of the Hiraab clans, who ruled from Mogadishu. After 1843 they shared the city with governors sent from Zanzibar"
+ },
+ "Zeila": {
+  "wikipedia": "Zeila",
+  "fr": "Zeila",
+  "es": "Zeila",
+  "note": "A walled port with governors of its own, named from Mokha and later Hodeidah in Yemen and little controlled by them. Haji Sharmarke Ali Saleh, a Somali trader, governed it from 1841 to 1855"
+ },
+ "Bardera": {
+  "wikipedia": "Bardere",
+  "fr": "Bardera",
+  "es": "Bardera",
+  "note": "A town of religious reformers on the Juba, who raided the clans around them until the Geledi burnt it in 1843"
  }
 }
