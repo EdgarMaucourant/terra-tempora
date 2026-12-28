@@ -91,11 +91,10 @@
     "btog-volta",
     "btog-northern",
     "btog-upper-east",
-    "ERI",
-    "ETH"
+    "ERI"
    ],
    "from": 1815,
-   "why": "The Gold Coast and British Togoland (Ghana) and Eritrea, which Britain ruled or ran in the 1950s, with today's borders, and Ethiopia around Eritrea. The Haud, run by Britain inside Ethiopia until 1955, is not drawn"
+   "why": "The Gold Coast and British Togoland (Ghana) and Eritrea, which Britain ruled or ran in the 1950s, with today's borders"
   },
   {
    "pieces": [
@@ -2387,36 +2386,6 @@
    ]
   },
   {
-   "date": "1941-05-05",
-   "what": "Emperor Haile Selassie returns to Addis Ababa; Ethiopia is free of Italian rule",
-   "source": {
-    "title": "East African campaign (World War II) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_II)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "ETH"
-     ],
-     "owner": "Ethiopia",
-     "source": {
-      "title": "Italian East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Italian_East_Africa"
-     },
-     "hatch": {
-      "by": "Italy",
-      "since": "1936-05-05",
-      "note": "Occupied by Italy from the fall of Addis Ababa in May 1936 and ruled as part of Italian East Africa, until 1941",
-      "source": {
-       "title": "Italian East Africa (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Italian_East_Africa"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1941-04-30",
    "what": "Italian troops occupy the Ionian Islands",
    "source": {
@@ -2599,67 +2568,6 @@
      },
      "territory": "British Leeward Islands",
      "note": "Under the governor of the Leeward Islands from 1833, a presidency of the federal colony from 1871 under an administrator at Roseau"
-    }
-   ]
-  },
-  {
-   "date": "1936-05-05",
-   "what": "Italian troops enter Addis Ababa; Italy declares Ethiopia annexed",
-   "source": {
-    "title": "Second Italo-Ethiopian War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ETH"
-     ],
-     "owner": "Ethiopia",
-     "source": {
-      "title": "Ethiopian Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
-     }
-    },
-    {
-     "pieces": [
-      "ETH-3110"
-     ],
-     "owner": "Ethiopia",
-     "source": {
-      "title": "Second Italo-Ethiopian War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
-     },
-     "hatch": {
-      "by": "Italy",
-      "since": "1935-11-08",
-      "note": "Invaded by Italy from Eritrea in October 1935; Adwa fell on 6 October and Mek’ele on 8 November",
-      "source": {
-       "title": "Second Italo-Ethiopian War (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1935-11-08",
-   "what": "Italy invades Ethiopia from Eritrea and takes Adwa, Aksum and Mek’ele in Tigray",
-   "source": {
-    "title": "Second Italo-Ethiopian War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "ETH-3110"
-     ],
-     "owner": "Ethiopia",
-     "source": {
-      "title": "Ethiopian Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
-     }
     }
    ]
   },
