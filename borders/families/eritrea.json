@@ -1,0 +1,1431 @@
+{
+ "family": "Eritrea",
+ "note": "Eritrea within today’s borders, walked back from 2026 to 1815 and taken over from the British rebuild. Italy took it piece by piece between 1882 and 1894. Before that the highlands belonged to Ethiopia, whose emperors and Tigrayan lords ruled them through local governors, Massawa and its coast to the Ottomans and then to Egypt, and the lowlands to peoples of their own. The lines between peoples and the front lines of 1975–91 are rough. Not drawn: the Egyptian advances of autumn 1875 and of 1876, lost within the year; Egypt’s lease of Massawa (1846–49); the raids of Woldemichael Solomon in Hamasien (1877–78) and Debeb Araya’s months in Asmara (1889); the guerrilla of 1961–74, which held no fixed ground; Barentu in July and August 1985; the parts of Massawa taken at the end of 1977; the zone watched by the United Nations from 2001 to 2008, which stayed Eritrean; Badme left by Eritrea in October 2026 and taken back in November. The Hanish Islands are in the family of Yemen.",
+ "reviewed": [
+  {
+   "pieces": [
+    "ERI-1560",
+    "ERI-1561",
+    "ERI-1562",
+    "ERI-1563",
+    "ERI-1564",
+    "ERI-1565",
+    "adi-keyh",
+    "afabet",
+    "assab",
+    "badme",
+    "barentu",
+    "bogos",
+    "dahlak",
+    "dekemhare",
+    "dembelas",
+    "gash",
+    "gelalo",
+    "ghinda",
+    "kerkebet",
+    "massawa",
+    "mensa",
+    "nakfa",
+    "sahel-coast",
+    "senafe",
+    "seraye",
+    "tessenei",
+    "zula"
+   ],
+   "from": 1815,
+   "why": "Eritrea, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2020-11-28",
+   "what": "Ethiopian troops have left Badme in the first weeks of the Tigray war, and Eritrean troops hold it (rough day)",
+   "source": {
+    "title": "Badme (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Badme"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Eritrea",
+     "source": {
+      "title": "Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eritrea"
+     },
+     "hatch": {
+      "by": "Ethiopia",
+      "since": "1999-02-27",
+      "occupied": true,
+      "note": "Held by Ethiopia, which refused to leave after the border commission gave Badme to Eritrea in 2002 (rough line)",
+      "source": {
+       "title": "Badme (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Badme"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2001-03-07",
+   "what": "The United Nations force confirms that Ethiopian troops have left the land they took in 2000",
+   "source": {
+    "title": "Press briefing by the UN envoy for Ethiopia and Eritrea, 2001 (United Nations)",
+    "url": "https://press.un.org/en/2001/legwailapressbriefing.doc.htm"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "senafe"
+     ],
+     "owner": "Eritrea",
+     "source": {
+      "title": "Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eritrea"
+     },
+     "hatch": {
+      "by": "Ethiopia",
+      "since": "2000-05-25",
+      "occupied": true,
+      "note": "Occupied by Ethiopia after its offensive of May 2000. A UN force saw its troops leave in March 2001 (rough line)",
+      "source": {
+       "title": "Press briefing by the UN envoy for Ethiopia and Eritrea, 2001 (United Nations)",
+       "url": "https://press.un.org/en/2001/legwailapressbriefing.doc.htm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2000-05-25",
+   "what": "Ethiopia ends its offensive. It keeps Senafe and leaves Barentu in the following weeks (rough line)",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "senafe"
+     ],
+     "owner": "Eritrea",
+     "source": {
+      "title": "Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eritrea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1999-02-27",
+   "what": "Ethiopia breaks the Eritrean front and takes Badme",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Eritrea",
+     "source": {
+      "title": "Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eritrea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-05-12",
+   "what": "Eritrean troops occupy Badme",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Eritrea",
+     "source": {
+      "title": "Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Eritrea"
+     },
+     "hatch": {
+      "by": "Ethiopia",
+      "since": "1993-05-24",
+      "occupied": true,
+      "note": "Governed by Ethiopia as part of Tigray, though the treaty line of 1902 left it to Eritrea (rough line)",
+      "source": {
+       "title": "Work of the Eritrea–Ethiopia Claims Commission (Yearbook of International Humanitarian Law)",
+       "url": "https://resolve.cambridge.org/core/journals/yearbook-of-international-humanitarian-law/article/work-of-the-eritreaethiopia-claims-commission1/EE918199045B7FF79AF5B45FF9F2B032"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1993-05-24",
+   "what": "Eritrea becomes independent from Ethiopia after the referendum of April 1993. Badme stays under Ethiopia",
+   "source": {
+    "title": "Eritrea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1561",
+      "ERI-1565",
+      "assab",
+      "bogos",
+      "dekemhare",
+      "dembelas",
+      "seraye"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1991-05-24",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front, which entered Asmara on 24 May 1991 and governed Eritrea until it voted for independence",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1562",
+      "dahlak",
+      "gelalo",
+      "ghinda",
+      "massawa",
+      "mensa",
+      "zula"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1990-02-10",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front, which stormed Massawa in February 1990 and cut Asmara off from the sea (rough line)",
+      "source": {
+       "title": "Second Battle of Massawa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Massawa"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1564",
+      "adi-keyh",
+      "senafe"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1990-03-15",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front. The front then ran between Segeneiti and Dekemhare (rough line)",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1563",
+      "afabet",
+      "sahel-coast"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1988-03-20",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front after its victory at Afabet in March 1988 (rough line)",
+      "source": {
+       "title": "Battle of Afabet (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Afabet"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "nakfa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1975-01-31",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front. Nakfa, taken in March 1977, was never lost again: eight offensives failed against its trenches",
+      "source": {
+       "title": "Nakfa, Eritrea (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Nakfa,_Eritrea"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1560",
+      "barentu",
+      "gash",
+      "kerkebet",
+      "tessenei"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1988-04-01",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front. The army gave up the west after its defeat at Afabet",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-05-24",
+   "what": "The Eritrean People’s Liberation Front enters Asmara; Assab falls the next day",
+   "source": {
+    "title": "Eritrean War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1561",
+      "ERI-1565",
+      "assab",
+      "bogos",
+      "dekemhare",
+      "dembelas",
+      "seraye"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    },
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Ethiopian People’s Revolutionary Democratic Front",
+      "since": "1989-02-25",
+      "occupied": true,
+      "note": "Held by the alliance around the Tigray People’s Liberation Front that overthrew the Derg in 1991 (rough line)",
+      "source": {
+       "title": "Battle of Shire (1989) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Shire_(1989)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-03-15",
+   "what": "The Front takes Segeneiti, Adi Keyh and Senafe in the weeks after Massawa (rough day)",
+   "source": {
+    "title": "Eritrean War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1564",
+      "adi-keyh",
+      "senafe"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1990-02-10",
+   "what": "The Front storms Massawa (8 to 17 February 1990)",
+   "source": {
+    "title": "Second Battle of Massawa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Massawa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1562",
+      "dahlak",
+      "gelalo",
+      "ghinda",
+      "massawa",
+      "mensa",
+      "zula"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-02-25",
+   "what": "After the battle of Shire the army gives up Tigray",
+   "source": {
+    "title": "Battle of Shire (1989) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shire_(1989)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "1979-07-01",
+      "occupied": true,
+      "note": "Held in the countryside by the Tigray People’s Liberation Front (rough line)",
+      "source": {
+       "title": "Tigray People's Liberation Front (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tigray_People's_Liberation_Front"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-04-01",
+   "what": "The army leaves Tessenei, Barentu and Agordat (rough day)",
+   "source": {
+    "title": "Eritrean War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "barentu",
+      "gash",
+      "kerkebet",
+      "tessenei"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1988-03-20",
+   "what": "The Front destroys an Ethiopian army corps at Afabet",
+   "source": {
+    "title": "Battle of Afabet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Afabet"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1563",
+      "afabet",
+      "sahel-coast"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1985-08-26",
+   "what": "The army retakes Tessenei, two days after Barentu, and later that year the coast of Sahel (rough line)",
+   "source": {
+    "title": "Evil Days, chapter 10: War and the use of relief as a weapon in Eritrea, 1984–88 (Human Rights Watch)",
+    "url": "https://www.hrw.org/reports/pdfs/e/ethiopia/ethiopia.919/d0barent.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sahel-coast"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1984-01-15",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front, which took the army’s post at Alghena in early 1984 and lost the coast again in the offensives of late 1985 (rough line)",
+      "source": {
+       "title": "Fall of the Derg regime (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Fall_of_the_Derg_regime"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "tessenei"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1984-01-15",
+      "occupied": true,
+      "note": "Held by the Eritrean People’s Liberation Front for eighteen months, with an open road to the Sudan (rough line)",
+      "source": {
+       "title": "Evil Days, chapter 10: War and the use of relief as a weapon in Eritrea, 1984–88 (Human Rights Watch)",
+       "url": "https://www.hrw.org/reports/pdfs/e/ethiopia/ethiopia.919/d0barent.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1984-01-15",
+   "what": "The Front takes Tessenei, and then the army’s post at Alghena on the coast",
+   "source": {
+    "title": "Fall of the Derg regime (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_the_Derg_regime"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sahel-coast",
+      "tessenei"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1981-08-01",
+   "what": "Beaten by its rival, the Eritrean Liberation Front withdraws into the Sudan (1981, rough day)",
+   "source": {
+    "title": "Eritrean Civil Wars (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_Civil_Wars"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "kerkebet"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean Liberation Front",
+      "since": "1975-01-31",
+      "occupied": true,
+      "note": "The guerrillas of the Eritrean Liberation Front held the countryside; until 1977 the army kept the towns (rough line). After the army came back in 1978 they fought on here for three years",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-07-01",
+   "what": "The Tigray People’s Liberation Front holds much of the countryside of Tigray (1979, rough)",
+   "source": {
+    "title": "Tigray People's Liberation Front (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tigray_People's_Liberation_Front"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "badme"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-11-27",
+   "what": "The Front gives up Keren and the coast and withdraws to the mountains around Nakfa",
+   "source": {
+    "title": "Eritrean War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bogos"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1977-07-08",
+      "occupied": true,
+      "note": "Taken by the Eritrean People’s Liberation Front in July 1977. Keren was its capital until the retreat of November 1978",
+      "source": {
+       "title": "Keren, Eritrea (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Keren,_Eritrea"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1562",
+      "ERI-1563",
+      "afabet",
+      "gelalo",
+      "mensa",
+      "sahel-coast",
+      "zula"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1975-01-31",
+      "occupied": true,
+      "note": "The guerrillas of the Eritrean People’s Liberation Front held the countryside; until 1977 the army kept the towns (rough line)",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-07-20",
+   "what": "The army retakes the towns of the south and west in a few weeks (July 1978, rough day)",
+   "source": {
+    "title": "Eritrean War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dembelas",
+      "gash",
+      "seraye",
+      "tessenei"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean Liberation Front",
+      "since": "1975-01-31",
+      "occupied": true,
+      "note": "The guerrillas of the Eritrean Liberation Front held the countryside; until 1977 the army kept the towns (rough line)",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1564"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1975-01-31",
+      "occupied": true,
+      "note": "The guerrillas of the Eritrean People’s Liberation Front held the countryside; until 1977 the army kept the towns (rough line)",
+      "source": {
+       "title": "Eritrean War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "dekemhare"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrean People’s Liberation Front",
+      "since": "1977-07-08",
+      "occupied": true,
+      "note": "Taken by the Eritrean People’s Liberation Front in July 1977",
+      "source": {
+       "title": "Dekemhare (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Dekemhare"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1977-07-08",
+   "what": "The Front takes Dekemhare and Keren; by the end of the year the army holds only Asmara, Barentu, Massawa, Assab and a few garrisons",
+   "source": {
+    "title": "Keren, Eritrea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Keren,_Eritrea"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bogos",
+      "dekemhare"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1975-01-31",
+   "what": "The two fronts, at peace with each other, attack Asmara and hold most of the countryside (early 1975, rough)",
+   "source": {
+    "title": "Eritrean War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "ERI-1562",
+      "ERI-1563",
+      "ERI-1564",
+      "afabet",
+      "dembelas",
+      "gash",
+      "gelalo",
+      "kerkebet",
+      "mensa",
+      "nakfa",
+      "sahel-coast",
+      "seraye",
+      "tessenei",
+      "zula"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-11-14",
+   "what": "Ethiopia ends the federation and annexes Eritrea",
+   "source": {
+    "title": "Federation of Ethiopia and Eritrea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_Ethiopia_and_Eritrea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "ERI-1561",
+      "ERI-1562",
+      "ERI-1563",
+      "ERI-1564",
+      "ERI-1565",
+      "adi-keyh",
+      "afabet",
+      "assab",
+      "badme",
+      "barentu",
+      "bogos",
+      "dahlak",
+      "dekemhare",
+      "dembelas",
+      "gash",
+      "gelalo",
+      "ghinda",
+      "kerkebet",
+      "massawa",
+      "mensa",
+      "nakfa",
+      "sahel-coast",
+      "senafe",
+      "seraye",
+      "tessenei",
+      "zula"
+     ],
+     "owner": "Ethiopia",
+     "territory": "Eritrea",
+     "source": {
+      "title": "Federation of Ethiopia and Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Federation_of_Ethiopia_and_Eritrea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1952-09-15",
+   "what": "Britain hands Eritrea to Ethiopia, as an autonomous unit federated with it",
+   "source": {
+    "title": "Federation of Ethiopia and Eritrea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Federation_of_Ethiopia_and_Eritrea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "ERI-1561",
+      "ERI-1562",
+      "ERI-1563",
+      "ERI-1564",
+      "ERI-1565",
+      "adi-keyh",
+      "afabet",
+      "assab",
+      "badme",
+      "barentu",
+      "bogos",
+      "dahlak",
+      "dekemhare",
+      "dembelas",
+      "gash",
+      "gelalo",
+      "ghinda",
+      "kerkebet",
+      "massawa",
+      "mensa",
+      "nakfa",
+      "sahel-coast",
+      "senafe",
+      "seraye",
+      "tessenei",
+      "zula"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Eritrea",
+     "source": {
+      "title": "British Military Administration (Eritrea) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Eritrea)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1947-09-15",
+   "what": "The peace treaty with Italy comes into force: Italy gives up Eritrea, which Britain has occupied since 1941",
+   "source": {
+    "title": "Treaty of Paris between Italy and the Allied Powers (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_between_Italy_and_the_Allied_Powers"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "ERI-1561",
+      "ERI-1562",
+      "ERI-1563",
+      "ERI-1564",
+      "ERI-1565",
+      "adi-keyh",
+      "afabet",
+      "assab",
+      "badme",
+      "barentu",
+      "bogos",
+      "dahlak",
+      "dekemhare",
+      "dembelas",
+      "gash",
+      "gelalo",
+      "ghinda",
+      "kerkebet",
+      "massawa",
+      "mensa",
+      "nakfa",
+      "sahel-coast",
+      "senafe",
+      "seraye",
+      "tessenei",
+      "zula"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Eritrea",
+     "source": {
+      "title": "Italian Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Eritrea"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-04-01",
+      "note": "Occupied by Britain in the Second World War",
+      "source": {
+       "title": "British Military Administration (Eritrea) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Eritrea)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-04-01",
+   "what": "British and Indian troops take Asmara; Italian Eritrea comes under British military rule",
+   "source": {
+    "title": "East African campaign (World War II) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_II)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "ERI-1561",
+      "ERI-1562",
+      "ERI-1563",
+      "ERI-1564",
+      "ERI-1565",
+      "adi-keyh",
+      "afabet",
+      "assab",
+      "badme",
+      "barentu",
+      "bogos",
+      "dahlak",
+      "dekemhare",
+      "dembelas",
+      "gash",
+      "gelalo",
+      "ghinda",
+      "kerkebet",
+      "massawa",
+      "mensa",
+      "nakfa",
+      "sahel-coast",
+      "senafe",
+      "seraye",
+      "tessenei",
+      "zula"
+     ],
+     "owner": "Italy",
+     "territory": "Italian Eritrea",
+     "source": {
+      "title": "Italian Eritrea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Italian_Eritrea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-07-17",
+   "what": "Italian troops take Kassala from the Mahdists. The land of the Kunama and the Nara, now behind their lines, comes under Italy (rough)",
+   "source": {
+    "title": "Nara people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nara_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tessenei"
+     ],
+     "owner": "Mahdist State",
+     "source": {
+      "title": "Mahdist State (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
+     }
+    },
+    {
+     "pieces": [
+      "badme",
+      "barentu",
+      "gash"
+     ],
+     "owner": "Kunama and Nara",
+     "source": {
+      "title": "Kunama people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kunama_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-06-27",
+   "what": "Italy, allied with the Beni Amer, beats the Mahdists at Agordat",
+   "source": {
+    "title": "Agordat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Agordat"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "kerkebet"
+     ],
+     "owner": "Beni Amer",
+     "source": {
+      "title": "Beni-Amer people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Beni-Amer_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-01-26",
+   "what": "Italian troops cross Seraye to the Mareb and enter Adwa for a few days: Italy holds the highlands up to the Mareb, more than the treaty of Wuchale gave it",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "seraye"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Medri Bahri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-12-15",
+   "what": "Italy’s ally Bahta Hagos governs Akele Guzai from Segeneiti (end of 1889, rough day)",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1564",
+      "adi-keyh",
+      "dekemhare",
+      "senafe"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Medri Bahri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-12-06",
+   "what": "The sultan of Aussa recognises the coast of the Danakil, from Amphila to Ras Doumeira, as Italian",
+   "source": {
+    "title": "Sultanate of Aussa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1565",
+      "gelalo"
+     ],
+     "owner": "Afar",
+     "source": {
+      "title": "Afar people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Afar_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-08-03",
+   "what": "Italian troops occupy Asmara; the famine and the death of Emperor Yohannes IV have left it without defence",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1561",
+      "dembelas",
+      "ghinda"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Medri Bahri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-06-02",
+   "what": "Italian-led troops occupy Keren",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1563",
+      "bogos",
+      "mensa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Medri Bahri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-11-30",
+   "what": "Italian posts are set up at Zula and at the wells of Wia, in the land of the Saho (late 1886, rough day)",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zula"
+     ],
+     "owner": "Saho",
+     "source": {
+      "title": "Saho people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saho_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-10-09",
+   "what": "The chief of the Habab signs a treaty of protection with Italy at Massawa",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "afabet",
+      "nakfa",
+      "sahel-coast"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Khedivate of Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-07-30",
+   "what": "Egypt has left its forts in the Barka and at Kassala. The Mahdists hold the country around Kassala, and the Beni Amer side with Ethiopia (rough)",
+   "source": {
+    "title": "Agordat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Agordat"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "kerkebet",
+      "tessenei"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Khedivate of Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-02-05",
+   "what": "Italian troops land at Massawa as the Egyptian garrison is withdrawn",
+   "source": {
+    "title": "Massawa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Massawa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1562",
+      "dahlak",
+      "massawa",
+      "zula"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Khedivate of Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-02-01",
+   "what": "The Egyptians leave Keren, and Ethiopia takes over Bogos as the Hewett Treaty promised (February 1885, rough day)",
+   "source": {
+    "title": "Keren, Eritrea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Keren,_Eritrea"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1563",
+      "bogos",
+      "mensa"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Khedivate of Egypt (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khedivate_of_Egypt"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-07-05",
+   "what": "Italy makes Assab, bought by the Rubattino shipping company in 1869, its first colony",
+   "source": {
+    "title": "Assab (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Assab"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "assab"
+     ],
+     "owner": "Afar",
+     "source": {
+      "title": "Afar people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Afar_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1872-07-04",
+   "what": "Werner Munzinger, governor of Massawa for Egypt, occupies Keren. Egypt also draws in the Marya, the Mensa and the Habab (rough line)",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bogos",
+      "mensa"
+     ],
+     "owner": "Bilen and Mensa",
+     "source": {
+      "title": "Bilen people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bilen_people"
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1563"
+     ],
+     "owner": "Marya",
+     "source": {
+      "title": "Tigre people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tigre_people"
+     }
+    },
+    {
+     "pieces": [
+      "afabet",
+      "nakfa",
+      "sahel-coast"
+     ],
+     "owner": "Habab",
+     "source": {
+      "title": "Tigre people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tigre_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1866-04-30",
+   "what": "Egypt takes over the government of Massawa and lists the tribes of the coast that owe it tribute",
+   "source": {
+    "title": "Medri Bahri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Medri_Bahri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zula"
+     ],
+     "owner": "Saho",
+     "source": {
+      "title": "Saho people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saho_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-05-15",
+   "what": "The sultan hands Massawa to the ruler of Egypt, whose governors at Kassala already tax the Beni Amer of the Barka (rough)",
+   "source": {
+    "title": "Habesh Eyalet (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Habesh_Eyalet"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ERI-1560",
+      "kerkebet",
+      "tessenei"
+     ],
+     "owner": "Beni Amer",
+     "source": {
+      "title": "Beni-Amer people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Beni-Amer_people"
+     }
+    },
+    {
+     "pieces": [
+      "ERI-1562",
+      "dahlak",
+      "massawa"
+     ],
+     "owner": "Turkey",
+     "source": {
+      "title": "Habesh Eyalet (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Habesh_Eyalet"
+     }
+    }
+   ]
+  }
+ ]
+}
