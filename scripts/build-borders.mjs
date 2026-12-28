@@ -278,8 +278,9 @@ function select(selector) {
 
 /** Today's owner of a piece: { owner, territory?, hatch? }, or null for land nobody owns. */
 function todayOf(piece) {
-  const own = (o) => (o === undefined ? undefined : o);
-  const found = own(today.pieces[piece.id]) ?? own(today.groundUnits[piece.ground]) ?? own(today.units[piece.unit]);
+  // A piece marked null belongs to nobody, whatever its unit (Bir Tawil).
+  if (today.pieces[piece.id] === null) return null;
+  const found = today.pieces[piece.id] ?? today.groundUnits[piece.ground] ?? today.units[piece.unit];
   if (found === undefined) throw new Error(`2026.json: no owner for ${piece.id} (${piece.unit})`);
   return found;
 }
