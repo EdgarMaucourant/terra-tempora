@@ -80,8 +80,7 @@
     "SOM",
     "JAM",
     "TTO",
-    "dervish-nugaal",
-    "lado-enclave"
+    "dervish-nugaal"
    ],
    "from": 1815,
    "why": "The colonies, protectorates and trust territories Britain held in 1960 in Africa, Asia, the Mediterranean and the Caribbean, with today's borders, until their independence, with Malaya and Somalia around them"
@@ -92,12 +91,11 @@
     "btog-volta",
     "btog-northern",
     "btog-upper-east",
-    "SDS",
     "ERI",
     "ETH"
    ],
    "from": 1815,
-   "why": "The Gold Coast and British Togoland (Ghana), Anglo-Egyptian Sudan and Eritrea, which Britain ruled or ran in the 1950s, with today's borders, and Ethiopia around Eritrea. The Haud, run by Britain inside Ethiopia until 1955, is not drawn"
+   "why": "The Gold Coast and British Togoland (Ghana) and Eritrea, which Britain ruled or ran in the 1950s, with today's borders, and Ethiopia around Eritrea. The Haud, run by Britain inside Ethiopia until 1955, is not drawn"
   },
   {
    "pieces": [
@@ -125,27 +123,6 @@
   }
  ],
  "changes": [
-  {
-   "date": "2011-07-09",
-   "what": "South Sudan becomes independent from Sudan",
-   "source": {
-    "title": "South Sudan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/South_Sudan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDS"
-     ],
-     "owner": "Sudan",
-     "source": {
-      "title": "Sudan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sudan"
-     }
-    }
-   ]
-  },
   {
    "date": "1997-07-01",
    "what": "Britain hands Hong Kong over to China",
@@ -1859,37 +1836,6 @@
    ]
   },
   {
-   "date": "1956-01-01",
-   "what": "Sudan becomes independent, ending the Anglo-Egyptian condominium",
-   "source": {
-    "title": "Sudan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sudan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SDS"
-     ],
-     "owner": "Anglo-Egyptian Sudan",
-     "source": {
-      "title": "Anglo-Egyptian Sudan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_Sudan"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "with": "Egypt",
-      "since": "1899-01-19",
-      "note": "An Anglo-Egyptian condominium from 1899, run in practice by Britain",
-      "source": {
-       "title": "Anglo-Egyptian Sudan (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_Sudan"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1953-08-01",
    "what": "Southern Rhodesia, Northern Rhodesia and Nyasaland form the Federation of Rhodesia and Nyasaland",
    "source": {
@@ -3414,7 +3360,6 @@
    "before": [
     {
      "pieces": [
-      "lado-enclave",
       "UGA-3081",
       "UGA-3086",
       "UGA-3080",
@@ -3486,7 +3431,6 @@
    "before": [
     {
      "pieces": [
-      "lado-enclave",
       "UGA-3081",
       "UGA-3086",
       "UGA-3080",
@@ -3930,38 +3874,6 @@
    ]
   },
   {
-   "date": "1899-01-19",
-   "what": "The Anglo-Egyptian condominium over the Sudan is set up",
-   "source": {
-    "title": "Anglo-Egyptian Sudan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_Sudan"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDS"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Anglo-Egyptian Sudan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Anglo-Egyptian_Sudan"
-     }
-    },
-    {
-     "pieces": [
-      "lado-enclave"
-     ],
-     "owner": "Congo Free State",
-     "source": {
-      "title": "Lado Enclave (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Lado_Enclave"
-     },
-     "territory": "Lado Enclave"
-    }
-   ]
-  },
-  {
    "date": "1898-05-24",
    "what": "Japan leaves Weihaiwei and Britain takes it over, under a lease signed with China on 1 July",
    "source": {
@@ -4077,16 +3989,6 @@
    },
    "confidence": "close",
    "before": [
-    {
-     "pieces": [
-      "lado-enclave"
-     ],
-     "owner": "Mahdist State",
-     "source": {
-      "title": "Mahdist State (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
-     }
-    },
     {
      "pieces": [
       "UGA-3081",
@@ -4756,30 +4658,6 @@
    ]
   },
   {
-   "date": "1889-04-10",
-   "what": "Emin Pasha leaves Equatoria with Stanley, the last Egyptian province of the Sudan",
-   "source": {
-    "title": "Emin Pasha Relief Expedition (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Emin_Pasha_Relief_Expedition"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SDS-864",
-      "SDS-865",
-      "SDS-892",
-      "lado-enclave"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Equatoria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Equatoria"
-     }
-    }
-   ]
-  },
-  {
    "date": "1889-04-07",
    "what": "The Majeerteen Sultanate becomes an Italian protectorate by treaty",
    "source": {
@@ -5143,33 +5021,6 @@
    ]
   },
   {
-   "date": "1884-04-28",
-   "what": "Lupton Bey surrenders Bahr el Ghazal to the Mahdists",
-   "source": {
-    "title": "Mahdist War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SDS-873",
-      "SDS-147",
-      "SDS-863",
-      "SDS-872",
-      "SDS-869",
-      "SDS-870",
-      "SDS-871"
-     ],
-     "owner": "Khedivate of Egypt",
-     "source": {
-      "title": "Mahdist War (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mahdist_War"
-     }
-    }
-   ]
-  },
-  {
    "date": "1882-07-05",
    "what": "Italy makes Assab, bought by the Rubattino shipping company in 1869, its first colony",
    "source": {
@@ -5282,30 +5133,6 @@
    ]
   },
   {
-   "date": "1873-07-01",
-   "what": "Al-Zubayr, master of the Bahr el Ghazal, is made its Egyptian governor",
-   "source": {
-    "title": "Bahr el Ghazal (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bahr_el_Ghazal"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SDS-873",
-      "SDS-147",
-      "SDS-863",
-      "SDS-872"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Bahr el Ghazal (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bahr_el_Ghazal"
-     }
-    }
-   ]
-  },
-  {
    "date": "1872-03-26",
    "what": "Redonda, an uninhabited rock mined for guano, is annexed to the colony of Antigua",
    "source": {
@@ -5324,30 +5151,6 @@
       "url": "https://en.wikipedia.org/wiki/Redonda"
      },
      "note": "Sighted by Columbus in 1493 but held by no one; guano mining began in the 1860s and Antigua took charge of the island in 1869, formalised by the Redonda Annexation Act of 1872"
-    }
-   ]
-  },
-  {
-   "date": "1871-05-26",
-   "what": "Samuel Baker proclaims Egyptian rule over Equatoria at Gondokoro",
-   "source": {
-    "title": "Equatoria (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Equatoria"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SDS-864",
-      "SDS-865",
-      "SDS-892",
-      "lado-enclave"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Equatoria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Equatoria"
-     }
     }
    ]
   },
