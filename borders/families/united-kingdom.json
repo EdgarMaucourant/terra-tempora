@@ -68,7 +68,6 @@
     "ZMB",
     "MWI",
     "TZA",
-    "KEN",
     "UGA",
     "SGP",
     "NGA",
@@ -1026,28 +1025,6 @@
       "title": "Cyprus (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cyprus"
      }
-    }
-   ]
-  },
-  {
-   "date": "1963-12-12",
-   "what": "Kenya becomes independent",
-   "source": {
-    "title": "Kenya (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kenya"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KEN"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Kenya Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kenya_Colony"
-     },
-     "territory": "Kenya Colony"
     }
    ]
   },
@@ -2301,28 +2278,6 @@
    ]
   },
   {
-   "date": "1920-07-23",
-   "what": "The East Africa Protectorate becomes the Kenya Colony and Protectorate",
-   "source": {
-    "title": "Kenya Colony (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kenya_Colony"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KEN"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "East Africa Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_Africa_Protectorate"
-     },
-     "territory": "East Africa Protectorate"
-    }
-   ]
-  },
-  {
    "date": "1920-01-10",
    "what": "The Treaty of Versailles comes into force: Germany gives up its colonies",
    "source": {
@@ -2985,30 +2940,6 @@
    ]
   },
   {
-   "date": "1902-04-01",
-   "what": "Uganda’s Eastern Province is transferred to the East Africa Protectorate",
-   "source": {
-    "title": "East Africa Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_Africa_Protectorate"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "KEN-891",
-      "KEN-1197",
-      "KEN-890"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Uganda Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Uganda_Protectorate"
-     },
-     "territory": "Uganda Protectorate"
-    }
-   ]
-  },
-  {
    "date": "1902-03-01",
    "what": "British columns occupy Bauchi, Zaria and Borno (early 1902)",
    "source": {
@@ -3501,31 +3432,6 @@
    ]
   },
   {
-   "date": "1895-07-01",
-   "what": "The British government takes over from the Imperial British East Africa Company: the East Africa Protectorate is formed",
-   "source": {
-    "title": "East Africa Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_Africa_Protectorate"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "KEN",
-      "KEN-891",
-      "KEN-1197",
-      "KEN-890"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Imperial British East Africa Company (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Imperial_British_East_Africa_Company"
-     },
-     "territory": "Imperial British East Africa Company"
-    }
-   ]
-  },
-  {
    "date": "1895-02-12",
    "what": "Japan takes Weihaiwei from China",
    "source": {
@@ -3964,41 +3870,6 @@
      "source": {
       "title": "Brunei (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Brunei"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1888-09-03",
-   "what": "The Imperial British East Africa Company receives its royal charter",
-   "source": {
-    "title": "Imperial British East Africa Company (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Imperial_British_East_Africa_Company"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "KEN",
-      "KEN-1197",
-      "KEN-890",
-      "KEN-891"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Imperial British East Africa Company (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Imperial_British_East_Africa_Company"
-     }
-    },
-    {
-     "pieces": [
-      "KEN-1193",
-      "lamu"
-     ],
-     "owner": "Sultanate of Zanzibar",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
      }
     }
    ]
