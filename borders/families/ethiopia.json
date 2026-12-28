@@ -1,0 +1,2440 @@
+{
+ "family": "Ethiopia",
+ "note": "Ethiopia within today’s borders, walked back from 2026 to 1815 and taken over from the British rebuild. The land held by rebels since 2020 follows versions of a Wikimedia map (December 2021 to October 2026) and later reports, as each year stood on 31 December; the lines are rough. The south, east and west are Ethiopian only from the day Menelik’s armies took them, between 1878 and 1898, and the Ogaden only from 1934, because Ethiopia raided it before without governing it. Shewa and Wollo are drawn on their own while they did not obey the emperor. The lines between peoples are rough. Not drawn: the other princes of the Zemene Mesafint (Tigray, Semien, Gojjam, Begemder), who all served an emperor in name; the Raya and Azebo Oromo; the British military administration of the whole country in 1941; the British trading post of Gambela (1907–56); land held by the Dervishes in the Haud; towns taken and lost within a year; western Tigray under Amhara forces, which side with the federal government. Badme lies in Eritrea on today’s map.",
+ "reviewed": [
+  {
+   "pieces": [
+    "ETH-3109",
+    "ETH-3110",
+    "ETH-3111",
+    "ETH-3129",
+    "ETH-3130",
+    "ETH-3131",
+    "ETH-3132",
+    "ETH-3133",
+    "ETH-3134",
+    "ETH-3135",
+    "ETH-3136",
+    "afar-north",
+    "afder",
+    "afran-qallo",
+    "agame",
+    "amhara-sayint",
+    "ankober",
+    "aussa",
+    "bale",
+    "bale-lowlands",
+    "bela-shangul",
+    "belo",
+    "borana",
+    "dallol",
+    "dawro",
+    "dizi",
+    "gambela-nuer",
+    "gamo-gofa",
+    "gayint",
+    "gibe-west",
+    "gidami",
+    "gojjam-east",
+    "gubba",
+    "hadiya",
+    "harar-country",
+    "haud",
+    "horo",
+    "illubabor",
+    "ittu",
+    "jijiga",
+    "jimma",
+    "kaffa",
+    "konso",
+    "leqa",
+    "leqa-qellem",
+    "liben",
+    "limmu",
+    "macha",
+    "majang",
+    "metemma",
+    "ola-guji",
+    "omo",
+    "qorahay",
+    "quara",
+    "rama",
+    "raya",
+    "selale",
+    "semien",
+    "sheraro",
+    "shewa-north",
+    "shinile",
+    "sidama",
+    "tembien",
+    "tigray-west",
+    "tulama",
+    "walwal",
+    "wellega",
+    "wolaita",
+    "wollo",
+    "yem",
+    "zalambessa"
+   ],
+   "from": 1815,
+   "why": "Ethiopia, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-10-28",
+   "what": "The army takes the countryside of Tembien (rough line)",
+   "source": {
+    "title": "2026 Ethiopian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "tembien"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "2025-03-13",
+      "occupied": true,
+      "note": "Held by the forces of Tigray. In March 2025 the wing of Debretsion Gebremichael drove out the interim government named with Addis Ababa (rough line)",
+      "source": {
+       "title": "2026 Ethiopian offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "what": "The army, back in Mekelle, takes the towns of eastern Tigray; Adigrat follows on 10 October and Zalambessa on the 12th, and the Eritrean troops fall back over the border (rough day)",
+   "source": {
+    "title": "2026 Ethiopian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "raya"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "2025-03-13",
+      "occupied": true,
+      "note": "Held by the forces of Tigray. In March 2025 the wing of Debretsion Gebremichael drove out the interim government named with Addis Ababa (rough line)",
+      "source": {
+       "title": "Ethiopian Civil War (2020-present).svg, versions of December 2021 to October 2026 (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ethiopian_Civil_War_(2020-present).svg"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "2020-11-28",
+      "occupied": true,
+      "note": "Occupied by Eritrea, which entered the war against the Tigray People’s Liberation Front in November 2020. Its troops stayed after the peace of 2022, with the forces of Tigray still in part of the district (rough line)",
+      "source": {
+       "title": "2026 Eritrean incursion into Ethiopia (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/2026_Eritrean_incursion_into_Ethiopia"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "what": "A coalition of rebels from Tigray, Amhara, Oromia and the Afar launches an offensive against the federal army",
+   "source": {
+    "title": "2026 Ethiopian offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Ethiopian_offensive"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dallol"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2025-07-01",
+   "what": "The Oromo Liberation Army no longer holds land of its own around Gidami and in Guji (between the maps of early and late 2025, rough)",
+   "source": {
+    "title": "Ethiopian Civil War (2020-present).svg, versions of December 2021 to October 2026 (Wikimedia Commons)",
+    "url": "https://commons.wikimedia.org/wiki/File:Ethiopian_Civil_War_(2020-present).svg"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gidami",
+      "ola-guji"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Oromo Liberation Army",
+      "since": "2021-07-01",
+      "occupied": true,
+      "note": "Held in the countryside by the Oromo Liberation Army; the army holds the towns. The areas shift all the time (rough line)",
+      "source": {
+       "title": "OLA insurgency (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/OLA_insurgency"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2025-03-13",
+   "what": "The wing of Debretsion Gebremichael takes Mekelle and Adigrat from the interim government of Tigray",
+   "source": {
+    "title": "Tigray clashes (January–February 2026) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tigray_clashes_(January–February_2026)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "rama",
+      "raya",
+      "sheraro",
+      "tembien"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2024-09-15",
+   "what": "Fano goes on the offensive and holds much of the countryside of Amhara (rough line)",
+   "source": {
+    "title": "Amhara war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amhara_war"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "quara",
+      "semien",
+      "shewa-north"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2023-08-01",
+   "what": "The Fano militias rise against the federal army in Amhara (rough line)",
+   "source": {
+    "title": "Amhara war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Amhara_war"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amhara-sayint",
+      "gayint",
+      "gojjam-east"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2023-01-20",
+   "what": "After the peace of Pretoria the forces of Tigray hand over their heavy weapons, and Eritrea leaves Shire, Axum and Adwa",
+   "source": {
+    "title": "Tigray war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tigray_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "raya",
+      "tembien"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "2021-06-28",
+      "occupied": true,
+      "note": "Held by the forces of Tigray under the Tigray People’s Liberation Front (rough line), who took Mekelle back on 28 June 2021",
+      "source": {
+       "title": "Tigray war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tigray_war"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "sheraro"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "2022-10-17",
+      "occupied": true,
+      "note": "Occupied by Eritrea, which entered the war against the Tigray People’s Liberation Front in November 2020. It left Shire, Axum and Adwa in January 2023",
+      "source": {
+       "title": "Tigray war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tigray_war"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "rama"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "2021-06-28",
+      "occupied": true,
+      "note": "Occupied by Eritrea, which entered the war against the Tigray People’s Liberation Front in November 2020",
+      "source": {
+       "title": "Ethiopian Civil War (2020-present).svg, versions of December 2021 to October 2026 (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ethiopian_Civil_War_(2020-present).svg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2022-10-17",
+   "what": "Ethiopian and Eritrean troops take Shire and the north-west of Tigray",
+   "source": {
+    "title": "Tigray war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tigray_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sheraro"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "2021-06-28",
+      "occupied": true,
+      "note": "Held by the forces of Tigray under the Tigray People’s Liberation Front (rough line)",
+      "source": {
+       "title": "Ethiopian Civil War (2020-present).svg, versions of December 2021 to October 2026 (Wikimedia Commons)",
+       "url": "https://commons.wikimedia.org/wiki/File:Ethiopian_Civil_War_(2020-present).svg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2021-07-01",
+   "what": "The Oromo Liberation Army holds land in Wellega, Shewa and Guji (mid-2021, rough)",
+   "source": {
+    "title": "OLA insurgency (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/OLA_insurgency"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gidami",
+      "horo",
+      "ola-guji"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2021-06-28",
+   "what": "The forces of Tigray retake Mekelle; the federal army withdraws, Amhara forces keep the west and Eritrea the northern edge",
+   "source": {
+    "title": "Tigray war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tigray_war"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "raya"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    },
+    {
+     "pieces": [
+      "rama",
+      "sheraro"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "2020-11-28",
+      "occupied": true,
+      "note": "Occupied by Eritrea, which entered the war against the Tigray People’s Liberation Front in November 2020",
+      "source": {
+       "title": "Tigray war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tigray_war"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "tembien"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "2020-11-28",
+      "occupied": true,
+      "note": "Held by the forces of Tigray under the Tigray People’s Liberation Front (rough line), driven from the towns into the mountains",
+      "source": {
+       "title": "Tigray war (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tigray_war"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-11-28",
+   "what": "Federal troops enter Mekelle. The forces of Tigray withdraw to the mountains, Eritrea holds the north and Amhara forces the west (rough line)",
+   "source": {
+    "title": "Tigray war (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tigray_war"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "rama",
+      "sheraro",
+      "tembien",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2000-05-25",
+   "what": "Ethiopia retakes Zalambessa",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "1998-06-03",
+      "occupied": true,
+      "note": "Occupied by Eritrea in the border war of 1998–2000",
+      "source": {
+       "title": "Eritrean–Ethiopian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1999-02-27",
+   "what": "Ethiopia breaks the Eritrean front at Badme",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "sheraro"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Eritrea",
+      "since": "1998-05-12",
+      "occupied": true,
+      "note": "Occupied by Eritrea in the border war of 1998–2000. Most of the land taken here lay around Badme, which the ruling of 2002 gave to Eritrea (rough line)",
+      "source": {
+       "title": "Eritrean–Ethiopian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-06-03",
+   "what": "Eritrea takes Zalambessa (early June 1998, rough day)",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-05-12",
+   "what": "Eritrean troops occupy Badme and the land around it (rough line)",
+   "source": {
+    "title": "Eritrean–Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sheraro"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-05-28",
+   "what": "The Ethiopian People’s Revolutionary Democratic Front enters Addis Ababa: the Derg has fallen",
+   "source": {
+    "title": "Fall of the Derg regime (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_the_Derg_regime"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "rama",
+      "raya",
+      "sheraro",
+      "tembien",
+      "tigray-west",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Ethiopian People’s Revolutionary Democratic Front",
+      "since": "1989-02-25",
+      "occupied": true,
+      "note": "Held by the Ethiopian People’s Revolutionary Democratic Front, the alliance around the Tigray People’s Liberation Front that overthrew the Derg in 1991 (rough line)",
+      "source": {
+       "title": "Battle of Shire (1989) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Shire_(1989)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "amhara-sayint",
+      "gayint",
+      "semien",
+      "shewa-north"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Ethiopian People’s Revolutionary Democratic Front",
+      "since": "1989-11-15",
+      "occupied": true,
+      "note": "Held by the Ethiopian People’s Revolutionary Democratic Front, the alliance around the Tigray People’s Liberation Front that overthrew the Derg in 1991 (rough line)",
+      "source": {
+       "title": "Government of Ethiopia – EPRDF (Uppsala Conflict Data Program)",
+       "url": "https://ucdp.uu.se/statebased/16920"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-11-15",
+   "what": "The Front has pushed through Wollo as far as northern Shewa (November 1989, rough line)",
+   "source": {
+    "title": "Government of Ethiopia – EPRDF (Uppsala Conflict Data Program)",
+    "url": "https://ucdp.uu.se/statebased/16920"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amhara-sayint",
+      "gayint",
+      "semien",
+      "shewa-north"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1989-02-25",
+   "what": "After the battle of Shire the army gives up Tigray, and the Front enters Mekelle",
+   "source": {
+    "title": "Battle of Shire (1989) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shire_(1989)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "raya",
+      "tigray-west",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    },
+    {
+     "pieces": [
+      "rama",
+      "sheraro",
+      "tembien"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Tigray People’s Liberation Front",
+      "since": "1979-07-01",
+      "occupied": true,
+      "note": "Held in the countryside by the Tigray People’s Liberation Front; the army kept the towns and roads (rough line)",
+      "source": {
+       "title": "Tigray People's Liberation Front (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tigray_People's_Liberation_Front"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1980-12-01",
+   "what": "The army clears the Ogaden of the Somali guerrillas (end of 1980, rough)",
+   "source": {
+    "title": "Ogaden War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ogaden_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "afder",
+      "haud",
+      "qorahay",
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Western Somali Liberation Front",
+      "since": "1979-07-01",
+      "occupied": true,
+      "note": "Held in the countryside by the guerrillas of the Western Somali Liberation Front, backed by Somalia; the army kept the towns (rough line)",
+      "source": {
+       "title": "Ogaden War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ogaden_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1979-07-01",
+   "what": "The Tigray People’s Liberation Front holds much of the countryside of Tigray, and the Western Somali Liberation Front regains that of the Ogaden (1979, rough)",
+   "source": {
+    "title": "Ogaden War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ogaden_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "afder",
+      "haud",
+      "qorahay",
+      "rama",
+      "sheraro",
+      "tembien",
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1978-03-09",
+   "what": "With Cuban and Soviet help Ethiopia retakes Jijiga and Degehabur; Somalia withdraws its army",
+   "source": {
+    "title": "Ogaden War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ogaden_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "afder",
+      "afran-qallo",
+      "bale-lowlands",
+      "haud",
+      "jijiga",
+      "liben",
+      "qorahay",
+      "shinile",
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     },
+     "hatch": {
+      "by": "Somalia",
+      "since": "1977-08-08",
+      "occupied": true,
+      "note": "Taken by the Somali army and the Western Somali Liberation Front in the Ogaden War. Harar and Dire Dawa held out (rough line)",
+      "source": {
+       "title": "Ogaden War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ogaden_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1977-08-08",
+   "what": "The Somali army overruns the Ogaden and the lowlands of Bale; Jijiga falls in September (rough line)",
+   "source": {
+    "title": "Ogaden War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ogaden_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "afder",
+      "afran-qallo",
+      "bale-lowlands",
+      "haud",
+      "jijiga",
+      "liben",
+      "qorahay",
+      "shinile",
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopia (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopia"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1955-02-28",
+   "what": "Britain hands the Haud back to Ethiopia",
+   "source": {
+    "title": "British Somaliland (Anglo-Ethiopian Agreement), House of Commons, 23 February 1955 (Hansard)",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1955/feb/23/british-somaliland-anglo-ethiopian-2"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "haud"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-03-17",
+      "occupied": true,
+      "note": "Under British military administration after the defeat of Italy. Ethiopia’s sovereignty was recognised, and Ethiopia took the Haud back in 1955",
+      "source": {
+       "title": "British Somaliland (Anglo-Ethiopian Agreement), House of Commons, 23 February 1955 (Hansard)",
+       "url": "https://api.parliament.uk/historic-hansard/commons/1955/feb/23/british-somaliland-anglo-ethiopian-2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-09-23",
+   "what": "Britain hands the Ogaden back to Ethiopia",
+   "source": {
+    "title": "British Military Administration (Ogaden) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Ogaden)"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "afder",
+      "liben",
+      "qorahay",
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-03-17",
+      "occupied": true,
+      "note": "Under British military administration after the defeat of Italy. Ethiopia’s sovereignty was recognised",
+      "source": {
+       "title": "British Military Administration (Ogaden) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Ogaden)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1948-05-31",
+   "what": "Britain hands Jijiga back to Ethiopia (May 1948, rough day)",
+   "source": {
+    "title": "British Military Administration (Ogaden) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Ogaden)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jijiga"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-03-17",
+      "occupied": true,
+      "note": "Under British military administration after the defeat of Italy. Ethiopia’s sovereignty was recognised",
+      "source": {
+       "title": "British Military Administration (Ogaden) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Ogaden)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-12-19",
+   "what": "By a new agreement Britain gives back the railway and the land along it, and keeps the Ogaden and the Haud",
+   "source": {
+    "title": "Anglo-Ethiopian Agreement (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Ethiopian_Agreement"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "shinile"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1941-03-17",
+      "occupied": true,
+      "note": "Under British military administration after the defeat of Italy. Ethiopia’s sovereignty was recognised; this part guarded the railway to Djibouti",
+      "source": {
+       "title": "Anglo-Ethiopian Agreement (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Anglo-Ethiopian_Agreement"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1944-07-01",
+   "what": "Ethiopian troops have captured Sultan Mahammad Yayyo; Alimirah Hanfare takes his place and Aussa comes under the central government (1944, rough day)",
+   "source": {
+    "title": "Sultanate of Aussa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "aussa"
+     ],
+     "owner": "Sultanate of Aussa",
+     "source": {
+      "title": "Sultanate of Aussa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+     },
+     "hatch": {
+      "by": "Ethiopia",
+      "since": "1941-05-05",
+      "note": "The sultan paid tribute to Ethiopia and governed his own land, until Ethiopian troops replaced him in 1943–44",
+      "source": {
+       "title": "Sultanate of Aussa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-05-05",
+   "what": "Emperor Haile Selassie returns to Addis Ababa; Ethiopia is free of Italian rule",
+   "source": {
+    "title": "Italian East Africa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Italian_East_Africa"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3109",
+      "ETH-3110",
+      "ETH-3111",
+      "ETH-3129",
+      "ETH-3130",
+      "ETH-3131",
+      "ETH-3132",
+      "ETH-3133",
+      "ETH-3135",
+      "ETH-3136",
+      "afar-north",
+      "afran-qallo",
+      "agame",
+      "amhara-sayint",
+      "ankober",
+      "bale",
+      "bale-lowlands",
+      "bela-shangul",
+      "belo",
+      "borana",
+      "dallol",
+      "dawro",
+      "dizi",
+      "gambela-nuer",
+      "gamo-gofa",
+      "gayint",
+      "gibe-west",
+      "gidami",
+      "gojjam-east",
+      "gubba",
+      "hadiya",
+      "harar-country",
+      "horo",
+      "illubabor",
+      "ittu",
+      "jimma",
+      "kaffa",
+      "konso",
+      "leqa",
+      "leqa-qellem",
+      "limmu",
+      "macha",
+      "majang",
+      "metemma",
+      "ola-guji",
+      "omo",
+      "quara",
+      "rama",
+      "raya",
+      "selale",
+      "semien",
+      "sheraro",
+      "shewa-north",
+      "sidama",
+      "tembien",
+      "tigray-west",
+      "tulama",
+      "wellega",
+      "wolaita",
+      "wollo",
+      "yem",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1936-05-05",
+      "occupied": true,
+      "note": "Occupied by Italy from 1936 to 1941 as part of Italian East Africa",
+      "source": {
+       "title": "Italian East Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_East_Africa"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "aussa"
+     ],
+     "owner": "Sultanate of Aussa",
+     "source": {
+      "title": "Sultanate of Aussa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1936-05-05",
+      "occupied": true,
+      "note": "Occupied by Italy from 1936 to 1941 as part of Italian East Africa",
+      "source": {
+       "title": "Italian East Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_East_Africa"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1941-03-17",
+   "what": "British troops reach Jijiga from Somalia and set up a military administration in the Ogaden",
+   "source": {
+    "title": "British Military Administration (Ogaden) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Military_Administration_(Ogaden)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "afder",
+      "haud",
+      "jijiga",
+      "liben",
+      "qorahay",
+      "shinile",
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1936-05-05",
+      "occupied": true,
+      "note": "Occupied by Italy from 1936 to 1941 as part of Italian East Africa",
+      "source": {
+       "title": "Italian East Africa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Italian_East_Africa"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1936-05-05",
+   "what": "Italian troops enter Addis Ababa; Italy declares Ethiopia annexed. The south and west are occupied by the end of the year",
+   "source": {
+    "title": "Second Italo-Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "rama",
+      "sheraro",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1935-11-08",
+      "occupied": true,
+      "note": "Invaded by Italy from Eritrea in October 1935; Adwa fell on 6 October and Mek’ele on 8 November",
+      "source": {
+       "title": "Second Italo-Ethiopian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ETH-3109",
+      "ETH-3111",
+      "ETH-3129",
+      "ETH-3130",
+      "ETH-3131",
+      "ETH-3132",
+      "ETH-3133",
+      "ETH-3134",
+      "ETH-3135",
+      "ETH-3136",
+      "afar-north",
+      "afder",
+      "afran-qallo",
+      "amhara-sayint",
+      "ankober",
+      "bale",
+      "bale-lowlands",
+      "bela-shangul",
+      "belo",
+      "borana",
+      "dallol",
+      "dawro",
+      "dizi",
+      "gambela-nuer",
+      "gamo-gofa",
+      "gayint",
+      "gibe-west",
+      "gidami",
+      "gojjam-east",
+      "gubba",
+      "hadiya",
+      "harar-country",
+      "haud",
+      "horo",
+      "illubabor",
+      "ittu",
+      "jijiga",
+      "jimma",
+      "kaffa",
+      "konso",
+      "leqa",
+      "leqa-qellem",
+      "liben",
+      "limmu",
+      "macha",
+      "majang",
+      "metemma",
+      "ola-guji",
+      "omo",
+      "quara",
+      "raya",
+      "selale",
+      "semien",
+      "shewa-north",
+      "shinile",
+      "sidama",
+      "tembien",
+      "tigray-west",
+      "tulama",
+      "wellega",
+      "wolaita",
+      "wollo",
+      "yem"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     }
+    },
+    {
+     "pieces": [
+      "aussa"
+     ],
+     "owner": "Sultanate of Aussa",
+     "source": {
+      "title": "Sultanate of Aussa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+     },
+     "hatch": {
+      "by": "Ethiopia",
+      "since": "1896-01-15",
+      "note": "The sultan paid tribute to Ethiopia and governed his own land",
+      "source": {
+       "title": "Sultanate of Aussa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "walwal"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1930-07-01",
+      "occupied": true,
+      "note": "Italy built a fort at Walwal, well inside Ethiopia by the treaties, in 1930. The clash there in December 1934 became its pretext for war",
+      "source": {
+       "title": "Ual-Ual Incident (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ual-Ual_Incident"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "qorahay"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1935-11-08",
+      "occupied": true,
+      "note": "Invaded by Italy from Somalia; Gorrahei fell in early November 1935",
+      "source": {
+       "title": "Second Italo-Ethiopian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1935-11-08",
+   "what": "Italy invades from Eritrea and Somalia and takes Adwa, Aksum, Mek’ele and Gorrahei (rough line)",
+   "source": {
+    "title": "Second Italo-Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3110",
+      "agame",
+      "qorahay",
+      "rama",
+      "sheraro",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-11-23",
+   "what": "An Anglo-Ethiopian commission marks the border and reaches Walwal: Ethiopia has begun to occupy the Ogaden, which it had only raided until then (rough)",
+   "source": {
+    "title": "Ogaden (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ogaden"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3134",
+      "haud",
+      "qorahay"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1932-09-18",
+   "what": "King Abba Jifar II of Jimma has died, and Haile Selassie ends the kingdom’s self-rule (1932, rough day)",
+   "source": {
+    "title": "Kingdom of Jimma (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Jimma"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jimma"
+     ],
+     "owner": "Kingdom of Jimma",
+     "source": {
+      "title": "Kingdom of Jimma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Jimma"
+     },
+     "hatch": {
+      "by": "Ethiopia",
+      "since": "1882-06-07",
+      "note": "King Abba Jifar II submitted to Menelik, paid tribute and helped him conquer his neighbours. In return Jimma governed itself until he died in 1932",
+      "source": {
+       "title": "Kingdom of Jimma (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Jimma"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1930-07-01",
+   "what": "Italy builds a fort at Walwal, in land of the Somali clans claimed by Ethiopia (1930, rough day)",
+   "source": {
+    "title": "Second Italo-Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Italo-Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "walwal"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-07-01",
+   "what": "An Ethiopian column marches against the Anuak of the Baro who refuse Ethiopia’s rule. Its hold stays weak for years (1916, rough)",
+   "source": {
+    "title": "History of the Anuak to 1956 (Pachodo)",
+    "url": "https://pachodo.org/pachodo-english-articles/698-anuak-history--history-of-the-anuak-to-1956"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3130"
+     ],
+     "owner": "Anuak",
+     "source": {
+      "title": "Anuak people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anuak_people"
+     }
+    },
+    {
+     "pieces": [
+      "gambela-nuer"
+     ],
+     "owner": "Nuer",
+     "source": {
+      "title": "Nuer people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nuer_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1908-05-16",
+   "what": "Italy and Ethiopia agree on the border from Dolo to the Webi Shebelle (rough: Ethiopian control came bit by bit)",
+   "source": {
+    "title": "Ethiopia–Somalia border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ethiopia–Somalia_border"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "liben"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-12-07",
+   "what": "Egyptian troops under British command reoccupy Gallabat, and Ethiopia has taken Metemma",
+   "source": {
+    "title": "Gallabat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gallabat"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "metemma"
+     ],
+     "owner": "Mahdist State",
+     "source": {
+      "title": "Mahdist State (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahdist_State"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-03-29",
+   "what": "Ras Welde Giyorgis plants the flag of Ethiopia on Lake Turkana, after marching through the land of the Dizi and the peoples of the Omo",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "dizi",
+      "majang"
+     ],
+     "owner": "Dizi, Bench and Majang",
+     "source": {
+      "title": "Dizi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dizi_people"
+     }
+    },
+    {
+     "pieces": [
+      "omo"
+     ],
+     "owner": "Peoples of the lower Omo",
+     "source": {
+      "title": "Hamar people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hamar_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-01-15",
+   "what": "Ethiopian troops occupy Bela Shangul and Asosa, and those of Gojjam the land of the Gumuz (early 1898, rough day)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bela-shangul"
+     ],
+     "owner": "Bela Shangul",
+     "source": {
+      "title": "Benishangul-Gumuz Region (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Benishangul-Gumuz_Region"
+     }
+    },
+    {
+     "pieces": [
+      "ETH-3132",
+      "gubba"
+     ],
+     "owner": "Gumuz",
+     "source": {
+      "title": "Gumuz people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gumuz_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-09-11",
+   "what": "King Gaki Sherocho of Kaffa is captured after months of war",
+   "source": {
+    "title": "Kingdom of Kaffa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kaffa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "kaffa"
+     ],
+     "owner": "Kingdom of Kaffa",
+     "source": {
+      "title": "Kingdom of Kaffa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kaffa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-07-31",
+   "what": "The Borana submit to Habte Giyorgis (Konso the same year, rough)",
+   "source": {
+    "title": "Boorana (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Boorana"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "konso"
+     ],
+     "owner": "Konso and neighbours",
+     "source": {
+      "title": "Konso people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Konso_people"
+     }
+    },
+    {
+     "pieces": [
+      "borana",
+      "ola-guji"
+     ],
+     "owner": "Borana and Guji Oromo",
+     "source": {
+      "title": "Boorana (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Boorana"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-05-14",
+   "what": "Britain recognises Ethiopia’s hold on the land behind Zeila, and France does the same behind Djibouti: the land of the Issa becomes Ethiopian (rough)",
+   "source": {
+    "title": "Anglo-Ethiopian Treaty of 1897 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Ethiopian_Treaty_of_1897"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "shinile"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-05-18",
+   "what": "Beaten at Adwa on 1 March, Italy gives up Adigrat",
+   "source": {
+    "title": "First Italo-Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "agame",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1895-03-25",
+      "occupied": true,
+      "note": "Occupied by Italy from Eritrea in 1895. Italy still held Mek’ele at the end of that year, and gave up Adigrat after its defeat at Adwa",
+      "source": {
+       "title": "First Italo-Ethiopian War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-01-15",
+   "what": "Welde Giyorgis defeats the sultan of Aussa, who becomes a tributary of Ethiopia; the other Afar lands follow (rough)",
+   "source": {
+    "title": "Sultanate of Aussa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3111",
+      "afar-north",
+      "dallol"
+     ],
+     "owner": "Afar",
+     "source": {
+      "title": "Afar people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Afar_people"
+     }
+    },
+    {
+     "pieces": [
+      "aussa"
+     ],
+     "owner": "Sultanate of Aussa",
+     "source": {
+      "title": "Sultanate of Aussa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+     },
+     "hatch": {
+      "by": "Italy",
+      "since": "1889-12-06",
+      "note": "An Italian protectorate on paper: the sultan signed a treaty in December 1889",
+      "source": {
+       "title": "Sultanate of Aussa (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-07-01",
+   "what": "A last revolt is put down at Elkere (1895, rough day)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "afder"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-03-25",
+   "what": "Italian troops from Eritrea occupy Adigrat (March 1895, rough day)",
+   "source": {
+    "title": "First Italo-Ethiopian War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "agame",
+      "zalambessa"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-12-01",
+   "what": "Menelik himself leads the war against Wolaita and captures King Tona; Yem, Gamo and Gofa fall in the same years (1894, rough)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "yem"
+     ],
+     "owner": "Kingdom of Janjero",
+     "source": {
+      "title": "Kingdom of Yamma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Yamma"
+     }
+    },
+    {
+     "pieces": [
+      "gamo-gofa"
+     ],
+     "owner": "Gamo and Gofa",
+     "source": {
+      "title": "Gamo people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gamo_people"
+     }
+    },
+    {
+     "pieces": [
+      "wolaita"
+     ],
+     "owner": "Kingdom of Wolaita",
+     "source": {
+      "title": "Kingdom of Wolaita (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Wolaita"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-07-01",
+   "what": "Ethiopia holds Sidama (about 1893, rough)",
+   "source": {
+    "title": "History of Ethiopia and the Horn, unit 6 (Ethiopian universities’ common course)",
+    "url": "https://www.slideshare.net/slideshow/unit-6-history-of-ethiopia-and-the-horn-1-ppt/271021611"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sidama"
+     ],
+     "owner": "Sidama and Gedeo",
+     "source": {
+      "title": "Sidama people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sidama_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-01-01",
+   "what": "Ras Darge conquers Bale (1891–92)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bale",
+      "bale-lowlands"
+     ],
+     "owner": "Arsi Oromo",
+     "source": {
+      "title": "Arsi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arsi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-07-01",
+   "what": "An Ethiopian garrison is set up at Jijiga (year only)",
+   "source": {
+    "title": "Jijiga (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jijiga"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "jijiga"
+     ],
+     "owner": "Somali clans",
+     "source": {
+      "title": "Somali clans (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Somali_clans"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-07-01",
+   "what": "Menelik’s troops occupy Kambata and most of Hadiya; the Halaba hold out until 1893 (year only)",
+   "source": {
+    "title": "History of Ethiopia and the Horn, unit 6 (Ethiopian universities’ common course)",
+    "url": "https://www.slideshare.net/slideshow/unit-6-history-of-ethiopia-and-the-horn-1-ppt/271021611"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "hadiya"
+     ],
+     "owner": "Hadiya and Kambata",
+     "source": {
+      "title": "Hadiya people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hadiya_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-12-06",
+   "what": "The sultan of Aussa signs a treaty of protection with Italy",
+   "source": {
+    "title": "Sultanate of Aussa (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "aussa"
+     ],
+     "owner": "Sultanate of Aussa",
+     "source": {
+      "title": "Sultanate of Aussa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Aussa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-07-01",
+   "what": "Menelik’s troops occupy Dawro and Konta (year only)",
+   "source": {
+    "title": "History of Ethiopia and the Horn, unit 6 (Ethiopian universities’ common course)",
+    "url": "https://www.slideshare.net/slideshow/unit-6-history-of-ethiopia-and-the-horn-1-ppt/271021611"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "dawro"
+     ],
+     "owner": "Dawro and Konta",
+     "source": {
+      "title": "Dawro people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dawro_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-12-01",
+   "what": "Ras Gobana defeats Hassan Enjamo at Jebdu Meda: the western Gurage are subdued (1888, rough day)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3129"
+     ],
+     "owner": "Gurage",
+     "source": {
+      "title": "Gurage people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gurage_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-07-01",
+   "what": "Ras Gobana’s campaigns of 1886–88 bring western Wellega and Illubabor under Menelik (rough)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gidami",
+      "illubabor",
+      "leqa-qellem",
+      "wellega"
+     ],
+     "owner": "Macha Oromo",
+     "source": {
+      "title": "Machaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Machaa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-01-09",
+   "what": "Menelik, king of Shewa under Emperor Yohannes IV, defeats the emir of Harar at Chelenqo and enters the city",
+   "source": {
+    "title": "Battle of Chelenqo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Chelenqo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3135",
+      "afran-qallo"
+     ],
+     "owner": "Ittu and Afran Qallo Oromo",
+     "source": {
+      "title": "Ituu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ituu"
+     }
+    },
+    {
+     "pieces": [
+      "ETH-3136",
+      "harar-country"
+     ],
+     "owner": "Emirate of Harar",
+     "source": {
+      "title": "Emirate of Harar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Harar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-09-06",
+   "what": "Ras Darge defeats the Arsi Oromo at Azule after five years of war",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3131"
+     ],
+     "owner": "Arsi Oromo",
+     "source": {
+      "title": "Arsi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arsi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-07-01",
+   "what": "The Mahdists sack Gallabat and Metemma. Farther south, Menelik’s troops occupy Chercher, Gomma and Gumma (year only)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "metemma"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Turco-Egyptian Sudan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Turco-Egyptian_Sudan"
+     }
+    },
+    {
+     "pieces": [
+      "gibe-west"
+     ],
+     "owner": "Gomma, Gera and Gumma",
+     "source": {
+      "title": "Kingdom of Gumma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Gumma"
+     }
+    },
+    {
+     "pieces": [
+      "ittu"
+     ],
+     "owner": "Ittu and Afran Qallo Oromo",
+     "source": {
+      "title": "Ituu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ituu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-05-20",
+   "what": "Egypt has evacuated Harar; a son of the last emir takes over",
+   "source": {
+    "title": "Emirate of Harar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Harar"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3136",
+      "harar-country"
+     ],
+     "owner": "Khedivate of Egypt",
+     "source": {
+      "title": "Emirate of Harar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Harar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-06-07",
+   "what": "Menelik beats the king of Gojjam at Embabo: the Macha Oromo, Leqa Nekemte and Limmu come under him, and Jimma pays tribute",
+   "source": {
+    "title": "Battle of Embabo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Embabo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "jimma"
+     ],
+     "owner": "Kingdom of Jimma",
+     "source": {
+      "title": "Kingdom of Jimma (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Jimma"
+     }
+    },
+    {
+     "pieces": [
+      "limmu"
+     ],
+     "owner": "Kingdom of Limmu-Ennarea",
+     "source": {
+      "title": "Kingdom of Limmu-Ennarea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Limmu-Ennarea"
+     }
+    },
+    {
+     "pieces": [
+      "belo",
+      "leqa"
+     ],
+     "owner": "Leqa Nekemte",
+     "source": {
+      "title": "Kumsa Moroda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kumsa_Moroda"
+     }
+    },
+    {
+     "pieces": [
+      "horo",
+      "macha"
+     ],
+     "owner": "Macha Oromo",
+     "source": {
+      "title": "Machaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Machaa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-02-15",
+   "what": "Menelik submits to Emperor Yohannes IV and is confirmed as king of Shewa",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "amhara-sayint",
+      "ankober",
+      "selale",
+      "shewa-north",
+      "wollo"
+     ],
+     "owner": "Kingdom of Shewa",
+     "source": {
+      "title": "Shewa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shewa"
+     }
+    },
+    {
+     "pieces": [
+      "ETH-3133",
+      "tulama"
+     ],
+     "owner": "Tulama Oromo",
+     "source": {
+      "title": "Tulama (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tulama"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1876-07-01",
+   "what": "Menelik of Shewa has taken all of Wollo (1876, rough day)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amhara-sayint",
+      "wollo"
+     ],
+     "owner": "Wollo",
+     "source": {
+      "title": "Wollo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wollo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-10-11",
+   "what": "Egyptian troops under Rauf Pasha occupy Harar",
+   "source": {
+    "title": "Emirate of Harar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Harar"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ETH-3136",
+      "harar-country"
+     ],
+     "owner": "Emirate of Harar",
+     "source": {
+      "title": "Emirate of Harar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Emirate_of_Harar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-07-01",
+   "what": "Egypt puts a garrison in Gallabat and Metemma (about 1870)",
+   "source": {
+    "title": "Gallabat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gallabat"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "metemma"
+     ],
+     "owner": "Gallabat",
+     "source": {
+      "title": "Gallabat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gallabat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-07-01",
+   "what": "Tewodros II has lost all but the fortress of Magdala; Wollo is again under its own rulers (1867, rough)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amhara-sayint",
+      "wollo"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-08-15",
+   "what": "Menelik, escaped from Magdala, is crowned king of Shewa",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ankober",
+      "selale",
+      "shewa-north"
+     ],
+     "owner": "Ethiopia",
+     "source": {
+      "title": "Ethiopian Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-11-01",
+   "what": "Tewodros II invades Shewa; its king dies before the battle (autumn 1855, rough day)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ankober",
+      "selale",
+      "shewa-north"
+     ],
+     "owner": "Kingdom of Shewa",
+     "source": {
+      "title": "Shewa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Shewa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-09-01",
+   "what": "Tewodros II, crowned in February, conquers Wollo (1855, rough day)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "amhara-sayint",
+      "wollo"
+     ],
+     "owner": "Wollo",
+     "source": {
+      "title": "Wollo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wollo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1850-07-01",
+   "what": "Nuer herders settle on the lower Baro, in land of the Anuak (about 1850, rough)",
+   "source": {
+    "title": "Nuer people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nuer_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gambela-nuer"
+     ],
+     "owner": "Anuak",
+     "source": {
+      "title": "Anuak people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anuak_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-07-01",
+   "what": "Bakare unites the Leqa around Nekemte (about 1840, rough)",
+   "source": {
+    "title": "Kumsa Moroda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kumsa_Moroda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "belo",
+      "leqa"
+     ],
+     "owner": "Macha Oromo",
+     "source": {
+      "title": "Machaa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Machaa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-07-01",
+   "what": "King Sahle Selassie of Shewa has brought the Oromo of Selale under his rule (about 1830, rough)",
+   "source": {
+    "title": "Menelik II's conquests (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Menelik_II's_conquests"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "selale"
+     ],
+     "owner": "Tulama Oromo",
+     "source": {
+      "title": "Tulama (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tulama"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-06-14",
+   "what": "The Funj Sultanate ends; the sheikhs of Bela Shangul rule on their own",
+   "source": {
+    "title": "Benishangul-Gumuz Region (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Benishangul-Gumuz_Region"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bela-shangul"
+     ],
+     "owner": "Berta and Uduk",
+     "source": {
+      "title": "Berta people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Berta_people"
+     }
+    }
+   ]
+  }
+ ]
+}
