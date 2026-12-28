@@ -6203,32 +6203,6 @@
    "why": "Independent sultanate, then republic, until the union of April 1964"
   },
   {
-   "place": "Nairobi (colony)",
-   "lonLat": [
-    36.82,
-    -1.29
-   ],
-   "years": [
-    1960,
-    1962
-   ],
-   "realm": "Kenya Colony",
-   "why": "British colony until 12 December 1963"
-  },
-  {
-   "place": "Nairobi",
-   "lonLat": [
-    36.82,
-    -1.29
-   ],
-   "years": [
-    1963,
-    2026
-   ],
-   "realm": "Kenya",
-   "why": "Independent since 12 December 1963"
-  },
-  {
    "place": "Kampala (protectorate)",
    "lonLat": [
     32.58,
@@ -7870,19 +7844,6 @@
    "why": "Southern German East Africa held by German troops until November 1917"
   },
   {
-   "place": "Nairobi (protectorate)",
-   "lonLat": [
-    36.82,
-    -1.29
-   ],
-   "years": [
-    1910,
-    1919
-   ],
-   "realm": "East Africa Protectorate",
-   "why": "East Africa Protectorate until July 1920"
-  },
-  {
    "place": "Lagos (south)",
    "lonLat": [
     3.38,
@@ -8113,19 +8074,6 @@
    "why": "British from 1903"
   },
   {
-   "place": "Kisumu (Uganda)",
-   "lonLat": [
-    34.76,
-    -0.09
-   ],
-   "years": [
-    1900,
-    1901
-   ],
-   "realm": "Uganda Protectorate",
-   "why": "Uganda’s Eastern Province until 1902"
-  },
-  {
    "place": "Bulawayo (Ndebele)",
    "lonLat": [
     28.58,
@@ -8150,19 +8098,6 @@
    ],
    "realm": "Imperial British East Africa Company",
    "why": "Run by the company until April 1893"
-  },
-  {
-   "place": "Nairobi (IBEAC)",
-   "lonLat": [
-    36.82,
-    -1.29
-   ],
-   "years": [
-    1891,
-    1894
-   ],
-   "realm": "Imperial British East Africa Company",
-   "why": "Company land until the protectorate of July 1895"
   },
   {
    "place": "Weihai (China)",
@@ -49252,32 +49187,6 @@
    "why": "Under the Sultan of Muscat until Said bin Sultan died in 1856"
   },
   {
-   "place": "Lamu (1815)",
-   "lonLat": [
-    41.05,
-    -2.08
-   ],
-   "years": [
-    1815,
-    1855
-   ],
-   "realm": "Oman",
-   "why": "Under Muscat from about 1813, then under Zanzibar"
-  },
-  {
-   "place": "Lamu (1856)",
-   "lonLat": [
-    41.05,
-    -2.08
-   ],
-   "years": [
-    1856,
-    1887
-   ],
-   "realm": "Sultanate of Zanzibar",
-   "why": "Under Muscat from about 1813, then under Zanzibar"
-  },
-  {
    "place": "Pemba (1815)",
    "lonLat": [
     39.78,
@@ -49315,80 +49224,6 @@
    ],
    "realm": "Sultanate of Zanzibar",
    "why": "Taken from the Mazrui of Mombasa about 1823"
-  },
-  {
-   "place": "Mombasa (1815)",
-   "lonLat": [
-    39.62,
-    -4.0
-   ],
-   "years": [
-    1815,
-    1823
-   ],
-   "realm": "Mombasa",
-   "why": "Under the Mazrui until 1837, with a British protectorate in 1824-26"
-  },
-  {
-   "place": "Mombasa (1824)",
-   "lonLat": [
-    39.62,
-    -4.0
-   ],
-   "years": [
-    1824,
-    1825
-   ],
-   "realm": "Mombasa",
-   "why": "Under the Mazrui until 1837, with a British protectorate in 1824-26",
-   "heldBy": [
-    {
-     "by": "United Kingdom",
-     "years": [
-      1824,
-      1825
-     ]
-    }
-   ]
-  },
-  {
-   "place": "Mombasa (1826)",
-   "lonLat": [
-    39.62,
-    -4.0
-   ],
-   "years": [
-    1826,
-    1836
-   ],
-   "realm": "Mombasa",
-   "why": "Under the Mazrui until 1837, with a British protectorate in 1824-26"
-  },
-  {
-   "place": "Mombasa (1837)",
-   "lonLat": [
-    39.62,
-    -4.0
-   ],
-   "years": [
-    1837,
-    1855
-   ],
-   "realm": "Oman",
-   "why": "Under the Mazrui until 1837, with a British protectorate in 1824-26"
-  },
-  {
-   "place": "Mombasa (1856)",
-   "lonLat": [
-    39.62,
-    -4.0
-   ],
-   "years": [
-    1856,
-    1887
-   ],
-   "realm": "Sultanate of Zanzibar",
-   "why": "Under the Mazrui until 1837, with a British protectorate in 1824-26"
   },
   {
    "place": "Saada (1815)",
@@ -103376,6 +103211,3031 @@
      "by": "Al-Shabaab"
     }
    ]
+  },
+  {
+   "place": "Mombasa (1815)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1815,
+    1836
+   ],
+   "realm": "Mombasa",
+   "why": "Main port",
+   "heldBy": [
+    {
+     "years": [
+      1824,
+      1825
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Mombasa (1837)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1837,
+    1855
+   ],
+   "realm": "Zanzibar",
+   "why": "Main port"
+  },
+  {
+   "place": "Mombasa (1856)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1856,
+    1887
+   ],
+   "realm": "Sultanate of Zanzibar",
+   "why": "Main port"
+  },
+  {
+   "place": "Mombasa (1888)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1888,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Main port"
+  },
+  {
+   "place": "Mombasa (1895)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Main port"
+  },
+  {
+   "place": "Mombasa (1920)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Main port"
+  },
+  {
+   "place": "Mombasa (1963)",
+   "lonLat": [
+    39.55,
+    -3.98
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Main port"
+  },
+  {
+   "place": "Malindi (1815)",
+   "lonLat": [
+    40.08,
+    -3.2
+   ],
+   "years": [
+    1815,
+    1860
+   ],
+   "realm": "Orma and Pokomo",
+   "why": "Founded anew in 1861"
+  },
+  {
+   "place": "Malindi (1861)",
+   "lonLat": [
+    40.08,
+    -3.2
+   ],
+   "years": [
+    1861,
+    1887
+   ],
+   "realm": "Sultanate of Zanzibar",
+   "why": "Founded anew in 1861"
+  },
+  {
+   "place": "Malindi (1888)",
+   "lonLat": [
+    40.08,
+    -3.2
+   ],
+   "years": [
+    1888,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Founded anew in 1861"
+  },
+  {
+   "place": "Malindi (1895)",
+   "lonLat": [
+    40.08,
+    -3.2
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Founded anew in 1861"
+  },
+  {
+   "place": "Malindi (1920)",
+   "lonLat": [
+    40.08,
+    -3.2
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Founded anew in 1861"
+  },
+  {
+   "place": "Malindi (1963)",
+   "lonLat": [
+    40.08,
+    -3.2
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Founded anew in 1861"
+  },
+  {
+   "place": "Lamu (1815)",
+   "lonLat": [
+    40.78,
+    -2.38
+   ],
+   "years": [
+    1815,
+    1855
+   ],
+   "realm": "Zanzibar",
+   "why": "Swahili port"
+  },
+  {
+   "place": "Lamu (1856)",
+   "lonLat": [
+    40.78,
+    -2.38
+   ],
+   "years": [
+    1856,
+    1888
+   ],
+   "realm": "Sultanate of Zanzibar",
+   "why": "Swahili port"
+  },
+  {
+   "place": "Lamu (1889)",
+   "lonLat": [
+    40.78,
+    -2.38
+   ],
+   "years": [
+    1889,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Swahili port"
+  },
+  {
+   "place": "Lamu (1895)",
+   "lonLat": [
+    40.78,
+    -2.38
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Swahili port"
+  },
+  {
+   "place": "Lamu (1920)",
+   "lonLat": [
+    40.78,
+    -2.38
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Swahili port"
+  },
+  {
+   "place": "Lamu (1963)",
+   "lonLat": [
+    40.78,
+    -2.38
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Swahili port"
+  },
+  {
+   "place": "Pate (1815)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1815,
+    1821
+   ],
+   "realm": "Pate Sultanate",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Pate (1822)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1822,
+    1855
+   ],
+   "realm": "Zanzibar",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Pate (1856)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1856,
+    1888
+   ],
+   "realm": "Sultanate of Zanzibar",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Pate (1889)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1889,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Pate (1895)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Pate (1920)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Pate (1963)",
+   "lonLat": [
+    41.1,
+    -2.09
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Old sultanate"
+  },
+  {
+   "place": "Siyu (1815)",
+   "lonLat": [
+    41.05,
+    -2.09
+   ],
+   "years": [
+    1815,
+    1862
+   ],
+   "realm": "Siyu",
+   "why": "Fell in 1863"
+  },
+  {
+   "place": "Siyu (1863)",
+   "lonLat": [
+    41.05,
+    -2.09
+   ],
+   "years": [
+    1863,
+    1888
+   ],
+   "realm": "Sultanate of Zanzibar",
+   "why": "Fell in 1863"
+  },
+  {
+   "place": "Siyu (1889)",
+   "lonLat": [
+    41.05,
+    -2.09
+   ],
+   "years": [
+    1889,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Fell in 1863"
+  },
+  {
+   "place": "Siyu (1895)",
+   "lonLat": [
+    41.05,
+    -2.09
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Fell in 1863"
+  },
+  {
+   "place": "Siyu (1920)",
+   "lonLat": [
+    41.05,
+    -2.09
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Fell in 1863"
+  },
+  {
+   "place": "Siyu (1963)",
+   "lonLat": [
+    41.05,
+    -2.09
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Fell in 1863"
+  },
+  {
+   "place": "Witu (1815)",
+   "lonLat": [
+    40.44,
+    -2.39
+   ],
+   "years": [
+    1815,
+    1857
+   ],
+   "realm": "Orma and Pokomo",
+   "why": "Seat of a sultan"
+  },
+  {
+   "place": "Witu (1858)",
+   "lonLat": [
+    40.44,
+    -2.39
+   ],
+   "years": [
+    1858,
+    1894
+   ],
+   "realm": "Witu Sultanate",
+   "why": "Seat of a sultan",
+   "heldBy": [
+    {
+     "years": [
+      1885,
+      1889
+     ],
+     "by": "Germany"
+    },
+    {
+     "years": [
+      1890,
+      1894
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Witu (1895)",
+   "lonLat": [
+    40.44,
+    -2.39
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Seat of a sultan"
+  },
+  {
+   "place": "Witu (1920)",
+   "lonLat": [
+    40.44,
+    -2.39
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Seat of a sultan"
+  },
+  {
+   "place": "Witu (1963)",
+   "lonLat": [
+    40.44,
+    -2.39
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Seat of a sultan"
+  },
+  {
+   "place": "Boni forest (1815)",
+   "lonLat": [
+    41.0,
+    -1.85
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Boni",
+   "why": "Near the Somali border"
+  },
+  {
+   "place": "Boni forest (1895)",
+   "lonLat": [
+    41.0,
+    -1.85
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Near the Somali border"
+  },
+  {
+   "place": "Boni forest (1920)",
+   "lonLat": [
+    41.0,
+    -1.85
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Near the Somali border"
+  },
+  {
+   "place": "Boni forest (1963)",
+   "lonLat": [
+    41.0,
+    -1.85
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Near the Somali border"
+  },
+  {
+   "place": "Hola (1815)",
+   "lonLat": [
+    39.9,
+    -1.5
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Orma and Pokomo",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Hola (1895)",
+   "lonLat": [
+    39.9,
+    -1.5
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Hola (1920)",
+   "lonLat": [
+    39.9,
+    -1.5
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Hola (1963)",
+   "lonLat": [
+    39.9,
+    -1.5
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Kinango (1815)",
+   "lonLat": [
+    39.25,
+    -4.1
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Mijikenda",
+   "why": "Behind Mombasa"
+  },
+  {
+   "place": "Kinango (1896)",
+   "lonLat": [
+    39.25,
+    -4.1
+   ],
+   "years": [
+    1896,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Behind Mombasa"
+  },
+  {
+   "place": "Kinango (1920)",
+   "lonLat": [
+    39.25,
+    -4.1
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Behind Mombasa"
+  },
+  {
+   "place": "Kinango (1963)",
+   "lonLat": [
+    39.25,
+    -4.1
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Behind Mombasa"
+  },
+  {
+   "place": "Ganze (1815)",
+   "lonLat": [
+    39.6,
+    -3.45
+   ],
+   "years": [
+    1815,
+    1913
+   ],
+   "realm": "Mijikenda",
+   "why": "Land of the Giriama"
+  },
+  {
+   "place": "Ganze (1914)",
+   "lonLat": [
+    39.6,
+    -3.45
+   ],
+   "years": [
+    1914,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Giriama"
+  },
+  {
+   "place": "Ganze (1920)",
+   "lonLat": [
+    39.6,
+    -3.45
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Giriama"
+  },
+  {
+   "place": "Ganze (1963)",
+   "lonLat": [
+    39.6,
+    -3.45
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Giriama"
+  },
+  {
+   "place": "Voi (1815)",
+   "lonLat": [
+    38.57,
+    -3.39
+   ],
+   "years": [
+    1815,
+    1891
+   ],
+   "realm": "Taita and Taveta",
+   "why": "Below the Taita Hills"
+  },
+  {
+   "place": "Voi (1892)",
+   "lonLat": [
+    38.57,
+    -3.39
+   ],
+   "years": [
+    1892,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Below the Taita Hills"
+  },
+  {
+   "place": "Voi (1895)",
+   "lonLat": [
+    38.57,
+    -3.39
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Below the Taita Hills"
+  },
+  {
+   "place": "Voi (1920)",
+   "lonLat": [
+    38.57,
+    -3.39
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Below the Taita Hills"
+  },
+  {
+   "place": "Voi (1963)",
+   "lonLat": [
+    38.57,
+    -3.39
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Below the Taita Hills"
+  },
+  {
+   "place": "Taveta (1815)",
+   "lonLat": [
+    37.72,
+    -3.4
+   ],
+   "years": [
+    1815,
+    1891
+   ],
+   "realm": "Taita and Taveta",
+   "why": "Held by the Germans, 1914 to 1916"
+  },
+  {
+   "place": "Taveta (1892)",
+   "lonLat": [
+    37.72,
+    -3.4
+   ],
+   "years": [
+    1892,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Held by the Germans, 1914 to 1916"
+  },
+  {
+   "place": "Taveta (1895)",
+   "lonLat": [
+    37.72,
+    -3.4
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Held by the Germans, 1914 to 1916",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1915
+     ],
+     "by": "Germany"
+    }
+   ]
+  },
+  {
+   "place": "Taveta (1920)",
+   "lonLat": [
+    37.72,
+    -3.4
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Held by the Germans, 1914 to 1916"
+  },
+  {
+   "place": "Taveta (1963)",
+   "lonLat": [
+    37.72,
+    -3.4
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Held by the Germans, 1914 to 1916"
+  },
+  {
+   "place": "Mandera (1815)",
+   "lonLat": [
+    41.6,
+    3.9
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Somali clans",
+   "why": "On the Somali border"
+  },
+  {
+   "place": "Mandera (1912)",
+   "lonLat": [
+    41.6,
+    3.9
+   ],
+   "years": [
+    1912,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "On the Somali border"
+  },
+  {
+   "place": "Mandera (1920)",
+   "lonLat": [
+    41.6,
+    3.9
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "On the Somali border",
+   "heldBy": [
+    {
+     "years": [
+      1940,
+      1940
+     ],
+     "by": "Italy"
+    }
+   ]
+  },
+  {
+   "place": "Mandera (1963)",
+   "lonLat": [
+    41.6,
+    3.9
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "On the Somali border"
+  },
+  {
+   "place": "Buna (1815)",
+   "lonLat": [
+    39.51,
+    2.79
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Borana and Guji Oromo",
+   "why": "Held by Italy in 1940"
+  },
+  {
+   "place": "Buna (1909)",
+   "lonLat": [
+    39.51,
+    2.79
+   ],
+   "years": [
+    1909,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Held by Italy in 1940"
+  },
+  {
+   "place": "Buna (1920)",
+   "lonLat": [
+    39.51,
+    2.79
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Held by Italy in 1940",
+   "heldBy": [
+    {
+     "years": [
+      1940,
+      1940
+     ],
+     "by": "Italy"
+    }
+   ]
+  },
+  {
+   "place": "Buna (1963)",
+   "lonLat": [
+    39.51,
+    2.79
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Held by Italy in 1940"
+  },
+  {
+   "place": "Wajir (1815)",
+   "lonLat": [
+    40.06,
+    1.75
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Borana and Guji Oromo",
+   "why": "Wells"
+  },
+  {
+   "place": "Wajir (1912)",
+   "lonLat": [
+    40.06,
+    1.75
+   ],
+   "years": [
+    1912,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Wells"
+  },
+  {
+   "place": "Wajir (1920)",
+   "lonLat": [
+    40.06,
+    1.75
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Wells"
+  },
+  {
+   "place": "Wajir (1963)",
+   "lonLat": [
+    40.06,
+    1.75
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Wells"
+  },
+  {
+   "place": "Garissa (1815)",
+   "lonLat": [
+    39.7,
+    -0.45
+   ],
+   "years": [
+    1815,
+    1866
+   ],
+   "realm": "Orma and Pokomo",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Garissa (1867)",
+   "lonLat": [
+    39.7,
+    -0.45
+   ],
+   "years": [
+    1867,
+    1916
+   ],
+   "realm": "Somali clans",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Garissa (1917)",
+   "lonLat": [
+    39.7,
+    -0.45
+   ],
+   "years": [
+    1917,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Garissa (1920)",
+   "lonLat": [
+    39.7,
+    -0.45
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Garissa (1963)",
+   "lonLat": [
+    39.7,
+    -0.45
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "On the Tana"
+  },
+  {
+   "place": "Moyale (1815)",
+   "lonLat": [
+    39.02,
+    3.4
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Borana and Guji Oromo",
+   "why": "Held by Italy in 1940"
+  },
+  {
+   "place": "Moyale (1909)",
+   "lonLat": [
+    39.02,
+    3.4
+   ],
+   "years": [
+    1909,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Held by Italy in 1940"
+  },
+  {
+   "place": "Moyale (1920)",
+   "lonLat": [
+    39.02,
+    3.4
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Held by Italy in 1940",
+   "heldBy": [
+    {
+     "years": [
+      1940,
+      1940
+     ],
+     "by": "Italy"
+    }
+   ]
+  },
+  {
+   "place": "Moyale (1963)",
+   "lonLat": [
+    39.02,
+    3.4
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Held by Italy in 1940"
+  },
+  {
+   "place": "Merti (1815)",
+   "lonLat": [
+    38.67,
+    1.07
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Borana and Guji Oromo",
+   "why": "On the Ewaso Ngiro"
+  },
+  {
+   "place": "Merti (1909)",
+   "lonLat": [
+    38.67,
+    1.07
+   ],
+   "years": [
+    1909,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "On the Ewaso Ngiro"
+  },
+  {
+   "place": "Merti (1920)",
+   "lonLat": [
+    38.67,
+    1.07
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "On the Ewaso Ngiro"
+  },
+  {
+   "place": "Merti (1963)",
+   "lonLat": [
+    38.67,
+    1.07
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "On the Ewaso Ngiro"
+  },
+  {
+   "place": "North Horr (1815)",
+   "lonLat": [
+    37.07,
+    3.32
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Gabbra",
+   "why": "Oasis"
+  },
+  {
+   "place": "North Horr (1909)",
+   "lonLat": [
+    37.07,
+    3.32
+   ],
+   "years": [
+    1909,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Oasis"
+  },
+  {
+   "place": "North Horr (1920)",
+   "lonLat": [
+    37.07,
+    3.32
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Oasis"
+  },
+  {
+   "place": "North Horr (1963)",
+   "lonLat": [
+    37.07,
+    3.32
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Oasis"
+  },
+  {
+   "place": "Marsabit (1815)",
+   "lonLat": [
+    37.99,
+    2.33
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Rendille",
+   "why": "British post of 1909"
+  },
+  {
+   "place": "Marsabit (1909)",
+   "lonLat": [
+    37.99,
+    2.33
+   ],
+   "years": [
+    1909,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "British post of 1909"
+  },
+  {
+   "place": "Marsabit (1920)",
+   "lonLat": [
+    37.99,
+    2.33
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "British post of 1909"
+  },
+  {
+   "place": "Marsabit (1963)",
+   "lonLat": [
+    37.99,
+    2.33
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "British post of 1909"
+  },
+  {
+   "place": "Meru (1815)",
+   "lonLat": [
+    37.65,
+    0.05
+   ],
+   "years": [
+    1815,
+    1907
+   ],
+   "realm": "Meru",
+   "why": "Horne’s station"
+  },
+  {
+   "place": "Meru (1908)",
+   "lonLat": [
+    37.65,
+    0.05
+   ],
+   "years": [
+    1908,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Horne’s station"
+  },
+  {
+   "place": "Meru (1920)",
+   "lonLat": [
+    37.65,
+    0.05
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Horne’s station"
+  },
+  {
+   "place": "Meru (1963)",
+   "lonLat": [
+    37.65,
+    0.05
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Horne’s station"
+  },
+  {
+   "place": "Embu (1815)",
+   "lonLat": [
+    37.46,
+    -0.55
+   ],
+   "years": [
+    1815,
+    1905
+   ],
+   "realm": "Embu and Mbeere",
+   "why": "Subdued in 1906"
+  },
+  {
+   "place": "Embu (1906)",
+   "lonLat": [
+    37.46,
+    -0.55
+   ],
+   "years": [
+    1906,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Subdued in 1906"
+  },
+  {
+   "place": "Embu (1920)",
+   "lonLat": [
+    37.46,
+    -0.55
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Subdued in 1906"
+  },
+  {
+   "place": "Embu (1963)",
+   "lonLat": [
+    37.46,
+    -0.55
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Subdued in 1906"
+  },
+  {
+   "place": "Kitui (1815)",
+   "lonLat": [
+    38.01,
+    -1.37
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Kamba",
+   "why": "Land of the Kamba"
+  },
+  {
+   "place": "Kitui (1895)",
+   "lonLat": [
+    38.01,
+    -1.37
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Kamba"
+  },
+  {
+   "place": "Kitui (1920)",
+   "lonLat": [
+    38.01,
+    -1.37
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Kamba"
+  },
+  {
+   "place": "Kitui (1963)",
+   "lonLat": [
+    38.01,
+    -1.37
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Kamba"
+  },
+  {
+   "place": "Machakos (1815)",
+   "lonLat": [
+    37.26,
+    -1.52
+   ],
+   "years": [
+    1815,
+    1888
+   ],
+   "realm": "Kamba",
+   "why": "Company station"
+  },
+  {
+   "place": "Machakos (1889)",
+   "lonLat": [
+    37.26,
+    -1.52
+   ],
+   "years": [
+    1889,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Company station"
+  },
+  {
+   "place": "Machakos (1895)",
+   "lonLat": [
+    37.26,
+    -1.52
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Company station"
+  },
+  {
+   "place": "Machakos (1920)",
+   "lonLat": [
+    37.26,
+    -1.52
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Company station"
+  },
+  {
+   "place": "Machakos (1963)",
+   "lonLat": [
+    37.26,
+    -1.52
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Company station"
+  },
+  {
+   "place": "Kiambu (1815)",
+   "lonLat": [
+    36.83,
+    -1.12
+   ],
+   "years": [
+    1815,
+    1889
+   ],
+   "realm": "Kikuyu",
+   "why": "Near Fort Smith"
+  },
+  {
+   "place": "Kiambu (1890)",
+   "lonLat": [
+    36.83,
+    -1.12
+   ],
+   "years": [
+    1890,
+    1894
+   ],
+   "realm": "Imperial British East Africa Company",
+   "why": "Near Fort Smith"
+  },
+  {
+   "place": "Kiambu (1895)",
+   "lonLat": [
+    36.83,
+    -1.12
+   ],
+   "years": [
+    1895,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Near Fort Smith"
+  },
+  {
+   "place": "Kiambu (1920)",
+   "lonLat": [
+    36.83,
+    -1.12
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Near Fort Smith"
+  },
+  {
+   "place": "Kiambu (1963)",
+   "lonLat": [
+    36.83,
+    -1.12
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Near Fort Smith"
+  },
+  {
+   "place": "Murang’a (1815)",
+   "lonLat": [
+    37.15,
+    -0.75
+   ],
+   "years": [
+    1815,
+    1899
+   ],
+   "realm": "Kikuyu",
+   "why": "Fort Hall"
+  },
+  {
+   "place": "Murang’a (1900)",
+   "lonLat": [
+    37.15,
+    -0.75
+   ],
+   "years": [
+    1900,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Fort Hall"
+  },
+  {
+   "place": "Murang’a (1920)",
+   "lonLat": [
+    37.15,
+    -0.75
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Fort Hall"
+  },
+  {
+   "place": "Murang’a (1963)",
+   "lonLat": [
+    37.15,
+    -0.75
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Fort Hall"
+  },
+  {
+   "place": "Nyeri (1815)",
+   "lonLat": [
+    36.95,
+    -0.42
+   ],
+   "years": [
+    1815,
+    1901
+   ],
+   "realm": "Kikuyu",
+   "why": "Post of 1902"
+  },
+  {
+   "place": "Nyeri (1902)",
+   "lonLat": [
+    36.95,
+    -0.42
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Post of 1902"
+  },
+  {
+   "place": "Nyeri (1920)",
+   "lonLat": [
+    36.95,
+    -0.42
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Post of 1902"
+  },
+  {
+   "place": "Nyeri (1963)",
+   "lonLat": [
+    36.95,
+    -0.42
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Post of 1902"
+  },
+  {
+   "place": "Kerugoya (1815)",
+   "lonLat": [
+    37.28,
+    -0.5
+   ],
+   "years": [
+    1815,
+    1903
+   ],
+   "realm": "Kikuyu",
+   "why": "Subdued in 1904"
+  },
+  {
+   "place": "Kerugoya (1904)",
+   "lonLat": [
+    37.28,
+    -0.5
+   ],
+   "years": [
+    1904,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Subdued in 1904"
+  },
+  {
+   "place": "Kerugoya (1920)",
+   "lonLat": [
+    37.28,
+    -0.5
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Subdued in 1904"
+  },
+  {
+   "place": "Kerugoya (1963)",
+   "lonLat": [
+    37.28,
+    -0.5
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Subdued in 1904"
+  },
+  {
+   "place": "Ol Kalou (1815)",
+   "lonLat": [
+    36.4,
+    -0.27
+   ],
+   "years": [
+    1815,
+    1903
+   ],
+   "realm": "Maasai",
+   "why": "Maasai pastures"
+  },
+  {
+   "place": "Ol Kalou (1904)",
+   "lonLat": [
+    36.4,
+    -0.27
+   ],
+   "years": [
+    1904,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Maasai pastures"
+  },
+  {
+   "place": "Ol Kalou (1920)",
+   "lonLat": [
+    36.4,
+    -0.27
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Maasai pastures"
+  },
+  {
+   "place": "Ol Kalou (1963)",
+   "lonLat": [
+    36.4,
+    -0.27
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Maasai pastures"
+  },
+  {
+   "place": "Nairobi (1815)",
+   "lonLat": [
+    36.85,
+    -1.3
+   ],
+   "years": [
+    1815,
+    1898
+   ],
+   "realm": "Maasai",
+   "why": "Capital"
+  },
+  {
+   "place": "Nairobi (1899)",
+   "lonLat": [
+    36.85,
+    -1.3
+   ],
+   "years": [
+    1899,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Capital"
+  },
+  {
+   "place": "Nairobi (1920)",
+   "lonLat": [
+    36.85,
+    -1.3
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Capital"
+  },
+  {
+   "place": "Nairobi (1963)",
+   "lonLat": [
+    36.85,
+    -1.3
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Capital"
+  },
+  {
+   "place": "Bungoma (1815)",
+   "lonLat": [
+    34.56,
+    0.6
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Luhya peoples",
+   "why": "Land of the Bukusu"
+  },
+  {
+   "place": "Bungoma (1895)",
+   "lonLat": [
+    34.56,
+    0.6
+   ],
+   "years": [
+    1895,
+    1901
+   ],
+   "realm": "Uganda Protectorate",
+   "why": "Land of the Bukusu"
+  },
+  {
+   "place": "Bungoma (1902)",
+   "lonLat": [
+    34.56,
+    0.6
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Bukusu"
+  },
+  {
+   "place": "Bungoma (1920)",
+   "lonLat": [
+    34.56,
+    0.6
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Bukusu"
+  },
+  {
+   "place": "Bungoma (1963)",
+   "lonLat": [
+    34.56,
+    0.6
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Bukusu"
+  },
+  {
+   "place": "Mumias (1815)",
+   "lonLat": [
+    34.49,
+    0.33
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Wanga Kingdom",
+   "why": "Seat of the Wanga king"
+  },
+  {
+   "place": "Mumias (1895)",
+   "lonLat": [
+    34.49,
+    0.33
+   ],
+   "years": [
+    1895,
+    1901
+   ],
+   "realm": "Uganda Protectorate",
+   "why": "Seat of the Wanga king"
+  },
+  {
+   "place": "Mumias (1902)",
+   "lonLat": [
+    34.49,
+    0.33
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Seat of the Wanga king"
+  },
+  {
+   "place": "Mumias (1920)",
+   "lonLat": [
+    34.49,
+    0.33
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Seat of the Wanga king"
+  },
+  {
+   "place": "Mumias (1963)",
+   "lonLat": [
+    34.49,
+    0.33
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Seat of the Wanga king"
+  },
+  {
+   "place": "Kakamega (1815)",
+   "lonLat": [
+    34.75,
+    0.28
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Luhya peoples",
+   "why": "Land of the Luhya"
+  },
+  {
+   "place": "Kakamega (1896)",
+   "lonLat": [
+    34.75,
+    0.28
+   ],
+   "years": [
+    1896,
+    1901
+   ],
+   "realm": "Uganda Protectorate",
+   "why": "Land of the Luhya"
+  },
+  {
+   "place": "Kakamega (1902)",
+   "lonLat": [
+    34.75,
+    0.28
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Luhya"
+  },
+  {
+   "place": "Kakamega (1920)",
+   "lonLat": [
+    34.75,
+    0.28
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Luhya"
+  },
+  {
+   "place": "Kakamega (1963)",
+   "lonLat": [
+    34.75,
+    0.28
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Luhya"
+  },
+  {
+   "place": "Siaya (1815)",
+   "lonLat": [
+    34.29,
+    0.06
+   ],
+   "years": [
+    1815,
+    1897
+   ],
+   "realm": "Luo",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Siaya (1898)",
+   "lonLat": [
+    34.29,
+    0.06
+   ],
+   "years": [
+    1898,
+    1901
+   ],
+   "realm": "Uganda Protectorate",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Siaya (1902)",
+   "lonLat": [
+    34.29,
+    0.06
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Siaya (1920)",
+   "lonLat": [
+    34.29,
+    0.06
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Siaya (1963)",
+   "lonLat": [
+    34.29,
+    0.06
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Migori (1815)",
+   "lonLat": [
+    34.45,
+    -0.9
+   ],
+   "years": [
+    1815,
+    1901
+   ],
+   "realm": "Luo",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Migori (1902)",
+   "lonLat": [
+    34.45,
+    -0.9
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Migori (1920)",
+   "lonLat": [
+    34.45,
+    -0.9
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Migori (1963)",
+   "lonLat": [
+    34.45,
+    -0.9
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Luo"
+  },
+  {
+   "place": "Kisii (1815)",
+   "lonLat": [
+    34.77,
+    -0.68
+   ],
+   "years": [
+    1815,
+    1906
+   ],
+   "realm": "Gusii",
+   "why": "Station of 1907"
+  },
+  {
+   "place": "Kisii (1907)",
+   "lonLat": [
+    34.77,
+    -0.68
+   ],
+   "years": [
+    1907,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Station of 1907"
+  },
+  {
+   "place": "Kisii (1920)",
+   "lonLat": [
+    34.77,
+    -0.68
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Station of 1907"
+  },
+  {
+   "place": "Kisii (1963)",
+   "lonLat": [
+    34.77,
+    -0.68
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Station of 1907"
+  },
+  {
+   "place": "Kehancha (1815)",
+   "lonLat": [
+    34.62,
+    -1.19
+   ],
+   "years": [
+    1815,
+    1906
+   ],
+   "realm": "Kuria",
+   "why": "Near the Tanzanian border"
+  },
+  {
+   "place": "Kehancha (1907)",
+   "lonLat": [
+    34.62,
+    -1.19
+   ],
+   "years": [
+    1907,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Near the Tanzanian border"
+  },
+  {
+   "place": "Kehancha (1920)",
+   "lonLat": [
+    34.62,
+    -1.19
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Near the Tanzanian border"
+  },
+  {
+   "place": "Kehancha (1963)",
+   "lonLat": [
+    34.62,
+    -1.19
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Near the Tanzanian border"
+  },
+  {
+   "place": "Ilemi (1815)",
+   "lonLat": [
+    35.2,
+    4.8
+   ],
+   "years": [
+    1815,
+    1927
+   ],
+   "realm": "Turkana",
+   "why": "Run by Kenya, claimed by South Sudan"
+  },
+  {
+   "place": "Ilemi (1928)",
+   "lonLat": [
+    35.2,
+    4.8
+   ],
+   "years": [
+    1928,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Run by Kenya, claimed by South Sudan"
+  },
+  {
+   "place": "Ilemi (1963)",
+   "lonLat": [
+    35.2,
+    4.8
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Run by Kenya, claimed by South Sudan"
+  },
+  {
+   "place": "Lodwar (1815)",
+   "lonLat": [
+    35.6,
+    3.12
+   ],
+   "years": [
+    1815,
+    1917
+   ],
+   "realm": "Turkana",
+   "why": "Uganda’s until 1926"
+  },
+  {
+   "place": "Lodwar (1918)",
+   "lonLat": [
+    35.6,
+    3.12
+   ],
+   "years": [
+    1918,
+    1925
+   ],
+   "realm": "Uganda Protectorate",
+   "why": "Uganda’s until 1926"
+  },
+  {
+   "place": "Lodwar (1926)",
+   "lonLat": [
+    35.6,
+    3.12
+   ],
+   "years": [
+    1926,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Uganda’s until 1926"
+  },
+  {
+   "place": "Lodwar (1963)",
+   "lonLat": [
+    35.6,
+    3.12
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Uganda’s until 1926"
+  },
+  {
+   "place": "Lokichar (1815)",
+   "lonLat": [
+    35.65,
+    2.38
+   ],
+   "years": [
+    1815,
+    1849
+   ],
+   "realm": "Samburu",
+   "why": "Taken by the Turkana about 1850"
+  },
+  {
+   "place": "Lokichar (1850)",
+   "lonLat": [
+    35.65,
+    2.38
+   ],
+   "years": [
+    1850,
+    1917
+   ],
+   "realm": "Turkana",
+   "why": "Taken by the Turkana about 1850"
+  },
+  {
+   "place": "Lokichar (1918)",
+   "lonLat": [
+    35.65,
+    2.38
+   ],
+   "years": [
+    1918,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Taken by the Turkana about 1850"
+  },
+  {
+   "place": "Lokichar (1920)",
+   "lonLat": [
+    35.65,
+    2.38
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Taken by the Turkana about 1850"
+  },
+  {
+   "place": "Lokichar (1963)",
+   "lonLat": [
+    35.65,
+    2.38
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Taken by the Turkana about 1850"
+  },
+  {
+   "place": "Maralal (1815)",
+   "lonLat": [
+    36.7,
+    1.1
+   ],
+   "years": [
+    1815,
+    1920
+   ],
+   "realm": "Samburu",
+   "why": "Land of the Samburu"
+  },
+  {
+   "place": "Maralal (1921)",
+   "lonLat": [
+    36.7,
+    1.1
+   ],
+   "years": [
+    1921,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Samburu"
+  },
+  {
+   "place": "Maralal (1963)",
+   "lonLat": [
+    36.7,
+    1.1
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Samburu"
+  },
+  {
+   "place": "Kapenguria (1815)",
+   "lonLat": [
+    35.12,
+    1.3
+   ],
+   "years": [
+    1815,
+    1910
+   ],
+   "realm": "Pokot",
+   "why": "Land of the Pokot"
+  },
+  {
+   "place": "Kapenguria (1911)",
+   "lonLat": [
+    35.12,
+    1.3
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Pokot"
+  },
+  {
+   "place": "Kapenguria (1920)",
+   "lonLat": [
+    35.12,
+    1.3
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Pokot"
+  },
+  {
+   "place": "Kapenguria (1963)",
+   "lonLat": [
+    35.12,
+    1.3
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Pokot"
+  },
+  {
+   "place": "Rumuruti (1815)",
+   "lonLat": [
+    36.54,
+    0.27
+   ],
+   "years": [
+    1815,
+    1874
+   ],
+   "realm": "Laikipiak Maasai",
+   "why": "Northern Maasai reserve, 1904 to 1911"
+  },
+  {
+   "place": "Rumuruti (1875)",
+   "lonLat": [
+    36.54,
+    0.27
+   ],
+   "years": [
+    1875,
+    1903
+   ],
+   "realm": "Maasai",
+   "why": "Northern Maasai reserve, 1904 to 1911"
+  },
+  {
+   "place": "Rumuruti (1904)",
+   "lonLat": [
+    36.54,
+    0.27
+   ],
+   "years": [
+    1904,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Northern Maasai reserve, 1904 to 1911"
+  },
+  {
+   "place": "Rumuruti (1920)",
+   "lonLat": [
+    36.54,
+    0.27
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Northern Maasai reserve, 1904 to 1911"
+  },
+  {
+   "place": "Rumuruti (1963)",
+   "lonLat": [
+    36.54,
+    0.27
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Northern Maasai reserve, 1904 to 1911"
+  },
+  {
+   "place": "Kapsowar (1815)",
+   "lonLat": [
+    35.55,
+    0.98
+   ],
+   "years": [
+    1815,
+    1912
+   ],
+   "realm": "Tugen, Keiyo and Marakwet",
+   "why": "Land of the Marakwet"
+  },
+  {
+   "place": "Kapsowar (1913)",
+   "lonLat": [
+    35.55,
+    0.98
+   ],
+   "years": [
+    1913,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Marakwet"
+  },
+  {
+   "place": "Kapsowar (1920)",
+   "lonLat": [
+    35.55,
+    0.98
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Marakwet"
+  },
+  {
+   "place": "Kapsowar (1963)",
+   "lonLat": [
+    35.55,
+    0.98
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Marakwet"
+  },
+  {
+   "place": "Kabarnet (1815)",
+   "lonLat": [
+    35.76,
+    0.49
+   ],
+   "years": [
+    1815,
+    1901
+   ],
+   "realm": "Tugen, Keiyo and Marakwet",
+   "why": "Land of the Tugen"
+  },
+  {
+   "place": "Kabarnet (1902)",
+   "lonLat": [
+    35.76,
+    0.49
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Tugen"
+  },
+  {
+   "place": "Kabarnet (1920)",
+   "lonLat": [
+    35.76,
+    0.49
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Tugen"
+  },
+  {
+   "place": "Kabarnet (1963)",
+   "lonLat": [
+    35.76,
+    0.49
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Tugen"
+  },
+  {
+   "place": "Eldoret (1815)",
+   "lonLat": [
+    35.27,
+    0.55
+   ],
+   "years": [
+    1815,
+    1874
+   ],
+   "realm": "Uasin Gishu Maasai",
+   "why": "Settler town"
+  },
+  {
+   "place": "Eldoret (1875)",
+   "lonLat": [
+    35.27,
+    0.55
+   ],
+   "years": [
+    1875,
+    1904
+   ],
+   "realm": "Nandi",
+   "why": "Settler town"
+  },
+  {
+   "place": "Eldoret (1905)",
+   "lonLat": [
+    35.27,
+    0.55
+   ],
+   "years": [
+    1905,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Settler town"
+  },
+  {
+   "place": "Eldoret (1920)",
+   "lonLat": [
+    35.27,
+    0.55
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Settler town"
+  },
+  {
+   "place": "Eldoret (1963)",
+   "lonLat": [
+    35.27,
+    0.55
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Settler town"
+  },
+  {
+   "place": "Kapsabet (1815)",
+   "lonLat": [
+    35.1,
+    0.2
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Nandi",
+   "why": "Land of the Nandi"
+  },
+  {
+   "place": "Kapsabet (1905)",
+   "lonLat": [
+    35.1,
+    0.2
+   ],
+   "years": [
+    1905,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Nandi"
+  },
+  {
+   "place": "Kapsabet (1920)",
+   "lonLat": [
+    35.1,
+    0.2
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Nandi"
+  },
+  {
+   "place": "Kapsabet (1963)",
+   "lonLat": [
+    35.1,
+    0.2
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Nandi"
+  },
+  {
+   "place": "Kericho (1815)",
+   "lonLat": [
+    35.28,
+    -0.37
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Kipsigis",
+   "why": "Land of the Kipsigis"
+  },
+  {
+   "place": "Kericho (1905)",
+   "lonLat": [
+    35.28,
+    -0.37
+   ],
+   "years": [
+    1905,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Land of the Kipsigis"
+  },
+  {
+   "place": "Kericho (1920)",
+   "lonLat": [
+    35.28,
+    -0.37
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Land of the Kipsigis"
+  },
+  {
+   "place": "Kericho (1963)",
+   "lonLat": [
+    35.28,
+    -0.37
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Land of the Kipsigis"
+  },
+  {
+   "place": "Nakuru (1815)",
+   "lonLat": [
+    36.07,
+    -0.3
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Maasai",
+   "why": "Rift Valley"
+  },
+  {
+   "place": "Nakuru (1896)",
+   "lonLat": [
+    36.07,
+    -0.3
+   ],
+   "years": [
+    1896,
+    1901
+   ],
+   "realm": "Uganda Protectorate",
+   "why": "Rift Valley"
+  },
+  {
+   "place": "Nakuru (1902)",
+   "lonLat": [
+    36.07,
+    -0.3
+   ],
+   "years": [
+    1902,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Rift Valley"
+  },
+  {
+   "place": "Nakuru (1920)",
+   "lonLat": [
+    36.07,
+    -0.3
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Rift Valley"
+  },
+  {
+   "place": "Nakuru (1963)",
+   "lonLat": [
+    36.07,
+    -0.3
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Rift Valley"
+  },
+  {
+   "place": "Narok (1815)",
+   "lonLat": [
+    35.87,
+    -1.12
+   ],
+   "years": [
+    1815,
+    1903
+   ],
+   "realm": "Maasai",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Narok (1904)",
+   "lonLat": [
+    35.87,
+    -1.12
+   ],
+   "years": [
+    1904,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Narok (1920)",
+   "lonLat": [
+    35.87,
+    -1.12
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Narok (1963)",
+   "lonLat": [
+    35.87,
+    -1.12
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Kajiado (1815)",
+   "lonLat": [
+    36.78,
+    -1.85
+   ],
+   "years": [
+    1815,
+    1903
+   ],
+   "realm": "Maasai",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Kajiado (1904)",
+   "lonLat": [
+    36.78,
+    -1.85
+   ],
+   "years": [
+    1904,
+    1919
+   ],
+   "realm": "East Africa Protectorate",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Kajiado (1920)",
+   "lonLat": [
+    36.78,
+    -1.85
+   ],
+   "years": [
+    1920,
+    1962
+   ],
+   "realm": "Kenya Colony",
+   "why": "Southern Maasai reserve"
+  },
+  {
+   "place": "Kajiado (1963)",
+   "lonLat": [
+    36.78,
+    -1.85
+   ],
+   "years": [
+    1963,
+    2026
+   ],
+   "realm": "Kenya",
+   "why": "Southern Maasai reserve"
   }
  ]
 }
