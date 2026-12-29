@@ -1,0 +1,721 @@
+{
+ "family": "Rwanda",
+ "note": "Rwanda within today’s borders, walked back from 2026 to 1815 and taken over from the German rebuild. Small kingdoms and peoples that the court of Rwanda, Germany and Belgium did not yet govern are shown on their own. Most lines inside the country and most dates before 1916 are rough. Not drawn: the buffer zone of 1992–94 and the land the Rwandan Patriotic Front held for a few weeks in 1990 and 1993; the French safe zone of June to August 1994; the fighters who raided the north-west in 1997–98; Mubari, conquered in the 18th century but hardly governed; the Kiga clans of the hills around Byumba; Germany’s border quarrel with the Congo Free State, which claimed the west until 1910. Rwanda also held Ijwi Island and land north of Lake Kivu, which belong to the rebuild of the Democratic Republic of the Congo.",
+ "reviewed": [
+  {
+   "pieces": [
+    "RWA-3491",
+    "RWA-3492",
+    "RWA-3493",
+    "RWA-3494",
+    "RWA-3495",
+    "bukunzi",
+    "bushiru",
+    "busozo",
+    "butaro",
+    "gisaka",
+    "kingogo",
+    "kinyaga",
+    "kiyombe",
+    "mukarange",
+    "mulera",
+    "mutara-mubari"
+   ],
+   "from": 1815,
+   "why": "Rwanda, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1994-07-18",
+   "what": "The Rwandan Patriotic Front has taken the whole country, and a new government takes office the next day",
+   "source": {
+    "title": "Rwandan Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rwandan_Civil_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kiyombe",
+      "mukarange"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rwanda"
+     },
+     "hatch": {
+      "by": "Rwandan Patriotic Front",
+      "since": "1991-12-01",
+      "occupied": true,
+      "note": "Held by the Rwandan Patriotic Front, an army of Tutsi exiles from Uganda that had its headquarters in a tea factory at Mulindi. A buffer zone further south, watched by African and then United Nations observers from 1992, is not drawn (rough line)",
+      "source": {
+       "title": "Rwandan Civil War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Rwandan_Civil_War"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "butaro"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rwanda"
+     },
+     "hatch": {
+      "by": "Rwandan Patriotic Front",
+      "since": "1992-04-29",
+      "occupied": true,
+      "note": "Held by the Rwandan Patriotic Front, an army of Tutsi exiles from Uganda that had its headquarters in a tea factory at Mulindi. A buffer zone further south, watched by African and then United Nations observers from 1992, is not drawn (rough line)",
+      "source": {
+       "title": "Rwandan rebels claim large territorial gain from government (AFP, 29 April 1992)",
+       "url": "https://francegenocidetutsi.org/RwandanRebelsClaimLargeTerritorialGainAFP29041992.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1992-04-29",
+   "what": "The rebels of the Rwandan Patriotic Front claim the whole commune of Butaro (April 1992, rough line)",
+   "source": {
+    "title": "Rwandan rebels claim large territorial gain from government (AFP, 29 April 1992)",
+    "url": "https://francegenocidetutsi.org/RwandanRebelsClaimLargeTerritorialGainAFP29041992.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "butaro"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1991-12-01",
+   "what": "The rebels of the Rwandan Patriotic Front hold a strip along the Ugandan border, about 5% of the country (late 1991, rough day and line)",
+   "source": {
+    "title": "Rwandan Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rwandan_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kiyombe",
+      "mukarange"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-07-01",
+   "what": "Rwanda becomes independent, apart from Burundi",
+   "source": {
+    "title": "Ruanda-Urundi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "RWA-3491",
+      "RWA-3492",
+      "RWA-3493",
+      "RWA-3494",
+      "RWA-3495",
+      "bukunzi",
+      "bushiru",
+      "busozo",
+      "butaro",
+      "gisaka",
+      "kingogo",
+      "kinyaga",
+      "kiyombe",
+      "mukarange",
+      "mulera",
+      "mutara-mubari"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "United Nations",
+      "since": "1946-12-13",
+      "trust": true,
+      "note": "A United Nations trust territory administered by Belgium",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-12-13",
+   "what": "Ruanda-Urundi becomes a UN trust territory instead of a League of Nations mandate",
+   "source": {
+    "title": "United Nations trust territories (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "RWA-3491",
+      "RWA-3492",
+      "RWA-3493",
+      "RWA-3494",
+      "RWA-3495",
+      "butaro",
+      "kinyaga",
+      "kiyombe",
+      "mukarange",
+      "mulera"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "gisaka",
+      "mutara-mubari"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1923-12-31",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "bushiru",
+      "kingogo"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1924-07-01",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "bukunzi"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1924-03-15",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "busozo"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1925-07-01",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1925-07-01",
+   "what": "Belgian soldiers settle in Busozo and put it under the king of Rwanda (1925, rough day)",
+   "source": {
+    "title": "Le Busozo d’avant l’époque coloniale à aujourd’hui (Emmanuel Musabyimana, in French)",
+    "url": "https://www.musabyimana.net/20220408-faisons-connaissance-du-busozo-davant-lepoque-coloniale-a-aujourdhui/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "busozo"
+     ],
+     "owner": "Bukunzi and Busozo",
+     "source": {
+      "title": "Bukunzi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bukunzi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-07-01",
+   "what": "Belgian columns put Bushiru, Buhoma and Kingogo under the king of Rwanda (1923–25, rough day)",
+   "source": {
+    "title": "History of Rwanda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/History_of_Rwanda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kingogo"
+     ],
+     "owner": "Kingogo",
+     "source": {
+      "title": "History of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Rwanda"
+     }
+    },
+    {
+     "pieces": [
+      "bushiru"
+     ],
+     "owner": "Bushiru and Buhoma",
+     "source": {
+      "title": "History of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1924-03-15",
+   "what": "Belgian soldiers occupy Bukunzi (March 1924, rough day)",
+   "source": {
+    "title": "Bukunzi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bukunzi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bukunzi"
+     ],
+     "owner": "Bukunzi and Busozo",
+     "source": {
+      "title": "Bukunzi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bukunzi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1923-12-31",
+   "what": "Britain hands Gisaka and the land along the Kagera back to Belgium and Rwanda",
+   "source": {
+    "title": "International Boundary Study No. 69: Rwanda–Tanzania (US Department of State)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs069.pdf"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gisaka",
+      "mutara-mubari"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Tanganyika Territory",
+     "source": {
+      "title": "International Boundary Study No. 69: Rwanda–Tanzania (US Department of State)",
+      "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs069.pdf"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1921-03-22",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Handed by Belgium to Britain, which wanted a corridor for a railway from the Cape to Cairo, and run with Tanganyika under a League of Nations mandate until the end of 1923",
+      "source": {
+       "title": "International Boundary Study No. 69: Rwanda–Tanzania (US Department of State)",
+       "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs069.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-03-22",
+   "what": "Belgium hands Gisaka and the land along the Kagera to Britain, under the Milner–Orts agreement of 1919",
+   "source": {
+    "title": "International Boundary Study No. 69: Rwanda–Tanzania (US Department of State)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs069.pdf"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gisaka",
+      "mutara-mubari"
+     ],
+     "owner": "Belgium",
+     "territory": "Ruanda-Urundi",
+     "source": {
+      "title": "Ruanda-Urundi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+     },
+     "hatch": {
+      "by": "League of Nations",
+      "since": "1920-01-10",
+      "trust": true,
+      "confirmed": "1922-07-20",
+      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
+      "source": {
+       "title": "Ruanda-Urundi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-01-10",
+   "what": "The Treaty of Versailles comes into force: Germany’s colonies become League of Nations mandates",
+   "source": {
+    "title": "Treaty of Versailles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "RWA-3491",
+      "RWA-3492",
+      "RWA-3493",
+      "RWA-3494",
+      "RWA-3495",
+      "butaro",
+      "gisaka",
+      "kinyaga",
+      "kiyombe",
+      "mukarange",
+      "mulera",
+      "mutara-mubari"
+     ],
+     "owner": "Germany",
+     "territory": "German East Africa",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     },
+     "hatch": {
+      "by": "Belgium",
+      "since": "1916-05-06",
+      "occupied": true,
+      "note": "Taken by the Force Publique of the Belgian Congo in the East African campaign of 1916 and held under Belgian military rule",
+      "source": {
+       "title": "East African campaign (World War I) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-05-06",
+   "what": "Belgian Congo troops take Kigali",
+   "source": {
+    "title": "East African campaign (World War I) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "RWA-3491",
+      "RWA-3492",
+      "RWA-3493",
+      "RWA-3494",
+      "RWA-3495",
+      "butaro",
+      "gisaka",
+      "kinyaga",
+      "kiyombe",
+      "mukarange",
+      "mulera",
+      "mutara-mubari"
+     ],
+     "owner": "Germany",
+     "territory": "German East Africa",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-05-05",
+   "what": "A German column and the army of the court crush the revolt of Ndungutse and bring Mulera to heel (May 1912, rough line)",
+   "source": {
+    "title": "Ndungutse’s rebellion (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ndungutse's_rebellion"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "butaro",
+      "mulera"
+     ],
+     "owner": "Balera",
+     "source": {
+      "title": "Ndungutse’s rebellion (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ndungutse's_rebellion"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-11-01",
+   "what": "The Congo Free State leaves Shangi (late 1897, rough day)",
+   "source": {
+    "title": "Battle of Shangi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shangi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kinyaga"
+     ],
+     "owner": "Germany",
+     "territory": "German East Africa",
+     "source": {
+      "title": "German East Africa (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
+     },
+     "hatch": {
+      "by": "Congo Free State",
+      "since": "1896-07-06",
+      "occupied": true,
+      "note": "Held from a fortified camp at Shangi on Lake Kivu, after Rwanda’s army was beaten there in July 1896. The Free State’s men left in late 1897, when mutineers from the Congo came near (rough line)",
+      "source": {
+       "title": "Battle of Shangi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Shangi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-03-01",
+   "what": "King Musinga accepts German protection, and German posts follow (March 1897, rough day)",
+   "source": {
+    "title": "Kingdom of Rwanda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "RWA-3491",
+      "RWA-3492",
+      "RWA-3493",
+      "RWA-3494",
+      "RWA-3495",
+      "gisaka",
+      "kiyombe",
+      "mukarange",
+      "mutara-mubari"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Kingdom of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+     }
+    },
+    {
+     "pieces": [
+      "kinyaga"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Kingdom of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+     },
+     "hatch": {
+      "by": "Congo Free State",
+      "since": "1896-07-06",
+      "occupied": true,
+      "note": "Held from a fortified camp at Shangi on Lake Kivu, after Rwanda’s army was beaten there in July 1896. The Free State’s men left in late 1897, when mutineers from the Congo came near (rough line)",
+      "source": {
+       "title": "Battle of Shangi (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Shangi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-07-06",
+   "what": "Soldiers of the Congo Free State beat Rwanda’s army at Shangi and hold the south-west (July 1896, rough day and line)",
+   "source": {
+    "title": "Battle of Shangi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Shangi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kinyaga"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Kingdom of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-09-15",
+   "what": "King Rwabugiri dies on campaign. The Balera and Kingogo, held by his armies, go their own way (September 1895, rough line)",
+   "source": {
+    "title": "Kigeli IV Rwabugiri (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kigeli_IV_Rwabugiri"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "butaro",
+      "kingogo",
+      "mulera"
+     ],
+     "owner": "Rwanda",
+     "source": {
+      "title": "Kingdom of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-07-01",
+   "what": "The armies of King Rwabugiri bring the shore of Lake Kivu and Kingogo under Rwanda (about 1870, rough day and line)",
+   "source": {
+    "title": "The campaigns of Rwabugiri (Amateka)",
+    "url": "https://uk.amateka.net/the-campaigns-of-rwabugiri/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "RWA-3492",
+      "kinyaga"
+     ],
+     "owner": "Hutu clans of Lake Kivu",
+     "source": {
+      "title": "Kigeli IV Rwabugiri (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kigeli_IV_Rwabugiri"
+     }
+    },
+    {
+     "pieces": [
+      "kingogo"
+     ],
+     "owner": "Kingogo",
+     "source": {
+      "title": "History of Rwanda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Rwanda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1854-07-01",
+   "what": "Rwanda, under King Rwogera, annexes the kingdom of Gisaka (1854, rough day)",
+   "source": {
+    "title": "Gisaka (Wikipedia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Gisaka"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gisaka"
+     ],
+     "owner": "Gisaka",
+     "source": {
+      "title": "Gisaka (Wikipedia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Gisaka"
+     }
+    }
+   ]
+  }
+ ]
+}

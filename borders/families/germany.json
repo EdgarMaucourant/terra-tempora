@@ -178,11 +178,10 @@
     "NAM-3354",
     "NAM-3356",
     "walvis-bay",
-    "RWA",
     "BDI"
    ],
    "from": 1815,
-   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994), Rwanda and Burundi"
+   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994) and Burundi"
   }
  ],
  "changes": [
@@ -742,34 +741,13 @@
   },
   {
    "date": "1962-07-01",
-   "what": "Rwanda and Burundi become independent",
+   "what": "Burundi becomes independent, apart from Rwanda",
    "source": {
     "title": "Ruanda-Urundi (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "RWA"
-     ],
-     "owner": "Belgium",
-     "source": {
-      "title": "Ruanda-Urundi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-     },
-     "territory": "Ruanda-Urundi",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "note": "A United Nations trust territory administered by Belgium",
-      "source": {
-       "title": "Ruanda-Urundi (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-      },
-      "trust": true
-     }
-    },
     {
      "pieces": [
       "BDI"
@@ -1588,28 +1566,6 @@
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "RWA"
-     ],
-     "owner": "Belgium",
-     "source": {
-      "title": "Ruanda-Urundi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-     },
-     "territory": "Ruanda-Urundi",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
-      "source": {
-       "title": "Ruanda-Urundi (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-      },
-      "trust": true,
-      "confirmed": "1922-07-20"
-     }
-    },
     {
      "pieces": [
       "BDI"
@@ -4546,27 +4502,6 @@
     },
     {
      "pieces": [
-      "RWA"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-     },
-     "territory": "German East Africa",
-     "hatch": {
-      "by": "Belgium",
-      "since": "1916-05-06",
-      "note": "Taken by the Force Publique of the Belgian Congo in the East African campaign of 1916 and held under Belgian military rule",
-      "source": {
-       "title": "East African campaign (World War I) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-      },
-      "occupied": true
-     }
-    },
-    {
-     "pieces": [
       "BDI"
      ],
      "owner": "Germany",
@@ -4744,28 +4679,6 @@
    ]
   },
   {
-   "date": "1916-05-06",
-   "what": "Belgian Congo troops take Kigali in Rwanda",
-   "source": {
-    "title": "East African campaign (World War I) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "RWA"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-     },
-     "territory": "German East Africa"
-    }
-   ]
-  },
-  {
    "date": "1915-07-09",
    "what": "The German forces in South West Africa surrender to South Africa at Khorab",
    "source": {
@@ -4899,27 +4812,6 @@
      "source": {
       "title": "Kingdom of Burundi (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1897-03-01",
-   "what": "King Musinga of Rwanda accepts German protection and German posts follow",
-   "source": {
-    "title": "Kingdom of Rwanda (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "RWA"
-     ],
-     "owner": "Rwanda",
-     "source": {
-      "title": "Kingdom of Rwanda (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Rwanda"
      }
     }
    ]
