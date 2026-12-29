@@ -65,7 +65,6 @@
     "MDV",
     "fuvahmulah",
     "MLT",
-    "ZMB",
     "SGP",
     "NGA",
     "SLE",
@@ -880,28 +879,6 @@
    ]
   },
   {
-   "date": "1964-10-24",
-   "what": "Northern Rhodesia becomes independent as Zambia",
-   "source": {
-    "title": "Zambia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Zambia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ZMB"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Northern Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Northern_Rhodesia"
-     },
-     "territory": "Northern Rhodesia"
-    }
-   ]
-  },
-  {
    "date": "1964-09-21",
    "what": "Malta becomes independent within the Commonwealth, with Elizabeth II as Queen of Malta",
    "source": {
@@ -934,8 +911,7 @@
    "before": [
     {
      "pieces": [
-      "ZWE",
-      "ZMB"
+      "ZWE"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -1552,17 +1528,6 @@
       "url": "https://en.wikipedia.org/wiki/Southern_Rhodesia"
      },
      "territory": "Southern Rhodesia"
-    },
-    {
-     "pieces": [
-      "ZMB"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Northern Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Northern_Rhodesia"
-     },
-     "territory": "Northern Rhodesia"
     }
    ]
   },
@@ -2294,47 +2259,6 @@
    ]
   },
   {
-   "date": "1911-08-17",
-   "what": "North-Western and North-Eastern Rhodesia are joined as Northern Rhodesia",
-   "source": {
-    "title": "Northern Rhodesia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Northern_Rhodesia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ZMB-523",
-      "ZMB-521",
-      "ZMB-517",
-      "ZMB-516",
-      "ZMB-520",
-      "ZMB-522"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North-Western Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Rhodesia"
-     },
-     "territory": "North-Western Rhodesia"
-    },
-    {
-     "pieces": [
-      "ZMB-515",
-      "ZMB-5511",
-      "ZMB-514",
-      "ZMB-518"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "North-Eastern Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Eastern_Rhodesia"
-     },
-     "territory": "North-Eastern Rhodesia"
-    }
-   ]
-  },
-  {
    "date": "1907-09-26",
    "what": "Newfoundland becomes a dominion",
    "source": {
@@ -2640,62 +2564,6 @@
    ]
   },
   {
-   "date": "1898-02-01",
-   "what": "British forces defeat Mpezeni’s Ngoni: the east of North-Eastern Rhodesia comes under the company",
-   "source": {
-    "title": "North-Eastern Rhodesia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North-Eastern_Rhodesia"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "ZMB-518"
-     ],
-     "owner": null,
-     "source": {
-      "title": "North-Eastern Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Eastern_Rhodesia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1897-10-20",
-   "what": "Robert Coryndon arrives as the company’s resident with Lewanika: Barotseland comes under British South Africa Company rule",
-   "source": {
-    "title": "North-Western Rhodesia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North-Western_Rhodesia"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "ZMB-523",
-      "ZMB-521",
-      "ZMB-522"
-     ],
-     "owner": "Barotseland",
-     "source": {
-      "title": "Barotseland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Barotseland"
-     }
-    },
-    {
-     "pieces": [
-      "ZMB-516",
-      "ZMB-517",
-      "ZMB-520"
-     ],
-     "owner": null,
-     "source": {
-      "title": "North-Western Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Western_Rhodesia"
-     }
-    }
-   ]
-  },
-  {
    "date": "1897-02-18",
    "what": "British forces take Benin City and end the Kingdom of Benin",
    "source": {
@@ -2908,29 +2776,6 @@
      "source": {
       "title": "Lagos Colony (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1891-06-11",
-   "what": "The Anglo-Portuguese Treaty leaves the land north of the Zambezi, later North-Eastern Rhodesia, to the British South Africa Company",
-   "source": {
-    "title": "North-Eastern Rhodesia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/North-Eastern_Rhodesia"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "ZMB-514",
-      "ZMB-515",
-      "ZMB-5511"
-     ],
-     "owner": null,
-     "source": {
-      "title": "North-Eastern Rhodesia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/North-Eastern_Rhodesia"
      }
     }
    ]
