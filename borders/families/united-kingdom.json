@@ -67,7 +67,6 @@
     "MLT",
     "ZMB",
     "MWI",
-    "TZA",
     "SGP",
     "NGA",
     "SLE",
@@ -948,41 +947,6 @@
    ]
   },
   {
-   "date": "1964-04-26",
-   "what": "Tanganyika and Zanzibar unite, as Tanzania from October",
-   "source": {
-    "title": "Tanzania (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tanzania"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TZA"
-     ],
-     "owner": "Tanganyika",
-     "source": {
-      "title": "Tanganyika (1961–1964) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tanganyika_(1961–1964)"
-     }
-    },
-    {
-     "pieces": [
-      "TZA-3337",
-      "TZA-3383",
-      "TZA-3384",
-      "TZA-3381",
-      "TZA-3380"
-     ],
-     "owner": "Zanzibar",
-     "source": {
-      "title": "People's Republic of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/People's_Republic_of_Zanzibar"
-     }
-    }
-   ]
-  },
-  {
    "date": "1964-01-01",
    "what": "The Federation of Rhodesia and Nyasaland is dissolved; Northern Rhodesia, Nyasaland and Southern Rhodesia become separate colonies again",
    "source": {
@@ -1024,32 +988,6 @@
       "title": "Cyprus (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cyprus"
      }
-    }
-   ]
-  },
-  {
-   "date": "1963-12-10",
-   "what": "Zanzibar, a British protectorate since 1890, becomes independent as a sultanate",
-   "source": {
-    "title": "Sultanate of Zanzibar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TZA-3337",
-      "TZA-3383",
-      "TZA-3384",
-      "TZA-3381",
-      "TZA-3380"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     },
-     "territory": "Zanzibar"
     }
    ]
   },
@@ -1247,53 +1185,6 @@
        "url": "https://en.wikipedia.org/wiki/Depopulation_of_Havaru_Thinadhoo"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1961-12-09",
-   "what": "Tanganyika, a UN trust territory under British administration, becomes independent",
-   "source": {
-    "title": "Tanganyika (1961–1964) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tanganyika_(1961–1964)"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TZA"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Tanganyika Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tanganyika_Territory"
-     },
-     "territory": "Tanganyika Territory",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "trust": true,
-      "note": "Administered by the United Kingdom, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "United Nations trust territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "TZA-3337",
-      "TZA-3383",
-      "TZA-3384",
-      "TZA-3381",
-      "TZA-3380"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     },
-     "territory": "Zanzibar"
     }
    ]
   },
@@ -1733,50 +1624,13 @@
   },
   {
    "date": "1946-12-13",
-   "what": "Tanganyika, the Cameroons and Togoland under British rule become UN trust territories instead of League of Nations mandates",
+   "what": "The Cameroons and Togoland under British rule become UN trust territories instead of League of Nations mandates",
    "source": {
     "title": "United Nations trust territories (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "TZA"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Tanganyika Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Tanganyika_Territory"
-     },
-     "territory": "Tanganyika Territory",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "trust": true,
-      "note": "Administered by the United Kingdom under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "League of Nations mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/League_of_Nations_mandate"
-      },
-      "confirmed": "1922-07-20"
-     }
-    },
-    {
-     "pieces": [
-      "TZA-3337",
-      "TZA-3383",
-      "TZA-3384",
-      "TZA-3381",
-      "TZA-3380"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     },
-     "territory": "Zanzibar"
-    },
     {
      "pieces": [
       "ncam-borno",
@@ -2265,65 +2119,6 @@
    "before": [
     {
      "pieces": [
-      "TZA-3335",
-      "TZA-5587",
-      "TZA-3363",
-      "TZA-5584",
-      "TZA-3336",
-      "TZA-3360",
-      "TZA-3394",
-      "TZA-3391",
-      "TZA-3393",
-      "TZA-3395",
-      "TZA-3382",
-      "TZA-3378",
-      "TZA-3379",
-      "TZA-3385",
-      "TZA-3392",
-      "TZA-3390",
-      "TZA-3359",
-      "TZA-3386",
-      "TZA-3357",
-      "TZA-5585",
-      "TZA-5586",
-      "TZA-3358",
-      "TZA-3387",
-      "TZA-3388",
-      "TZA-3389"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "East African campaign (World War I) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-     },
-     "territory": "German East Africa",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1917-11-25",
-      "note": "Conquered by British, Indian, South African and Belgian forces in the East African campaign (Dar es Salaam, September 1916); the last German troops left for Mozambique on 25 November 1917. British until the Treaty of Versailles",
-      "source": {
-       "title": "East African campaign (World War I) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "TZA-3337",
-      "TZA-3383",
-      "TZA-3384",
-      "TZA-3381",
-      "TZA-3380"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     },
-     "territory": "Zanzibar"
-    },
-    {
-     "pieces": [
       "ncam-borno",
       "ncam-adamawa-north",
       "ncam-adamawa-south",
@@ -2366,114 +2161,6 @@
        "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1917-11-25",
-   "what": "The last German troops in German East Africa cross into Mozambique",
-   "source": {
-    "title": "East African campaign (World War I) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TZA-3335",
-      "TZA-5587",
-      "TZA-3363",
-      "TZA-5584",
-      "TZA-3336",
-      "TZA-3360",
-      "TZA-3394",
-      "TZA-3391",
-      "TZA-3393",
-      "TZA-3395",
-      "TZA-3382",
-      "TZA-3378",
-      "TZA-3379",
-      "TZA-3385",
-      "TZA-3392",
-      "TZA-3390",
-      "TZA-3359",
-      "TZA-3386",
-      "TZA-3357",
-      "TZA-5585",
-      "TZA-5586",
-      "TZA-3358"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "East African campaign (World War I) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-     },
-     "territory": "German East Africa",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1916-09-04",
-      "note": "Conquered by British, Indian, South African and Belgian forces in the East African campaign (Dar es Salaam, 4 September 1916), until the Treaty of Versailles",
-      "source": {
-       "title": "East African campaign (World War I) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "TZA-3387",
-      "TZA-3388",
-      "TZA-3389"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "East African campaign (World War I) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-     },
-     "territory": "German East Africa"
-    }
-   ]
-  },
-  {
-   "date": "1916-09-04",
-   "what": "British forces take Dar es Salaam; most of German East Africa is now in Allied hands",
-   "source": {
-    "title": "East African campaign (World War I) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TZA-3335",
-      "TZA-5587",
-      "TZA-3363",
-      "TZA-5584",
-      "TZA-3336",
-      "TZA-3360",
-      "TZA-3394",
-      "TZA-3391",
-      "TZA-3393",
-      "TZA-3395",
-      "TZA-3382",
-      "TZA-3378",
-      "TZA-3379",
-      "TZA-3385",
-      "TZA-3392",
-      "TZA-3390",
-      "TZA-3359",
-      "TZA-3386",
-      "TZA-3357",
-      "TZA-5585",
-      "TZA-5586",
-      "TZA-3358"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "East African campaign (World War I) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-     },
-     "territory": "German East Africa"
     }
    ]
   },
@@ -3341,56 +3028,6 @@
    ]
   },
   {
-   "date": "1891-01-01",
-   "what": "Germany buys the Sultan of Zanzibar’s coastal strip and takes it into German East Africa",
-   "source": {
-    "title": "German East Africa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TZA-3395",
-      "TZA-3382",
-      "TZA-3378",
-      "TZA-3387",
-      "TZA-3388"
-     ],
-     "owner": "Sultanate of Zanzibar",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1890-11-04",
-   "what": "Britain declares a protectorate over Zanzibar and Pemba",
-   "source": {
-    "title": "Sultanate of Zanzibar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TZA-3337",
-      "TZA-3380",
-      "TZA-3381",
-      "TZA-3383",
-      "TZA-3384"
-     ],
-     "owner": "Sultanate of Zanzibar",
-     "source": {
-      "title": "Sultanate of Zanzibar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
-     }
-    }
-   ]
-  },
-  {
    "date": "1890-09-12",
    "what": "The British South Africa Company’s Pioneer Column founds Fort Salisbury in Mashonaland",
    "source": {
@@ -3656,46 +3293,6 @@
      "source": {
       "title": "Bechuanaland Protectorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-02-27",
-   "what": "A German imperial charter puts the German East Africa Company’s treaty lands under German protection",
-   "source": {
-    "title": "German East Africa (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TZA-3335",
-      "TZA-3336",
-      "TZA-3357",
-      "TZA-3358",
-      "TZA-3359",
-      "TZA-3360",
-      "TZA-3363",
-      "TZA-3379",
-      "TZA-3385",
-      "TZA-3386",
-      "TZA-3389",
-      "TZA-3390",
-      "TZA-3391",
-      "TZA-3392",
-      "TZA-3393",
-      "TZA-3394",
-      "TZA-5584",
-      "TZA-5585",
-      "TZA-5586",
-      "TZA-5587"
-     ],
-     "owner": null,
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
      }
     }
    ]

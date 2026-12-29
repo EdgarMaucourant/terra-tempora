@@ -12547,7 +12547,42 @@
   "wikipedia": "Tanzania",
   "wikidata": "Q924",
   "fr": "Tanzanie",
-  "es": "Tanzania"
+  "es": "Tanzania",
+  "periods": [
+   {
+    "from": "1964-04-26",
+    "name": "Tanzania",
+    "wikipedia": "Tanzania",
+    "fr": "Tanzanie",
+    "es": "Tanzania",
+    "detail": "Republic",
+    "detailFr": "République",
+    "detailEs": "República",
+    "note": "A union of Tanganyika and Zanzibar with Julius Nyerere as president. Zanzibar keeps its own government"
+   },
+   {
+    "from": "1965-07-10",
+    "name": "Tanzania",
+    "wikipedia": "Tanzania",
+    "fr": "Tanzanie",
+    "es": "Tanzania",
+    "detail": "One-party republic",
+    "detailFr": "République à parti unique",
+    "detailEs": "República de partido único",
+    "note": "The constitution allows one party on the mainland, TANU, and one in Zanzibar. They merge in 1977 into the Chama Cha Mapinduzi. Ali Hassan Mwinyi follows Julius Nyerere as president in 1985"
+   },
+   {
+    "from": "1992-07-01",
+    "name": "Tanzania",
+    "wikipedia": "Tanzania",
+    "fr": "Tanzanie",
+    "es": "Tanzania",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Other parties are allowed again, but the Chama Cha Mapinduzi has won every election. Zanzibar has its own president and parliament"
+   }
+  ]
  },
  "Territory of the Comoros": {
   "wikipedia": "Territory of the Comoros",
@@ -14775,7 +14810,31 @@
   "wikipedia": "Tanganyika (1961–1964)",
   "wikidata": "Q431731",
   "fr": "Tanganyika",
-  "es": "Tanganica"
+  "es": "Tanganica",
+  "periods": [
+   {
+    "from": "1961-12-09",
+    "name": "Tanganyika",
+    "wikipedia": "Tanganyika (1961–1964)",
+    "fr": "Tanganyika",
+    "es": "Tanganica",
+    "detail": "Commonwealth realm",
+    "detailFr": "Royaume du Commonwealth",
+    "detailEs": "Reino de la Mancomunidad",
+    "note": "Queen Elizabeth II is head of state and Julius Nyerere prime minister"
+   },
+   {
+    "from": "1962-12-09",
+    "name": "Tanganyika",
+    "wikipedia": "Tanganyika (1961–1964)",
+    "fr": "Tanganyika",
+    "es": "Tanganica",
+    "detail": "Republic",
+    "detailFr": "République",
+    "detailEs": "República",
+    "note": "Julius Nyerere is the first president"
+   }
+  ]
  },
  "Tanganyika Territory": {
   "wikipedia": "Tanganyika Territory",
@@ -14793,13 +14852,23 @@
     "from": "1963-12-10",
     "name": "Zanzibar",
     "wikipedia": "Sultanate of Zanzibar",
-    "note": "Independent sultanate"
+    "fr": "Zanzibar",
+    "es": "Zanzíbar",
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "Independent for a month under Sultan Jamshid bin Abdullah"
    },
    {
     "from": "1964-01-12",
     "name": "Zanzibar",
     "wikipedia": "People's Republic of Zanzibar",
-    "note": "Republic after the revolution of January 1964"
+    "fr": "Zanzibar",
+    "es": "Zanzíbar",
+    "detail": "One-party republic",
+    "detailFr": "République à parti unique",
+    "detailEs": "República de partido único",
+    "note": "Republic after the revolution of January 1964, under Abeid Karume"
    }
   ]
  },
@@ -24021,7 +24090,7 @@
   "es": "Masái",
   "notACountry": true,
   "tribal": true,
-  "note": "Cattle herders of the Rift Valley and the plains south of it, in several sections that shared the same prophets. The caravans feared them"
+  "note": "Cattle herders of the Rift Valley and the plains south of it, in several sections that shared the same prophets. The caravans feared them. To the south they grazed as far as Ugogo"
  },
  "Laikipiak Maasai": {
   "wikipedia": "Laikipiak people",
@@ -24328,7 +24397,7 @@
   "fr": "Buha",
   "es": "Buha",
   "notACountry": true,
-  "note": "The land of the Ha people, east of Lake Tanganyika, divided into about six small kingdoms such as Buyungu and Heru"
+  "note": "The land of the Ha people, east of Lake Tanganyika, divided into about six small kingdoms such as Buyungu and Heru. Ujiji, its port, was in the hands of traders from the coast"
  },
  "Batare princes": {
   "wikipedia": "Mwezi IV of Burundi",
@@ -24343,5 +24412,419 @@
   "es": "Kilima",
   "notACountry": true,
   "note": "A warlord who came from Bushi, west of Lake Kivu, and said he was a grandson or son of King Ntare Rugamba. He fought King Mwezi Gisabo with the support of many Hutu farmers"
+ },
+ "Karagwe": {
+  "wikipedia": "Kingdom of Karagwe",
+  "fr": "Karagwe",
+  "es": "Karagwe",
+  "note": "A cattle-rich kingdom between the Kagera River and Lake Victoria. King Rumanyika received the explorers Speke and Grant in 1861"
+ },
+ "Haya kingdoms": {
+  "wikipedia": "Haya people",
+  "fr": "Royaumes haya",
+  "es": "Reinos haya",
+  "notACountry": true,
+  "note": "Six or seven small kingdoms of banana and coffee growers on the west shore of Lake Victoria, among them Kiziba, Ihangiro and Kihanja"
+ },
+ "Buzinza": {
+  "wikipedia": "Zinza people",
+  "fr": "Buzinza",
+  "es": "Buzinza",
+  "notACountry": true,
+  "note": "A kingdom of the Zinza people south-west of Lake Victoria, broken into smaller ones in the 19th century"
+ },
+ "Rusubi and Bushubi": {
+  "wikipedia": "Biharamulo",
+  "fr": "Rusubi et Bushubi",
+  "es": "Rusubi y bushubi",
+  "notACountry": true,
+  "note": "Two small kingdoms between Karagwe and Buha, which the caravans called Usui. Rusubi was part of Buzinza until about 1853"
+ },
+ "Ukerewe": {
+  "wikipedia": "Kerewe people",
+  "fr": "Ukerewe",
+  "es": "Ukerewe",
+  "note": "A small island kingdom in the south of Lake Victoria"
+ },
+ "Sukuma chiefdoms": {
+  "wikipedia": "Sukuma people",
+  "fr": "Chefferies sukuma",
+  "es": "Jefaturas sukuma",
+  "notACountry": true,
+  "note": "Dozens of small chiefdoms of farmers and herders south of Lake Victoria"
+ },
+ "Nyamwezi chiefdoms": {
+  "wikipedia": "Nyamwezi people",
+  "fr": "Chefferies nyamwezi",
+  "es": "Jefaturas nyamwezi",
+  "notACountry": true,
+  "note": "Many small chiefdoms, each under a chief called the ntemi. The Nyamwezi were the great porters and traders of the caravan roads"
+ },
+ "Unyanyembe": {
+  "wikipedia": "Unyanyembe",
+  "fr": "Unyanyembe",
+  "es": "Unyanyembe",
+  "note": "The strongest chiefdom of the Nyamwezi. Tabora, its market town, was the meeting point of the caravan roads and had a large Arab community"
+ },
+ "Urambo": {
+  "wikipedia": "Mirambo",
+  "fr": "Urambo",
+  "es": "Urambo",
+  "note": "The state of the warrior chief Mirambo, who fought the Arabs of Tabora for the ivory roads. It shrank back to its core after his death in 1884"
+ },
+ "Tuta Ngoni": {
+  "wikipedia": "Ngoni people",
+  "fr": "Ngoni tuta",
+  "es": "Ngoni tuta",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A branch of the Ngoni that came north from Ufipa and raided from Lake Tanganyika to Lake Victoria. They fought for Mirambo"
+ },
+ "Kimbu": {
+  "wikipedia": "Kimbu people",
+  "fr": "Kimbu",
+  "es": "Kimbu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Hunters and farmers of the wide woodlands south of Tabora, in some forty small chiefdoms"
+ },
+ "Empire of Nyungu-ya-Mawe": {
+  "wikipedia": "Kimbu people",
+  "fr": "Empire de Nyungu-ya-Mawe",
+  "es": "Imperio de Nyungu-ya-Mawe",
+  "note": "A Nyamwezi prince who conquered Ukimbu with his mercenaries, the ruga-ruga, and ruled through governors. He died in 1884, and his state outlived him by about ten years"
+ },
+ "Ujiji": {
+  "wikipedia": "Ujiji",
+  "fr": "Ujiji",
+  "es": "Ujiji",
+  "notACountry": true,
+  "note": "A port of Swahili and Arab traders on Lake Tanganyika, where Stanley met Livingstone in 1871. Its masters, Mwinyi Kheri and then Rumaliza, flew the flag of Zanzibar"
+ },
+ "Ikoma, Zanaki and Jita": {
+  "wikipedia": "Zanaki people",
+  "fr": "Ikoma, Zanaki et Jita",
+  "es": "Ikoma, zanaki y jita",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Small peoples of farmers, hunters and fishers between Lake Victoria and the Serengeti"
+ },
+ "Arusha and Meru": {
+  "wikipedia": "Arusha people",
+  "fr": "Arusha et Meru",
+  "es": "Arusha y meru",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers on the slopes of Mount Meru. The Arusha speak the language of the Maasai; the Meru are kin of the Chagga"
+ },
+ "Hadza": {
+  "wikipedia": "Hadza people",
+  "fr": "Hadza",
+  "es": "Hadza",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "Hunters and gatherers around Lake Eyasi, with a language unlike any other"
+ },
+ "Chagga kingdoms": {
+  "wikipedia": "Chagga states",
+  "fr": "Royaumes chagga",
+  "es": "Reinos chagga",
+  "notACountry": true,
+  "note": "Many small rival kingdoms on the slopes of Kilimanjaro, among them Moshi, Kibosho, Machame and Marangu"
+ },
+ "Pare": {
+  "wikipedia": "Pare people",
+  "fr": "Pare",
+  "es": "Pare",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Iron workers and farmers of the Pare Mountains, in several small chiefdoms such as Ugweno and Usangi"
+ },
+ "Iraqw and Gorowa": {
+  "wikipedia": "Iraqw people",
+  "fr": "Iraqw et Gorowa",
+  "es": "Iraqw y gorowa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the Mbulu highlands who speak Cushitic languages"
+ },
+ "Datoga": {
+  "wikipedia": "Datooga people",
+  "fr": "Datoga",
+  "es": "Datoga",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Cattle herders around Mount Hanang, driven from the Ngorongoro highlands by the Maasai"
+ },
+ "Rangi and Sandawe": {
+  "wikipedia": "Rangi people",
+  "fr": "Rangi et Sandawe",
+  "es": "Rangi y sandawe",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the Kondoa hills, and to the west of them the Sandawe, once hunters, whose language has clicks"
+ },
+ "Turu": {
+  "wikipedia": "Turu people",
+  "fr": "Turu",
+  "es": "Turu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and herders of the plateau around today’s Singida, also called Nyaturu"
+ },
+ "Iramba and Isanzu": {
+  "wikipedia": "Iramba people",
+  "fr": "Iramba et Isanzu",
+  "es": "Iramba e isanzu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming peoples north of the Turu. The Isanzu chiefs were famed as rainmakers"
+ },
+ "Gogo": {
+  "wikipedia": "Gogo people",
+  "fr": "Gogo",
+  "es": "Gogo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Herders and farmers of the dry plains around today’s Dodoma. Their chiefs took a toll from every caravan"
+ },
+ "Shambaa Kingdom": {
+  "wikipedia": "Shambaa Kingdom",
+  "fr": "Royaume shambaa",
+  "es": "Reino shambaa",
+  "note": "The kingdom of the Kilindi family in the Usambara Mountains, at its height under Kimweri ye Nyumbai, who died in 1862. A long war between his heirs followed"
+ },
+ "Bondei": {
+  "wikipedia": "Bondei people",
+  "fr": "Bondei",
+  "es": "Bondei",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the low hills behind Tanga, who threw off the Shambaa kings in 1869"
+ },
+ "Zigua and Nguu": {
+  "wikipedia": "Zigua people",
+  "fr": "Zigua et Nguu",
+  "es": "Zigua y nguu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and hunters between the Pangani and Wami rivers, in many small chiefdoms"
+ },
+ "Zaramo and Kwere": {
+  "wikipedia": "Zaramo people",
+  "fr": "Zaramo et Kwere",
+  "es": "Zaramo y kwere",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the hills behind Bagamoyo and Dar es Salaam"
+ },
+ "Luguru and Kutu": {
+  "wikipedia": "Luguru people",
+  "fr": "Luguru et Kutu",
+  "es": "Luguru y kutu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the Uluguru Mountains and the plains at their foot"
+ },
+ "Sagara and Kaguru": {
+  "wikipedia": "Kaguru people",
+  "fr": "Sagara et Kaguru",
+  "es": "Sagara y kaguru",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the mountains around Kilosa, on the caravan road to Tabora"
+ },
+ "Rufiji and Matumbi": {
+  "wikipedia": "Rufiji people",
+  "fr": "Rufiji et Matumbi",
+  "es": "Rufiji y matumbi",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Rice growers of the lower Rufiji, and the Matumbi of the hills behind Kilwa"
+ },
+ "Ngindo": {
+  "wikipedia": "Ngindo people",
+  "fr": "Ngindo",
+  "es": "Ngindo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Scattered farmers and hunters of the wide woodlands around Liwale"
+ },
+ "Pogoro and Ndamba": {
+  "wikipedia": "Pogolo language",
+  "fr": "Pogoro et Ndamba",
+  "es": "Pogoro y ndamba",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the Mahenge hills and fishers of the Kilombero valley"
+ },
+ "Mbunga": {
+  "wikipedia": "Mbunga language",
+  "fr": "Mbunga",
+  "es": "Mbunga",
+  "notACountry": true,
+  "note": "A warrior state in the Kilombero valley, founded about 1863 by refugees from Songea who had learnt war from the Ngoni"
+ },
+ "Mwera": {
+  "wikipedia": "Mwera people",
+  "fr": "Mwera",
+  "es": "Mwera",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the plateau behind Lindi, often raided by the Ngoni"
+ },
+ "Makonde": {
+  "wikipedia": "Makonde people",
+  "fr": "Makonde",
+  "es": "Makonde",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and carvers of the Makonde plateau, safe behind its thickets"
+ },
+ "Machemba": {
+  "wikipedia": "Yao people (East Africa)",
+  "fr": "Machemba",
+  "es": "Machemba",
+  "notACountry": true,
+  "note": "A Yao chief who ruled the Makonde plateau from the 1870s. In 1890 he told the Germans he would trade with them but not obey them"
+ },
+ "Yao and Makua": {
+  "wikipedia": "Yao people (East Africa)",
+  "fr": "Yao et Makua",
+  "es": "Yao y makua",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Traders and farmers on both sides of the Ruvuma River, who led caravans from Lake Nyasa to the coast"
+ },
+ "Ndendeule and Matengo": {
+  "wikipedia": "Matengo people",
+  "fr": "Ndendeule et Matengo",
+  "es": "Ndendeule y matengo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming peoples of the south-west, many of them made subjects of the Ngoni"
+ },
+ "Maseko Ngoni": {
+  "wikipedia": "Ngoni people",
+  "fr": "Ngoni maseko",
+  "es": "Ngoni maseko",
+  "note": "A warrior kingdom that came from southern Africa under Mputa Maseko. After his death it moved south, to today’s Malawi"
+ },
+ "Njelu and Mshope": {
+  "wikipedia": "Ngoni people",
+  "fr": "Njelu et Mshope",
+  "es": "Njelu y mshope",
+  "notACountry": true,
+  "note": "The two Ngoni kingdoms of Songea, which raided the whole south for captives"
+ },
+ "Bena": {
+  "wikipedia": "Bena people",
+  "fr": "Bena",
+  "es": "Bena",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the cool highlands around Njombe, caught between the Hehe, the Sangu and the Ngoni"
+ },
+ "Kinga and Pangwa": {
+  "wikipedia": "Kinga people",
+  "fr": "Kinga et Pangwa",
+  "es": "Kinga y pangwa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Mountain farmers above the north-east shore of Lake Nyasa"
+ },
+ "Nyakyusa": {
+  "wikipedia": "Nyakyusa people",
+  "fr": "Nyakyusa",
+  "es": "Nyakyusa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and herders of the rainy hills north of Lake Nyasa, in many small chiefdoms"
+ },
+ "Safwa and Nyiha": {
+  "wikipedia": "Safwa people",
+  "fr": "Safwa et Nyiha",
+  "es": "Safwa y nyiha",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the highlands around today’s Mbeya and Mbozi"
+ },
+ "Sangu": {
+  "wikipedia": "Sangu people",
+  "fr": "Sangu",
+  "es": "Sangu",
+  "note": "The strongest state of the southern highlands until the Hehe beat it. Its chiefs bore the title Merere"
+ },
+ "Hehe chiefdoms": {
+  "wikipedia": "Hehe people",
+  "fr": "Chefferies hehe",
+  "es": "Jefaturas hehe",
+  "notACountry": true,
+  "note": "Some fifteen small chiefdoms of the Iringa highlands"
+ },
+ "Hehe Kingdom": {
+  "wikipedia": "Hehe people",
+  "fr": "Royaume hehe",
+  "es": "Reino hehe",
+  "note": "A warrior kingdom built by Munyigumba and his son Mkwawa, who destroyed a German column at Lugalo in 1891"
+ },
+ "Nkansi": {
+  "wikipedia": "Fipa people",
+  "fr": "Nkansi",
+  "es": "Nkansi",
+  "note": "The larger of the two Fipa kingdoms on the plateau east of Lake Tanganyika, known for its peace and trade under King Kapufi"
+ },
+ "Lyangalile": {
+  "wikipedia": "Fipa people",
+  "fr": "Lyangalile",
+  "es": "Lyangalile",
+  "note": "The smaller of the two Fipa kingdoms, split from Nkansi about 1800"
+ },
+ "Ngoni of Zwangendaba": {
+  "wikipedia": "Jere Ngoni Kingdom",
+  "fr": "Ngoni de Zwangendaba",
+  "es": "Ngoni de Zwangendaba",
+  "notACountry": true,
+  "note": "A people on the march from southern Africa, who stopped in Ufipa until their king died about 1848. They then split into several groups"
+ },
+ "Lungu": {
+  "wikipedia": "Lungu people",
+  "fr": "Lungu",
+  "es": "Lungu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and fishers at the south end of Lake Tanganyika"
+ },
+ "Konongo and Pimbwe": {
+  "wikipedia": "Pimbwe language",
+  "fr": "Konongo et Pimbwe",
+  "es": "Konongo y pimbwe",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Small chiefdoms of farmers and hunters in the woodlands east of Lake Tanganyika"
+ },
+ "Tongwe and Bende": {
+  "wikipedia": "Tongwe people",
+  "fr": "Tongwe et Bende",
+  "es": "Tongwe y bende",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and fishers of the mountains on the shore of Lake Tanganyika"
+ },
+ "Maji Maji fighters": {
+  "wikipedia": "Maji Maji Rebellion",
+  "fr": "Combattants maji-maji",
+  "es": "Combatientes maji maji",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "About twenty peoples of the south who rose against German rule in 1905"
+ },
+ "Coastal rebels": {
+  "wikipedia": "Abushiri revolt",
+  "fr": "Insurgés de la côte",
+  "es": "Rebeldes de la costa",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Arab planters, Swahili townspeople and their allies inland. Abushiri bin Salim led them around Pangani, Bwana Heri around Saadani"
  }
 }
