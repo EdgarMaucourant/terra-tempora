@@ -48,7 +48,6 @@
    "pieces": [
     "SWZ",
     "MUS",
-    "BWA",
     "LSO",
     "BRB",
     "GUY",
@@ -653,28 +652,6 @@
       "url": "https://en.wikipedia.org/wiki/Basutoland"
      },
      "territory": "Basutoland"
-    }
-   ]
-  },
-  {
-   "date": "1966-09-30",
-   "what": "The Bechuanaland Protectorate becomes independent as Botswana",
-   "source": {
-    "title": "Botswana (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Botswana"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BWA"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Bechuanaland Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate"
-     },
-     "territory": "Bechuanaland Protectorate"
     }
    ]
   },
@@ -2818,27 +2795,6 @@
      "source": {
       "title": "Niger Coast Protectorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Niger_Coast_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-03-31",
-   "what": "Britain declares the Bechuanaland Protectorate",
-   "source": {
-    "title": "Bechuanaland Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BWA"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Bechuanaland Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bechuanaland_Protectorate"
      }
     }
    ]
