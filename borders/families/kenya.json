@@ -1,6 +1,6 @@
 {
  "family": "Kenya",
- "note": "Kenya within today’s borders, walked back from 2026 to 1815 and taken over from the British and Omani rebuilds. Britain is drawn only where it had stations or had beaten the people who lived there, not over its whole sphere on paper. Lines between peoples and most dates before 1920 are rough. Not drawn: the raids of al-Shabaab along the Somali border and its camps in the Boni forest, since it governs no land in Kenya; the forests held by the Mau Mau in 1952–56; the Shifta fighters of 1963–67; the posts of Wajir and Mandera given up for a time after 1915; the German claim to the coast north of Witu in 1889–90; the revolt of Pate in 1843; the Swahili towns of Faza and Vumba on their own. The coast stayed the sultan of Zanzibar’s in name until 1963, on lease to Britain. The Ilemi Triangle is run by Kenya and claimed by South Sudan. Small peoples are shown with their neighbours: the Pokomo with the Orma, the Garre with the Somali clans, the Ajuran with the Borana, the Njemps with the Tugen, the Okiek with the Maasai.",
+ "note": "Kenya within today’s borders, walked back from 2026 to 1815 and taken over from the British and Omani rebuilds. Britain is drawn only where it had stations or had beaten the people who lived there, not over its whole sphere on paper. Lines between peoples and most dates before 1920 are rough. Not drawn: the raids of al-Shabaab along the Somali border and its camps in the Boni forest, since it governs no land in Kenya; the forests held by the Mau Mau in 1952–56; the Shifta fighters of 1963–67; the posts of Wajir and Mandera given up for a time after 1915; the German claim to the coast north of Witu in 1889–90; the revolt of Pate in 1843; the Swahili towns of Faza and Vumba on their own. The coast stayed the sultan of Zanzibar’s in name until 1963, on lease to Britain. The Ilemi Triangle is run by Kenya and claimed by South Sudan. Small peoples are shown with their neighbours: the Pokomo with the Orma, the Garre with the Somali clans, the Ajuran with the Borana, the Njemps with the Tugen, the Okiek with the Maasai. Karasuk, west of the Suam River, is Kenyan land that Uganda governed from 1932 to 1970.",
  "reviewed": [
   {
    "pieces": [
@@ -53,13 +53,44 @@
     "uasin-gishu",
     "wajir",
     "wanga",
-    "witu"
+    "witu",
+    "karasuk"
    ],
    "from": 1815,
    "why": "Kenya, rebuilt back to 1815"
   }
  ],
  "changes": [
+  {
+   "date": "1970-07-01",
+   "what": "Uganda hands Karasuk back to Kenya (July 1970, rough day)",
+   "source": {
+    "title": "National Assembly of Kenya, 4 May 2005 (official report)",
+    "url": "https://hansardna.parliament.go.ke/server/api/core/bitstreams/f1ae5054-ffd8-47c4-a48d-01ea405bd834/content"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "karasuk"
+     ],
+     "owner": "Kenya",
+     "source": {
+      "title": "Kenya (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kenya"
+     },
+     "hatch": {
+      "by": "Uganda",
+      "since": "1962-10-09",
+      "note": "Kenyan land west of the Suam River, governed by Uganda from Moroto by an agreement of 1931",
+      "source": {
+       "title": "Karasuk, House of Commons, 31 May 1962 (Hansard)",
+       "url": "https://api.parliament.uk/historic-hansard/written-answers/1962/may/31/karasuk"
+      }
+     }
+    }
+   ]
+  },
   {
    "date": "1963-12-12",
    "what": "Kenya becomes independent. The sultan of Zanzibar gives up his old title to the coast",
@@ -128,6 +159,48 @@
       "title": "Kenya Colony (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kenya_Colony"
      }
+    },
+    {
+     "pieces": [
+      "karasuk"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kenya Colony",
+     "source": {
+      "title": "Kenya Colony (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kenya_Colony"
+     },
+     "hatch": {
+      "by": "Uganda",
+      "since": "1962-10-09",
+      "note": "Kenyan land west of the Suam River, governed by Uganda from Moroto by an agreement of 1931",
+      "source": {
+       "title": "Karasuk, House of Commons, 31 May 1962 (Hansard)",
+       "url": "https://api.parliament.uk/historic-hansard/written-answers/1962/may/31/karasuk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1962-10-09",
+   "what": "Uganda, now independent, goes on governing Karasuk for Kenya",
+   "source": {
+    "title": "Karasuk, House of Commons, 31 May 1962 (Hansard)",
+    "url": "https://api.parliament.uk/historic-hansard/written-answers/1962/may/31/karasuk"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "karasuk"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Uganda Protectorate",
+     "source": {
+      "title": "Karasuk, House of Commons, 31 May 1962 (Hansard)",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1962/may/31/karasuk"
+     }
     }
    ]
   },
@@ -190,6 +263,28 @@
    ]
   },
   {
+   "date": "1932-01-01",
+   "what": "Kenya leaves Karasuk to Uganda, which governs it with Karamoja (1932, rough day)",
+   "source": {
+    "title": "Ton Dietz on the Pokot and the Karapokot area (African Studies Centre Leiden)",
+    "url": "https://www.africaknows.eu/pdfs/D16-11.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "karasuk"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Kenya Colony",
+     "source": {
+      "title": "Ton Dietz on the Pokot and the Karapokot area (African Studies Centre Leiden)",
+      "url": "https://www.africaknows.eu/pdfs/D16-11.pdf"
+     }
+    }
+   ]
+  },
+  {
    "date": "1928-07-01",
    "what": "Sudan lets Kenyan troops cross its border into the Ilemi Triangle to protect the Turkana; from 1931 it pays Kenya to stay (1928, rough day)",
    "source": {
@@ -228,6 +323,17 @@
      "source": {
       "title": "Uganda Protectorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Uganda_Protectorate"
+     }
+    },
+    {
+     "pieces": [
+      "karasuk"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Uganda Protectorate",
+     "source": {
+      "title": "Ton Dietz on the Pokot and the Karapokot area (African Studies Centre Leiden)",
+      "url": "https://www.africaknows.eu/pdfs/D16-11.pdf"
      }
     }
    ]
@@ -514,6 +620,16 @@
     {
      "pieces": [
       "pokot"
+     ],
+     "owner": "Pokot",
+     "source": {
+      "title": "Pokot people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pokot_people"
+     }
+    },
+    {
+     "pieces": [
+      "karasuk"
      ],
      "owner": "Pokot",
      "source": {
