@@ -1,6 +1,6 @@
 {
  "family": "Portugal",
- "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Before their treaty borders (1885 to 1891), Angola, Mozambique and Guinea are drawn as the land Portugal actually held, growing with each treaty; the rest of today's countries is left not reviewed until the African states there are drawn. Not drawn yet: Ziguinchor (Portuguese until 1888, in today's Senegal), São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
+ "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Before their treaty borders (1885 to 1891), Angola and Guinea are drawn as the land Portugal actually held, growing with each treaty; the rest of today's countries is left not reviewed until the African states there are drawn. Mozambique is in its own family. Not drawn yet: Ziguinchor (Portuguese until 1888, in today's Senegal), São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
  "reviewed": [
   {
    "pieces": [
@@ -23,21 +23,12 @@
     "AGO-1878",
     "AGO-1879",
     "AGO-1887",
-    "moz-coast-cabo-delgado",
-    "moz-coast-nampula",
-    "moz-coast-zambezia",
-    "moz-coast-sofala",
-    "moz-coast-tete",
-    "moz-coast-manica",
-    "moz-coast-inhambane",
-    "moz-coast-gaza",
-    "MOZ-5854",
     "GNB-771",
     "GNB-769",
     "GNB-5500"
    ],
    "from": 1822,
-   "why": "The land Portugal held in Africa in 1822: Luanda and the Cuanza valley, Benguela, the coast of Mozambique and the lower Zambezi, Cacheu and Bissau (rough, from the 1885 Petermann map)"
+   "why": "The land Portugal held in Africa in 1822: Luanda and the Cuanza valley, Benguela, Cacheu and Bissau (rough, from the 1885 Petermann map)"
   },
   {
    "pieces": [
@@ -55,13 +46,6 @@
   },
   {
    "pieces": [
-    "moz-coast-maputo"
-   ],
-   "from": 1875,
-   "why": "Delagoa Bay, claimed by Britain until the 1875 MacMahon award"
-  },
-  {
-   "pieces": [
     "AGO-1885",
     "AGO-1882",
     "AGO-1881",
@@ -76,8 +60,6 @@
     "AGO-1889",
     "AGO-1890",
     "AGO-1886",
-    "MOZ-1198",
-    "kionga",
     "GNB-772",
     "GNB-776",
     "GNB-777",
@@ -85,16 +67,15 @@
     "GNB-778"
    ],
    "from": 1886,
-   "why": "The south of Angola, the north of Mozambique to the Rovuma and the whole of Portuguese Guinea, Portuguese by the 1886 conventions with Germany and France"
+   "why": "The south of Angola and the whole of Portuguese Guinea, Portuguese by the 1886 conventions with Germany and France"
   },
   {
    "pieces": [
     "AGO",
-    "MOZ",
     "GNB"
    ],
    "from": 1891,
-   "why": "Angola, Mozambique and Portuguese Guinea within today's borders, fixed by the 1891 treaties (Angola's border with Barotseland was settled by the 1905 award, its border with South West Africa by the 1926 agreement: both moved only a little)"
+   "why": "Angola and Portuguese Guinea within today's borders, fixed by the 1891 treaties (Angola's border with Barotseland was settled by the 1905 award, its border with South West Africa by the 1926 agreement: both moved only a little)"
   }
  ],
  "changes": [
@@ -189,30 +170,6 @@
      "source": {
       "title": "Portuguese Cape Verde (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Portuguese_Cape_Verde"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
-    }
-   ]
-  },
-  {
-   "date": "1975-06-25",
-   "what": "Mozambique becomes independent",
-   "source": {
-    "title": "Mozambique (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mozambique"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mozambique_(orthographic_projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MOZ"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Mozambique",
-     "source": {
-      "title": "Portuguese Mozambique (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
@@ -325,86 +282,6 @@
    ]
   },
   {
-   "date": "1920-01-10",
-   "what": "The Treaty of Versailles comes into force and gives the Kionga Triangle to Portugal",
-   "source": {
-    "title": "Kionga Triangle (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kionga_Triangle"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kionga"
-     ],
-     "owner": "Germany",
-     "territory": "German East Africa",
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:German_East_Africa_1914.svg",
-     "hatch": {
-      "by": "Portugal",
-      "since": "1916-04-10",
-      "note": "Taken by Portuguese forces in April 1916, during the First World War",
-      "source": {
-       "title": "Kionga Triangle (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Kionga_Triangle"
-      }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1916-04-10",
-   "what": "Portuguese forces take the Kionga Triangle from German East Africa",
-   "source": {
-    "title": "Kionga Triangle (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kionga_Triangle"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kionga"
-     ],
-     "owner": "Germany",
-     "territory": "German East Africa",
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:German_East_Africa_1914.svg"
-    }
-   ]
-  },
-  {
-   "date": "1894-06-16",
-   "what": "A German naval force occupies Kionga, south of the Rovuma, and Portugal has to give it up",
-   "source": {
-    "title": "Triângulo de Quionga (Wikipedia, Portuguese)",
-    "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:German_East_Africa_1914.svg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "kionga"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Mozambique",
-     "source": {
-      "title": "Portuguese Mozambique (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
-    }
-   ]
-  },
-  {
    "date": "1891-06-11",
    "what": "The Anglo-Portuguese Treaty gives Portugal the interior of Mozambique and the east of Angola, ending Portugal's claim to the land between them (the Pink Map)",
    "source": {
@@ -443,40 +320,8 @@
     },
     {
      "pieces": [
-      "moz-coast-cabo-delgado",
-      "moz-coast-nampula",
-      "moz-coast-zambezia",
-      "moz-coast-sofala",
-      "moz-coast-tete",
-      "moz-coast-manica",
-      "moz-coast-inhambane",
-      "moz-coast-gaza",
-      "moz-coast-maputo",
-      "MOZ-5854",
-      "MOZ-1198",
-      "kionga"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Mozambique",
-     "source": {
-      "title": "Portuguese Mozambique (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Mapa_Cor-de-Rosa.svg"
-    },
-    {
-     "pieces": [
       "AGO-1892",
-      "AGO-1888",
-      "MOZ-1199",
-      "MOZ-1200",
-      "MOZ-1906",
-      "MOZ-1905",
-      "MOZ-1190",
-      "MOZ-1192",
-      "MOZ-1925",
-      "MOZ-1207",
-      "MOZ-1927"
+      "AGO-1888"
      ],
      "owner": null
     }
@@ -559,33 +404,10 @@
     },
     {
      "pieces": [
-      "moz-coast-cabo-delgado",
-      "moz-coast-nampula",
-      "moz-coast-zambezia",
-      "moz-coast-sofala",
-      "moz-coast-tete",
-      "moz-coast-manica",
-      "moz-coast-inhambane",
-      "moz-coast-gaza",
-      "moz-coast-maputo",
-      "MOZ-5854"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Mozambique",
-     "source": {
-      "title": "Portuguese Mozambique (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
       "AGO-1891",
       "AGO-1889",
       "AGO-1890",
-      "AGO-1886",
-      "MOZ-1198",
-      "kionga"
+      "AGO-1886"
      ],
      "owner": null
     }
@@ -696,44 +518,6 @@
     {
      "pieces": [
       "AGO-1885"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1875-07-24",
-   "what": "Marshal MacMahon's arbitration gives the whole of Delagoa Bay to Portugal, against Britain's claim to its southern shore",
-   "source": {
-    "title": "Delagoa Bay (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Maputo_Bay"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "moz-coast-cabo-delgado",
-      "moz-coast-nampula",
-      "moz-coast-zambezia",
-      "moz-coast-sofala",
-      "moz-coast-tete",
-      "moz-coast-manica",
-      "moz-coast-inhambane",
-      "moz-coast-gaza",
-      "MOZ-5854"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Mozambique",
-     "source": {
-      "title": "Portuguese Mozambique (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "moz-coast-maputo"
      ],
      "owner": null
     }

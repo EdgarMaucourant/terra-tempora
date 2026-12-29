@@ -1,0 +1,1736 @@
+{
+ "family": "Mozambique",
+ "note": "Mozambique within today’s borders, walked back from 2026 to 1815 and taken over from the Portuguese rebuild. Portugal is drawn only where it had towns, estates or posts or had beaten the people who lived there, not over the whole land it was given by the treaties of 1886 and 1891. Lines between peoples and most dates before 1900 are rough. Islands that the source map leaves out, such as Ibo and Mozambique Island, were Portuguese throughout. Not drawn: the few days or months in 1833 to 1836 when the Gaza regiments held Lourenço Marques, Inhambane and Sofala; the small Portuguese post at Zumbo before 1836 and after 1862; the British claim to the south of Maputo Bay (1861–75), never held; the Gaza revolt of 1897 and the Barue revolt of 1917, both over by the end of the year; the German march through Nampula and Zambezia in summer 1918; Rhodesian raids in 1976–79; RENAMO’s bases of 2013–19; the jihadists’ forest camps since 2021. Gaza also took tribute from Barue, Manyika and the Zambezi estates, which are drawn on their own.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MOZ-1190",
+    "MOZ-1192",
+    "MOZ-1198",
+    "MOZ-1199",
+    "MOZ-1200",
+    "MOZ-1207",
+    "MOZ-1905",
+    "MOZ-1906",
+    "MOZ-1925",
+    "MOZ-1927",
+    "MOZ-5854",
+    "angoche",
+    "angonia",
+    "barue",
+    "chidima",
+    "erati",
+    "gorongosa",
+    "inhambane",
+    "kionga",
+    "lugenda",
+    "macanga",
+    "maganja",
+    "magude",
+    "malema",
+    "manyika",
+    "massangano",
+    "matutuine",
+    "mavago",
+    "metangula",
+    "metarica",
+    "milange",
+    "mocimboa",
+    "moma",
+    "monapo",
+    "morrumbala",
+    "mossuril",
+    "mueda",
+    "mutarara",
+    "quelimane",
+    "quissanga",
+    "quitangonha",
+    "ribaue",
+    "sancul",
+    "sena",
+    "sofala",
+    "tambara",
+    "tete",
+    "tungue",
+    "zavala",
+    "zumbo"
+   ],
+   "from": 1815,
+   "why": "Mozambique, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2021-08-08",
+   "what": "Rwandan and Mozambican troops take back Mocímboa da Praia",
+   "source": {
+    "title": "Insurgency in Cabo Delgado (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Insurgency_in_Cabo_Delgado"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mocimboa"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     },
+     "hatch": {
+      "by": "Islamic State in Mozambique",
+      "since": "2020-08-12",
+      "occupied": true,
+      "note": "Held by the jihadists called Ansar al-Sunna or al-Shabaab, who made Mocímboa da Praia their capital until Rwandan and Mozambican troops took it back (rough line)",
+      "source": {
+       "title": "Insurgency in Cabo Delgado (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Insurgency_in_Cabo_Delgado"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-08-12",
+   "what": "Jihadists take Mocímboa da Praia and keep it",
+   "source": {
+    "title": "Insurgency in Cabo Delgado (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Insurgency_in_Cabo_Delgado"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mocimboa"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1994-12-09",
+   "what": "The first elected government takes office and RENAMO’s separate administration ends (December 1994)",
+   "source": {
+    "title": "Mozambique Peace Process Bulletin 14, February 1995 (Open University)",
+    "url": "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/pics/d75942.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1906",
+      "morrumbala"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     },
+     "hatch": {
+      "by": "RENAMO",
+      "since": "1986-10-01",
+      "occupied": true,
+      "note": "Countryside run by the rebels of RENAMO. The government kept most towns, the main roads and the railways (rough line)",
+      "source": {
+       "title": "Mozambique Peace Process Bulletin 14, February 1995 (Open University)",
+       "url": "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/pics/d75942.pdf"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MOZ-1905",
+      "gorongosa"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     },
+     "hatch": {
+      "by": "RENAMO",
+      "since": "1982-07-01",
+      "occupied": true,
+      "note": "Countryside run by the rebels of RENAMO. The government kept most towns, the main roads and the railways (rough line)",
+      "source": {
+       "title": "Mozambique Peace Process Bulletin 14, February 1995 (Open University)",
+       "url": "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/pics/d75942.pdf"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MOZ-1192"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     },
+     "hatch": {
+      "by": "RENAMO",
+      "since": "1983-07-01",
+      "occupied": true,
+      "note": "Countryside run by the rebels of RENAMO. The government kept most towns, the main roads and the railways (rough line)",
+      "source": {
+       "title": "Mozambique Peace Process Bulletin 14, February 1995 (Open University)",
+       "url": "https://university.open.ac.uk/technology/mozambique/sites/www.open.ac.uk.technology.mozambique/files/pics/d75942.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1986-10-01",
+   "what": "RENAMO overruns much of the inland of Zambezia (autumn of 1986, rough day and line)",
+   "source": {
+    "title": "Mozambican Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1906",
+      "morrumbala"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1983-07-01",
+   "what": "RENAMO spreads over the countryside of Manica (1983, rough day and line)",
+   "source": {
+    "title": "Mozambican Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1192"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1982-07-01",
+   "what": "RENAMO settles in the forests of Gorongosa and the inland of Sofala (1982, rough day and line)",
+   "source": {
+    "title": "Mozambican Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambican_Civil_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1905",
+      "gorongosa"
+     ],
+     "owner": "Mozambique",
+     "source": {
+      "title": "Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1975-06-25",
+   "what": "Mozambique becomes independent",
+   "source": {
+    "title": "Mozambique (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambique"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1190",
+      "MOZ-1192",
+      "MOZ-1198",
+      "MOZ-1199",
+      "MOZ-1200",
+      "MOZ-1207",
+      "MOZ-1905",
+      "MOZ-1906",
+      "MOZ-1925",
+      "MOZ-1927",
+      "MOZ-5854",
+      "angoche",
+      "angonia",
+      "barue",
+      "chidima",
+      "erati",
+      "gorongosa",
+      "inhambane",
+      "kionga",
+      "lugenda",
+      "macanga",
+      "maganja",
+      "magude",
+      "malema",
+      "manyika",
+      "massangano",
+      "matutuine",
+      "mavago",
+      "metangula",
+      "metarica",
+      "milange",
+      "mocimboa",
+      "moma",
+      "monapo",
+      "morrumbala",
+      "mossuril",
+      "mueda",
+      "mutarara",
+      "quelimane",
+      "quissanga",
+      "quitangonha",
+      "ribaue",
+      "sancul",
+      "sena",
+      "sofala",
+      "tambara",
+      "tete",
+      "tungue",
+      "zavala",
+      "zumbo"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1974-09-07",
+   "what": "The Lusaka Accord ends the war between Portugal and FRELIMO",
+   "source": {
+    "title": "Mozambican War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambican_War_of_Independence"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mavago",
+      "mueda"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     },
+     "hatch": {
+      "by": "FRELIMO",
+      "since": "1966-07-01",
+      "occupied": true,
+      "note": "A liberated zone of FRELIMO, with its own schools, clinics and fields. Portugal kept the towns and military posts (rough line)",
+      "source": {
+       "title": "Mozambican War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mozambican_War_of_Independence"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "MOZ-1190"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     },
+     "hatch": {
+      "by": "FRELIMO",
+      "since": "1970-07-01",
+      "occupied": true,
+      "note": "A liberated zone of FRELIMO, with its own schools, clinics and fields. Portugal kept the towns and military posts (rough line)",
+      "source": {
+       "title": "Mozambican War of Independence (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mozambican_War_of_Independence"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1970-07-01",
+   "what": "FRELIMO moves its main effort to Tete and holds the countryside north of the Zambezi (1970, rough day and line)",
+   "source": {
+    "title": "Mozambican War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambican_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1190"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1966-07-01",
+   "what": "FRELIMO holds the bush of the Makonde plateau and of northern Niassa (about 1966, rough day and line)",
+   "source": {
+    "title": "Mozambican War of Independence (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambican_War_of_Independence"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mavago",
+      "mueda"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-01-10",
+   "what": "The Treaty of Versailles comes into force and gives the Kionga Triangle to Portugal",
+   "source": {
+    "title": "Triângulo de Quionga (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kionga"
+     ],
+     "owner": "Germany",
+     "territory": "German East Africa",
+     "source": {
+      "title": "Triângulo de Quionga (Wikipedia, in Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
+     },
+     "hatch": {
+      "by": "Portugal",
+      "since": "1916-04-10",
+      "occupied": true,
+      "note": "Taken by Portuguese forces in April 1916, during the First World War",
+      "source": {
+       "title": "Triângulo de Quionga (Wikipedia, in Portuguese)",
+       "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-09-28",
+   "what": "The last German troops cross back over the Ruvuma",
+   "source": {
+    "title": "Portuguese campaign in Mozambique (World War I) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_campaign_in_Mozambique_(World_War_I)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "lugenda",
+      "mavago"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     },
+     "hatch": {
+      "by": "Germany",
+      "since": "1917-11-25",
+      "occupied": true,
+      "note": "Overrun by the last German troops of East Africa under Paul von Lettow-Vorbeck, who lived off Portuguese stores and marched on through the north until September 1918 (rough line)",
+      "source": {
+       "title": "Portuguese campaign in Mozambique (World War I) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Portuguese_campaign_in_Mozambique_(World_War_I)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-11-25",
+   "what": "German troops cross the Ruvuma and take the Portuguese camp at Ngomano",
+   "source": {
+    "title": "Portuguese campaign in Mozambique (World War I) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_campaign_in_Mozambique_(World_War_I)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "lugenda",
+      "mavago"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-07-30",
+   "what": "A Portuguese column of Makua soldiers takes the Makonde plateau. Small fights go on until 1920",
+   "source": {
+    "title": "Mueda campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mueda_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "mueda"
+     ],
+     "owner": "Makonde",
+     "source": {
+      "title": "Makonde people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makonde_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-04-10",
+   "what": "Portuguese forces take the Kionga Triangle from German East Africa",
+   "source": {
+    "title": "Triângulo de Quionga (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kionga"
+     ],
+     "owner": "Germany",
+     "territory": "German East Africa",
+     "source": {
+      "title": "Triângulo de Quionga (Wikipedia, in Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-07-01",
+   "what": "Portugal completes its hold on the land between Zambezia and the Lúrio River (1913, rough day)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "erati"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-07-02",
+   "what": "Neutel de Abreu occupies Malema (1912, rough day)",
+   "source": {
+    "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "malema"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-07-01",
+   "what": "The Niassa Company defeats Mataka, the strongest chief of the Yao (1912, rough day)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1199",
+      "mavago"
+     ],
+     "owner": "Mataka",
+     "source": {
+      "title": "Yao people (East Africa) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yao_people_(East_Africa)"
+     }
+    },
+    {
+     "pieces": [
+      "lugenda"
+     ],
+     "owner": "Yao and Makua",
+     "source": {
+      "title": "Yao people (East Africa) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yao_people_(East_Africa)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1910-08-06",
+   "what": "Pedro Massano de Amorim conquers Angoche",
+   "source": {
+    "title": "Angoche Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Angoche_Sultanate"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "angoche",
+      "moma"
+     ],
+     "owner": "Angoche Sultanate",
+     "source": {
+      "title": "Angoche Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Angoche_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1910-07-01",
+   "what": "The Niassa Company occupies the land behind Ibo and Quissanga (1908 to 1910, rough day)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1198"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-07-01",
+   "what": "Portugal occupies the land around Alto Molócuè (1907 to 1909, rough day and line)",
+   "source": {
+    "title": "Alto Molócue (distrito) (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Alto_Molócue_(distrito)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1906"
+     ],
+     "owner": "Lomwe",
+     "source": {
+      "title": "Lomwe people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lomwe_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1908-04-30",
+   "what": "Neutel de Abreu occupies Ribáuè",
+   "source": {
+    "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ribaue"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1907-10-22",
+   "what": "Neutel de Abreu founds a post at Nampula, helped by Chief Mukapera of Corrane",
+   "source": {
+    "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1200"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-07-01",
+   "what": "Portugal defeats Marave, the main chief of the Namarral Makua (1906, rough day)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "monapo"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-07-01",
+   "what": "Portugal defeats Mamude Amade, sheikh of Quitangonha (1904, rough day)",
+   "source": {
+    "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "quitangonha"
+     ],
+     "owner": "Quitangonha",
+     "source": {
+      "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-07-02",
+   "what": "The post at Mogincual brings the chiefs around it under Portugal (1900 to 1903, rough day)",
+   "source": {
+    "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "sancul"
+     ],
+     "owner": "Sancul and Sangage",
+     "source": {
+      "title": "Neutel de Abreu (Wikipedia, in Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Neutel_de_Abreu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-07-01",
+   "what": "Portugal defeats the last chikunda warlords above Tete (1903, rough day)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zumbo"
+     ],
+     "owner": "Kanyemba and Matakenya",
+     "source": {
+      "title": "Chikunda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chikunda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-10-01",
+   "what": "João de Azevedo Coutinho conquers Barue. Chioko, the last strong king of Mutapa, is killed on its side (autumn of 1902, rough day)",
+   "source": {
+    "title": "Barue campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barue_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "chidima"
+     ],
+     "owner": "Mutapa",
+     "source": {
+      "title": "Mutapa Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mutapa_Empire"
+     }
+    },
+    {
+     "pieces": [
+      "barue"
+     ],
+     "owner": "Barue",
+     "source": {
+      "title": "Barue kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barue_kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-07-01",
+   "what": "The Niassa Company settles at Metangula, on Lake Nyasa (1902, rough day)",
+   "source": {
+    "title": "História de Moçambique (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/História_de_Moçambique"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "metangula"
+     ],
+     "owner": "Nyanja",
+     "source": {
+      "title": "Nyanja people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Nyanja_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-05-15",
+   "what": "António Júlio de Brito takes Muchena, capital of Macanga. The Chewa lands west of it follow (rough line)",
+   "source": {
+    "title": "Reino de Macanga (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Reino_de_Macanga"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "macanga"
+     ],
+     "owner": "Macanga",
+     "source": {
+      "title": "Reino de Macanga (Wikipedia, in Portuguese)",
+      "url": "https://pt.wikipedia.org/wiki/Reino_de_Macanga"
+     }
+    },
+    {
+     "pieces": [
+      "MOZ-1190"
+     ],
+     "owner": "Chewa and Nsenga",
+     "source": {
+      "title": "Chewa people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chewa_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-07-01",
+   "what": "The Niassa Company occupies Metarica (1900, rough day)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "metarica"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-12-15",
+   "what": "António Júlio de Brito settles in Angónia as Portuguese resident (end of 1899)",
+   "source": {
+    "title": "Portuguese conquest of Angónia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_Angónia"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "angonia"
+     ],
+     "owner": "Maseko Ngoni",
+     "source": {
+      "title": "Maseko Ngoni at Domwe, 1870 to 1900 (All Things Ngoni)",
+      "url": "https://allthingsngoni.wordpress.com/2010/08/04/maseko-ngoni-at-domwe-1870-to-19001/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-07-01",
+   "what": "A column of the Zambezia Company defeats Chief Congone and takes Lugela and Mocuba (1899, rough day and line)",
+   "source": {
+    "title": "Zambézia (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Zambézia"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "milange"
+     ],
+     "owner": "Lomwe",
+     "source": {
+      "title": "Lomwe people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Lomwe_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-06-17",
+   "what": "The republic of Maganja da Costa surrenders to João de Azevedo Coutinho",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "maganja"
+     ],
+     "owner": "Maganja da Costa",
+     "source": {
+      "title": "Chikunda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chikunda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-07-01",
+   "what": "The Niassa Company sets up its government at Ibo and takes over the coast (1897, rough day)",
+   "source": {
+    "title": "Niassa Company (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Niassa_Company"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "mocimboa"
+     ],
+     "owner": "Mwani",
+     "source": {
+      "title": "Mwani people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mwani_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-06-15",
+   "what": "João de Azevedo Coutinho destroys the forts of Cambuemba, heir to the Gorongosa warlords (June 1897)",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gorongosa"
+     ],
+     "owner": "Gorongosa",
+     "source": {
+      "title": "Chikunda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chikunda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1896-03-15",
+   "what": "Joaquim Mouzinho de Albuquerque marches through the kingdom of Maputo and King Ngwanase flees to British land",
+   "source": {
+    "title": "Maputo campaign (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Maputo_campaign"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "matutuine"
+     ],
+     "owner": "Kingdom of Maputo",
+     "source": {
+      "title": "Maputo campaign (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maputo_campaign"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-12-28",
+   "what": "Joaquim Mouzinho de Albuquerque captures Gungunhana, the last king of Gaza, at Chaimite",
+   "source": {
+    "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1207",
+      "MOZ-1925"
+     ],
+     "owner": "Gaza Empire",
+     "source": {
+      "title": "Gaza Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gaza_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-11-07",
+   "what": "Portugal beats Gungunhana at Coolela, near his capital. The Chopi have sided with Portugal",
+   "source": {
+    "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "zavala"
+     ],
+     "owner": "Chopi",
+     "source": {
+      "title": "Chopi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chopi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-09-20",
+   "what": "After the battle of Magul the chiefs of Cossine submit to Portugal at Magude",
+   "source": {
+    "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "magude"
+     ],
+     "owner": "Gaza Empire",
+     "source": {
+      "title": "Gaza Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gaza_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1895-02-02",
+   "what": "Portugal defeats the Tsonga rebels at Marracuene",
+   "source": {
+    "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1927"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     },
+     "hatch": {
+      "by": "Tsonga rebels",
+      "since": "1894-09-23",
+      "occupied": true,
+      "note": "In revolt against Portugal. The rebels attacked Lourenço Marques, today’s Maputo, in October 1894",
+      "source": {
+       "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-09-23",
+   "what": "Tsonga kings revolt around Lourenço Marques",
+   "source": {
+    "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1927"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-06-16",
+   "what": "A German naval force occupies Kionga, south of the Ruvuma",
+   "source": {
+    "title": "Triângulo de Quionga (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Triângulo_de_Quionga"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kionga"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-07-01",
+   "what": "The Mozambique Company takes over the land between the Save and the Pungwe, which the kings of Gaza had left in 1889 (about 1893, rough day)",
+   "source": {
+    "title": "Mozambique Company (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mozambique_Company"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1192",
+      "MOZ-1905"
+     ],
+     "owner": "Gaza Empire",
+     "source": {
+      "title": "Gaza Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gaza_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-06-11",
+   "what": "An Anglo-Portuguese treaty leaves Macequece and the eastern slope of Manica to Portugal",
+   "source": {
+    "title": "Anglo-Portuguese Treaty of 1891 (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Anglo-Portuguese_Treaty_of_1891"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "manyika"
+     ],
+     "owner": "Manyika",
+     "source": {
+      "title": "Manyika kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Manyika_kingdom"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1890-10-15",
+      "occupied": true,
+      "note": "Held by Cecil Rhodes’s British South Africa Company, which was looking for a way to the sea",
+      "source": {
+       "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+       "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-11-15",
+   "what": "The British South Africa Company arrests Manuel António de Sousa, and Barue breaks free (November 1890, rough day)",
+   "source": {
+    "title": "Chikunda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chikunda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "barue"
+     ],
+     "owner": "Gorongosa",
+     "source": {
+      "title": "Chikunda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chikunda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-10-15",
+   "what": "Troops of the British South Africa Company occupy Macequece",
+   "source": {
+    "title": "Campanhas de Pacificação e Ocupação (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Campanhas_de_Pacificação_e_Ocupação"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "manyika"
+     ],
+     "owner": "Manyika",
+     "source": {
+      "title": "Manyika kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Manyika_kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-11-29",
+   "what": "Portugal takes Massangano, stronghold of the da Cruz family",
+   "source": {
+    "title": "Historical Dictionary of Mozambique (Colin Darch)",
+    "url": "https://epdf.pub/historical-dictionary-of-mozambique-african-historical-dictionaries-historical-d.html"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "massangano",
+      "tambara"
+     ],
+     "owner": "Massangano",
+     "source": {
+      "title": "Chikunda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chikunda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-07-01",
+   "what": "New vassal treaties and a post near Marracuene bring the Ronga chiefdoms under Portugal (1888, rough day)",
+   "source": {
+    "title": "História de Moçambique (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/História_de_Moçambique"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1927"
+     ],
+     "owner": "Ronga",
+     "source": {
+      "title": "Portuguese conquest of the Gaza Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_conquest_of_the_Gaza_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-02-18",
+   "what": "Portugal takes Tungue Bay from the sultan of Zanzibar by bombardment (February 1887)",
+   "source": {
+    "title": "Kionga and Tungue Bay (Dead Country Stamps)",
+    "url": "https://www.dcstamps.com/kionga-triangle-portuguese-occupation-in-ww1-1916-1919/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "kionga",
+      "tungue"
+     ],
+     "owner": "Sultanate of Zanzibar",
+     "source": {
+      "title": "Kionga and Tungue Bay (Dead Country Stamps)",
+      "url": "https://www.dcstamps.com/kionga-triangle-portuguese-occupation-in-ww1-1916-1919/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-07-01",
+   "what": "Portugal and Manuel António de Sousa put down the Massingire state (1884, rough day)",
+   "source": {
+    "title": "Chikunda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chikunda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "morrumbala"
+     ],
+     "owner": "Massingire",
+     "source": {
+      "title": "Chikunda (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chikunda"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-07-01",
+   "what": "Manuel António de Sousa occupies Barue after the death of its king Chipapata (about 1881, rough day)",
+   "source": {
+    "title": "Barue kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barue_kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "barue"
+     ],
+     "owner": "Barue",
+     "source": {
+      "title": "Barue kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Barue_kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-07-01",
+   "what": "Kanyemba and Matakenya, two chikunda warlords, are masters of the upper Zambezi (1870s, rough day)",
+   "source": {
+    "title": "Chikunda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chikunda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "zumbo"
+     ],
+     "owner": "Chewa and Nsenga",
+     "source": {
+      "title": "Chewa people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chewa_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1874-07-01",
+   "what": "Vitorino Alves da Silva dies, and the captains of his slave soldiers run Maganja da Costa as a republic (1874, rough day)",
+   "source": {
+    "title": "Chikunda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chikunda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "maganja"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1870-07-01",
+   "what": "The Maseko Ngoni settle around Mount Domwe (about 1870, rough day)",
+   "source": {
+    "title": "Maseko Ngoni at Domwe, 1870 to 1900 (All Things Ngoni)",
+    "url": "https://allthingsngoni.wordpress.com/2010/08/04/maseko-ngoni-at-domwe-1870-to-19001/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "angonia"
+     ],
+     "owner": "Chewa and Nsenga",
+     "source": {
+      "title": "Chewa people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chewa_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-07-01",
+   "what": "Musa Quanto takes back Angoche from Portugal and extends the sultanate along the coast (1863, rough day)",
+   "source": {
+    "title": "Angoche (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Angoche"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "angoche"
+     ],
+     "owner": "Angoche Sultanate",
+     "source": {
+      "title": "Angoche Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Angoche_Sultanate"
+     },
+     "hatch": {
+      "by": "Portugal",
+      "since": "1861-10-01",
+      "occupied": true,
+      "note": "Taken by the private army of the Alves da Silva family, who handed it to a small Portuguese garrison",
+      "source": {
+       "title": "Angoche Sultanate (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Angoche_Sultanate"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "moma"
+     ],
+     "owner": "Makua",
+     "source": {
+      "title": "Makua people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Makua_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-10-01",
+   "what": "João Bonifácio Alves da Silva takes Angoche and leaves it to a Portuguese garrison (1861, rough day)",
+   "source": {
+    "title": "Angoche Sultanate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Angoche_Sultanate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "angoche"
+     ],
+     "owner": "Angoche Sultanate",
+     "source": {
+      "title": "Angoche Sultanate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Angoche_Sultanate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-07-01",
+   "what": "Driven from Shamo, the Vas dos Anjos family sets up a state of its own on the Shire (1858, rough day and line)",
+   "source": {
+    "title": "Chikunda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chikunda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "morrumbala"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-10-19",
+   "what": "Said bin Sultan dies: his son Thuwaini rules in Muscat and his son Majid in Zanzibar",
+   "source": {
+    "title": "Said bin Sultan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Said_bin_Sultan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "kionga",
+      "tungue"
+     ],
+     "owner": "Oman",
+     "territory": "Zanzibar",
+     "source": {
+      "title": "Said bin Sultan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Said_bin_Sultan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-07-01",
+   "what": "Manuel António de Sousa receives the estate of Gorongosa and builds a private army (about 1855, rough day)",
+   "source": {
+    "title": "Barue kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Barue_kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gorongosa"
+     ],
+     "owner": "Sena and Tonga",
+     "source": {
+      "title": "Sena people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sena_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-07-01",
+   "what": "The da Cruz family defeat their neighbours at Massangano and rule as independent lords (1853, rough day)",
+   "source": {
+    "title": "Chikunda (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Chikunda"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "massangano",
+      "tambara"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese Mozambique",
+     "source": {
+      "title": "Portuguese Mozambique (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1850-07-01",
+   "what": "Nyambi, the first great Mataka, rules the Yao from Mwembe (about 1850, rough day)",
+   "source": {
+    "title": "Yao people (East Africa) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Yao_people_(East_Africa)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1199",
+      "mavago"
+     ],
+     "owner": "Yao and Makua",
+     "source": {
+      "title": "Yao people (East Africa) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Yao_people_(East_Africa)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-07-01",
+   "what": "Pedro Caetano Pereira, called Choutama, makes Macanga independent (1840, rough day)",
+   "source": {
+    "title": "Reino de Macanga (Wikipedia, in Portuguese)",
+    "url": "https://pt.wikipedia.org/wiki/Reino_de_Macanga"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "macanga"
+     ],
+     "owner": "Chewa and Nsenga",
+     "source": {
+      "title": "Chewa people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Chewa_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1837-07-01",
+   "what": "Soshangane drives Nxaba away and takes the land between the Save and the Pungwe",
+   "source": {
+    "title": "Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gaza_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1192",
+      "MOZ-1905"
+     ],
+     "owner": "Nxaba’s kingdom",
+     "source": {
+      "title": "Soshangane (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Soshangane"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1834-11-03",
+   "what": "Soshangane’s regiments sack Inhambane. The Tsonga behind it pay him tribute; the Portuguese keep the bay (rough line)",
+   "source": {
+    "title": "Soshangane (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soshangane"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1925"
+     ],
+     "owner": "Tsonga",
+     "source": {
+      "title": "Tsonga people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsonga_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-07-01",
+   "what": "Nxaba’s Ngoni set up a kingdom behind Sofala (about 1830, rough day)",
+   "source": {
+    "title": "Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gaza_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1192",
+      "MOZ-1905"
+     ],
+     "owner": "Teve and Ndau",
+     "source": {
+      "title": "Ndau people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ndau_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1824-07-01",
+   "what": "Soshangane, a general driven out by the Zulu, founds the Gaza empire north of the Incomati (about 1824, rough day)",
+   "source": {
+    "title": "Gaza Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gaza_Empire"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MOZ-1207",
+      "magude"
+     ],
+     "owner": "Tsonga",
+     "source": {
+      "title": "Tsonga people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tsonga_people"
+     }
+    }
+   ]
+  }
+ ]
+}
