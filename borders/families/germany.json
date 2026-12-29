@@ -177,11 +177,10 @@
     "NAM-3355",
     "NAM-3354",
     "NAM-3356",
-    "walvis-bay",
-    "BDI"
+    "walvis-bay"
    ],
    "from": 1815,
-   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994) and Burundi"
+   "why": "Germany’s former colonies that no other family draws: Namibia (with Walvis Bay, British and South African until 1994)"
   }
  ],
  "changes": [
@@ -735,38 +734,6 @@
       },
       "trust": true,
       "confirmed": "1920-12-17"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1962-07-01",
-   "what": "Burundi becomes independent, apart from Rwanda",
-   "source": {
-    "title": "Ruanda-Urundi (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BDI"
-     ],
-     "owner": "Belgium",
-     "source": {
-      "title": "Ruanda-Urundi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-     },
-     "territory": "Ruanda-Urundi",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "note": "A United Nations trust territory administered by Belgium",
-      "source": {
-       "title": "Ruanda-Urundi (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-      },
-      "trust": true
      }
     }
    ]
@@ -1553,39 +1520,6 @@
        "url": "https://en.wikipedia.org/wiki/West_Berlin"
       },
       "occupied": true
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-12-13",
-   "what": "Ruanda-Urundi becomes a UN trust territory instead of a League of Nations mandate",
-   "source": {
-    "title": "United Nations trust territories (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BDI"
-     ],
-     "owner": "Belgium",
-     "source": {
-      "title": "Ruanda-Urundi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-     },
-     "territory": "Ruanda-Urundi",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "note": "Administered by Belgium under a League of Nations class B mandate, given out under the Treaty of Versailles",
-      "source": {
-       "title": "Ruanda-Urundi (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Ruanda-Urundi"
-      },
-      "trust": true,
-      "confirmed": "1922-07-20"
      }
     }
    ]
@@ -4499,27 +4433,6 @@
       },
       "occupied": true
      }
-    },
-    {
-     "pieces": [
-      "BDI"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-     },
-     "territory": "German East Africa",
-     "hatch": {
-      "by": "Belgium",
-      "since": "1916-06-06",
-      "note": "Taken by the Force Publique of the Belgian Congo in the East African campaign of 1916 and held under Belgian military rule",
-      "source": {
-       "title": "East African campaign (World War I) (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-      },
-      "occupied": true
-     }
     }
    ]
   },
@@ -4657,28 +4570,6 @@
    ]
   },
   {
-   "date": "1916-06-06",
-   "what": "Belgian Congo troops take Usumbura in Burundi",
-   "source": {
-    "title": "East African campaign (World War I) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/East_African_campaign_(World_War_I)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "BDI"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "German East Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/German_East_Africa"
-     },
-     "territory": "German East Africa"
-    }
-   ]
-  },
-  {
    "date": "1915-07-09",
    "what": "The German forces in South West Africa surrender to South Africa at Khorab",
    "source": {
@@ -4791,27 +4682,6 @@
      "source": {
       "title": "Caprivi Strip (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1903-06-06",
-   "what": "By the Treaty of Kiganda, King Mwezi Gisabo of Burundi accepts German rule",
-   "source": {
-    "title": "Kingdom of Burundi (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "BDI"
-     ],
-     "owner": "Burundi",
-     "source": {
-      "title": "Kingdom of Burundi (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Burundi"
      }
     }
    ]
