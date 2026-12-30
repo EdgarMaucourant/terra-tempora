@@ -4420,7 +4420,53 @@
   "wikipedia": "Equatorial Guinea",
   "wikidata": "Q983",
   "fr": "Guinée équatoriale",
-  "es": "Guinea Ecuatorial"
+  "es": "Guinea Ecuatorial",
+  "periods": [
+   {
+    "from": "1968-10-12",
+    "name": "Equatorial Guinea",
+    "wikipedia": "Francisco Macías Nguema",
+    "fr": "Guinée équatoriale",
+    "es": "Guinea Ecuatorial",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Independent under Francisco Macías Nguema, elected in September 1968"
+   },
+   {
+    "from": "1970-07-07",
+    "name": "Equatorial Guinea",
+    "wikipedia": "Francisco Macías Nguema",
+    "fr": "Guinée équatoriale",
+    "es": "Guinea Ecuatorial",
+    "detail": "One-party dictatorship",
+    "detailFr": "Dictature à parti unique",
+    "detailEs": "Dictadura de partido único",
+    "note": "Macías allows only his own party, and makes himself president for life in 1972. Killings and flight empty the country of up to a third of its people"
+   },
+   {
+    "from": "1979-08-03",
+    "name": "Equatorial Guinea",
+    "wikipedia": "1979 Equatorial Guinea coup d'état",
+    "fr": "Guinée équatoriale",
+    "es": "Guinea Ecuatorial",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "Teodoro Obiang Nguema overthrows his uncle Macías and heads a Supreme Military Council"
+   },
+   {
+    "from": "1982-10-12",
+    "name": "Equatorial Guinea",
+    "wikipedia": "Teodoro Obiang Nguema Mbasogo",
+    "fr": "Guinée équatoriale",
+    "es": "Guinea Ecuatorial",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "A constitution voted on 15 August 1982 ends military rule. Obiang stays president. Other parties are allowed from 1991, but his own wins every vote"
+   }
+  ]
  },
  "Eritrea": {
   "wikipedia": "Eritrea",
@@ -16618,7 +16664,42 @@
   "wikidata": "Q1232509",
   "fr": "Guinée espagnole",
   "es": "Guinea Española",
-  "withOwner": false
+  "withOwner": false,
+  "periods": [
+   {
+    "from": "1843-02-27",
+    "name": "Spanish Guinea",
+    "wikipedia": "Spanish Guinea",
+    "fr": "Guinée espagnole",
+    "es": "Guinea Española",
+    "detail": "Spanish colony",
+    "detailFr": "Colonie espagnole",
+    "detailEs": "Colonia española",
+    "note": "Spain comes back to Fernando Po in 1843 and sends its first governor of its own in 1858. The islands and Río Muni are put under one government in 1904"
+   },
+   {
+    "from": "1959-07-30",
+    "name": "Spanish Guinea",
+    "wikipedia": "Province of Río Muni",
+    "fr": "Guinée espagnole",
+    "es": "Guinea Española",
+    "detail": "Two provinces of Spain",
+    "detailFr": "Deux provinces d’Espagne",
+    "detailEs": "Dos provincias de España",
+    "note": "Fernando Po and Río Muni become provinces, like those in Spain"
+   },
+   {
+    "from": "1964-01-01",
+    "name": "Spanish Guinea",
+    "wikipedia": "Spanish Guinea",
+    "fr": "Guinée espagnole",
+    "es": "Guinea Española",
+    "detail": "Self-governing within Spain, as “Equatorial Guinea”",
+    "detailFr": "Autonome au sein de l’Espagne, sous le nom de « Guinée équatoriale »",
+    "detailEs": "Autónoma dentro de España, con el nombre de «Guinea Ecuatorial»",
+    "note": "After the vote of 15 December 1963 the two provinces get a common assembly and a council of government led by Bonifacio Ondó Edú"
+   }
+  ]
  },
  "Nationalist Spain": {
   "wikipedia": "Nationalist faction (Spanish Civil War)",
@@ -27835,5 +27916,48 @@
   "notACountry": true,
   "hatchOnly": true,
   "note": "Farmers of the hills near Lastoursville, led by chief Wongo in the last great rising against French rule in Gabon"
+ },
+ "Bubi": {
+  "wikipedia": "Bubi people",
+  "fr": "Bubi",
+  "es": "Bubis",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of Fernando Po, today Bioko, in clans with chiefs of their own. They kept slavers and settlers away for three centuries"
+ },
+ "Bubi Kingdom": {
+  "wikipedia": "Bubi people",
+  "fr": "Royaume bubi",
+  "es": "Reino bubi",
+  "note": "The clans of Fernando Po under one king: Moka, from about 1875 to 1899, then Sas Ebuera, who refused to work for Spain"
+ },
+ "Annobón": {
+  "wikipedia": "Annobón",
+  "fr": "Annobón",
+  "es": "Annobón",
+  "notACountry": true,
+  "note": "An island peopled by Africans brought by the Portuguese. It drove the Spaniards out after 1778 and was run by elders chosen among the islanders"
+ },
+ "Fernando Po": {
+  "wikipedia": "Bioko",
+  "fr": "Fernando Poo",
+  "es": "Fernando Poo",
+  "note": "A British base against the slave trade at Clarence, on land that Spain claimed. The navy left in 1834, but the settlement of freed slaves and traders stayed British until 1843"
+ },
+ "Ndowe": {
+  "wikipedia": "Kombe people",
+  "fr": "Ndowé",
+  "es": "Ndowés",
+  "notACountry": true,
+  "tribal": true,
+  "note": "The Kombe, Bujeba, Balengue and their neighbours, the “people of the beach”, who traded with European ships"
+ },
+ "Bujeba and Balengue": {
+  "wikipedia": "Kwasio people",
+  "fr": "Bujeba et Balengue",
+  "es": "Bujebas y balengues",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest villagers between the coast and the interior of Río Muni, pushed to the sea or absorbed by the Fang in the 19th century"
  }
 }
