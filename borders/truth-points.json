@@ -5517,19 +5517,6 @@
    ]
   },
   {
-   "place": "Mbabane (protectorate)",
-   "lonLat": [
-    31.13,
-    -26.32
-   ],
-   "years": [
-    1965,
-    1967
-   ],
-   "realm": "Eswatini",
-   "why": "British protectorate of Swaziland until 6 September 1968"
-  },
-  {
    "place": "Port Louis (colony)",
    "lonLat": [
     57.5,
@@ -7376,19 +7363,6 @@
    ],
    "realm": "British Mauritius",
    "why": "Part of Mauritius until 1903"
-  },
-  {
-   "place": "Mbabane (own)",
-   "lonLat": [
-    31.13,
-    -26.31
-   ],
-   "years": [
-    1900,
-    1902
-   ],
-   "realm": "Eswatini",
-   "why": "Swazi rule between Boer and British control"
   },
   {
    "place": "Sokoto (caliphate)",
@@ -137256,10 +137230,23 @@
    ],
    "years": [
     1815,
+    1851
+   ],
+   "realm": "Mbayi and Ngomane",
+   "why": "Mbayi, then Swazi land until 1881"
+  },
+  {
+   "place": "Barberton (1852)",
+   "lonLat": [
+    30.98,
+    -25.75
+   ],
+   "years": [
+    1852,
     1880
    ],
    "realm": "Eswatini",
-   "why": "Swazi land until 1881"
+   "why": "Mbayi, then Swazi land until 1881"
   },
   {
    "place": "Barberton (1881)",
@@ -137317,10 +137304,23 @@
    ],
    "years": [
     1815,
+    1825
+   ],
+   "realm": "Highveld Sotho and Koni",
+   "why": "Highveld chiefdoms, then Swazi land until 1866"
+  },
+  {
+   "place": "Ermelo (1826)",
+   "lonLat": [
+    30.05,
+    -26.52
+   ],
+   "years": [
+    1826,
     1865
    ],
    "realm": "Eswatini",
-   "why": "Swazi land until 1866"
+   "why": "Highveld chiefdoms, then Swazi land until 1866"
   },
   {
    "place": "Ermelo (1866)",
@@ -140930,6 +140930,850 @@
    ],
    "realm": "Lesotho",
    "why": "Southern Maloti"
+  },
+  {
+   "place": "Mbabane (1815)",
+   "lonLat": [
+    31.13,
+    -26.32
+   ],
+   "years": [
+    1815,
+    1825
+   ],
+   "realm": "Emakhandzambili",
+   "why": "Capital since 1902"
+  },
+  {
+   "place": "Mbabane (1826)",
+   "lonLat": [
+    31.13,
+    -26.32
+   ],
+   "years": [
+    1826,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Capital since 1902"
+  },
+  {
+   "place": "Mbabane (1895)",
+   "lonLat": [
+    31.13,
+    -26.32
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Capital since 1902"
+  },
+  {
+   "place": "Mbabane (1899)",
+   "lonLat": [
+    31.13,
+    -26.32
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Capital since 1902",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Mbabane (1903)",
+   "lonLat": [
+    31.13,
+    -26.32
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Capital since 1902"
+  },
+  {
+   "place": "Mbabane (1968)",
+   "lonLat": [
+    31.13,
+    -26.32
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Capital since 1902"
+  },
+  {
+   "place": "Piggs Peak (1815)",
+   "lonLat": [
+    31.25,
+    -25.96
+   ],
+   "years": [
+    1815,
+    1825
+   ],
+   "realm": "Emakhandzambili",
+   "why": "Northern hills"
+  },
+  {
+   "place": "Piggs Peak (1826)",
+   "lonLat": [
+    31.25,
+    -25.96
+   ],
+   "years": [
+    1826,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Northern hills"
+  },
+  {
+   "place": "Piggs Peak (1895)",
+   "lonLat": [
+    31.25,
+    -25.96
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Northern hills"
+  },
+  {
+   "place": "Piggs Peak (1899)",
+   "lonLat": [
+    31.25,
+    -25.96
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Northern hills",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Piggs Peak (1903)",
+   "lonLat": [
+    31.25,
+    -25.96
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Northern hills"
+  },
+  {
+   "place": "Piggs Peak (1968)",
+   "lonLat": [
+    31.25,
+    -25.96
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Northern hills"
+  },
+  {
+   "place": "Manzini (1815)",
+   "lonLat": [
+    31.38,
+    -26.49
+   ],
+   "years": [
+    1815,
+    1819
+   ],
+   "realm": "Emakhandzambili",
+   "why": "Boer seat, then called Bremersdorp"
+  },
+  {
+   "place": "Manzini (1820)",
+   "lonLat": [
+    31.38,
+    -26.49
+   ],
+   "years": [
+    1820,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Boer seat, then called Bremersdorp"
+  },
+  {
+   "place": "Manzini (1895)",
+   "lonLat": [
+    31.38,
+    -26.49
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Boer seat, then called Bremersdorp"
+  },
+  {
+   "place": "Manzini (1899)",
+   "lonLat": [
+    31.38,
+    -26.49
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Boer seat, then called Bremersdorp",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Manzini (1903)",
+   "lonLat": [
+    31.38,
+    -26.49
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Boer seat, then called Bremersdorp"
+  },
+  {
+   "place": "Manzini (1968)",
+   "lonLat": [
+    31.38,
+    -26.49
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Boer seat, then called Bremersdorp"
+  },
+  {
+   "place": "Mankayane (1815)",
+   "lonLat": [
+    31.06,
+    -26.68
+   ],
+   "years": [
+    1815,
+    1819
+   ],
+   "realm": "Emakhandzambili",
+   "why": "Western highveld"
+  },
+  {
+   "place": "Mankayane (1820)",
+   "lonLat": [
+    31.06,
+    -26.68
+   ],
+   "years": [
+    1820,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Western highveld"
+  },
+  {
+   "place": "Mankayane (1895)",
+   "lonLat": [
+    31.06,
+    -26.68
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Western highveld"
+  },
+  {
+   "place": "Mankayane (1899)",
+   "lonLat": [
+    31.06,
+    -26.68
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Western highveld",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Mankayane (1903)",
+   "lonLat": [
+    31.06,
+    -26.68
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Western highveld"
+  },
+  {
+   "place": "Mankayane (1968)",
+   "lonLat": [
+    31.06,
+    -26.68
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Western highveld"
+  },
+  {
+   "place": "Nhlangano (1815)",
+   "lonLat": [
+    31.2,
+    -27.11
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Land of Shiselweni"
+  },
+  {
+   "place": "Nhlangano (1895)",
+   "lonLat": [
+    31.2,
+    -27.11
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Land of Shiselweni"
+  },
+  {
+   "place": "Nhlangano (1899)",
+   "lonLat": [
+    31.2,
+    -27.11
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Land of Shiselweni",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Nhlangano (1903)",
+   "lonLat": [
+    31.2,
+    -27.11
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Land of Shiselweni"
+  },
+  {
+   "place": "Nhlangano (1968)",
+   "lonLat": [
+    31.2,
+    -27.11
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Land of Shiselweni"
+  },
+  {
+   "place": "Lavumisa (1815)",
+   "lonLat": [
+    31.89,
+    -27.3
+   ],
+   "years": [
+    1815,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Southern lowveld"
+  },
+  {
+   "place": "Lavumisa (1895)",
+   "lonLat": [
+    31.89,
+    -27.3
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Southern lowveld"
+  },
+  {
+   "place": "Lavumisa (1899)",
+   "lonLat": [
+    31.89,
+    -27.3
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Southern lowveld",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Lavumisa (1903)",
+   "lonLat": [
+    31.89,
+    -27.3
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Southern lowveld"
+  },
+  {
+   "place": "Lavumisa (1968)",
+   "lonLat": [
+    31.89,
+    -27.3
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Southern lowveld"
+  },
+  {
+   "place": "Big Bend (1815)",
+   "lonLat": [
+    31.93,
+    -26.82
+   ],
+   "years": [
+    1815,
+    1825
+   ],
+   "realm": "Emakhandzambili",
+   "why": "Lowveld on the Usuthu"
+  },
+  {
+   "place": "Big Bend (1826)",
+   "lonLat": [
+    31.93,
+    -26.82
+   ],
+   "years": [
+    1826,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Lowveld on the Usuthu"
+  },
+  {
+   "place": "Big Bend (1895)",
+   "lonLat": [
+    31.93,
+    -26.82
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Lowveld on the Usuthu"
+  },
+  {
+   "place": "Big Bend (1899)",
+   "lonLat": [
+    31.93,
+    -26.82
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Lowveld on the Usuthu",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Big Bend (1903)",
+   "lonLat": [
+    31.93,
+    -26.82
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Lowveld on the Usuthu"
+  },
+  {
+   "place": "Big Bend (1968)",
+   "lonLat": [
+    31.93,
+    -26.82
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Lowveld on the Usuthu"
+  },
+  {
+   "place": "Simunye (1815)",
+   "lonLat": [
+    31.8,
+    -26.2
+   ],
+   "years": [
+    1815,
+    1825
+   ],
+   "realm": "Emakhandzambili",
+   "why": "Northern lowveld"
+  },
+  {
+   "place": "Simunye (1826)",
+   "lonLat": [
+    31.8,
+    -26.2
+   ],
+   "years": [
+    1826,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Northern lowveld"
+  },
+  {
+   "place": "Simunye (1895)",
+   "lonLat": [
+    31.8,
+    -26.2
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Northern lowveld"
+  },
+  {
+   "place": "Simunye (1899)",
+   "lonLat": [
+    31.8,
+    -26.2
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Northern lowveld",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Simunye (1903)",
+   "lonLat": [
+    31.8,
+    -26.2
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Northern lowveld"
+  },
+  {
+   "place": "Simunye (1968)",
+   "lonLat": [
+    31.8,
+    -26.2
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Northern lowveld"
+  },
+  {
+   "place": "Siteki (1815)",
+   "lonLat": [
+    31.95,
+    -26.45
+   ],
+   "years": [
+    1815,
+    1855
+   ],
+   "realm": "Lubombo chiefdoms",
+   "why": "Lubombo Mountains"
+  },
+  {
+   "place": "Siteki (1856)",
+   "lonLat": [
+    31.95,
+    -26.45
+   ],
+   "years": [
+    1856,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Lubombo Mountains"
+  },
+  {
+   "place": "Siteki (1895)",
+   "lonLat": [
+    31.95,
+    -26.45
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Lubombo Mountains"
+  },
+  {
+   "place": "Siteki (1899)",
+   "lonLat": [
+    31.95,
+    -26.45
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Lubombo Mountains",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Siteki (1903)",
+   "lonLat": [
+    31.95,
+    -26.45
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Lubombo Mountains"
+  },
+  {
+   "place": "Siteki (1968)",
+   "lonLat": [
+    31.95,
+    -26.45
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Lubombo Mountains"
+  },
+  {
+   "place": "Lomahasha (1815)",
+   "lonLat": [
+    31.99,
+    -25.99
+   ],
+   "years": [
+    1815,
+    1855
+   ],
+   "realm": "Lubombo chiefdoms",
+   "why": "Seat of the Mahlalela"
+  },
+  {
+   "place": "Lomahasha (1856)",
+   "lonLat": [
+    31.99,
+    -25.99
+   ],
+   "years": [
+    1856,
+    1894
+   ],
+   "realm": "Eswatini",
+   "why": "Seat of the Mahlalela"
+  },
+  {
+   "place": "Lomahasha (1895)",
+   "lonLat": [
+    31.99,
+    -25.99
+   ],
+   "years": [
+    1895,
+    1898
+   ],
+   "realm": "Eswatini",
+   "why": "Seat of the Mahlalela"
+  },
+  {
+   "place": "Lomahasha (1899)",
+   "lonLat": [
+    31.99,
+    -25.99
+   ],
+   "years": [
+    1899,
+    1902
+   ],
+   "realm": "Eswatini",
+   "why": "Seat of the Mahlalela",
+   "heldBy": [
+    {
+     "years": [
+      1902,
+      1902
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Lomahasha (1903)",
+   "lonLat": [
+    31.99,
+    -25.99
+   ],
+   "years": [
+    1903,
+    1967
+   ],
+   "realm": "Eswatini",
+   "why": "Seat of the Mahlalela"
+  },
+  {
+   "place": "Lomahasha (1968)",
+   "lonLat": [
+    31.99,
+    -25.99
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Eswatini",
+   "why": "Seat of the Mahlalela"
   }
  ]
 }
