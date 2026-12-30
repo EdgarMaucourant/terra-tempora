@@ -35,7 +35,6 @@
     "CIV",
     "TCD",
     "CAF",
-    "COG",
     "GAB",
     "MRT",
     "TGO",
@@ -271,29 +270,6 @@
      "source": {
       "title": "French Equatorial Africa (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Equatorial_Africa"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-15",
-   "what": "The Republic of the Congo (Brazzaville) becomes independent",
-   "source": {
-    "title": "Republic of the Congo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Republic_of_the_Congo"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Republic of the Congo (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COG"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "French Congo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Congo"
      }
     }
    ]
@@ -1682,6 +1658,29 @@
    ]
   },
   {
+   "date": "1939-09-30",
+   "what": "The Upper Sangha (Berbérati, Carnot and Nola) passes from Middle Congo to Ubangi-Shari",
+   "source": {
+    "title": "Haute-Sangha, circonscription (Archives nationales d’outre-mer)",
+    "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Haute-Sangha,+Circonscription+(R%C3%A9publique+centrafricaine)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CAF-801",
+      "CAF-802"
+     ],
+     "owner": "France",
+     "territory": "French Congo",
+     "source": {
+      "title": "Haute-Sangha, circonscription (Archives nationales d’outre-mer)",
+      "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Haute-Sangha,+Circonscription+(R%C3%A9publique+centrafricaine)"
+     }
+    }
+   ]
+  },
+  {
    "date": "1939-06-29",
    "what": "Turkey annexes Hatay State",
    "source": {
@@ -1805,6 +1804,29 @@
       "MRT-2783"
      ],
      "owner": null
+    }
+   ]
+  },
+  {
+   "date": "1933-01-01",
+   "what": "The Lobaye passes from Middle Congo to Ubangi-Shari",
+   "source": {
+    "title": "Lobaye, circonscription (Archives nationales d’outre-mer)",
+    "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Lobaye,+Circonscription+(R%C3%A9publique+centrafricaine)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "CAF-795",
+      "neukamerun-lobaye"
+     ],
+     "owner": "France",
+     "territory": "French Congo",
+     "source": {
+      "title": "Lobaye, circonscription (Archives nationales d’outre-mer)",
+      "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Lobaye,+Circonscription+(R%C3%A9publique+centrafricaine)"
+     }
     }
    ]
   },
@@ -2235,15 +2257,12 @@
       "CAF-804",
       "CAF-801",
       "TCD-1484",
-      "neukamerun-cuvette",
       "neukamerun-estuaire",
-      "neukamerun-likouala",
       "neukamerun-lobaye",
       "neukamerun-logone-oriental",
       "neukamerun-mayo-kebbi-est",
       "neukamerun-ombella-m-poko",
       "neukamerun-ouham",
-      "neukamerun-sangha",
       "neukamerun-tandjile",
       "neukamerun-wouleu-ntem"
      ],
@@ -2504,15 +2523,12 @@
       "CAF-804",
       "CAF-801",
       "TCD-1484",
-      "neukamerun-cuvette",
       "neukamerun-estuaire",
-      "neukamerun-likouala",
       "neukamerun-lobaye",
       "neukamerun-logone-oriental",
       "neukamerun-mayo-kebbi-est",
       "neukamerun-ombella-m-poko",
       "neukamerun-ouham",
-      "neukamerun-sangha",
       "neukamerun-tandjile",
       "neukamerun-wouleu-ntem"
      ],
@@ -2715,24 +2731,8 @@
     },
     {
      "pieces": [
-      "neukamerun-cuvette",
-      "neukamerun-likouala",
-      "neukamerun-sangha"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "French Congo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Congo"
-     }
-    },
-    {
-     "pieces": [
       "CAF-805",
-      "CAF-802",
       "CAF-804",
-      "CAF-801",
-      "neukamerun-lobaye",
       "neukamerun-ombella-m-poko",
       "neukamerun-ouham",
       "TCD-4858",
@@ -2759,6 +2759,19 @@
      "source": {
       "title": "Kamerun (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kamerun"
+     }
+    },
+    {
+     "pieces": [
+      "CAF-801",
+      "CAF-802",
+      "neukamerun-lobaye"
+     ],
+     "owner": "France",
+     "territory": "French Congo",
+     "source": {
+      "title": "Haute-Sangha, circonscription (Archives nationales d’outre-mer)",
+      "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Haute-Sangha,+Circonscription+(R%C3%A9publique+centrafricaine)"
      }
     }
    ],
@@ -2948,7 +2961,6 @@
       "CAF-1460",
       "CAF-4856",
       "CAF-794",
-      "CAF-795",
       "CAF-806",
       "CAF-807",
       "CAF-808",
@@ -2961,10 +2973,7 @@
       "neukamerun-estuaire",
       "neukamerun-wouleu-ntem",
       "CAF-805",
-      "CAF-802",
       "CAF-804",
-      "CAF-801",
-      "neukamerun-lobaye",
       "neukamerun-ombella-m-poko",
       "neukamerun-ouham"
      ],
@@ -3841,18 +3850,6 @@
    "before": [
     {
      "pieces": [
-      "COG-3342",
-      "COG-2185",
-      "COG-2880",
-      "COG-2838",
-      "neukamerun-cuvette",
-      "neukamerun-likouala",
-      "neukamerun-sangha"
-     ],
-     "owner": null
-    },
-    {
-     "pieces": [
       "GAB-2186",
       "GAB-2187",
       "neukamerun-wouleu-ntem",
@@ -3905,27 +3902,6 @@
       "btog-volta",
       "btog-northern",
       "btog-upper-east"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1883-03-12",
-   "what": "A treaty with the king of Loango gives France the coast of today's Republic of the Congo, around Pointe-Noire",
-   "source": {
-    "title": "French Congo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Congo"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "COG-3343",
-      "COG-5855",
-      "COG-3345",
-      "COG-2626",
-      "COG-3344"
      ],
      "owner": null
     }
@@ -4019,29 +3995,6 @@
      "source": {
       "title": "Porto-Novo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Porto-Novo"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1880-09-10",
-   "what": "Brazza signs a treaty with Makoko, king of the Teke, and founds a post on the Congo, the future Brazzaville",
-   "source": {
-    "title": "Pierre Savorgnan de Brazza (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Pierre_Savorgnan_de_Brazza"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COG-3341",
-      "COG-3346",
-      "COG-4855"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Brazzaville (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Brazzaville"
      }
     }
    ]
