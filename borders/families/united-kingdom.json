@@ -62,7 +62,6 @@
     "fuvahmulah",
     "MLT",
     "SGP",
-    "NGA",
     "SLE",
     "CYP",
     "CYN",
@@ -1015,41 +1014,6 @@
    ]
   },
   {
-   "date": "1961-06-01",
-   "what": "The Northern Cameroons join Nigeria after the February 1961 plebiscite",
-   "source": {
-    "title": "Northern Cameroons (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Northern_Cameroons"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "ncam-borno",
-      "ncam-adamawa-north",
-      "ncam-adamawa-south",
-      "ncam-taraba"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Cameroons (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Cameroons"
-     },
-     "territory": "British Cameroons",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "trust": true,
-      "note": "Administered by the United Kingdom as part of Nigeria, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "United Nations trust territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1961-04-27",
    "what": "Sierra Leone becomes independent",
    "source": {
@@ -1068,52 +1032,6 @@
       "url": "https://en.wikipedia.org/wiki/Sierra_Leone_Colony_and_Protectorate"
      },
      "territory": "Sierra Leone Colony and Protectorate"
-    }
-   ]
-  },
-  {
-   "date": "1960-10-01",
-   "what": "Nigeria becomes independent; the Northern Cameroons stay a British-run trust territory",
-   "source": {
-    "title": "Nigeria (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Nigeria"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Colonial Nigeria (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colonial_Nigeria"
-     },
-     "territory": "Colonial Nigeria"
-    },
-    {
-     "pieces": [
-      "ncam-borno",
-      "ncam-adamawa-north",
-      "ncam-adamawa-south",
-      "ncam-taraba"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Cameroons (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Cameroons"
-     },
-     "territory": "British Cameroons",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "trust": true,
-      "note": "Administered by the United Kingdom as part of Nigeria, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "United Nations trust territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-      }
-     }
     }
    ]
   },
@@ -1361,38 +1279,13 @@
   },
   {
    "date": "1946-12-13",
-   "what": "The Cameroons and Togoland under British rule become UN trust territories instead of League of Nations mandates",
+   "what": "Togoland under British rule becomes a UN trust territory instead of League of Nations a mandate",
    "source": {
     "title": "United Nations trust territories (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "ncam-borno",
-      "ncam-adamawa-north",
-      "ncam-adamawa-south",
-      "ncam-taraba"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Cameroons (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Cameroons"
-     },
-     "territory": "British Cameroons",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "trust": true,
-      "note": "Administered by the United Kingdom as part of Nigeria, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "League of Nations mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/League_of_Nations_mandate"
-      },
-      "confirmed": "1922-07-20"
-     }
-    },
     {
      "pieces": [
       "btog-volta",
@@ -1856,29 +1749,6 @@
    "before": [
     {
      "pieces": [
-      "ncam-borno",
-      "ncam-adamawa-north",
-      "ncam-adamawa-south",
-      "ncam-taraba"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Kamerun campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
-     },
-     "territory": "Kamerun",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1916-02-18",
-      "note": "Taken by British and French troops, 1914 to 1916",
-      "source": {
-       "title": "Kamerun campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
       "btog-volta",
       "btog-northern",
       "btog-upper-east"
@@ -1898,31 +1768,6 @@
        "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1916-02-18",
-   "what": "The last German garrison in Kamerun, at Mora, surrenders",
-   "source": {
-    "title": "Kamerun campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "ncam-borno",
-      "ncam-adamawa-north",
-      "ncam-adamawa-south",
-      "ncam-taraba"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Kamerun campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
-     },
-     "territory": "Kamerun"
     }
    ]
   },
@@ -1984,88 +1829,6 @@
    ]
   },
   {
-   "date": "1914-01-01",
-   "what": "Northern and Southern Nigeria are joined as the Colony and Protectorate of Nigeria",
-   "source": {
-    "title": "Colonial Nigeria (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colonial_Nigeria"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2879",
-      "NGA-2851",
-      "NGA-2849",
-      "NGA-2839",
-      "NGA-2881",
-      "NGA-2848",
-      "NGA-2846",
-      "NGA-2871",
-      "NGA-2872",
-      "NGA-2873",
-      "NGA-2870",
-      "NGA-2868",
-      "NGA-2858",
-      "NGA-2866",
-      "NGA-2867",
-      "NGA-2859",
-      "NGA-2865",
-      "NGA-2864",
-      "NGA-2869",
-      "NGA-3470"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Northern Nigeria Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
-     },
-     "territory": "Northern Nigeria Protectorate"
-    },
-    {
-     "pieces": [
-      "NGA-2850",
-      "NGA-2852",
-      "NGA-2856",
-      "NGA-2855",
-      "NGA-2853",
-      "NGA-2854",
-      "NGA-2861",
-      "NGA-2860",
-      "NGA-2845",
-      "NGA-2844",
-      "NGA-2842",
-      "NGA-2847",
-      "NGA-2841",
-      "NGA-2843",
-      "NGA-2857",
-      "NGA-2862",
-      "NGA-2863"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Southern Nigeria Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Southern_Nigeria_Protectorate"
-     },
-     "territory": "Southern Nigeria Protectorate"
-    },
-    {
-     "pieces": [
-      "ncam-borno",
-      "ncam-adamawa-north",
-      "ncam-adamawa-south",
-      "ncam-taraba"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Kamerun (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamerun"
-     },
-     "territory": "Kamerun"
-    }
-   ]
-  },
-  {
    "date": "1907-09-26",
    "what": "Newfoundland becomes a dominion",
    "source": {
@@ -2084,33 +1847,6 @@
       "url": "https://en.wikipedia.org/wiki/Newfoundland_Colony"
      },
      "territory": "Newfoundland Colony"
-    }
-   ]
-  },
-  {
-   "date": "1906-02-28",
-   "what": "Lagos Colony merges with the Southern Nigeria Protectorate",
-   "source": {
-    "title": "Colony and Protectorate of Southern Nigeria (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colony_and_Protectorate_of_Southern_Nigeria"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2850",
-      "NGA-2852",
-      "NGA-2856",
-      "NGA-2855",
-      "NGA-2853",
-      "NGA-2854"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Lagos Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-     },
-     "territory": "Lagos Colony"
     }
    ]
   },
@@ -2134,157 +1870,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Mauritius"
      },
      "territory": "British Mauritius"
-    }
-   ]
-  },
-  {
-   "date": "1903-03-15",
-   "what": "British forces take Sokoto, weeks after Kano: the Sokoto Caliphate falls to Northern Nigeria",
-   "source": {
-    "title": "Sokoto Caliphate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2871",
-      "NGA-2879",
-      "NGA-2872",
-      "NGA-2870",
-      "NGA-2869",
-      "NGA-2868"
-     ],
-     "owner": "Sokoto Caliphate",
-     "source": {
-      "title": "Sokoto Caliphate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1902-03-01",
-   "what": "British columns occupy Bauchi, Zaria and Borno (early 1902)",
-   "source": {
-    "title": "Northern Nigeria Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2864",
-      "NGA-2858",
-      "NGA-2859"
-     ],
-     "owner": "Sokoto Caliphate",
-     "source": {
-      "title": "Sokoto Caliphate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
-     }
-    },
-    {
-     "pieces": [
-      "NGA-2839",
-      "NGA-2873"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Borno (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Borno"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1901-09-02",
-   "what": "British forces take Yola, capital of the Adamawa emirate",
-   "source": {
-    "title": "Adamawa Emirate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Adamawa_Emirate"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2881",
-      "NGA-2848"
-     ],
-     "owner": "Sokoto Caliphate",
-     "source": {
-      "title": "Adamawa Emirate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Adamawa_Emirate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1901-02-19",
-   "what": "British forces take Kontagora and Bida, in the Nupe country",
-   "source": {
-    "title": "Kontagora (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kontagora"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2851"
-     ],
-     "owner": "Sokoto Caliphate",
-     "source": {
-      "title": "Nupe Kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nupe_Kingdom"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1900-01-01",
-   "what": "The Crown takes over the Royal Niger Company’s lands and the Niger Coast Protectorate: Northern and Southern Nigeria are formed",
-   "source": {
-    "title": "Royal Niger Company (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Royal_Niger_Company"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2849",
-      "NGA-2865",
-      "NGA-2846",
-      "NGA-2866",
-      "NGA-2867",
-      "NGA-3470",
-      "NGA-2857"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Royal Niger Company (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Royal_Niger_Company"
-     },
-     "territory": "Royal Niger Company"
-    },
-    {
-     "pieces": [
-      "NGA-2844",
-      "NGA-2845",
-      "NGA-2842",
-      "NGA-2847",
-      "NGA-2860",
-      "NGA-2861",
-      "NGA-2841",
-      "NGA-2843",
-      "NGA-2863",
-      "NGA-2862"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Niger Coast Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Niger_Coast_Protectorate"
-     },
-     "territory": "Niger Coast Protectorate"
     }
    ]
   },
@@ -2345,48 +1930,6 @@
        "title": "Battle of Weihaiwei (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Battle_of_Weihaiwei"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1897-02-18",
-   "what": "British forces take Benin City and end the Kingdom of Benin",
-   "source": {
-    "title": "Benin Expedition of 1897 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Benin_Expedition_of_1897"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2861"
-     ],
-     "owner": "Kingdom of Benin",
-     "source": {
-      "title": "Kingdom of Benin (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1897-02-16",
-   "what": "The Royal Niger Company takes Ilorin, an emirate of the Sokoto Caliphate",
-   "source": {
-    "title": "Ilorin Emirate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ilorin_Emirate"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2849"
-     ],
-     "owner": "Sokoto Caliphate",
-     "source": {
-      "title": "Ilorin Emirate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ilorin_Emirate"
      }
     }
    ]
@@ -2518,31 +2061,6 @@
    ]
   },
   {
-   "date": "1893-03-01",
-   "what": "Treaties after the Ijebu expedition bring the Yoruba states under the Lagos protectorate",
-   "source": {
-    "title": "Lagos Colony (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2852",
-      "NGA-2856",
-      "NGA-2855",
-      "NGA-2853",
-      "NGA-2854"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Lagos Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-     }
-    }
-   ]
-  },
-  {
    "date": "1890-08-09",
    "what": "Britain hands Heligoland to Germany under the Heligoland–Zanzibar Treaty",
    "source": {
@@ -2656,83 +2174,6 @@
    ]
   },
   {
-   "date": "1886-07-10",
-   "what": "The National African Company is chartered as the Royal Niger Company",
-   "source": {
-    "title": "Royal Niger Company (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Royal_Niger_Company"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2846",
-      "NGA-2857",
-      "NGA-2865",
-      "NGA-2866",
-      "NGA-2867",
-      "NGA-3470"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Royal Niger Company (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Royal_Niger_Company"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1886-01-13",
-   "what": "Lagos is separated from the Gold Coast and becomes a colony of its own",
-   "source": {
-    "title": "Lagos Colony (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2850"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Lagos Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-     },
-     "territory": "Gold Coast"
-    }
-   ]
-  },
-  {
-   "date": "1885-06-05",
-   "what": "Britain declares the Oil Rivers Protectorate on the Niger delta",
-   "source": {
-    "title": "Niger Coast Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Niger_Coast_Protectorate"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2841",
-      "NGA-2842",
-      "NGA-2843",
-      "NGA-2844",
-      "NGA-2845",
-      "NGA-2847",
-      "NGA-2860",
-      "NGA-2862",
-      "NGA-2863"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Niger Coast Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Niger_Coast_Protectorate"
-     }
-    }
-   ]
-  },
-  {
    "date": "1878-07-12",
    "what": "Britain takes over the administration of Cyprus under the Cyprus Convention; the island stays Ottoman",
    "source": {
@@ -2753,28 +2194,6 @@
       "title": "Cyprus Convention (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Cyprus_Convention"
      }
-    }
-   ]
-  },
-  {
-   "date": "1874-07-24",
-   "what": "Lagos is joined to the new Gold Coast Colony",
-   "source": {
-    "title": "Lagos Colony (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2850"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Lagos Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-     },
-     "territory": "Lagos Colony"
     }
    ]
   },
@@ -2843,27 +2262,6 @@
       "url": "https://en.wikipedia.org/wiki/United_States_of_the_Ionian_Islands"
      },
      "territory": "United States of the Ionian Islands"
-    }
-   ]
-  },
-  {
-   "date": "1861-08-06",
-   "what": "King Dosunmu cedes Lagos to Britain",
-   "source": {
-    "title": "Lagos Colony (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NGA-2850"
-     ],
-     "owner": "Kingdom of Lagos",
-     "source": {
-      "title": "Lagos Colony (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Lagos_Colony"
-     }
     }
    ]
   },
