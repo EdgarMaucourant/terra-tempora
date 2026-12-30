@@ -7559,14 +7559,55 @@
     "name": "Basotho Kingdom",
     "wikipedia": "History of Lesotho",
     "fr": "Royaume basotho",
-    "es": "Reino basoto"
+    "es": "Reino basoto",
+    "label": "Basotho Kingdom",
+    "labelFr": "Royaume basotho",
+    "labelEs": "Reino basoto",
+    "note": "Moshoeshoe gathered refugees of many peoples on his mountain of Thaba Bosiu and made them one nation, the Basotho"
    },
    {
     "from": "1966-10-04",
     "name": "Lesotho",
     "wikipedia": "Lesotho",
     "fr": "Lesotho",
-    "es": "Lesoto"
+    "es": "Lesoto",
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "A kingdom under Moshoeshoe II, a descendant of the founder, with Leabua Jonathan as prime minister"
+   },
+   {
+    "from": "1970-01-30",
+    "name": "Lesotho",
+    "wikipedia": "Leabua Jonathan",
+    "fr": "Lesotho",
+    "es": "Lesoto",
+    "detail": "Rule by decree of Leabua Jonathan",
+    "detailFr": "Gouvernement par décret de Leabua Jonathan",
+    "detailEs": "Gobierno por decreto de Leabua Jonathan",
+    "note": "Losing the election of January 1970, Jonathan suspended the constitution and stayed in power for sixteen years"
+   },
+   {
+    "from": "1986-01-20",
+    "name": "Lesotho",
+    "wikipedia": "Justin Lekhanya",
+    "fr": "Lesotho",
+    "es": "Lesoto",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "A military council took power under Justin Lekhanya, and from 1991 under Phisoane Ramaema"
+   },
+   {
+    "from": "1993-04-02",
+    "name": "Lesotho",
+    "wikipedia": "Politics of Lesotho",
+    "fr": "Lesotho",
+    "es": "Lesoto",
+    "detail": "Constitutional monarchy",
+    "detailFr": "Monarchie constitutionnelle",
+    "detailEs": "Monarquía constitucional",
+    "note": "Elected governments again. The king reigns but does not govern"
    }
   ]
  },
@@ -14936,7 +14977,33 @@
   "wikipedia": "Basutoland",
   "wikidata": "Q2340665",
   "fr": "Basutoland",
-  "es": "Basutolandia"
+  "es": "Basutolandia",
+  "periods": [
+   {
+    "from": "1868-03-12",
+    "name": "Basutoland",
+    "wikipedia": "Basutoland",
+    "fr": "Basutoland",
+    "es": "Basutolandia",
+    "note": "Under the British governor of the Cape"
+   },
+   {
+    "from": "1871-08-11",
+    "name": "Basutoland, Cape Colony",
+    "wikipedia": "Basutoland",
+    "fr": "Basutoland, colonie du Cap",
+    "es": "Basutolandia, Colonia del Cabo",
+    "note": "Annexed to the Cape Colony in August 1871 without asking the Basotho. Cape magistrates ran it until the Gun War broke their power"
+   },
+   {
+    "from": "1884-03-18",
+    "name": "Basutoland",
+    "wikipedia": "Basutoland",
+    "fr": "Basutoland",
+    "es": "Basutolandia",
+    "note": "Ruled from London through a commissioner in Maseru, with the chiefs keeping most of their power"
+   }
+  ]
  },
  "British Guiana": {
   "wikipedia": "British Guiana",
@@ -26409,5 +26476,21 @@
   "es": "Mpondomise, bhaca y hlubi",
   "notACountry": true,
   "note": "Small kingdoms of the upper Mzimvubu, many of them refugees from the wars of Shaka"
+ },
+ "Phuthi": {
+  "wikipedia": "Phuthi people",
+  "fr": "Phuthi",
+  "es": "Phuthi",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Herders and raiders of the upper Orange, with San among them. Their chief Moorosi served Moshoeshoe for forty years and died fighting the Cape in 1879"
+ },
+ "San of the Maloti": {
+  "wikipedia": "San people",
+  "fr": "San des Maloti",
+  "es": "San de los Maloti",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "Hunters of the high mountains, whose rock paintings still cover the shelters along the upper Orange. Basotho killed their last leader, Soai, around 1872"
  }
 }
