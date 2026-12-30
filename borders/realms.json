@@ -2513,7 +2513,64 @@
   "wikipedia": "Cameroon",
   "wikidata": "Q1009",
   "fr": "Cameroun",
-  "es": "Camerún"
+  "es": "Camerún",
+  "periods": [
+   {
+    "from": "1960-01-01",
+    "name": "Cameroon",
+    "wikipedia": "Ahmadou Ahidjo",
+    "fr": "Cameroun",
+    "es": "Camerún",
+    "detail": "Republic",
+    "detailFr": "République",
+    "detailEs": "República",
+    "note": "Independent under Ahmadou Ahidjo, while the war against the UPC goes on in the west"
+   },
+   {
+    "from": "1961-10-01",
+    "name": "Cameroon",
+    "wikipedia": "Ahmadou Ahidjo",
+    "fr": "Cameroun",
+    "es": "Camerún",
+    "detail": "Federal republic",
+    "detailFr": "République fédérale",
+    "detailEs": "República federal",
+    "note": "A federation of two states: East Cameroon, once French, and West Cameroon, once British"
+   },
+   {
+    "from": "1966-09-01",
+    "name": "Cameroon",
+    "wikipedia": "Ahmadou Ahidjo",
+    "fr": "Cameroun",
+    "es": "Camerún",
+    "detail": "Federal republic, one-party state",
+    "detailFr": "République fédérale à parti unique",
+    "detailEs": "República federal de partido único",
+    "note": "All legal parties merge into Ahidjo’s Cameroon National Union"
+   },
+   {
+    "from": "1972-06-02",
+    "name": "Cameroon",
+    "wikipedia": "Ahmadou Ahidjo",
+    "fr": "Cameroun",
+    "es": "Camerún",
+    "detail": "One-party republic",
+    "detailFr": "République à parti unique",
+    "detailEs": "República de partido único",
+    "note": "A referendum ends the federation: the country is now the United Republic of Cameroon. Paul Biya follows Ahidjo in November 1982, and drops “United” from the name in 1984"
+   },
+   {
+    "from": "1990-12-19",
+    "name": "Cameroon",
+    "wikipedia": "Paul Biya",
+    "fr": "Cameroun",
+    "es": "Camerún",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Other parties are allowed again. Paul Biya wins every election, the latest in October 2025"
+   }
+  ]
  },
  "Canada": {
   "wikipedia": "Canada",
@@ -16085,7 +16142,8 @@
   "wikipedia": "Sokoto Caliphate",
   "wikidata": "Q600524",
   "fr": "Califat de Sokoto",
-  "es": "Califato de Sokoto"
+  "es": "Califato de Sokoto",
+  "note": "The empire of the Fulani holy war of 1804. In the south-east, Modibbo Adama and his heirs built Adamawa, ruled from Yola, with lamidos at Garoua, Maroua, Rey Bouba, Ngaoundéré, Tibati and Banyo"
  },
  "Congo Free State": {
   "wikipedia": "Congo Free State",
@@ -27950,7 +28008,7 @@
   "es": "Ndowés",
   "notACountry": true,
   "tribal": true,
-  "note": "The Kombe, Bujeba, Balengue and their neighbours, the “people of the beach”, who traded with European ships"
+  "note": "The Batanga, Kombe, Bujeba, Balengue and their neighbours, the “people of the beach”, who traded with European ships"
  },
  "Bujeba and Balengue": {
   "wikipedia": "Kwasio people",
@@ -27958,6 +28016,249 @@
   "es": "Bujebas y balengues",
   "notACountry": true,
   "tribal": true,
-  "note": "Forest villagers between the coast and the interior of Río Muni, pushed to the sea or absorbed by the Fang in the 19th century"
+  "note": "Forest villagers behind the coast, from the Ngumba of Lolodorf to the interior of Río Muni, pushed to the sea or absorbed by the Fang in the 19th century"
+ },
+ "Bamum": {
+  "wikipedia": "Kingdom of Bamum",
+  "fr": "Bamoun",
+  "es": "Bamum",
+  "note": "A kingdom of the high grasslands around the walled city of Fumban. King Njoya, who came to the throne as a child in the 1880s, invented a script for its language"
+ },
+ "Nso": {
+  "wikipedia": "Nso people",
+  "fr": "Nso",
+  "es": "Nso",
+  "note": "The largest of the grassland kingdoms, ruled by its fon from Kumbo"
+ },
+ "Kom": {
+  "wikipedia": "Kom people (Cameroon)",
+  "fr": "Kom",
+  "es": "Kom",
+  "note": "A grassland kingdom ruled from the hilltop of Laikom, with Wum and other chiefdoms around it"
+ },
+ "Bafut": {
+  "wikipedia": "Bafut, Cameroon",
+  "fr": "Bafut",
+  "es": "Bafut",
+  "note": "A grassland kingdom that beat a German column in 1891 and fought on until 1907"
+ },
+ "Mandara": {
+  "wikipedia": "Mandara Kingdom",
+  "fr": "Mandara",
+  "es": "Mandara",
+  "note": "A Muslim sultanate at the foot of the Mandara Mountains, also called Wandala. It lost its eastern plains to the Fulani, but kept Mora and Doulo"
+ },
+ "Logone-Birni": {
+  "wikipedia": "Kotoko kingdom",
+  "fr": "Logone-Birni",
+  "es": "Logone-Birni",
+  "note": "The southern kingdom of the Kotoko, people of walled towns along the Logone"
+ },
+ "Bornu Empire": {
+  "wikipedia": "Bornu Empire",
+  "fr": "Empire du Bornou",
+  "es": "Imperio de Bornu",
+  "note": "The old empire west of Lake Chad. Its rulers, the shehus, held the Kotoko towns of Kousséri, Goulfey and Makari"
+ },
+ "Rabih’s empire": {
+  "wikipedia": "Rabih az-Zubayr",
+  "fr": "Empire de Rabah",
+  "es": "Imperio de Rabih",
+  "note": "Rabih az-Zubayr came from Sudan with an army of riflemen, broke Bagirmi and Bornu in 1893 and ruled from Dikwa"
+ },
+ "Victoria Colony": {
+  "wikipedia": "Limbe, Cameroon",
+  "fr": "Colonie de Victoria",
+  "es": "Colonia de Victoria",
+  "withOwner": false,
+  "note": "A small town of Baptist missionaries, freed slaves and Jamaicans on Ambas Bay, which governed itself. Today it is Limbe"
+ },
+ "Ambas Bay": {
+  "wikipedia": "Ambas Bay",
+  "fr": "Baie d’Ambas",
+  "es": "Bahía de Ambas",
+  "note": "A small British protectorate around Victoria, soon surrounded by German Kamerun"
+ },
+ "Old Calabar": {
+  "wikipedia": "Akwa Akpa",
+  "fr": "Vieux-Calabar",
+  "es": "Viejo Calabar",
+  "note": "The trading towns of the Efik on the Cross River, whose kings also claimed the creeks of Bakassi"
+ },
+ "Duala": {
+  "wikipedia": "Duala people",
+  "fr": "Douala",
+  "es": "Duala",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Traders on the Wouri estuary, under rival kings such as Bell, Akwa and Deido"
+ },
+ "Bakweri and Isubu": {
+  "wikipedia": "Kwe people",
+  "fr": "Bakweri et Isubu",
+  "es": "Bakweri e isubu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the slopes of Mount Cameroon, and traders of Bimbia on the coast"
+ },
+ "Oroko and Bakossi": {
+  "wikipedia": "Oroko people",
+  "fr": "Oroko et Bakossi",
+  "es": "Oroko y bakossi",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest farmers and palm-oil traders between Mount Cameroon and the Cross River"
+ },
+ "Ekoi and Banyang": {
+  "wikipedia": "Ekoi people",
+  "fr": "Ekoi et Banyang",
+  "es": "Ekoi y banyang",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest villages of the upper Cross River, tied together by leopard societies"
+ },
+ "Bangwa": {
+  "wikipedia": "Fontem",
+  "fr": "Bangwa",
+  "es": "Bangwa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Nine chiefdoms on the steep edge of the grasslands. The strongest was Lebang, under Fontem Asonganyi"
+ },
+ "Bali and Mankon": {
+  "wikipedia": "Bali Nyonga",
+  "fr": "Bali et Mankon",
+  "es": "Bali y mankon",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Rival kingdoms of the southern grasslands. Bali Nyonga became Germany’s ally in 1889"
+ },
+ "Bamileke": {
+  "wikipedia": "Bamileke people",
+  "fr": "Bamiléké",
+  "es": "Bamileke",
+  "notACountry": true,
+  "tribal": true,
+  "note": "About a hundred kingdoms, large and small, each with its own fon, palace and farmland"
+ },
+ "Bakoko and Bassa": {
+  "wikipedia": "Bassa people (Cameroon)",
+  "fr": "Bakoko et Bassa",
+  "es": "Bakoko y bassa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and fishers along the lower Sanaga and in the forest behind the coast"
+ },
+ "Mbo and Abo": {
+  "wikipedia": "Mbo people (Cameroon)",
+  "fr": "Mbo et Abo",
+  "es": "Mbo y abo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages between the Mungo and the Wouri, up to Mount Manengouba"
+ },
+ "Bafia and Banen": {
+  "wikipedia": "Bafia people",
+  "fr": "Bafia et Banen",
+  "es": "Bafia y banen",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and hunters of the hills west of the Mbam"
+ },
+ "Tikar": {
+  "wikipedia": "Tikar people",
+  "fr": "Tikar",
+  "es": "Tikar",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Six small kingdoms of the plain below the Adamawa plateau, among them Bankim and Ngambé. The ruling families of Bamum and Nso trace their roots here"
+ },
+ "Vute": {
+  "wikipedia": "Vute language",
+  "fr": "Vouté",
+  "es": "Vute",
+  "notACountry": true,
+  "tribal": true,
+  "note": "War chiefs and iron smiths north of the Sanaga. Some paid tribute to the Fulani of Tibati"
+ },
+ "Beti": {
+  "wikipedia": "Beti people",
+  "fr": "Beti",
+  "es": "Beti",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Ewondo, Eton and Bane villages south of the Sanaga, each led by the head of its family"
+ },
+ "Bulu": {
+  "wikipedia": "Bulu people",
+  "fr": "Boulou",
+  "es": "Bulu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest farmers and traders in rubber and ivory, relatives of the Beti and the Fang"
+ },
+ "Maka": {
+  "wikipedia": "Maka people",
+  "fr": "Maka",
+  "es": "Maka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest villages on the upper Nyong, pushed south by their neighbours in the 19th century"
+ },
+ "Kunabembe and Nzimu": {
+  "wikipedia": "Yokadouma",
+  "fr": "Kounabembé et Nzimou",
+  "es": "Kunabembe y nzimu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest farmers and hunters west of the Sangha"
+ },
+ "Gbaya and Kako": {
+  "wikipedia": "Gbaya people",
+  "fr": "Gbaya et Kako",
+  "es": "Gbaya y kako",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and hunters of the wooded savanna, who fought off slave raids from Ngaoundéré"
+ },
+ "Mbum": {
+  "wikipedia": "Mbum language",
+  "fr": "Mboum",
+  "es": "Mbum",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Old kingdoms of the Adamawa plateau. After the Fulani came, many Mbum lived on as their allies"
+ },
+ "Mafa and Kapsiki": {
+  "wikipedia": "Mafa people",
+  "fr": "Mafa et Kapsiki",
+  "es": "Mafa y kapsiki",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Peoples of the terraced Mandara Mountains, who kept Mandara, the Fulani and the Germans out"
+ },
+ "Musgum and Massa": {
+  "wikipedia": "Musgum people",
+  "fr": "Mousgoum et Massa",
+  "es": "Musgum y massa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Fishers, herders and farmers of the Logone plain, known for tall houses of clay"
+ },
+ "UPC rebels": {
+  "wikipedia": "Union of the Peoples of Cameroon",
+  "fr": "Rebelles de l’UPC",
+  "es": "Rebeldes de la UPC",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Fighters of the Union of the Peoples of Cameroon, banned in 1955 for wanting independence at once and one Cameroon"
+ },
+ "Ambazonia": {
+  "wikipedia": "Ambazonia",
+  "fr": "Ambazonie",
+  "es": "Ambazonia",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The state that separatists of the English-speaking regions proclaimed in October 2017. No country recognises it"
  }
 }
