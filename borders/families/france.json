@@ -33,7 +33,6 @@
     "NER",
     "BFA",
     "CIV",
-    "TCD",
     "CAF",
     "MRT",
     "TGO",
@@ -234,29 +233,6 @@
      "source": {
       "title": "Ubangi-Shari (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-11",
-   "what": "Chad becomes independent",
-   "source": {
-    "title": "Chad (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Chad"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Chad (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TCD"
-     ],
-     "owner": "France",
-     "territory": "French Chad",
-     "source": {
-      "title": "French Chad (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Chad"
      }
     }
    ]
@@ -1647,45 +1623,6 @@
    ]
   },
   {
-   "date": "1930-01-01",
-   "what": "The Tibesti is transferred from Niger to Chad (1930 or 1931 depending on the source)",
-   "source": {
-    "title": "Colony of Niger (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TCD-5578"
-     ],
-     "owner": "France",
-     "territory": "Colony of Niger",
-     "source": {
-      "title": "Colony of Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1929-01-01",
-   "what": "French troops come back to the Tibesti and occupy it for good (1929)",
-   "source": {
-    "title": "Tibesti Mountains (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tibesti_Mountains"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TCD-5578"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1925-01-01",
    "what": "The State of Aleppo and the State of Damascus are united as the State of Syria",
    "source": {
@@ -1814,51 +1751,6 @@
    ]
   },
   {
-   "date": "1920-03-17",
-   "what": "Chad is made a colony of its own, out of Ubangi-Shari-Chad",
-   "source": {
-    "title": "French Chad (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Chad"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TCD-1464",
-      "TCD-1465",
-      "TCD-1466",
-      "TCD-1472",
-      "TCD-1473",
-      "TCD-1474",
-      "TCD-1475",
-      "TCD-1484",
-      "TCD-1485",
-      "TCD-1486",
-      "TCD-1487",
-      "TCD-1488",
-      "TCD-1489",
-      "TCD-4857",
-      "TCD-4858",
-      "TCD-5577",
-      "TCD-5579",
-      "TCD-5580",
-      "TCD-5581",
-      "TCD-5582",
-      "TCD-5583",
-      "bec-de-canard-chari-baguirmi",
-      "bec-de-canard-mayo-kebbi-est",
-      "bec-de-canard-tandjile"
-     ],
-     "owner": "France",
-     "territory": "Ubangi-Shari",
-     "source": {
-      "title": "Ubangi-Shari (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
-     }
-    }
-   ]
-  },
-  {
    "date": "1920-01-10",
    "what": "The Treaty of Versailles comes into force: Germany gives up Alsace-Lorraine, its colonies and, for fifteen years, the Saar",
    "source": {
@@ -1976,17 +1868,12 @@
     {
      "pieces": [
       "CAF-805",
-      "TCD-4858",
       "CAF-802",
       "CAF-804",
       "CAF-801",
-      "TCD-1484",
       "neukamerun-lobaye",
-      "neukamerun-logone-oriental",
-      "neukamerun-mayo-kebbi-est",
       "neukamerun-ombella-m-poko",
-      "neukamerun-ouham",
-      "neukamerun-tandjile"
+      "neukamerun-ouham"
      ],
      "owner": "Germany",
      "territory": "Kamerun",
@@ -2176,28 +2063,6 @@
    ]
   },
   {
-   "date": "1916-08-01",
-   "what": "Under attack from the Toubou and the Senussi, French troops leave the Tibesti (1916)",
-   "source": {
-    "title": "Tibesti Mountains (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tibesti_Mountains"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TCD-5578"
-     ],
-     "owner": "France",
-     "territory": "Colony of Niger",
-     "source": {
-      "title": "Colony of Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
-     }
-    }
-   ]
-  },
-  {
    "date": "1914-09-30",
    "what": "French troops take back Neukamerun, ceded to Germany in 1911",
    "source": {
@@ -2209,17 +2074,12 @@
     {
      "pieces": [
       "CAF-805",
-      "TCD-4858",
       "CAF-802",
       "CAF-804",
       "CAF-801",
-      "TCD-1484",
       "neukamerun-lobaye",
-      "neukamerun-logone-oriental",
-      "neukamerun-mayo-kebbi-est",
       "neukamerun-ombella-m-poko",
-      "neukamerun-ouham",
-      "neukamerun-tandjile"
+      "neukamerun-ouham"
      ],
      "owner": "Germany",
      "territory": "Kamerun",
@@ -2311,41 +2171,6 @@
    ]
   },
   {
-   "date": "1914-03-01",
-   "what": "A French column from the Kaouar, in Niger, enters the Tibesti (early 1914)",
-   "source": {
-    "title": "Tibesti Mountains (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Tibesti_Mountains"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TCD-5578"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1913-11-27",
-   "what": "Colonel Largeau takes Aïn Galaka from the Senussi, then Faya and Gouro: Borkou and Ennedi come under French rule",
-   "source": {
-    "title": "Victor Emmanuel Largeau (French Wikipedia)",
-    "url": "https://fr.wikipedia.org/wiki/Victor_Emmanuel_Largeau"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TCD-5577",
-      "TCD-5579"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1912-07-25",
    "what": "Mayotte and the Comoros protectorates are annexed and joined to the colony of Madagascar",
    "source": {
@@ -2399,7 +2224,7 @@
   },
   {
    "date": "1911-11-04",
-   "what": "By the Morocco–Congo Treaty, after the Agadir Crisis, France cedes Neukamerun to Germany and gets the Bec de canard between the Logone and the Chari",
+   "what": "By the Morocco–Congo Treaty, after the Agadir Crisis, France cedes Neukamerun to Germany",
    "source": {
     "title": "Morocco–Congo Treaty (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Morocco–Congo_Treaty"
@@ -2411,31 +2236,13 @@
       "CAF-805",
       "CAF-804",
       "neukamerun-ombella-m-poko",
-      "neukamerun-ouham",
-      "TCD-4858",
-      "TCD-1484",
-      "neukamerun-logone-oriental",
-      "neukamerun-mayo-kebbi-est",
-      "neukamerun-tandjile"
+      "neukamerun-ouham"
      ],
      "owner": "France",
      "territory": "Ubangi-Shari",
      "source": {
       "title": "Ubangi-Shari (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
-     }
-    },
-    {
-     "pieces": [
-      "bec-de-canard-chari-baguirmi",
-      "bec-de-canard-mayo-kebbi-est",
-      "bec-de-canard-tandjile"
-     ],
-     "owner": "Germany",
-     "territory": "Kamerun",
-     "source": {
-      "title": "Kamerun (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kamerun"
      }
     },
     {
@@ -2453,26 +2260,6 @@
     }
    ],
    "map": "https://commons.wikimedia.org/wiki/File:Cameroon_border_changes.svg"
-  },
-  {
-   "date": "1909-06-02",
-   "what": "French troops take Abéché, the capital of Wadai; the sultan fights on until October 1911",
-   "source": {
-    "title": "Wadai War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Wadai_War"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TCD-1475",
-      "TCD-1473",
-      "TCD-5582",
-      "TCD-1489"
-     ],
-     "owner": null
-    }
-   ]
   },
   {
    "date": "1909-01-09",
@@ -2507,45 +2294,6 @@
       "MLI-2689"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1906-02-11",
-   "what": "Chad is joined to Ubangi-Shari as the colony of Ubangi-Shari-Chad",
-   "source": {
-    "title": "Ubangi-Shari (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TCD-1464",
-      "TCD-1465",
-      "TCD-1466",
-      "TCD-1472",
-      "TCD-1474",
-      "TCD-1485",
-      "TCD-1486",
-      "TCD-1487",
-      "TCD-1488",
-      "TCD-4857",
-      "TCD-5580",
-      "TCD-5581",
-      "TCD-5583",
-      "TCD-4858",
-      "TCD-1484",
-      "neukamerun-logone-oriental",
-      "neukamerun-mayo-kebbi-est",
-      "neukamerun-tandjile"
-     ],
-     "owner": "France",
-     "territory": "French Chad",
-     "source": {
-      "title": "French Chad (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Chad"
-     }
     }
    ]
   },
@@ -2649,72 +2397,6 @@
       "title": "French Congo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Congo"
      }
-    }
-   ]
-  },
-  {
-   "date": "1902-01-20",
-   "what": "French troops take the Senussi lodge of Bir Alali and occupy Kanem",
-   "source": {
-    "title": "Kanem (historical region) (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kanem_(historical_region)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TCD-1465",
-      "TCD-1466",
-      "TCD-5581"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1900-09-05",
-   "what": "The Military Territory of Chad is set up after the defeat of Rabih az-Zubayr, joining the land France holds south of Lake Chad",
-   "source": {
-    "title": "French Chad (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Chad"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "TCD-1472",
-      "TCD-1474",
-      "TCD-1484",
-      "TCD-1485",
-      "TCD-1486",
-      "TCD-1487",
-      "TCD-1488",
-      "TCD-4858",
-      "TCD-5583",
-      "neukamerun-logone-oriental",
-      "neukamerun-mayo-kebbi-est",
-      "neukamerun-tandjile"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1900-04-22",
-   "what": "France beats Rabih az-Zubayr at Kousséri and takes over his lands on the Chari; Fort-Lamy is founded",
-   "source": {
-    "title": "Battle of Kousséri (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Kousséri"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TCD-5580",
-      "TCD-1464",
-      "TCD-4857"
-     ],
-     "owner": null
     }
    ]
   },
