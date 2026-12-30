@@ -1,6 +1,6 @@
 {
  "family": "Portugal",
- "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Before their treaty borders (1885 to 1891), Angola and Guinea are drawn as the land Portugal actually held, growing with each treaty; the rest of today's countries is left not reviewed until the African states there are drawn. Mozambique is in its own family. Not drawn yet: Ziguinchor (Portuguese until 1888, in today's Senegal), São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
+ "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Before its treaty borders (1885 to 1891), Guinea is drawn as the land Portugal actually held, growing with each treaty; the rest of today's country is left not reviewed until the African states there are drawn. Angola and Mozambique are in their own families. Not drawn yet: Ziguinchor (Portuguese until 1888, in today's Senegal), São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
  "reviewed": [
   {
    "pieces": [
@@ -18,24 +18,12 @@
   },
   {
    "pieces": [
-    "AGO-1880",
-    "AGO-1877",
-    "AGO-1878",
-    "AGO-1879",
-    "AGO-1887",
     "GNB-771",
     "GNB-769",
     "GNB-5500"
    ],
    "from": 1822,
-   "why": "The land Portugal held in Africa in 1822: Luanda and the Cuanza valley, Benguela, Cacheu and Bissau (rough, from the 1885 Petermann map)"
-  },
-  {
-   "pieces": [
-    "AGO-1893"
-   ],
-   "from": 1840,
-   "why": "Moçâmedes, founded in 1840"
+   "why": "The land Portugal held in Africa in 1822: Cacheu and Bissau (rough, from the 1885 Petermann map)"
   },
   {
    "pieces": [
@@ -46,20 +34,6 @@
   },
   {
    "pieces": [
-    "AGO-1885",
-    "AGO-1882",
-    "AGO-1881",
-    "AGO-1876"
-   ],
-   "from": 1885,
-   "why": "Cabinda and the north of Angola, Portuguese by the 1885 Treaty of Simulambuco and the 1885 convention with the Congo"
-  },
-  {
-   "pieces": [
-    "AGO-1891",
-    "AGO-1889",
-    "AGO-1890",
-    "AGO-1886",
     "GNB-772",
     "GNB-776",
     "GNB-777",
@@ -67,15 +41,14 @@
     "GNB-778"
    ],
    "from": 1886,
-   "why": "The south of Angola and the whole of Portuguese Guinea, Portuguese by the 1886 conventions with Germany and France"
+   "why": "The whole of Portuguese Guinea, Portuguese by the 1886 convention with France"
   },
   {
    "pieces": [
-    "AGO",
     "GNB"
    ],
    "from": 1891,
-   "why": "Angola and Portuguese Guinea within today's borders, fixed by the 1891 treaties (Angola's border with Barotseland was settled by the 1905 award, its border with South West Africa by the 1926 agreement: both moved only a little)"
+   "why": "Portuguese Guinea within today's borders"
   }
  ],
  "changes": [
@@ -100,30 +73,6 @@
       "url": "https://en.wikipedia.org/wiki/Portuguese_Macau"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Macau_on_the_globe_(Macau_centered_with_inset).svg"
-    }
-   ]
-  },
-  {
-   "date": "1975-11-11",
-   "what": "Angola, with Cabinda, becomes independent",
-   "source": {
-    "title": "Angola (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Angola"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Angola_(orthographic_projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "AGO"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
    ]
   },
@@ -282,138 +231,6 @@
    ]
   },
   {
-   "date": "1891-06-11",
-   "what": "The Anglo-Portuguese Treaty gives Portugal the interior of Mozambique and the east of Angola, ending Portugal's claim to the land between them (the Pink Map)",
-   "source": {
-    "title": "Anglo-Portuguese Treaty of 1891 (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Portuguese_Treaty_of_1891"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mapa_Cor-de-Rosa.svg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "AGO-1880",
-      "AGO-1877",
-      "AGO-1878",
-      "AGO-1879",
-      "AGO-1887",
-      "AGO-1893",
-      "AGO-1885",
-      "AGO-1882",
-      "AGO-1881",
-      "AGO-1876",
-      "AGO-1891",
-      "AGO-1889",
-      "AGO-1890",
-      "AGO-1886",
-      "AGO-1874",
-      "AGO-1875"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Mapa_Cor-de-Rosa.svg"
-    },
-    {
-     "pieces": [
-      "AGO-1892",
-      "AGO-1888"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1891-05-25",
-   "what": "A treaty with the Congo Free State gives Portugal the Lunda country, in the north-east of Angola",
-   "source": {
-    "title": "Angola–Democratic Republic of the Congo border (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Angola–Democratic_Republic_of_the_Congo_border"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mapa_Cor-de-Rosa.svg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "AGO-1880",
-      "AGO-1877",
-      "AGO-1878",
-      "AGO-1879",
-      "AGO-1887",
-      "AGO-1893",
-      "AGO-1885",
-      "AGO-1882",
-      "AGO-1881",
-      "AGO-1876",
-      "AGO-1891",
-      "AGO-1889",
-      "AGO-1890",
-      "AGO-1886"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Mapa_Cor-de-Rosa.svg"
-    },
-    {
-     "pieces": [
-      "AGO-1874",
-      "AGO-1875"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1886-12-30",
-   "what": "A convention with Germany fixes the southern border of Angola on the Kunene and the northern border of Mozambique on the Rovuma",
-   "source": {
-    "title": "Pink Map (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Pink_Map"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mapa_Cor-de-Rosa.svg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "AGO-1880",
-      "AGO-1877",
-      "AGO-1878",
-      "AGO-1879",
-      "AGO-1887",
-      "AGO-1893",
-      "AGO-1885",
-      "AGO-1882",
-      "AGO-1881",
-      "AGO-1876"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "AGO-1891",
-      "AGO-1889",
-      "AGO-1890",
-      "AGO-1886"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1886-05-12",
    "what": "A convention with France fixes the borders of Portuguese Guinea; Portugal gives up Ziguinchor and the Casamance",
    "source": {
@@ -451,79 +268,6 @@
    ]
   },
   {
-   "date": "1885-02-14",
-   "what": "A convention with the International Association of the Congo gives Portugal the south bank of the lower Congo and the land east to the Kwango",
-   "source": {
-    "title": "Angola–Democratic Republic of the Congo border (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Angola–Democratic_Republic_of_the_Congo_border"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "AGO-1880",
-      "AGO-1877",
-      "AGO-1878",
-      "AGO-1879",
-      "AGO-1887",
-      "AGO-1893",
-      "AGO-1885"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "AGO-1882",
-      "AGO-1881",
-      "AGO-1876"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1885-02-01",
-   "what": "By the Treaty of Simulambuco the princes of Cabinda place their land under Portuguese protection",
-   "source": {
-    "title": "Treaty of Simulambuco (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Simulambuco"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "AGO-1880",
-      "AGO-1877",
-      "AGO-1878",
-      "AGO-1879",
-      "AGO-1887",
-      "AGO-1893"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "AGO-1885"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1870-04-21",
    "what": "President Grant's arbitration gives Bolama to Portugal, against Britain's claim",
    "source": {
@@ -550,40 +294,6 @@
     {
      "pieces": [
       "GNB-770"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1840-08-13",
-   "what": "Portugal founds Moçâmedes, on the coast south of Benguela",
-   "source": {
-    "title": "Moçâmedes (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mo%C3%A7%C3%A2medes"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "AGO-1880",
-      "AGO-1877",
-      "AGO-1878",
-      "AGO-1879",
-      "AGO-1887"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Angola",
-     "source": {
-      "title": "Portuguese Angola (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Angola"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "AGO-1893"
      ],
      "owner": null
     }
