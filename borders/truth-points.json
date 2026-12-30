@@ -1174,45 +1174,6 @@
    "why": "Independent since 7 August 1960"
   },
   {
-   "place": "Bangui",
-   "lonLat": [
-    18.56,
-    4.37
-   ],
-   "years": [
-    1903,
-    1959
-   ],
-   "realm": "Ubangi-Shari",
-   "why": "French until 1960"
-  },
-  {
-   "place": "Bangui",
-   "lonLat": [
-    18.56,
-    4.37
-   ],
-   "years": [
-    1900,
-    1902
-   ],
-   "realm": "French Congo",
-   "why": "Part of French Congo until Ubangi-Shari was set up at the end of 1903"
-  },
-  {
-   "place": "Bangui",
-   "lonLat": [
-    18.56,
-    4.37
-   ],
-   "years": [
-    1960,
-    2026
-   ],
-   "realm": "Central African Republic",
-   "why": "Independent since 13 August 1960"
-  },
-  {
    "place": "Atar",
    "lonLat": [
     -13.05,
@@ -2944,54 +2905,6 @@
      "by": "France"
     }
    ]
-  },
-  {
-   "place": "Berbérati",
-   "lonLat": [
-    15.79,
-    4.26
-   ],
-   "years": [
-    1911,
-    1919
-   ],
-   "realm": "Kamerun",
-   "why": "In Neukamerun, German from 1911 until the Treaty of Versailles, retaken by France in 1914",
-   "heldBy": [
-    {
-     "years": [
-      1914,
-      1919
-     ],
-     "by": "France"
-    }
-   ]
-  },
-  {
-   "place": "Berbérati",
-   "lonLat": [
-    15.79,
-    4.26
-   ],
-   "years": [
-    1903,
-    1910
-   ],
-   "realm": "French Congo",
-   "why": "The Upper Sangha was part of Middle Congo"
-  },
-  {
-   "place": "Berbérati",
-   "lonLat": [
-    15.79,
-    4.26
-   ],
-   "years": [
-    1900,
-    1902
-   ],
-   "realm": "French Congo",
-   "why": "Part of French Congo until 1903"
   },
   {
    "place": "Casablanca",
@@ -150844,58 +150757,6 @@
    ]
   },
   {
-   "place": "Berbérati",
-   "lonLat": [
-    15.79,
-    4.26
-   ],
-   "years": [
-    1920,
-    1938
-   ],
-   "realm": "French Congo",
-   "why": "The Upper Sangha was part of Middle Congo until 1939"
-  },
-  {
-   "place": "Berbérati",
-   "lonLat": [
-    15.79,
-    4.26
-   ],
-   "years": [
-    1939,
-    1959
-   ],
-   "realm": "Ubangi-Shari",
-   "why": "Moved from Middle Congo in 1939"
-  },
-  {
-   "place": "Mbaïki",
-   "lonLat": [
-    17.95,
-    3.9
-   ],
-   "years": [
-    1920,
-    1932
-   ],
-   "realm": "French Congo",
-   "why": "The Lobaye was part of Middle Congo until the end of 1932"
-  },
-  {
-   "place": "Mbaïki",
-   "lonLat": [
-    17.95,
-    3.9
-   ],
-   "years": [
-    1933,
-    1959
-   ],
-   "realm": "Ubangi-Shari",
-   "why": "Moved from Middle Congo in 1933"
-  },
-  {
    "place": "Diosso (1815)",
    "lonLat": [
     11.85,
@@ -168554,7 +168415,16 @@
     1910
    ],
    "realm": "Dar al-Kuti",
-   "why": "In Dar Runga"
+   "why": "In Dar Runga",
+   "heldBy": [
+    {
+     "years": [
+      1897,
+      1910
+     ],
+     "by": "France"
+    }
+   ]
   },
   {
    "place": "Haraze (1911)",
@@ -170509,6 +170379,3745 @@
       1980
      ],
      "by": "Libya"
+    }
+   ]
+  },
+  {
+   "place": "Bangui (1815)",
+   "lonLat": [
+    18.56,
+    4.37
+   ],
+   "years": [
+    1815,
+    1888
+   ],
+   "realm": "Ngbaka Ma’bo and Mbati",
+   "why": "Founded in June 1889"
+  },
+  {
+   "place": "Bangui (1889)",
+   "lonLat": [
+    18.56,
+    4.37
+   ],
+   "years": [
+    1889,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "Founded in June 1889"
+  },
+  {
+   "place": "Bangui (1903)",
+   "lonLat": [
+    18.56,
+    4.37
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Founded in June 1889"
+  },
+  {
+   "place": "Bangui (1960)",
+   "lonLat": [
+    18.56,
+    4.37
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "Founded in June 1889"
+  },
+  {
+   "place": "Mbaïki (1815)",
+   "lonLat": [
+    17.99,
+    3.87
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Ngbaka Ma’bo and Mbati",
+   "why": "In Middle Congo until 1932, German from 1911 to the First World War"
+  },
+  {
+   "place": "Mbaïki (1905)",
+   "lonLat": [
+    17.99,
+    3.87
+   ],
+   "years": [
+    1905,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In Middle Congo until 1932, German from 1911 to the First World War"
+  },
+  {
+   "place": "Mbaïki (1911)",
+   "lonLat": [
+    17.99,
+    3.87
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In Middle Congo until 1932, German from 1911 to the First World War",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Mbaïki (1920)",
+   "lonLat": [
+    17.99,
+    3.87
+   ],
+   "years": [
+    1920,
+    1932
+   ],
+   "realm": "French Congo",
+   "why": "In Middle Congo until 1932, German from 1911 to the First World War"
+  },
+  {
+   "place": "Mbaïki (1933)",
+   "lonLat": [
+    17.99,
+    3.87
+   ],
+   "years": [
+    1933,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In Middle Congo until 1932, German from 1911 to the First World War"
+  },
+  {
+   "place": "Mbaïki (1960)",
+   "lonLat": [
+    17.99,
+    3.87
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In Middle Congo until 1932, German from 1911 to the First World War"
+  },
+  {
+   "place": "Mongoumba (1815)",
+   "lonLat": [
+    18.59,
+    3.64
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Aka and Enyele",
+   "why": "South of the Lobaye River, never German"
+  },
+  {
+   "place": "Mongoumba (1905)",
+   "lonLat": [
+    18.59,
+    3.64
+   ],
+   "years": [
+    1905,
+    1932
+   ],
+   "realm": "French Congo",
+   "why": "South of the Lobaye River, never German"
+  },
+  {
+   "place": "Mongoumba (1933)",
+   "lonLat": [
+    18.59,
+    3.64
+   ],
+   "years": [
+    1933,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "South of the Lobaye River, never German"
+  },
+  {
+   "place": "Mongoumba (1960)",
+   "lonLat": [
+    18.59,
+    3.64
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "South of the Lobaye River, never German"
+  },
+  {
+   "place": "Boda (1815)",
+   "lonLat": [
+    17.47,
+    4.32
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Ngbaka Ma’bo and Mbati",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boda (1909)",
+   "lonLat": [
+    17.47,
+    4.32
+   ],
+   "years": [
+    1909,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boda (1911)",
+   "lonLat": [
+    17.47,
+    4.32
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Boda (1920)",
+   "lonLat": [
+    17.47,
+    4.32
+   ],
+   "years": [
+    1920,
+    1932
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boda (1933)",
+   "lonLat": [
+    17.47,
+    4.32
+   ],
+   "years": [
+    1933,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boda (1960)",
+   "lonLat": [
+    17.47,
+    4.32
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Nola (1815)",
+   "lonLat": [
+    16.05,
+    3.53
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Pomo and Sangha-Sangha",
+   "why": "On the Sangha, retaken from Germany in October 1914"
+  },
+  {
+   "place": "Nola (1893)",
+   "lonLat": [
+    16.05,
+    3.53
+   ],
+   "years": [
+    1893,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "On the Sangha, retaken from Germany in October 1914"
+  },
+  {
+   "place": "Nola (1911)",
+   "lonLat": [
+    16.05,
+    3.53
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "On the Sangha, retaken from Germany in October 1914",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Nola (1920)",
+   "lonLat": [
+    16.05,
+    3.53
+   ],
+   "years": [
+    1920,
+    1938
+   ],
+   "realm": "French Congo",
+   "why": "On the Sangha, retaken from Germany in October 1914"
+  },
+  {
+   "place": "Nola (1939)",
+   "lonLat": [
+    16.05,
+    3.53
+   ],
+   "years": [
+    1939,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "On the Sangha, retaken from Germany in October 1914"
+  },
+  {
+   "place": "Nola (1960)",
+   "lonLat": [
+    16.05,
+    3.53
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "On the Sangha, retaken from Germany in October 1914",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Bayanga (1815)",
+   "lonLat": [
+    16.28,
+    2.92
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Pomo and Sangha-Sangha",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bayanga (1893)",
+   "lonLat": [
+    16.28,
+    2.92
+   ],
+   "years": [
+    1893,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bayanga (1911)",
+   "lonLat": [
+    16.28,
+    2.92
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bayanga (1920)",
+   "lonLat": [
+    16.28,
+    2.92
+   ],
+   "years": [
+    1920,
+    1938
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bayanga (1939)",
+   "lonLat": [
+    16.28,
+    2.92
+   ],
+   "years": [
+    1939,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bayanga (1960)",
+   "lonLat": [
+    16.28,
+    2.92
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Berbérati (1815)",
+   "lonLat": [
+    15.79,
+    4.26
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In Middle Congo until 1939, German from 1911 to the First World War"
+  },
+  {
+   "place": "Berbérati (1893)",
+   "lonLat": [
+    15.79,
+    4.26
+   ],
+   "years": [
+    1893,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In Middle Congo until 1939, German from 1911 to the First World War"
+  },
+  {
+   "place": "Berbérati (1911)",
+   "lonLat": [
+    15.79,
+    4.26
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In Middle Congo until 1939, German from 1911 to the First World War",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Berbérati (1920)",
+   "lonLat": [
+    15.79,
+    4.26
+   ],
+   "years": [
+    1920,
+    1938
+   ],
+   "realm": "French Congo",
+   "why": "In Middle Congo until 1939, German from 1911 to the First World War"
+  },
+  {
+   "place": "Berbérati (1939)",
+   "lonLat": [
+    15.79,
+    4.26
+   ],
+   "years": [
+    1939,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In Middle Congo until 1939, German from 1911 to the First World War"
+  },
+  {
+   "place": "Berbérati (1960)",
+   "lonLat": [
+    15.79,
+    4.26
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In Middle Congo until 1939, German from 1911 to the First World War",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Carnot (1815)",
+   "lonLat": [
+    15.87,
+    4.94
+   ],
+   "years": [
+    1815,
+    1893
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Carnot (1894)",
+   "lonLat": [
+    15.87,
+    4.94
+   ],
+   "years": [
+    1894,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Carnot (1911)",
+   "lonLat": [
+    15.87,
+    4.94
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Carnot (1920)",
+   "lonLat": [
+    15.87,
+    4.94
+   ],
+   "years": [
+    1920,
+    1938
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Carnot (1939)",
+   "lonLat": [
+    15.87,
+    4.94
+   ],
+   "years": [
+    1939,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Carnot (1960)",
+   "lonLat": [
+    15.87,
+    4.94
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Gamboula (1815)",
+   "lonLat": [
+    15.14,
+    4.12
+   ],
+   "years": [
+    1815,
+    1892
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Gamboula (1893)",
+   "lonLat": [
+    15.14,
+    4.12
+   ],
+   "years": [
+    1893,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Gamboula (1911)",
+   "lonLat": [
+    15.14,
+    4.12
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Gamboula (1920)",
+   "lonLat": [
+    15.14,
+    4.12
+   ],
+   "years": [
+    1920,
+    1938
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Gamboula (1939)",
+   "lonLat": [
+    15.14,
+    4.12
+   ],
+   "years": [
+    1939,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Gamboula (1960)",
+   "lonLat": [
+    15.14,
+    4.12
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Bouar (1815)",
+   "lonLat": [
+    15.6,
+    5.94
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In Middle Congo until 1928"
+  },
+  {
+   "place": "Bouar (1909)",
+   "lonLat": [
+    15.6,
+    5.94
+   ],
+   "years": [
+    1909,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In Middle Congo until 1928"
+  },
+  {
+   "place": "Bouar (1911)",
+   "lonLat": [
+    15.6,
+    5.94
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In Middle Congo until 1928",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bouar (1920)",
+   "lonLat": [
+    15.6,
+    5.94
+   ],
+   "years": [
+    1920,
+    1927
+   ],
+   "realm": "French Congo",
+   "why": "In Middle Congo until 1928"
+  },
+  {
+   "place": "Bouar (1928)",
+   "lonLat": [
+    15.6,
+    5.94
+   ],
+   "years": [
+    1928,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In Middle Congo until 1928"
+  },
+  {
+   "place": "Bouar (1960)",
+   "lonLat": [
+    15.6,
+    5.94
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In Middle Congo until 1928",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    },
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Baboua (1815)",
+   "lonLat": [
+    14.82,
+    5.78
+   ],
+   "years": [
+    1815,
+    1906
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baboua (1907)",
+   "lonLat": [
+    14.82,
+    5.78
+   ],
+   "years": [
+    1907,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baboua (1911)",
+   "lonLat": [
+    14.82,
+    5.78
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Baboua (1920)",
+   "lonLat": [
+    14.82,
+    5.78
+   ],
+   "years": [
+    1920,
+    1927
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baboua (1928)",
+   "lonLat": [
+    14.82,
+    5.78
+   ],
+   "years": [
+    1928,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baboua (1960)",
+   "lonLat": [
+    14.82,
+    5.78
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Baoro (1815)",
+   "lonLat": [
+    15.97,
+    5.67
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baoro (1909)",
+   "lonLat": [
+    15.97,
+    5.67
+   ],
+   "years": [
+    1909,
+    1910
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baoro (1911)",
+   "lonLat": [
+    15.97,
+    5.67
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Baoro (1920)",
+   "lonLat": [
+    15.97,
+    5.67
+   ],
+   "years": [
+    1920,
+    1927
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baoro (1928)",
+   "lonLat": [
+    15.97,
+    5.67
+   ],
+   "years": [
+    1928,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Baoro (1960)",
+   "lonLat": [
+    15.97,
+    5.67
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    },
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Bozoum (1815)",
+   "lonLat": [
+    16.38,
+    6.32
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "Retaken from Germany on 15 October 1914"
+  },
+  {
+   "place": "Bozoum (1909)",
+   "lonLat": [
+    16.38,
+    6.32
+   ],
+   "years": [
+    1909,
+    1910
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Retaken from Germany on 15 October 1914"
+  },
+  {
+   "place": "Bozoum (1911)",
+   "lonLat": [
+    16.38,
+    6.32
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "Retaken from Germany on 15 October 1914",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bozoum (1920)",
+   "lonLat": [
+    16.38,
+    6.32
+   ],
+   "years": [
+    1920,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Retaken from Germany on 15 October 1914"
+  },
+  {
+   "place": "Bozoum (1960)",
+   "lonLat": [
+    16.38,
+    6.32
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "Retaken from Germany on 15 October 1914",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    },
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Bocaranga (1815)",
+   "lonLat": [
+    15.65,
+    6.99
+   ],
+   "years": [
+    1815,
+    1920
+   ],
+   "realm": "Mbum",
+   "why": "No French or German post found before the 1920s"
+  },
+  {
+   "place": "Bocaranga (1921)",
+   "lonLat": [
+    15.65,
+    6.99
+   ],
+   "years": [
+    1921,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "No French or German post found before the 1920s"
+  },
+  {
+   "place": "Bocaranga (1960)",
+   "lonLat": [
+    15.65,
+    6.99
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "No French or German post found before the 1920s",
+   "heldBy": [
+    {
+     "years": [
+      2016,
+      2024
+     ],
+     "by": "3R"
+    }
+   ]
+  },
+  {
+   "place": "Paoua (1815)",
+   "lonLat": [
+    16.43,
+    7.25
+   ],
+   "years": [
+    1815,
+    1920
+   ],
+   "realm": "Sara",
+   "why": "No French or German post found before the 1920s"
+  },
+  {
+   "place": "Paoua (1921)",
+   "lonLat": [
+    16.43,
+    7.25
+   ],
+   "years": [
+    1921,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "No French or German post found before the 1920s"
+  },
+  {
+   "place": "Paoua (1960)",
+   "lonLat": [
+    16.43,
+    7.25
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "No French or German post found before the 1920s",
+   "heldBy": [
+    {
+     "years": [
+      2006,
+      2011
+     ],
+     "by": "APRD"
+    },
+    {
+     "years": [
+      2014,
+      2017
+     ],
+     "by": "Revolution and Justice"
+    }
+   ]
+  },
+  {
+   "place": "Bossangoa (1815)",
+   "lonLat": [
+    17.45,
+    6.49
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossangoa (1905)",
+   "lonLat": [
+    17.45,
+    6.49
+   ],
+   "years": [
+    1905,
+    1910
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossangoa (1911)",
+   "lonLat": [
+    17.45,
+    6.49
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bossangoa (1920)",
+   "lonLat": [
+    17.45,
+    6.49
+   ],
+   "years": [
+    1920,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossangoa (1960)",
+   "lonLat": [
+    17.45,
+    6.49
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    },
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Bouca (1815)",
+   "lonLat": [
+    18.27,
+    6.51
+   ],
+   "years": [
+    1815,
+    1904
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "East of the land ceded to Germany"
+  },
+  {
+   "place": "Bouca (1905)",
+   "lonLat": [
+    18.27,
+    6.51
+   ],
+   "years": [
+    1905,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "East of the land ceded to Germany"
+  },
+  {
+   "place": "Bouca (1960)",
+   "lonLat": [
+    18.27,
+    6.51
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "East of the land ceded to Germany",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2014,
+      2015
+     ],
+     "by": "Anti-balaka"
+    }
+   ]
+  },
+  {
+   "place": "Batangafo (1815)",
+   "lonLat": [
+    18.28,
+    7.3
+   ],
+   "years": [
+    1815,
+    1906
+   ],
+   "realm": "Sara",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Batangafo (1907)",
+   "lonLat": [
+    18.28,
+    7.3
+   ],
+   "years": [
+    1907,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Batangafo (1960)",
+   "lonLat": [
+    18.28,
+    7.3
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2015,
+      2020
+     ],
+     "by": "Central African Patriotic Movement (MPC)"
+    }
+   ]
+  },
+  {
+   "place": "Kabo (1815)",
+   "lonLat": [
+    18.62,
+    7.7
+   ],
+   "years": [
+    1815,
+    1906
+   ],
+   "realm": "Sara",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kabo (1907)",
+   "lonLat": [
+    18.62,
+    7.7
+   ],
+   "years": [
+    1907,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kabo (1960)",
+   "lonLat": [
+    18.62,
+    7.7
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2015,
+      2020
+     ],
+     "by": "Central African Patriotic Movement (MPC)"
+    }
+   ]
+  },
+  {
+   "place": "Markounda (1815)",
+   "lonLat": [
+    16.95,
+    7.62
+   ],
+   "years": [
+    1815,
+    1920
+   ],
+   "realm": "Sara",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Markounda (1921)",
+   "lonLat": [
+    16.95,
+    7.62
+   ],
+   "years": [
+    1921,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Markounda (1960)",
+   "lonLat": [
+    16.95,
+    7.62
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2006,
+      2011
+     ],
+     "by": "APRD"
+    },
+    {
+     "years": [
+      2014,
+      2017
+     ],
+     "by": "Revolution and Justice"
+    }
+   ]
+  },
+  {
+   "place": "Kaga-Bandoro (1815)",
+   "lonLat": [
+    19.18,
+    6.99
+   ],
+   "years": [
+    1815,
+    1896
+   ],
+   "realm": "Manja",
+   "why": "Fort-Crampel, founded in 1897"
+  },
+  {
+   "place": "Kaga-Bandoro (1897)",
+   "lonLat": [
+    19.18,
+    6.99
+   ],
+   "years": [
+    1897,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "Fort-Crampel, founded in 1897"
+  },
+  {
+   "place": "Kaga-Bandoro (1903)",
+   "lonLat": [
+    19.18,
+    6.99
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Fort-Crampel, founded in 1897"
+  },
+  {
+   "place": "Kaga-Bandoro (1960)",
+   "lonLat": [
+    19.18,
+    6.99
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "Fort-Crampel, founded in 1897",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2015,
+      2020
+     ],
+     "by": "Central African Patriotic Movement (MPC)"
+    }
+   ]
+  },
+  {
+   "place": "Mbrès (1815)",
+   "lonLat": [
+    19.8,
+    6.67
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Mbrès (1912)",
+   "lonLat": [
+    19.8,
+    6.67
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Mbrès (1960)",
+   "lonLat": [
+    19.8,
+    6.67
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2015,
+      2020
+     ],
+     "by": "Central African Patriotic Movement (MPC)"
+    }
+   ]
+  },
+  {
+   "place": "Sibut (1815)",
+   "lonLat": [
+    19.09,
+    5.72
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Manja",
+   "why": "Fort-Sibut, founded in 1896"
+  },
+  {
+   "place": "Sibut (1896)",
+   "lonLat": [
+    19.09,
+    5.72
+   ],
+   "years": [
+    1896,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "Fort-Sibut, founded in 1896"
+  },
+  {
+   "place": "Sibut (1903)",
+   "lonLat": [
+    19.09,
+    5.72
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Fort-Sibut, founded in 1896"
+  },
+  {
+   "place": "Sibut (1960)",
+   "lonLat": [
+    19.09,
+    5.72
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "Fort-Sibut, founded in 1896",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    }
+   ]
+  },
+  {
+   "place": "Dekoa (1815)",
+   "lonLat": [
+    19.07,
+    6.32
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Manja",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Dekoa (1896)",
+   "lonLat": [
+    19.07,
+    6.32
+   ],
+   "years": [
+    1896,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Dekoa (1903)",
+   "lonLat": [
+    19.07,
+    6.32
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Dekoa (1960)",
+   "lonLat": [
+    19.07,
+    6.32
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2002,
+      2002
+     ],
+     "by": "Bozizé’s rebels"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    }
+   ]
+  },
+  {
+   "place": "Possel (1815)",
+   "lonLat": [
+    19.25,
+    5.02
+   ],
+   "years": [
+    1815,
+    1890
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Possel (1891)",
+   "lonLat": [
+    19.25,
+    5.02
+   ],
+   "years": [
+    1891,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Possel (1903)",
+   "lonLat": [
+    19.25,
+    5.02
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Possel (1960)",
+   "lonLat": [
+    19.25,
+    5.02
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Damara (1815)",
+   "lonLat": [
+    18.7,
+    4.96
+   ],
+   "years": [
+    1815,
+    1905
+   ],
+   "realm": "Manja",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Damara (1906)",
+   "lonLat": [
+    18.7,
+    4.96
+   ],
+   "years": [
+    1906,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Damara (1960)",
+   "lonLat": [
+    18.7,
+    4.96
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossembélé (1815)",
+   "lonLat": [
+    17.63,
+    5.27
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossembélé (1909)",
+   "lonLat": [
+    17.63,
+    5.27
+   ],
+   "years": [
+    1909,
+    1910
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossembélé (1911)",
+   "lonLat": [
+    17.63,
+    5.27
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bossembélé (1920)",
+   "lonLat": [
+    17.63,
+    5.27
+   ],
+   "years": [
+    1920,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bossembélé (1960)",
+   "lonLat": [
+    17.63,
+    5.27
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2014
+     ],
+     "by": "Anti-balaka"
+    },
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Boali (1815)",
+   "lonLat": [
+    18.1,
+    4.8
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Gbaya and Kako",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boali (1909)",
+   "lonLat": [
+    18.1,
+    4.8
+   ],
+   "years": [
+    1909,
+    1910
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boali (1911)",
+   "lonLat": [
+    18.1,
+    4.8
+   ],
+   "years": [
+    1911,
+    1919
+   ],
+   "realm": "Kamerun",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1914,
+      1919
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Boali (1920)",
+   "lonLat": [
+    18.1,
+    4.8
+   ],
+   "years": [
+    1920,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Boali (1960)",
+   "lonLat": [
+    18.1,
+    4.8
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2014
+     ],
+     "by": "Anti-balaka"
+    },
+    {
+     "years": [
+      2020,
+      2020
+     ],
+     "by": "Coalition of Patriots for Change"
+    }
+   ]
+  },
+  {
+   "place": "Bambari (1815)",
+   "lonLat": [
+    20.67,
+    5.77
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bambari (1909)",
+   "lonLat": [
+    20.67,
+    5.77
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bambari (1960)",
+   "lonLat": [
+    20.67,
+    5.77
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Ippy (1815)",
+   "lonLat": [
+    21.2,
+    6.25
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Ippy (1912)",
+   "lonLat": [
+    21.2,
+    6.25
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Ippy (1960)",
+   "lonLat": [
+    21.2,
+    6.25
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2016
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    },
+    {
+     "years": [
+      2017,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Bakala (1815)",
+   "lonLat": [
+    20.4,
+    6.2
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bakala (1912)",
+   "lonLat": [
+    20.4,
+    6.2
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bakala (1960)",
+   "lonLat": [
+    20.4,
+    6.2
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2016
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    },
+    {
+     "years": [
+      2017,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Grimari (1815)",
+   "lonLat": [
+    20.05,
+    5.73
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Grimari (1909)",
+   "lonLat": [
+    20.05,
+    5.73
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Grimari (1960)",
+   "lonLat": [
+    20.05,
+    5.73
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Kouango (1815)",
+   "lonLat": [
+    19.98,
+    4.99
+   ],
+   "years": [
+    1815,
+    1891
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kouango (1892)",
+   "lonLat": [
+    19.98,
+    4.99
+   ],
+   "years": [
+    1892,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kouango (1903)",
+   "lonLat": [
+    19.98,
+    4.99
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kouango (1960)",
+   "lonLat": [
+    19.98,
+    4.99
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Mobaye (1815)",
+   "lonLat": [
+    21.18,
+    4.32
+   ],
+   "years": [
+    1815,
+    1890
+   ],
+   "realm": "Ngbandi",
+   "why": "A French post since August 1891"
+  },
+  {
+   "place": "Mobaye (1891)",
+   "lonLat": [
+    21.18,
+    4.32
+   ],
+   "years": [
+    1891,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "A French post since August 1891"
+  },
+  {
+   "place": "Mobaye (1903)",
+   "lonLat": [
+    21.18,
+    4.32
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "A French post since August 1891"
+  },
+  {
+   "place": "Mobaye (1960)",
+   "lonLat": [
+    21.18,
+    4.32
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "A French post since August 1891",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2020
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Alindao (1815)",
+   "lonLat": [
+    21.21,
+    5.03
+   ],
+   "years": [
+    1815,
+    1907
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Alindao (1908)",
+   "lonLat": [
+    21.21,
+    5.03
+   ],
+   "years": [
+    1908,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Alindao (1960)",
+   "lonLat": [
+    21.21,
+    5.03
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2020
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Kembé (1815)",
+   "lonLat": [
+    21.89,
+    4.62
+   ],
+   "years": [
+    1815,
+    1890
+   ],
+   "realm": "Ngbandi",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kembé (1891)",
+   "lonLat": [
+    21.89,
+    4.62
+   ],
+   "years": [
+    1891,
+    1902
+   ],
+   "realm": "French Congo",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kembé (1903)",
+   "lonLat": [
+    21.89,
+    4.62
+   ],
+   "years": [
+    1903,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Kembé (1960)",
+   "lonLat": [
+    21.89,
+    4.62
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2020
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Bangassou (1815)",
+   "lonLat": [
+    22.82,
+    4.74
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Nzakara Kingdom",
+   "why": "The capital of the Nzakara king",
+   "heldBy": [
+    {
+     "years": [
+      1890,
+      1893
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1894,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bangassou (1909)",
+   "lonLat": [
+    22.82,
+    4.74
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "The capital of the Nzakara king"
+  },
+  {
+   "place": "Bangassou (1960)",
+   "lonLat": [
+    22.82,
+    4.74
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "The capital of the Nzakara king"
+  },
+  {
+   "place": "Bakouma (1815)",
+   "lonLat": [
+    22.78,
+    5.7
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Nzakara Kingdom",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1890,
+      1893
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1894,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bakouma (1909)",
+   "lonLat": [
+    22.78,
+    5.7
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bakouma (1960)",
+   "lonLat": [
+    22.78,
+    5.7
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Rafaï (1815)",
+   "lonLat": [
+    23.93,
+    4.97
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Zande kingdoms",
+   "why": "The seat of a sultan of the Bandia clan",
+   "heldBy": [
+    {
+     "years": [
+      1892,
+      1894
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1895,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Rafaï (1909)",
+   "lonLat": [
+    23.93,
+    4.97
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "The seat of a sultan of the Bandia clan"
+  },
+  {
+   "place": "Rafaï (1960)",
+   "lonLat": [
+    23.93,
+    4.97
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "The seat of a sultan of the Bandia clan"
+  },
+  {
+   "place": "Zémio (1815)",
+   "lonLat": [
+    25.13,
+    5.03
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Zande kingdoms",
+   "why": "The seat of a Zande sultan",
+   "heldBy": [
+    {
+     "years": [
+      1892,
+      1894
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1895,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Zémio (1909)",
+   "lonLat": [
+    25.13,
+    5.03
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "The seat of a Zande sultan"
+  },
+  {
+   "place": "Zémio (1960)",
+   "lonLat": [
+    25.13,
+    5.03
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "The seat of a Zande sultan",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2023
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Mboki (1815)",
+   "lonLat": [
+    25.96,
+    5.32
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Zande kingdoms",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1892,
+      1894
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1895,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Mboki (1909)",
+   "lonLat": [
+    25.96,
+    5.32
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Mboki (1960)",
+   "lonLat": [
+    25.96,
+    5.32
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2023
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    }
+   ]
+  },
+  {
+   "place": "Obo (1815)",
+   "lonLat": [
+    26.49,
+    5.4
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Zande kingdoms",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1892,
+      1894
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1895,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Obo (1909)",
+   "lonLat": [
+    26.49,
+    5.4
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Obo (1960)",
+   "lonLat": [
+    26.49,
+    5.4
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Djéma (1815)",
+   "lonLat": [
+    25.32,
+    6.05
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Fertit peoples",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Djéma (1912)",
+   "lonLat": [
+    25.32,
+    6.05
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Djéma (1960)",
+   "lonLat": [
+    25.32,
+    6.05
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bambouti (1815)",
+   "lonLat": [
+    27.2,
+    5.4
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Zande kingdoms",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1892,
+      1894
+     ],
+     "by": "Congo Free State"
+    },
+    {
+     "years": [
+      1895,
+      1908
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bambouti (1909)",
+   "lonLat": [
+    27.2,
+    5.4
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bambouti (1960)",
+   "lonLat": [
+    27.2,
+    5.4
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2017,
+      2022
+     ],
+     "by": "Union for Peace in the Central African Republic (UPC)"
+    },
+    {
+     "years": [
+      2023,
+      2025
+     ],
+     "by": "Azande Ani Kpi Gbe"
+    }
+   ]
+  },
+  {
+   "place": "Bria (1815)",
+   "lonLat": [
+    21.99,
+    6.54
+   ],
+   "years": [
+    1815,
+    1908
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bria (1909)",
+   "lonLat": [
+    21.99,
+    6.54
+   ],
+   "years": [
+    1909,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bria (1960)",
+   "lonLat": [
+    21.99,
+    6.54
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Yalinga (1815)",
+   "lonLat": [
+    23.26,
+    6.51
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Fertit peoples",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Yalinga (1912)",
+   "lonLat": [
+    23.26,
+    6.51
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Yalinga (1960)",
+   "lonLat": [
+    23.26,
+    6.51
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Ouadda (1815)",
+   "lonLat": [
+    22.4,
+    8.07
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Fertit peoples",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Ouadda (1912)",
+   "lonLat": [
+    22.4,
+    8.07
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Ouadda (1960)",
+   "lonLat": [
+    22.4,
+    8.07
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2006,
+      2011
+     ],
+     "by": "UFDR"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2023
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Sam Ouandja (1815)",
+   "lonLat": [
+    23.2,
+    8.4
+   ],
+   "years": [
+    1815,
+    1911
+   ],
+   "realm": "Fertit peoples",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Sam Ouandja (1912)",
+   "lonLat": [
+    23.2,
+    8.4
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Sam Ouandja (1960)",
+   "lonLat": [
+    23.2,
+    8.4
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2006,
+      2011
+     ],
+     "by": "UFDR"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2023
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Ndélé (1815)",
+   "lonLat": [
+    20.65,
+    8.41
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Banda",
+   "why": "The capital of Dar al-Kuti"
+  },
+  {
+   "place": "Ndélé (1896)",
+   "lonLat": [
+    20.65,
+    8.41
+   ],
+   "years": [
+    1896,
+    1910
+   ],
+   "realm": "Dar al-Kuti",
+   "why": "The capital of Dar al-Kuti",
+   "heldBy": [
+    {
+     "years": [
+      1897,
+      1910
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Ndélé (1911)",
+   "lonLat": [
+    20.65,
+    8.41
+   ],
+   "years": [
+    1911,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "The capital of Dar al-Kuti"
+  },
+  {
+   "place": "Ndélé (1960)",
+   "lonLat": [
+    20.65,
+    8.41
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "The capital of Dar al-Kuti",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Bamingui (1815)",
+   "lonLat": [
+    20.18,
+    7.56
+   ],
+   "years": [
+    1815,
+    1895
+   ],
+   "realm": "Banda",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bamingui (1896)",
+   "lonLat": [
+    20.18,
+    7.56
+   ],
+   "years": [
+    1896,
+    1910
+   ],
+   "realm": "Dar al-Kuti",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      1897,
+      1910
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Bamingui (1911)",
+   "lonLat": [
+    20.18,
+    7.56
+   ],
+   "years": [
+    1911,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Bamingui (1960)",
+   "lonLat": [
+    20.18,
+    7.56
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Birao (1815)",
+   "lonLat": [
+    22.78,
+    10.28
+   ],
+   "years": [
+    1815,
+    1912
+   ],
+   "realm": "Kara, Gula and Yulu",
+   "why": "Land of the Kara"
+  },
+  {
+   "place": "Birao (1913)",
+   "lonLat": [
+    22.78,
+    10.28
+   ],
+   "years": [
+    1913,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Land of the Kara"
+  },
+  {
+   "place": "Birao (1960)",
+   "lonLat": [
+    22.78,
+    10.28
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "Land of the Kara",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2018
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    },
+    {
+     "years": [
+      2019,
+      2021
+     ],
+     "by": "Movement of Central African Liberators for Justice (MLCJ)"
+    }
+   ]
+  },
+  {
+   "place": "Ouanda Djallé (1815)",
+   "lonLat": [
+    22.8,
+    8.9
+   ],
+   "years": [
+    1815,
+    1909
+   ],
+   "realm": "Kara, Gula and Yulu",
+   "why": "The last fortress of Dar al-Kuti"
+  },
+  {
+   "place": "Ouanda Djallé (1910)",
+   "lonLat": [
+    22.8,
+    8.9
+   ],
+   "years": [
+    1910,
+    1911
+   ],
+   "realm": "Dar al-Kuti",
+   "why": "The last fortress of Dar al-Kuti"
+  },
+  {
+   "place": "Ouanda Djallé (1912)",
+   "lonLat": [
+    22.8,
+    8.9
+   ],
+   "years": [
+    1912,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "The last fortress of Dar al-Kuti"
+  },
+  {
+   "place": "Ouanda Djallé (1960)",
+   "lonLat": [
+    22.8,
+    8.9
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "The last fortress of Dar al-Kuti",
+   "heldBy": [
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2021
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Tiringoulou (1815)",
+   "lonLat": [
+    22.15,
+    9.57
+   ],
+   "years": [
+    1815,
+    1912
+   ],
+   "realm": "Kara, Gula and Yulu",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Tiringoulou (1913)",
+   "lonLat": [
+    22.15,
+    9.57
+   ],
+   "years": [
+    1913,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "In today’s Central African Republic"
+  },
+  {
+   "place": "Tiringoulou (1960)",
+   "lonLat": [
+    22.15,
+    9.57
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "In today’s Central African Republic",
+   "heldBy": [
+    {
+     "years": [
+      2006,
+      2011
+     ],
+     "by": "UFDR"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2023
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
+    }
+   ]
+  },
+  {
+   "place": "Akoursoulbak (1815)",
+   "lonLat": [
+    20.7,
+    8.95
+   ],
+   "years": [
+    1815,
+    1829
+   ],
+   "realm": "Banda",
+   "why": "Near the first capital of Dar al-Kuti"
+  },
+  {
+   "place": "Akoursoulbak (1830)",
+   "lonLat": [
+    20.7,
+    8.95
+   ],
+   "years": [
+    1830,
+    1889
+   ],
+   "realm": "Dar Runga",
+   "why": "Near the first capital of Dar al-Kuti"
+  },
+  {
+   "place": "Akoursoulbak (1890)",
+   "lonLat": [
+    20.7,
+    8.95
+   ],
+   "years": [
+    1890,
+    1910
+   ],
+   "realm": "Dar al-Kuti",
+   "why": "Near the first capital of Dar al-Kuti",
+   "heldBy": [
+    {
+     "years": [
+      1897,
+      1910
+     ],
+     "by": "France"
+    }
+   ]
+  },
+  {
+   "place": "Akoursoulbak (1911)",
+   "lonLat": [
+    20.7,
+    8.95
+   ],
+   "years": [
+    1911,
+    1959
+   ],
+   "realm": "Ubangi-Shari",
+   "why": "Near the first capital of Dar al-Kuti"
+  },
+  {
+   "place": "Akoursoulbak (1960)",
+   "lonLat": [
+    20.7,
+    8.95
+   ],
+   "years": [
+    1960,
+    2026
+   ],
+   "realm": "Central African Republic",
+   "why": "Near the first capital of Dar al-Kuti",
+   "heldBy": [
+    {
+     "years": [
+      2009,
+      2011
+     ],
+     "by": "CPJP"
+    },
+    {
+     "years": [
+      2012,
+      2012
+     ],
+     "by": "Séléka"
+    },
+    {
+     "years": [
+      2014,
+      2020
+     ],
+     "by": "Popular Front for the Rebirth of the Central African Republic (FPRC)"
     }
    ]
   }
