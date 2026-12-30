@@ -33,7 +33,6 @@
     "NER",
     "BFA",
     "CIV",
-    "CAF",
     "MRT",
     "TGO",
     "MDG"
@@ -210,29 +209,6 @@
      "source": {
       "title": "Mali Federation (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-13",
-   "what": "The Central African Republic becomes independent",
-   "source": {
-    "title": "Central African Republic (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Central_African_Republic"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Central African Republic (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "CAF"
-     ],
-     "owner": "France",
-     "territory": "Ubangi-Shari",
-     "source": {
-      "title": "Ubangi-Shari (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
      }
     }
    ]
@@ -1428,29 +1404,6 @@
    ]
   },
   {
-   "date": "1939-09-30",
-   "what": "The Upper Sangha (Berbérati, Carnot and Nola) passes from Middle Congo to Ubangi-Shari",
-   "source": {
-    "title": "Haute-Sangha, circonscription (Archives nationales d’outre-mer)",
-    "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Haute-Sangha,+Circonscription+(R%C3%A9publique+centrafricaine)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "CAF-801",
-      "CAF-802"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "Haute-Sangha, circonscription (Archives nationales d’outre-mer)",
-      "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Haute-Sangha,+Circonscription+(R%C3%A9publique+centrafricaine)"
-     }
-    }
-   ]
-  },
-  {
    "date": "1939-06-29",
    "what": "Turkey annexes Hatay State",
    "source": {
@@ -1574,29 +1527,6 @@
       "MRT-2783"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1933-01-01",
-   "what": "The Lobaye passes from Middle Congo to Ubangi-Shari",
-   "source": {
-    "title": "Lobaye, circonscription (Archives nationales d’outre-mer)",
-    "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Lobaye,+Circonscription+(R%C3%A9publique+centrafricaine)"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "CAF-795",
-      "neukamerun-lobaye"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "Lobaye, circonscription (Archives nationales d’outre-mer)",
-      "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Lobaye,+Circonscription+(R%C3%A9publique+centrafricaine)"
-     }
     }
    ]
   },
@@ -1864,32 +1794,6 @@
        "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
       }
      }
-    },
-    {
-     "pieces": [
-      "CAF-805",
-      "CAF-802",
-      "CAF-804",
-      "CAF-801",
-      "neukamerun-lobaye",
-      "neukamerun-ombella-m-poko",
-      "neukamerun-ouham"
-     ],
-     "owner": "Germany",
-     "territory": "Kamerun",
-     "source": {
-      "title": "Neukamerun (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Neukamerun"
-     },
-     "hatch": {
-      "by": "France",
-      "since": "1914-09-30",
-      "note": "Neukamerun, ceded to Germany in 1911, retaken by French troops from the autumn of 1914",
-      "source": {
-       "title": "Neukamerun (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Neukamerun"
-      }
-     }
     }
    ]
   },
@@ -2063,34 +1967,6 @@
    ]
   },
   {
-   "date": "1914-09-30",
-   "what": "French troops take back Neukamerun, ceded to Germany in 1911",
-   "source": {
-    "title": "Kamerun campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kamerun_campaign"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "CAF-805",
-      "CAF-802",
-      "CAF-804",
-      "CAF-801",
-      "neukamerun-lobaye",
-      "neukamerun-ombella-m-poko",
-      "neukamerun-ouham"
-     ],
-     "owner": "Germany",
-     "territory": "Kamerun",
-     "source": {
-      "title": "Neukamerun (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Neukamerun"
-     }
-    }
-   ]
-  },
-  {
    "date": "1914-08-26",
    "what": "The Germans in Togoland surrender to British and French troops",
    "source": {
@@ -2223,45 +2099,6 @@
    ]
   },
   {
-   "date": "1911-11-04",
-   "what": "By the Morocco–Congo Treaty, after the Agadir Crisis, France cedes Neukamerun to Germany",
-   "source": {
-    "title": "Morocco–Congo Treaty (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Morocco–Congo_Treaty"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "CAF-805",
-      "CAF-804",
-      "neukamerun-ombella-m-poko",
-      "neukamerun-ouham"
-     ],
-     "owner": "France",
-     "territory": "Ubangi-Shari",
-     "source": {
-      "title": "Ubangi-Shari (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
-     }
-    },
-    {
-     "pieces": [
-      "CAF-801",
-      "CAF-802",
-      "neukamerun-lobaye"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "Haute-Sangha, circonscription (Archives nationales d’outre-mer)",
-      "url": "https://anom.archivesnationales.culture.gouv.fr/geo.php?lieu=Haute-Sangha,+Circonscription+(R%C3%A9publique+centrafricaine)"
-     }
-    }
-   ],
-   "map": "https://commons.wikimedia.org/wiki/File:Cameroon_border_changes.svg"
-  },
-  {
    "date": "1909-01-09",
    "what": "Colonel Gouraud's column takes Atar and conquers the Adrar of Mauritania",
    "source": {
@@ -2360,43 +2197,6 @@
       "NER-800"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1903-12-29",
-   "what": "French Congo is divided into the colonies of Gabon and Middle Congo and the territory of Ubangi-Shari",
-   "source": {
-    "title": "French Congo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Congo"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "CAF-1460",
-      "CAF-4856",
-      "CAF-794",
-      "CAF-806",
-      "CAF-807",
-      "CAF-808",
-      "CAF-809",
-      "CAF-810",
-      "CAF-812",
-      "CAF-866",
-      "CAF-867",
-      "CAF-868",
-      "CAF-805",
-      "CAF-804",
-      "neukamerun-ombella-m-poko",
-      "neukamerun-ouham"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "French Congo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Congo"
-     }
     }
    ]
   },
@@ -2764,37 +2564,6 @@
    ]
   },
   {
-   "date": "1894-07-13",
-   "what": "The Upper Ubangi is made a territory of its own, and a convention with the Congo Free State fixes its border on the Mbomou (August 1894)",
-   "source": {
-    "title": "Ubangi-Shari (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ubangi-Shari"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "CAF-794",
-      "CAF-801",
-      "CAF-802",
-      "CAF-804",
-      "CAF-805",
-      "CAF-806",
-      "CAF-807",
-      "CAF-808",
-      "CAF-809",
-      "CAF-810",
-      "CAF-812",
-      "CAF-866",
-      "CAF-867",
-      "CAF-868",
-      "neukamerun-ouham"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1893-12-16",
    "what": "A French flotilla reaches Timbuktu; Colonel Joffre's column arrives in February 1894",
    "source": {
@@ -2975,27 +2744,6 @@
     {
      "pieces": [
       "MLI-2810"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1889-06-26",
-   "what": "The post of Bangui is founded on the Ubangi",
-   "source": {
-    "title": "Bangui (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bangui"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "CAF-1460",
-      "CAF-4856",
-      "CAF-795",
-      "neukamerun-lobaye",
-      "neukamerun-ombella-m-poko"
      ],
      "owner": null
     }

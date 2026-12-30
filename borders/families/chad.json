@@ -1779,6 +1779,15 @@
      "source": {
       "title": "Dar el-Kouti (Wikipédia, in French)",
       "url": "https://fr.wikipedia.org/wiki/Dar_el-Kouti_(sultanat)"
+     },
+     "hatch": {
+      "by": "France",
+      "since": "1897-08-28",
+      "note": "Under French protection by the treaty that Émile Gentil signed with Muhammad al-Sanusi on 28 August 1897. He went on ruling and raiding for slaves until French soldiers killed him in 1911",
+      "source": {
+       "title": "Dar al Kuti (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Dar_al_Kuti"
+      }
      }
     }
    ]
@@ -2304,6 +2313,27 @@
      "source": {
       "title": "Sultanate of Bagirmi (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sultanate_of_Bagirmi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-08-28",
+   "what": "Dar al-Kuti signs a treaty of protection with France",
+   "source": {
+    "title": "Dar al Kuti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dar_al_Kuti"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "td-runga"
+     ],
+     "owner": "Dar al-Kuti",
+     "source": {
+      "title": "Dar el-Kouti (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Dar_el-Kouti_(sultanat)"
      }
     }
    ]
