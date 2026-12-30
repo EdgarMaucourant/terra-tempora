@@ -1,0 +1,597 @@
+{
+ "family": "Equatorial Guinea",
+ "note": "Equatorial Guinea within today’s borders, walked back from 2026 to 1815. Spanish rule is drawn where Spain had a post, a mission or settlers, not over all the land that treaties gave it. France held the coast from the Campo to the Benito from about 1884 until it handed Bata over in July 1901. Inland Río Muni was left to the Fang until the posts of 1915 and of 1926 to 1927. The British navy left Clarence in 1834, but the British settlement, run by John Beecroft, stayed until Spain came back in 1843, so it is drawn as British until then. Lines between peoples and around the first posts are rough. Not drawn: Corisco, Elobey Grande and Elobey Chico, and Mbanié, Cocotiers and Conga, too small for the map. Gabon has held Mbanié since 1972. The International Court of Justice gave it to Equatorial Guinea in 2025, and the two countries agreed in July 2026 on how to carry that out. Not drawn either: the rising of the Bubi of Balachá (June and July 1910), the Fang risings of 1915 to 1925, and the soldiers and civilians from Kamerun interned from 1916.",
+ "reviewed": [
+  {
+   "pieces": [
+    "GNQ-1467",
+    "GNQ-1468",
+    "GNQ-1469",
+    "GNQ-1470",
+    "GNQ-1471",
+    "GNQ-1478",
+    "GNQ-1479",
+    "gq-bata",
+    "gq-clarence",
+    "gq-concepcion",
+    "gq-mitong",
+    "gq-mongomo",
+    "gq-niefang",
+    "gq-sancarlos",
+    "gq-sanjuan"
+   ],
+   "from": 1815,
+   "why": "Equatorial Guinea, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1968-10-12",
+   "what": "Spanish Guinea becomes independent as Equatorial Guinea",
+   "source": {
+    "title": "Equatorial Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Equatorial_Guinea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1467",
+      "GNQ-1468",
+      "GNQ-1469",
+      "GNQ-1470",
+      "GNQ-1471",
+      "GNQ-1478",
+      "GNQ-1479",
+      "gq-bata",
+      "gq-clarence",
+      "gq-concepcion",
+      "gq-mitong",
+      "gq-mongomo",
+      "gq-niefang",
+      "gq-sancarlos",
+      "gq-sanjuan"
+     ],
+     "owner": "Spain",
+     "territory": "Spanish Guinea",
+     "source": {
+      "title": "Spanish Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1939-04-01",
+   "what": "Franco declares the Spanish Civil War over",
+   "source": {
+    "title": "Spanish Civil War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Spanish_Civil_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1467",
+      "GNQ-1478",
+      "GNQ-1479",
+      "gq-clarence",
+      "gq-concepcion",
+      "gq-sancarlos"
+     ],
+     "owner": "Spain",
+     "territory": "Spanish Guinea",
+     "source": {
+      "title": "Spanish Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Guinea"
+     },
+     "hatch": {
+      "by": "Nationalist Spain",
+      "since": "1936-09-19",
+      "note": "Held by the Nationalists under Franco from 19 September 1936, when the Colonial Guard took over in Santa Isabel",
+      "source": {
+       "title": "1936 uprising in Spanish Guinea (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1936_uprising_in_Spanish_Guinea"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "GNQ-1468",
+      "GNQ-1469",
+      "GNQ-1470",
+      "GNQ-1471",
+      "gq-bata",
+      "gq-mitong",
+      "gq-mongomo",
+      "gq-niefang",
+      "gq-sanjuan"
+     ],
+     "owner": "Spain",
+     "territory": "Spanish Guinea",
+     "source": {
+      "title": "Spanish Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Guinea"
+     },
+     "hatch": {
+      "by": "Nationalist Spain",
+      "since": "1936-10-14",
+      "note": "Held by the Nationalists under Franco from 14 October 1936, when troops from the Canary Islands landed at Bata",
+      "source": {
+       "title": "1936 uprising in Spanish Guinea (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/1936_uprising_in_Spanish_Guinea"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1936-10-14",
+   "what": "The Ciudad de Mahón shells Bata and lands Nationalist troops, who take Río Muni",
+   "source": {
+    "title": "1936 uprising in Spanish Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1936_uprising_in_Spanish_Guinea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1468",
+      "GNQ-1469",
+      "GNQ-1470",
+      "GNQ-1471",
+      "gq-bata",
+      "gq-mitong",
+      "gq-mongomo",
+      "gq-niefang",
+      "gq-sanjuan"
+     ],
+     "owner": "Spain",
+     "territory": "Spanish Guinea",
+     "source": {
+      "title": "Spanish Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1936-09-19",
+   "what": "The Colonial Guard brings Fernando Po over to Franco",
+   "source": {
+    "title": "1936 uprising in Spanish Guinea (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/1936_uprising_in_Spanish_Guinea"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1467",
+      "GNQ-1478",
+      "GNQ-1479",
+      "gq-clarence",
+      "gq-concepcion",
+      "gq-sancarlos"
+     ],
+     "owner": "Spain",
+     "territory": "Spanish Guinea",
+     "source": {
+      "title": "Spanish Guinea (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Guinea"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1926-12-31",
+   "what": "The Colonial Guard, on the march since May 1926, sets up some twelve posts in the south and east of Río Muni (1926 and 1927, rough day and line)",
+   "source": {
+    "title": "Julián Ayala (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Julián_Ayala"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1468",
+      "GNQ-1471",
+      "gq-mitong"
+     ],
+     "owner": "Fang",
+     "source": {
+      "title": "Fang people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fang_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-06-01",
+   "what": "With war in Kamerun next door, Governor Barrera sets up posts at Mikomeseng and along the borders (May and June 1915, rough line)",
+   "source": {
+    "title": "Hispania Nova, on the occupation of Río Muni (UC3M)",
+    "url": "https://e-revistas.uc3m.es/index.php/HISPNOV/en/article/download/2000/961/1589"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1469",
+      "GNQ-1470",
+      "gq-mongomo",
+      "gq-niefang"
+     ],
+     "owner": "Fang",
+     "source": {
+      "title": "Fang people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fang_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-07-03",
+   "what": "King Sas Ebuera, who held the centre and south of Fernando Po, dies a prisoner in Santa Isabel, and the next king has no power of his own",
+   "source": {
+    "title": "Historia de Guinea Ecuatorial (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Guinea_Ecuatorial"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1479"
+     ],
+     "owner": "Bubi Kingdom",
+     "source": {
+      "title": "Bubi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-07-21",
+   "what": "France hands Bata over to Spain, as the Treaty of Paris of 1900 says",
+   "source": {
+    "title": "Memorias de África: Guinea (Fernando el Africano)",
+    "url": "https://fernandoelafricano.blogspot.com/2014/03/memorias-de-africa-guinea_21.html"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gq-bata"
+     ],
+     "owner": "France",
+     "territory": "French Congo",
+     "source": {
+      "title": "La cuestión del Muni, un enfrentamiento entre Francia y España en el siglo XIX (ResearchGate)",
+      "url": "https://www.researchgate.net/publication/376710512_La_cuestion_del_Muni_un_enfrentamiento_entre_Francia_y_Espana_en_el_siglo_XIX"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-01-15",
+   "what": "Spanish missionaries settle at Concepción Bay (January 1888, rough line)",
+   "source": {
+    "title": "Hispania, vol. LXVII, 2007 (CSIC)",
+    "url": "https://hispania.revistas.csic.es/index.php/hispania/article/download/52/52"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gq-concepcion"
+     ],
+     "owner": "Bubi Kingdom",
+     "source": {
+      "title": "Bubi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-01-15",
+   "what": "Spanish missionaries settle at Batete, above San Carlos Bay (January 1887, rough line)",
+   "source": {
+    "title": "Hispania, vol. LXVII, 2007 (CSIC)",
+    "url": "https://hispania.revistas.csic.es/index.php/hispania/article/download/52/52"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gq-sancarlos"
+     ],
+     "owner": "Bubi Kingdom",
+     "source": {
+      "title": "Bubi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-06-29",
+   "what": "Gabon and the Congo are put under one commissioner general, Brazza",
+   "source": {
+    "title": "French Congo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Congo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gq-bata"
+     ],
+     "owner": "France",
+     "territory": "French Gabon",
+     "source": {
+      "title": "French Congo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Congo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-08-15",
+   "what": "Spanish missionaries land on Annobón to keep Germany out, and their superior is made governor (August 1885, rough day)",
+   "source": {
+    "title": "Annobón (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Annobón"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1467"
+     ],
+     "owner": "Annobón",
+     "source": {
+      "title": "Annobón (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Annobón"
+     },
+     "hatch": {
+      "by": "Spain",
+      "since": "1843-03-22",
+      "rough": true,
+      "note": "Claimed by Spain since 1778. On 22 March 1843 Lerena named a governor from among the islanders and sailed on. They went on ruling themselves until missionaries came to stay in 1885",
+      "source": {
+       "title": "Guinea española (Wikipedia, in Spanish)",
+       "url": "https://es.wikipedia.org/wiki/Guinea_española"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-07-01",
+   "what": "Villages around Cape San Juan and the mouth of the Muni sign treaties with Spain (1885, rough day and line)",
+   "source": {
+    "title": "Historia de Guinea Ecuatorial (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Guinea_Ecuatorial"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gq-sanjuan"
+     ],
+     "owner": "Benga and Seke",
+     "source": {
+      "title": "Benga people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Benga_people"
+     },
+     "hatch": {
+      "by": "Spain",
+      "since": "1858-07-23",
+      "rough": true,
+      "note": "On 23 July 1858 the chiefs of Cape San Juan, Corisco and Elobey accepted Spanish rule under Governor Chacón. A garrison sat on Corisco, later on Elobey Chico, but not on the mainland",
+      "source": {
+       "title": "Guinea española (Wikipedia, in Spanish)",
+       "url": "https://es.wikipedia.org/wiki/Guinea_española"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-01-01",
+   "what": "The Fang push the Bujeba and Balengue back to the coast (about 1885, rough line)",
+   "source": {
+    "title": "Bata (Guinea Ecuatorial) (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Bata_(Guinea_Ecuatorial)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1470",
+      "gq-mitong"
+     ],
+     "owner": "Bujeba and Balengue",
+     "source": {
+      "title": "Kwasio people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwasio_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-07-01",
+   "what": "A Spanish mission opens at Banapá, and planters and officials move up the slopes behind Santa Isabel (1884, rough day and line)",
+   "source": {
+    "title": "Hispania, vol. LXVII, 2007 (CSIC)",
+    "url": "https://hispania.revistas.csic.es/index.php/hispania/article/download/52/52"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1478"
+     ],
+     "owner": "Bubi Kingdom",
+     "source": {
+      "title": "Bubi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1884-01-01",
+   "what": "France signs up chiefs on the coast and sets up posts at Bata and on the Benito and the Campo (from 1883 and 1884, rough day). Spain claims the same coast",
+   "source": {
+    "title": "La cuestión del Muni, un enfrentamiento entre Francia y España en el siglo XIX (ResearchGate)",
+    "url": "https://www.researchgate.net/publication/376710512_La_cuestion_del_Muni_un_enfrentamiento_entre_Francia_y_Espana_en_el_siglo_XIX"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gq-bata"
+     ],
+     "owner": "Ndowe",
+     "source": {
+      "title": "Kombe people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kombe_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-01-01",
+   "what": "Moka brings the Bubi clans under one king (about 1875, rough day)",
+   "source": {
+    "title": "Historia de Guinea Ecuatorial (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Historia_de_Guinea_Ecuatorial"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1478",
+      "GNQ-1479",
+      "gq-concepcion",
+      "gq-sancarlos"
+     ],
+     "owner": "Bubi",
+     "source": {
+      "title": "Bubi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-07-23",
+   "what": "Governor Chacón has the chiefs of Cape San Juan, Corisco and Elobey accept Spanish rule",
+   "source": {
+    "title": "Guinea española (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Guinea_española"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gq-sanjuan"
+     ],
+     "owner": "Benga and Seke",
+     "source": {
+      "title": "Benga people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Benga_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-07-01",
+   "what": "The Fang spread west and south through the forest (middle of the 19th century, rough day and line)",
+   "source": {
+    "title": "Fang people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fang_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1468",
+      "gq-niefang"
+     ],
+     "owner": "Bujeba and Balengue",
+     "source": {
+      "title": "Kwasio people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kwasio_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-03-22",
+   "what": "Lerena names a governor on Annobón",
+   "source": {
+    "title": "Guinea española (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Guinea_española"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GNQ-1467"
+     ],
+     "owner": "Annobón",
+     "source": {
+      "title": "Annobón (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Annobón"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-02-27",
+   "what": "Juan José Lerena raises the Spanish flag at Clarence, which becomes Santa Isabel",
+   "source": {
+    "title": "Guinea española (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Guinea_española"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gq-clarence"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Fernando Po",
+     "source": {
+      "title": "Ocupación británica de Fernando Poo (Wikipedia, in Spanish)",
+      "url": "https://es.wikipedia.org/wiki/Ocupación_británica_de_Fernando_Poo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1827-12-25",
+   "what": "Captain Owen founds Clarence, a British base against the slave trade",
+   "source": {
+    "title": "Ocupación británica de Fernando Poo (Wikipedia, in Spanish)",
+    "url": "https://es.wikipedia.org/wiki/Ocupación_británica_de_Fernando_Poo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gq-clarence"
+     ],
+     "owner": "Bubi",
+     "source": {
+      "title": "Bubi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bubi_people"
+     }
+    }
+   ]
+  }
+ ]
+}
