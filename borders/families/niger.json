@@ -1,0 +1,1338 @@
+{
+ "family": "Niger",
+ "note": "Niger within today’s borders, walked back from 2026 to 1815. French rule is drawn where France had a post or had beaten the people who lived there, not over all the land that treaties gave it from 1890 on. Damagaram is drawn as a state of its own, though it long paid tribute to Bornu, while the Mounio, whose rulers Bornu named, is drawn as Bornu until 1874. Say, Torodi and the land of Konni are drawn under the Sokoto Caliphate, of which Gwandu was the western half. Lines between peoples and small states are rough, and so are many dates between 1898 and 1913. Not drawn: the villages exchanged with Burkina Faso in 2015 and 2016 and the islands shared out with Benin in 2005, too small for this map; the Zarma rising of 1905 and 1906 and the revolt of the Kel Ataram in 1916, both over within the year; the Tuareg rebels of 1990 to 1995, for whom no held area was found; the fighters of al-Qaeda’s branch west of the river and those around Lake Chad, who raid but are not known to hold a clear area; Libya’s claim to the far north.",
+ "reviewed": [
+  {
+   "pieces": [
+    "NER-4859",
+    "NER-796",
+    "NER-800",
+    "NER-91",
+    "NER-92",
+    "NER-93",
+    "NER-94",
+    "NER-95",
+    "ne-abalak",
+    "ne-air",
+    "ne-banibangou",
+    "ne-boboye",
+    "ne-dakoro",
+    "ne-diffa",
+    "ne-djado",
+    "ne-doutchi",
+    "ne-filingue",
+    "ne-fleuve",
+    "ne-gaya",
+    "ne-goure",
+    "ne-kawar",
+    "ne-konni",
+    "ne-lac",
+    "ne-madaoua",
+    "ne-magaria",
+    "ne-maine",
+    "ne-makalondi",
+    "ne-ngourti",
+    "ne-nguigmi",
+    "ne-nord",
+    "ne-say",
+    "ne-tamesna",
+    "ne-tamgak",
+    "ne-tanout",
+    "ne-tenere",
+    "ne-tera",
+    "ne-tesker",
+    "ne-tessaoua",
+    "ne-tibiri",
+    "ne-tillia",
+    "ne-torodi"
+   ],
+   "from": 1815,
+   "why": "Niger, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2024-07-26",
+   "what": "The Islamic State has taken over much of the countryside along the border with Mali (about 2024, rough day)",
+   "source": {
+    "title": "Islamist insurgency in Niger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Islamist_insurgency_in_Niger"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-banibangou",
+      "ne-tillia"
+     ],
+     "owner": "Niger",
+     "source": {
+      "title": "Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2009-05-15",
+   "what": "The rebels of the Aïr agree to a ceasefire (May 2009, rough day)",
+   "source": {
+    "title": "Tuareg rebellion (2007–2009) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2007–2009)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-tamgak"
+     ],
+     "owner": "Niger",
+     "source": {
+      "title": "Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Niger"
+     },
+     "hatch": {
+      "by": "Niger Movement for Justice",
+      "since": "2007-06-22",
+      "rough": true,
+      "note": "Tuareg rebels had their bases in these mountains. They overran the army post of Tezirzaït in June 2007, and the people of Iférouane fled. A ceasefire came in May 2009 (rough area)",
+      "source": {
+       "title": "Tuareg rebellion (2007–2009) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2007–2009)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2007-06-22",
+   "what": "Tuareg rebels overrun the army post of Tezirzaït, in the Aïr",
+   "source": {
+    "title": "Tuareg rebellion (2007–2009) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2007–2009)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-tamgak"
+     ],
+     "owner": "Niger",
+     "source": {
+      "title": "Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1960-08-03",
+   "what": "Niger becomes independent",
+   "source": {
+    "title": "Niger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Niger"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NER-4859",
+      "NER-796",
+      "NER-800",
+      "NER-91",
+      "NER-92",
+      "NER-93",
+      "NER-94",
+      "NER-95",
+      "ne-abalak",
+      "ne-air",
+      "ne-banibangou",
+      "ne-boboye",
+      "ne-dakoro",
+      "ne-diffa",
+      "ne-djado",
+      "ne-doutchi",
+      "ne-filingue",
+      "ne-fleuve",
+      "ne-gaya",
+      "ne-goure",
+      "ne-kawar",
+      "ne-konni",
+      "ne-lac",
+      "ne-madaoua",
+      "ne-magaria",
+      "ne-maine",
+      "ne-makalondi",
+      "ne-ngourti",
+      "ne-nguigmi",
+      "ne-nord",
+      "ne-say",
+      "ne-tamesna",
+      "ne-tamgak",
+      "ne-tanout",
+      "ne-tenere",
+      "ne-tera",
+      "ne-tesker",
+      "ne-tessaoua",
+      "ne-tibiri",
+      "ne-tillia",
+      "ne-torodi"
+     ],
+     "owner": "France",
+     "territory": "Colony of Niger",
+     "source": {
+      "title": "Colony of Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1927-01-01",
+   "what": "Say and Téra are moved from Upper Volta to Niger",
+   "source": {
+    "title": "Colonie du Niger (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Colonie_du_Niger"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-makalondi",
+      "ne-say",
+      "ne-tera",
+      "ne-torodi"
+     ],
+     "owner": "France",
+     "territory": "French Upper Volta",
+     "source": {
+      "title": "French Upper Volta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1919-03-01",
+   "what": "Upper Volta becomes a colony of its own, with Say and Téra",
+   "source": {
+    "title": "French Upper Volta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-makalondi",
+      "ne-say",
+      "ne-tera",
+      "ne-torodi"
+     ],
+     "owner": "France",
+     "territory": "Upper Senegal and Niger",
+     "source": {
+      "title": "Upper Senegal and Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1918-03-01",
+   "what": "The last of Kaocen’s men are driven out of the Aïr (about March 1918, rough day)",
+   "source": {
+    "title": "Kaocen revolt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kaocen_revolt"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-air",
+      "ne-tamgak"
+     ],
+     "owner": "France",
+     "territory": "Colony of Niger",
+     "source": {
+      "title": "Colony of Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
+     },
+     "hatch": {
+      "by": "Kaocen’s rebels",
+      "since": "1916-12-17",
+      "rough": true,
+      "note": "After losing Agadez, Kaocen held on in the mountains. The last rebels were driven out about March 1918 (rough last day)",
+      "source": {
+       "title": "Kaocen revolt (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kaocen_revolt"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1917-03-03",
+   "what": "A French column relieves the garrison of Agadez",
+   "source": {
+    "title": "Kaocen revolt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kaocen_revolt"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NER-800"
+     ],
+     "owner": "France",
+     "territory": "Colony of Niger",
+     "source": {
+      "title": "Colony of Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
+     },
+     "hatch": {
+      "by": "Kaocen’s rebels",
+      "since": "1916-12-17",
+      "note": "The Tuareg leader Kaocen, sent by the Senussi, held the town of Agadez, In-Gall and the Aïr. The French garrison held out in its fort until a column from Zinder came on 3 March 1917",
+      "source": {
+       "title": "Kaocen revolt (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kaocen_revolt"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-12-17",
+   "what": "Kaocen besieges the French in Agadez and rises with the Tuareg of the Aïr",
+   "source": {
+    "title": "Kaocen revolt (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kaocen_revolt"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-800",
+      "ne-air",
+      "ne-tamgak"
+     ],
+     "owner": "France",
+     "territory": "Colony of Niger",
+     "source": {
+      "title": "Colony of Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-07-01",
+   "what": "French troops finish the occupation of Djado (1913, rough day)",
+   "source": {
+    "title": "Djado (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Djado"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-djado"
+     ],
+     "owner": "Teda",
+     "source": {
+      "title": "Tubu people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tubu_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-01-01",
+   "what": "The Military Territory of Niger is split off from Upper Senegal and Niger",
+   "source": {
+    "title": "Colony of Niger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-4859",
+      "NER-796",
+      "NER-800",
+      "NER-91",
+      "NER-92",
+      "NER-93",
+      "NER-94",
+      "NER-95",
+      "ne-abalak",
+      "ne-air",
+      "ne-banibangou",
+      "ne-boboye",
+      "ne-dakoro",
+      "ne-diffa",
+      "ne-doutchi",
+      "ne-filingue",
+      "ne-fleuve",
+      "ne-gaya",
+      "ne-goure",
+      "ne-kawar",
+      "ne-konni",
+      "ne-lac",
+      "ne-madaoua",
+      "ne-magaria",
+      "ne-maine",
+      "ne-ngourti",
+      "ne-nguigmi",
+      "ne-nord",
+      "ne-tamesna",
+      "ne-tamgak",
+      "ne-tanout",
+      "ne-tenere",
+      "ne-tesker",
+      "ne-tessaoua",
+      "ne-tibiri",
+      "ne-tillia"
+     ],
+     "owner": "France",
+     "territory": "Upper Senegal and Niger",
+     "source": {
+      "title": "Upper Senegal and Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1907-03-02",
+   "what": "Say is moved from Dahomey to Upper Senegal and Niger",
+   "source": {
+    "title": "Say, Niger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Say,_Niger"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-makalondi",
+      "ne-say",
+      "ne-torodi"
+     ],
+     "owner": "France",
+     "territory": "French Dahomey",
+     "source": {
+      "title": "French Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-10-01",
+   "what": "A French column under Major Gadel occupies Bilma (autumn of 1906, rough day)",
+   "source": {
+    "title": "Kaouar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kaouar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-kawar"
+     ],
+     "owner": "Kawar",
+     "source": {
+      "title": "Kaouar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kaouar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-07-01",
+   "what": "France sets up a lasting post at Agadez and patrols the Aïr and the desert around it (1906, rough day)",
+   "source": {
+    "title": "Sultanate of Agadez (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Agadez"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-air",
+      "ne-tamgak",
+      "ne-tenere"
+     ],
+     "owner": "Kel Owey",
+     "source": {
+      "title": "Kel Owey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Owey"
+     }
+    },
+    {
+     "pieces": [
+      "ne-tamesna"
+     ],
+     "owner": "Kel Ayr",
+     "source": {
+      "title": "Kel Ayr (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Ayr"
+     }
+    },
+    {
+     "pieces": [
+      "ne-nord"
+     ],
+     "owner": "Kel Ahaggar",
+     "source": {
+      "title": "Kel Ahaggar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Ahaggar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1906-05-29",
+   "what": "A new Franco-British convention moves the border south, to beyond Magaria",
+   "source": {
+    "title": "Niger–Nigeria border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Niger–Nigeria_border"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-magaria"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Northern Nigeria Protectorate",
+     "source": {
+      "title": "Northern Nigeria Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1905-02-01",
+   "what": "French rule spreads over the north of Lake Chad and the steppe behind it (about 1905, rough day)",
+   "source": {
+    "title": "Ouled Slimane people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ouled_Slimane_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "NER-796",
+      "ne-tesker"
+     ],
+     "owner": "Daza",
+     "source": {
+      "title": "Daza (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Daza_(peuple)"
+     }
+    },
+    {
+     "pieces": [
+      "ne-lac"
+     ],
+     "owner": "Buduma and Kuri",
+     "source": {
+      "title": "Buduma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Buduma_people"
+     }
+    },
+    {
+     "pieces": [
+      "ne-ngourti"
+     ],
+     "owner": "Awlad Sulayman",
+     "source": {
+      "title": "Ouled Slimane people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ouled_Slimane_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-09-12",
+   "what": "A French column from Zinder reaches Agadez, and the sultan submits",
+   "source": {
+    "title": "Sultanate of Agadez (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Agadez"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-800"
+     ],
+     "owner": "Sultanate of Agadez",
+     "source": {
+      "title": "Sultanate of Agadez (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Agadez"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1904-04-08",
+   "what": "A Franco-British convention gives Birni-N’Konni, Tibiri, Maradi and the Arewa to France",
+   "source": {
+    "title": "Niger–Nigeria border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Niger–Nigeria_border"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-doutchi"
+     ],
+     "owner": "Arewa",
+     "source": {
+      "title": "Arewa (Niger) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Arewa_(Niger)"
+     }
+    },
+    {
+     "pieces": [
+      "ne-konni"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Northern Nigeria Protectorate",
+     "source": {
+      "title": "Northern Nigeria Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
+     }
+    },
+    {
+     "pieces": [
+      "NER-91"
+     ],
+     "owner": "Maradi",
+     "source": {
+      "title": "Maradi (Wikipedia, in German)",
+      "url": "https://de.wikipedia.org/wiki/Maradi"
+     }
+    },
+    {
+     "pieces": [
+      "ne-tibiri"
+     ],
+     "owner": "Gobir",
+     "source": {
+      "title": "Gobir (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gobir"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-04-13",
+   "what": "French troops occupy N’Guigmi and the Komadugu",
+   "source": {
+    "title": "N’Guigmi (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/N’Guigmi"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-diffa",
+      "ne-nguigmi"
+     ],
+     "owner": "Bornu Empire",
+     "source": {
+      "title": "Bornu Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bornu_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-03-28",
+   "what": "Katsina submits to the British, who have beaten Sokoto. Their land reaches north to the line of 1898, with Birni-N’Konni and Magaria",
+   "source": {
+    "title": "Northern Nigeria Protectorate (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Northern_Nigeria_Protectorate"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-konni"
+     ],
+     "owner": "Sokoto Caliphate",
+     "source": {
+      "title": "Sokoto Caliphate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+     }
+    },
+    {
+     "pieces": [
+      "ne-magaria"
+     ],
+     "owner": "Damagaram",
+     "source": {
+      "title": "Sultanate of Damagaram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Damagaram"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-01-23",
+   "what": "The Iwellemmeden of the west sign an act of submission",
+   "source": {
+    "title": "Iwellemmedan people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-banibangou"
+     ],
+     "owner": "Kel Ataram",
+     "source": {
+      "title": "Iwellemmedan people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-07-01",
+   "what": "Gaya is moved from Dahomey to the military territory (1902, rough day)",
+   "source": {
+    "title": "Gaya (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Gaya_(Niger)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-gaya"
+     ],
+     "owner": "France",
+     "territory": "French Dahomey",
+     "source": {
+      "title": "French Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-12-31",
+   "what": "The Kel Denneg sign an act of submission. They rise again and are only broken in 1917",
+   "source": {
+    "title": "Iwellemmedan people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-abalak",
+      "ne-tillia"
+     ],
+     "owner": "Kel Denneg",
+     "source": {
+      "title": "Iwellemmedan people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-08-23",
+   "what": "French troops kill Fadlallah, the son of Rabih, and the old rulers of Bornu come back",
+   "source": {
+    "title": "Rabih az-Zubayr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rabih_az-Zubayr"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-diffa",
+      "ne-nguigmi"
+     ],
+     "owner": "Rabih’s empire",
+     "source": {
+      "title": "Rabih az-Zubayr (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rabih_az-Zubayr"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-06-28",
+   "what": "A French column beats the Kel Gress",
+   "source": {
+    "title": "Kel Gres (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kel_Gres"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-dakoro",
+      "ne-madaoua"
+     ],
+     "owner": "Kel Gress",
+     "source": {
+      "title": "Kel Gres (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Gres"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-05-15",
+   "what": "A French post opens in the Damergou, north of Zinder",
+   "source": {
+    "title": "Damergou (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Damergou"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-tanout"
+     ],
+     "owner": "Kel Owey",
+     "source": {
+      "title": "Kel Owey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kel_Owey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-01-15",
+   "what": "A French post opens at Filingué",
+   "source": {
+    "title": "Filingué (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Filingué"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-filingue"
+     ],
+     "owner": "Kourfey",
+     "source": {
+      "title": "Filingué (Wikipedia, in German)",
+      "url": "https://de.wikipedia.org/wiki/Filingué"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-12-04",
+   "what": "A French post opens at Tahoua. The chiefs of the Ader submit within weeks",
+   "source": {
+    "title": "Illéla (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Illéla"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-95"
+     ],
+     "owner": "Ader",
+     "source": {
+      "title": "Illéla (Wikipedia, in German)",
+      "url": "https://de.wikipedia.org/wiki/Illéla"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-07-23",
+   "what": "The third military territory is created between the Niger and Lake Chad. It takes the land east of the river from Dahomey",
+   "source": {
+    "title": "Colony of Niger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-4859",
+      "NER-93",
+      "NER-94",
+      "ne-boboye"
+     ],
+     "owner": "France",
+     "territory": "French Dahomey",
+     "source": {
+      "title": "French Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1900-07-01",
+   "what": "French troops on the road to Zinder take over Tessaoua, under a treaty of 1897 (about 1900, rough day)",
+   "source": {
+    "title": "Tessaoua (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Tessaoua"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-tessaoua"
+     ],
+     "owner": "Tessaoua",
+     "source": {
+      "title": "Tessaoua (Wikipedia, in German)",
+      "url": "https://de.wikipedia.org/wiki/Tessaoua"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-10-17",
+   "what": "French Sudan is broken up. Its land by the Niger goes to Upper Senegal and Middle Niger, and Say to Dahomey",
+   "source": {
+    "title": "French Sudan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Sudan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-92",
+      "ne-fleuve",
+      "ne-goure",
+      "ne-maine",
+      "ne-makalondi",
+      "ne-say",
+      "ne-tera",
+      "ne-torodi"
+     ],
+     "owner": "France",
+     "territory": "French Sudan",
+     "source": {
+      "title": "French Sudan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Sudan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-07-30",
+   "what": "The Voulet–Chanoine column, under new officers, takes Zinder",
+   "source": {
+    "title": "Voulet–Chanoine Mission (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Voulet–Chanoine_Mission"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "NER-92",
+      "ne-goure",
+      "ne-maine"
+     ],
+     "owner": "Damagaram",
+     "source": {
+      "title": "Sultanate of Damagaram (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Damagaram"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-07-15",
+   "what": "A French post opens at Gaya, under Dahomey (1899, rough day)",
+   "source": {
+    "title": "Gaya (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Gaya_(Niger)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-gaya"
+     ],
+     "owner": "Dendi",
+     "source": {
+      "title": "Dendi (province) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dendi_(province)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-07-01",
+   "what": "France sets up a district for the river, from Sinder, and a post at Doulsou (1899, rough day)",
+   "source": {
+    "title": "Ayérou (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Ayérou"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-fleuve"
+     ],
+     "owner": "Kurtey, Wogo and Songhay of the river",
+     "source": {
+      "title": "Kurtey people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kurtey_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-11-19",
+   "what": "French troops from Dahomey set up a post at Dosso",
+   "source": {
+    "title": "Dosso Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dosso_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-4859",
+      "NER-94",
+      "ne-boboye"
+     ],
+     "owner": "Zarma",
+     "source": {
+      "title": "Zarma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zarma_people"
+     }
+    },
+    {
+     "pieces": [
+      "NER-93"
+     ],
+     "owner": "Dosso",
+     "source": {
+      "title": "Dosso Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dosso_Kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-07-01",
+   "what": "French troops hold Téra and the Songhay chiefs of the right bank (about 1898, rough day)",
+   "source": {
+    "title": "Téra (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Téra"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-tera"
+     ],
+     "owner": "Songhay of Téra and the Gorouol",
+     "source": {
+      "title": "Songhai people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Songhai_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-05-09",
+   "what": "French troops occupy Say",
+   "source": {
+    "title": "Say, Niger (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Say,_Niger"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ne-say",
+      "ne-torodi"
+     ],
+     "owner": "Sokoto Caliphate",
+     "source": {
+      "title": "Sokoto Caliphate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+     }
+    },
+    {
+     "pieces": [
+      "ne-makalondi"
+     ],
+     "owner": "Gurma",
+     "source": {
+      "title": "Gurma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gurma_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-08-15",
+   "what": "Rabih az-Zubayr conquers Bornu (summer of 1893, rough day)",
+   "source": {
+    "title": "Rabih az-Zubayr (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rabih_az-Zubayr"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-diffa",
+      "ne-nguigmi"
+     ],
+     "owner": "Bornu Empire",
+     "source": {
+      "title": "Bornu Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bornu_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-07-01",
+   "what": "A sultan driven out of Maradi founds a second state at Tessaoua (1893, rough day)",
+   "source": {
+    "title": "Tessaoua (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Tessaoua"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-tessaoua"
+     ],
+     "owner": "Maradi",
+     "source": {
+      "title": "Maradi (Wikipedia, in German)",
+      "url": "https://de.wikipedia.org/wiki/Maradi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1874-07-01",
+   "what": "Damagaram takes over the Mounio from Bornu (1874, rough day)",
+   "source": {
+    "title": "Mounio (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Mounio"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-goure"
+     ],
+     "owner": "Bornu Empire",
+     "source": {
+      "title": "Bornu Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bornu_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-07-01",
+   "what": "The Zarma have driven the Fulani out of the Boboye (about 1865, rough day)",
+   "source": {
+    "title": "Zarma people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zarma_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-boboye"
+     ],
+     "owner": "Sokoto Caliphate",
+     "source": {
+      "title": "Sokoto Caliphate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1856-07-01",
+   "what": "Dosso throws off the emir of Gwandu (1856, rough day)",
+   "source": {
+    "title": "Dosso Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dosso_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-93"
+     ],
+     "owner": "Sokoto Caliphate",
+     "source": {
+      "title": "Sokoto Caliphate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-07-01",
+   "what": "Damagaram occupies the Manga, in the west of Bornu (1855, rough day)",
+   "source": {
+    "title": "Manga (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Manga_(Niger)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-maine"
+     ],
+     "owner": "Bornu Empire",
+     "source": {
+      "title": "Bornu Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bornu_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1849-07-01",
+   "what": "Dosso comes under the emir of Gwandu, a part of the Sokoto Caliphate (1849, rough day)",
+   "source": {
+    "title": "Dosso Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dosso_Kingdom"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-93"
+     ],
+     "owner": "Dosso",
+     "source": {
+      "title": "Dosso Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dosso_Kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-07-01",
+   "what": "The Awlad Sulayman, driven out of the Fezzan, take the north of Kanem (about 1843, rough day)",
+   "source": {
+    "title": "Ouled Slimane people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ouled_Slimane_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-ngourti"
+     ],
+     "owner": "Daza",
+     "source": {
+      "title": "Daza (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Daza_(peuple)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-07-01",
+   "what": "The rulers of Gobir found a new capital at Tibiri (1836, rough day)",
+   "source": {
+    "title": "Tibiri (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Tibiri_(Maradi)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-tibiri"
+     ],
+     "owner": "Maradi",
+     "source": {
+      "title": "Maradi (Wikipedia, in German)",
+      "url": "https://de.wikipedia.org/wiki/Maradi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1831-07-01",
+   "what": "Fulani under Gwandu hold the Boboye (about 1831, rough day)",
+   "source": {
+    "title": "Zarma people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Zarma_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ne-boboye"
+     ],
+     "owner": "Zarma",
+     "source": {
+      "title": "Zarma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zarma_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1825-07-01",
+   "what": "Alfa Mohamed Diobo founds the emirate of Say, under Gwandu (1825, rough day)",
+   "source": {
+    "title": "Emirate of Say (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Emirate_of_Say"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ne-say"
+     ],
+     "owner": "Zarma",
+     "source": {
+      "title": "Zarma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Zarma_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1819-07-01",
+   "what": "Maradi kills its Fulani governor. The exiled rulers of Katsina make it their capital (1819, rough day)",
+   "source": {
+    "title": "Maradi (Wikipedia, in German)",
+    "url": "https://de.wikipedia.org/wiki/Maradi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "NER-91",
+      "ne-tessaoua",
+      "ne-tibiri"
+     ],
+     "owner": "Sokoto Caliphate",
+     "source": {
+      "title": "Sokoto Caliphate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -30,7 +30,6 @@
     "SEN",
     "MLI",
     "BEN",
-    "NER",
     "BFA",
     "CIV",
     "MRT",
@@ -255,29 +254,6 @@
      "source": {
       "title": "French Upper Volta (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-03",
-   "what": "Niger becomes independent",
-   "source": {
-    "title": "Niger (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Niger"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Niger (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "NER"
-     ],
-     "owner": "France",
-     "territory": "Colony of Niger",
-     "source": {
-      "title": "Colony of Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
      }
     }
    ]
@@ -2070,35 +2046,6 @@
    ]
   },
   {
-   "date": "1912-01-01",
-   "what": "The Military Territory of Niger, with Tibesti, is split off from Upper Senegal and Niger",
-   "source": {
-    "title": "Colony of Niger (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "NER-4859",
-      "NER-796",
-      "NER-800",
-      "NER-91",
-      "NER-92",
-      "NER-93",
-      "NER-94",
-      "NER-95"
-     ],
-     "owner": "France",
-     "territory": "Upper Senegal and Niger",
-     "source": {
-      "title": "Upper Senegal and Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
-     }
-    }
-   ]
-  },
-  {
    "date": "1909-01-09",
    "what": "Colonel Gouraud's column takes Atar and conquers the Adrar of Mauritania",
    "source": {
@@ -2184,23 +2131,6 @@
    ]
   },
   {
-   "date": "1904-09-01",
-   "what": "French troops occupy Agadez and the Aïr (1904; a lasting garrison from 1906, the year Bilma is occupied)",
-   "source": {
-    "title": "Sultanate of Agadez (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Agadez"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NER-800"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1899-10-17",
    "what": "French Sudan is broken up: its southern districts go to Guinea, Ivory Coast and Dahomey, the rest becomes Upper Senegal and Middle Niger",
    "source": {
@@ -2220,13 +2150,6 @@
       "MLI-2690",
       "MLI-2794",
       "BFA",
-      "NER-4859",
-      "NER-94",
-      "NER-93",
-      "NER-92",
-      "NER-91",
-      "NER-95",
-      "NER-796",
       "GIN-5657",
       "GIN-5641",
       "GIN-5647",
@@ -2261,26 +2184,6 @@
       "title": "Hodh (French Wikipedia)",
       "url": "https://fr.wikipedia.org/wiki/Hodh"
      }
-    }
-   ]
-  },
-  {
-   "date": "1899-07-30",
-   "what": "The Central African Mission takes Zinder, the capital of the Sultanate of Damagaram",
-   "source": {
-    "title": "Sultanate of Damagaram (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Sultanate_of_Damagaram"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NER-92",
-      "NER-91",
-      "NER-95",
-      "NER-796"
-     ],
-     "owner": null
     }
    ]
   },
@@ -2417,25 +2320,6 @@
       "BFA-2804",
       "BFA-2807",
       "BFA-2808"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1897-01-01",
-   "what": "French posts are set up on the Niger at Say and Niamey (1897)",
-   "source": {
-    "title": "Say, Niger (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Say,_Niger"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "NER-4859",
-      "NER-94",
-      "NER-93"
      ],
      "owner": null
     }
