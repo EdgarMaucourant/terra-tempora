@@ -1,0 +1,798 @@
+{
+ "family": "Benin",
+ "note": "Benin within today’s borders, walked back from 2026 to 1815. French rule is drawn where France had a treaty it could enforce, a post or a victory, not over all the land that treaties gave it from 1889 on. The kingdom of Dahomey is drawn as the land its officials ruled. Savalou, whose kings had to be approved at Abomey, and Aplahoué, which paid homage, are drawn on their own, and so is Dahomey itself while it paid tribute to Oyo until 1823. Lines between peoples and small states are rough, and so are most dates in the north between 1897 and 1913. Not drawn: the Portuguese fort at Ouidah, held until 1961, and the villages on the lagoon, too small for this map; the protectorate that Portugal claimed over the coast of Dahomey from 1885 to 1887; the German claim to Djougou before 1897; the risings of the Bariba and of the Atakora in 1916 and 1917 and those of the Holli, for which no held area was found; the disputed strip of Kourou and Koalou, by Burkina Faso; the islands shared out with Niger in 2005.",
+ "reviewed": [
+  {
+   "pieces": [
+    "BEN-2169",
+    "BEN-2170",
+    "BEN-2171",
+    "BEN-2174",
+    "BEN-2175",
+    "BEN-2176",
+    "BEN-2177",
+    "BEN-2178",
+    "BEN-2179",
+    "BEN-2180",
+    "BEN-2181",
+    "BEN-2182",
+    "bj-agoue",
+    "bj-bassila",
+    "bj-dassa",
+    "bj-dendi",
+    "bj-kouande",
+    "bj-mono",
+    "bj-oueme",
+    "bj-ouesse",
+    "bj-parakou",
+    "bj-pendjari",
+    "bj-pobe",
+    "bj-sakete",
+    "bj-save",
+    "bj-tanguieta",
+    "bj-tchaourou",
+    "bj-w"
+   ],
+   "from": 1815,
+   "why": "Benin, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2023-08-01",
+   "what": "Fighters of al-Qaeda’s Sahel branch are back in the parks of the W and the Pendjari after an army offensive (August 2023, rough day)",
+   "source": {
+    "title": "Jihadist insurgency in Northern Benin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Jihadist_insurgency_in_Northern_Benin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-pendjari",
+      "bj-w"
+     ],
+     "owner": "Benin",
+     "source": {
+      "title": "Benin (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Benin"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1960-08-01",
+   "what": "Dahomey becomes independent",
+   "source": {
+    "title": "Benin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Benin"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2169",
+      "BEN-2170",
+      "BEN-2171",
+      "BEN-2174",
+      "BEN-2175",
+      "BEN-2176",
+      "BEN-2177",
+      "BEN-2178",
+      "BEN-2179",
+      "BEN-2180",
+      "BEN-2181",
+      "BEN-2182",
+      "bj-agoue",
+      "bj-bassila",
+      "bj-dassa",
+      "bj-dendi",
+      "bj-kouande",
+      "bj-mono",
+      "bj-oueme",
+      "bj-ouesse",
+      "bj-parakou",
+      "bj-pendjari",
+      "bj-pobe",
+      "bj-sakete",
+      "bj-save",
+      "bj-tanguieta",
+      "bj-tchaourou",
+      "bj-w"
+     ],
+     "owner": "France",
+     "territory": "French Dahomey",
+     "source": {
+      "title": "French Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1913-06-24",
+   "what": "The seat of the district of the Atakora is moved to Boukoumbé, among the Betammaribe",
+   "source": {
+    "title": "Boukoumbé (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Boukoumbé"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2181"
+     ],
+     "owner": "Betammaribe",
+     "source": {
+      "title": "Tammari people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tammari_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-12-01",
+   "what": "A French post opens at Tanguiéta (1912 or 1913, rough day)",
+   "source": {
+    "title": "Tanguiéta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tanguiéta"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-tanguieta"
+     ],
+     "owner": "Berba and Natemba",
+     "source": {
+      "title": "Berba language (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Berba_language"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1907-07-01",
+   "what": "The French try to count, tax and draft the Holli (from 1907, rough day). They rise again and again until 1916",
+   "source": {
+    "title": "Holli (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Holli"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-pobe"
+     ],
+     "owner": "Holli",
+     "source": {
+      "title": "Holli (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Holli"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-12-01",
+   "what": "The chiefs of the north of Borgu submit again after the rising of 1897 (end of the year, rough day)",
+   "source": {
+    "title": "Kandi, Benin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kandi,_Benin"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2170"
+     ],
+     "owner": "Borgu",
+     "source": {
+      "title": "Borgu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Borgu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-11-15",
+   "what": "A French column from Parakou fights its way back to Nikki (November 1897, rough day)",
+   "source": {
+    "title": "Borgou (région historique) (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Borgou_(région_historique)"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2169"
+     ],
+     "owner": "Borgu",
+     "source": {
+      "title": "Borgu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Borgu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-10-21",
+   "what": "Ali, king of the Dendi, signs a treaty at Karimama, where the French have built a post",
+   "source": {
+    "title": "Karimama, Benin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Karimama,_Benin"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-dendi",
+      "bj-w"
+     ],
+     "owner": "Dendi",
+     "source": {
+      "title": "Dendi (province) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dendi_(province)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-07-23",
+   "what": "France and Germany agree on the border between Dahomey and Togo",
+   "source": {
+    "title": "Benin–Togo border (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Benin–Togo_border"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-bassila"
+     ],
+     "owner": "Anii",
+     "source": {
+      "title": "Anii language (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anii_language"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-03-25",
+   "what": "A treaty with the king of Kouandé. The town rises within months and is destroyed on 5 July",
+   "source": {
+    "title": "Kouandé (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kouandé"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-kouande"
+     ],
+     "owner": "Borgu",
+     "source": {
+      "title": "Borgu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Borgu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-02-15",
+   "what": "French troops set up a post at Parakou (early 1897, rough day)",
+   "source": {
+    "title": "Parakou (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Parakou"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-parakou"
+     ],
+     "owner": "Borgu",
+     "source": {
+      "title": "Borgu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Borgu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-02-05",
+   "what": "French troops beat the Gurma, north of the Pendjari",
+   "source": {
+    "title": "Gurma people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gurma_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-pendjari"
+     ],
+     "owner": "Gurma",
+     "source": {
+      "title": "Gurma people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gurma_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-01-20",
+   "what": "A French column marching north leaves a post at Djougou (January 1897, rough day)",
+   "source": {
+    "title": "Djougou (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Djougou"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2182"
+     ],
+     "owner": "Djougou",
+     "source": {
+      "title": "Djougou (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Djougou"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-09-27",
+   "what": "The French post of Carnotville is founded near Tchaourou",
+   "source": {
+    "title": "Carnotville (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Carnotville"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-tchaourou"
+     ],
+     "owner": "Borgu",
+     "source": {
+      "title": "Borgu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Borgu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-02-04",
+   "what": "The Mahi of Ouessè sign a protectorate treaty",
+   "source": {
+    "title": "Mahi people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mahi_people"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-ouesse"
+     ],
+     "owner": "Mahi",
+     "source": {
+      "title": "Mahi people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mahi_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-01-30",
+   "what": "Savalou and Savè sign protectorate treaties with France",
+   "source": {
+    "title": "Royaume de Savalou (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Royaume_de_Savalou"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2171"
+     ],
+     "owner": "Savalou",
+     "source": {
+      "title": "Royaume de Savalou (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Royaume_de_Savalou"
+     }
+    },
+    {
+     "pieces": [
+      "bj-save"
+     ],
+     "owner": "Savè",
+     "source": {
+      "title": "Kingdom of Save (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Save"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-01-24",
+   "what": "Dassa signs a protectorate treaty with France",
+   "source": {
+    "title": "Dassa-Zoumé (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dassa-Zoumé"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-dassa"
+     ],
+     "owner": "Dassa",
+     "source": {
+      "title": "Dassa-Zoumé (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dassa-Zoumé"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-08-01",
+   "what": "The French let the captives of Ketu go home, and the kingdom is restored under their protection (1893, rough day)",
+   "source": {
+    "title": "Kétou, Benin (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kétou,_Benin"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2179"
+     ],
+     "owner": "Kingdom of Dahomey",
+     "source": {
+      "title": "Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-07-01",
+   "what": "The Adja make a treaty with the French after the fall of Abomey (1893, rough day)",
+   "source": {
+    "title": "Aja people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aja_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2176"
+     ],
+     "owner": "Adja",
+     "source": {
+      "title": "Aja people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Aja_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-12-03",
+   "what": "General Dodds puts Dahomey under a French protectorate and annexes Ouidah and the coast",
+   "source": {
+    "title": "Second Franco-Dahomean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Franco-Dahomean_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2174"
+     ],
+     "owner": "Kingdom of Dahomey",
+     "source": {
+      "title": "Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-11-17",
+   "what": "French troops take Abomey",
+   "source": {
+    "title": "Second Franco-Dahomean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Franco-Dahomean_War"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2178",
+      "bj-save"
+     ],
+     "owner": "Kingdom of Dahomey",
+     "source": {
+      "title": "Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-08-15",
+   "what": "French troops march on Sakété, north of Porto-Novo (August 1892, rough day)",
+   "source": {
+    "title": "Second Franco-Dahomean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Second_Franco-Dahomean_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-sakete"
+     ],
+     "owner": "Nago of Sakété",
+     "source": {
+      "title": "Sakété (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sakété"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-05-15",
+   "what": "Chiefs of the lower Ouémé place themselves under French protection (May 1887, rough day)",
+   "source": {
+    "title": "First Franco-Dahomean War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/First_Franco-Dahomean_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-oueme"
+     ],
+     "owner": "Ouémé villages",
+     "source": {
+      "title": "Royaume de Porto-Novo (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Royaume_de_Porto-Novo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-07-01",
+   "what": "Dahomey destroys Ketu (1886, rough day)",
+   "source": {
+    "title": "Dahomey conquest of Ketou (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dahomey_conquest_of_Ketou"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2179"
+     ],
+     "owner": "Ketu",
+     "source": {
+      "title": "Dahomey conquest of Ketou (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dahomey_conquest_of_Ketou"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-07-01",
+   "what": "Dahomey destroys Savè (1885, rough day)",
+   "source": {
+    "title": "Dahomey Conquest of Save (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Dahomey_Conquest_of_Save"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-save"
+     ],
+     "owner": "Savè",
+     "source": {
+      "title": "Kingdom of Save (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Save"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-06-10",
+   "what": "The Watchi chiefs sign a treaty with France",
+   "source": {
+    "title": "Waci (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Waci"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-mono"
+     ],
+     "owner": "Watchi and Sahwe",
+     "source": {
+      "title": "Waci (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Waci"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-04-15",
+   "what": "France proclaims its protectorate at Agoué",
+   "source": {
+    "title": "Agoué (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Agoué"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-agoue"
+     ],
+     "owner": "Agoué",
+     "source": {
+      "title": "Agoué (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Agoué"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-04-12",
+   "what": "France proclaims its protectorate at Grand-Popo",
+   "source": {
+    "title": "Grand-Popo (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Grand-Popo"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2180"
+     ],
+     "owner": "Grand-Popo",
+     "source": {
+      "title": "Grand-Popo (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Grand-Popo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-04-14",
+   "what": "France restores its protectorate over Porto-Novo",
+   "source": {
+    "title": "List of colonial governors of Dahomey (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_colonial_governors_of_Dahomey"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2177"
+     ],
+     "owner": "Porto-Novo",
+     "source": {
+      "title": "Royaume de Porto-Novo (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Royaume_de_Porto-Novo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-04-19",
+   "what": "By a treaty with Dahomey, France takes possession of Cotonou",
+   "source": {
+    "title": "Cotonou (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Cotonou"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2175"
+     ],
+     "owner": "Kingdom of Dahomey",
+     "source": {
+      "title": "Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-01-02",
+   "what": "The French protectorate over Porto-Novo lapses",
+   "source": {
+    "title": "List of colonial governors of Dahomey (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_colonial_governors_of_Dahomey"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2177"
+     ],
+     "owner": "France",
+     "territory": "French Dahomey",
+     "source": {
+      "title": "French Dahomey (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Dahomey"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-02-25",
+   "what": "King Sodji of Porto-Novo accepts a French protectorate",
+   "source": {
+    "title": "List of colonial governors of Dahomey (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_colonial_governors_of_Dahomey"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "BEN-2177"
+     ],
+     "owner": "Porto-Novo",
+     "source": {
+      "title": "Royaume de Porto-Novo (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Royaume_de_Porto-Novo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-08-01",
+   "what": "Oyo-Ile, the old capital, is abandoned, and the Nago towns stand alone (1835, rough day)",
+   "source": {
+    "title": "Oyo Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "bj-sakete"
+     ],
+     "owner": "Oyo Empire",
+     "source": {
+      "title": "Oyo Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Oyo_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1821-07-01",
+   "what": "Refugees from Little Popo settle at Agoué (about 1821, rough day)",
+   "source": {
+    "title": "Agoué (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Agoué"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "bj-agoue"
+     ],
+     "owner": "Grand-Popo",
+     "source": {
+      "title": "Grand-Popo (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Grand-Popo"
+     }
+    }
+   ]
+  }
+ ]
+}
