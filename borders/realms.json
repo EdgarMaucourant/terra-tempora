@@ -3556,7 +3556,92 @@
   "wikipedia": "Democratic Republic of the Congo",
   "wikidata": "Q974",
   "fr": "République démocratique du Congo",
-  "es": "República Democrática del Congo"
+  "es": "República Democrática del Congo",
+  "periods": [
+   {
+    "from": "1960-06-30",
+    "name": "Republic of the Congo (Léopoldville)",
+    "wikipedia": "First Congolese Republic",
+    "fr": "République du Congo (Léopoldville)",
+    "es": "República del Congo (Léopoldville)",
+    "label": "Republic of the Congo (Léopoldville)",
+    "labelFr": "République du Congo (Léopoldville)",
+    "labelEs": "República del Congo (Léopoldville)",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Joseph Kasa-Vubu is president and Patrice Lumumba prime minister, until Lumumba is overthrown in September 1960 and murdered in January 1961"
+   },
+   {
+    "from": "1964-08-01",
+    "name": "Democratic Republic of the Congo",
+    "wikipedia": "Democratic Republic of the Congo",
+    "fr": "République démocratique du Congo",
+    "es": "República Democrática del Congo",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "A new constitution gives the country the name Democratic Republic of the Congo"
+   },
+   {
+    "from": "1965-11-24",
+    "name": "Democratic Republic of the Congo",
+    "wikipedia": "Mobutu Sese Seko",
+    "fr": "République démocratique du Congo",
+    "es": "República Democrática del Congo",
+    "detail": "Military dictatorship",
+    "detailFr": "Dictature militaire",
+    "detailEs": "Dictadura militar",
+    "note": "General Joseph-Désiré Mobutu takes power in a coup. From 1967 his party, the MPR, is the only one"
+   },
+   {
+    "from": "1971-10-27",
+    "name": "Zaire",
+    "wikipedia": "Zaire",
+    "fr": "Zaïre",
+    "es": "Zaire",
+    "label": "Zaire",
+    "labelFr": "Zaïre",
+    "labelEs": "Zaire",
+    "detail": "One-party republic",
+    "detailFr": "République à parti unique",
+    "detailEs": "República de partido único",
+    "note": "Mobutu renames the country Zaire, and himself Mobutu Sese Seko. Other parties are allowed again from 1990"
+   },
+   {
+    "from": "1997-05-17",
+    "name": "Democratic Republic of the Congo",
+    "wikipedia": "Laurent-Désiré Kabila",
+    "fr": "République démocratique du Congo",
+    "es": "República Democrática del Congo",
+    "detail": "Presidential republic under emergency rule",
+    "detailFr": "République présidentielle sous régime d’exception",
+    "detailEs": "República presidencialista bajo régimen de excepción",
+    "note": "Laurent-Désiré Kabila gives the country its old name back. After his murder in January 2001 his son Joseph takes over"
+   },
+   {
+    "from": "2003-06-30",
+    "name": "Democratic Republic of the Congo",
+    "wikipedia": "Transitional Government of the Democratic Republic of the Congo",
+    "fr": "République démocratique du Congo",
+    "es": "República Democrática del Congo",
+    "detail": "Government of national unity",
+    "detailFr": "Gouvernement d’union nationale",
+    "detailEs": "Gobierno de unidad nacional",
+    "note": "President Joseph Kabila shares power with four vice-presidents, two of them former rebels"
+   },
+   {
+    "from": "2006-02-18",
+    "name": "Democratic Republic of the Congo",
+    "wikipedia": "Politics of the Democratic Republic of the Congo",
+    "fr": "République démocratique du Congo",
+    "es": "República Democrática del Congo",
+    "detail": "Semi-presidential republic",
+    "detailFr": "République semi-présidentielle",
+    "detailEs": "República semipresidencialista",
+    "note": "A new constitution, and in the same year the first free elections in forty years. Joseph Kabila wins, and Félix Tshisekedi follows him in January 2019"
+   }
+  ]
  },
  "Denmark": {
   "wikipedia": "Denmark",
@@ -26864,5 +26949,551 @@
   "notACountry": true,
   "hatchOnly": true,
   "note": "The National Union for the Total Independence of Angola, founded by Jonas Savimbi in 1966. It fought the government from 1975 to 2002, for years with help from South Africa and the United States. Today it is the main opposition party"
+ },
+ "Belgian Congo": {
+  "wikipedia": "Belgian Congo",
+  "fr": "Congo belge",
+  "es": "Congo Belga",
+  "withOwner": false,
+  "note": "The Belgian colony that followed King Leopold’s Congo Free State. Copper, rubber, cotton and diamonds paid for it, and Africans had no vote until 1957"
+ },
+ "International Association of the Congo": {
+  "wikipedia": "International Association of the Congo",
+  "fr": "Association internationale du Congo",
+  "es": "Asociación Internacional del Congo",
+  "note": "King Leopold II’s private company. Its agent, Henry Morton Stanley, built stations up the river and had chiefs sign away their land"
+ },
+ "Boma chiefdoms": {
+  "wikipedia": "Boma, Democratic Republic of the Congo",
+  "fr": "Chefferies de Boma",
+  "es": "Jefaturas de Boma",
+  "notACountry": true,
+  "note": "The chiefs of Boma sold slaves, and later palm oil, to European traders on the lower Congo"
+ },
+ "Kongo chiefdoms": {
+  "wikipedia": "Kongo people",
+  "fr": "Chefferies kongo",
+  "es": "Jefaturas kongo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "The northern lands of the old kingdom of Kongo, where every market and village had long gone its own way"
+ },
+ "Tio Kingdom": {
+  "wikipedia": "Tio Kingdom",
+  "fr": "Royaume téké",
+  "es": "Reino teke",
+  "note": "A kingdom of the Teke on both sides of the Pool, also called Anziku. Its king, the Makoko, signed a treaty with Brazza in 1880, while his chiefs at Kinshasa grew rich on ivory"
+ },
+ "Bobangi": {
+  "wikipedia": "Bangi language",
+  "fr": "Bobangi",
+  "es": "Bobangi",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Traders whose great canoes carried ivory and slaves down the Congo to the Pool"
+ },
+ "Ntomba and Bolia": {
+  "wikipedia": "Lia-Ntomba language",
+  "fr": "Ntomba et Bolia",
+  "es": "Ntomba y bolia",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Peoples of the lakes Tumba and Mai-Ndombe, under sacred chiefs"
+ },
+ "Sakata and Boma": {
+  "wikipedia": "Mai-Ndombe District",
+  "fr": "Sakata et Boma",
+  "es": "Sakata y boma",
+  "notACountry": true,
+  "note": "Small states and chiefdoms between the lower Kasai and Lake Mai-Ndombe"
+ },
+ "Yansi": {
+  "wikipedia": "Yanzi people",
+  "fr": "Yansi",
+  "es": "Yansi",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and traders along the lower Kwilu and Kasai"
+ },
+ "Mbunda and Ding": {
+  "wikipedia": "Kwilu District",
+  "fr": "Mbunda et Ding",
+  "es": "Mbunda y ding",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the savanna and the river banks between the Kwilu and the Kasai"
+ },
+ "Mbala and Hungana": {
+  "wikipedia": "Mbala language",
+  "fr": "Mbala et Hungana",
+  "es": "Mbala y hungana",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and carvers of the Kwilu valley, in many small chiefdoms"
+ },
+ "Pende": {
+  "wikipedia": "Pende people",
+  "fr": "Pende",
+  "es": "Pende",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers known for their masks, who had come from Angola in the 17th century. In 1931 they rose against forced palm oil work"
+ },
+ "Mongo": {
+  "wikipedia": "Mongo people",
+  "fr": "Mongo",
+  "es": "Mongo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A large family of peoples in the central rain forest: Nkundo, Ekonda, Ngandu and many more, each village under its elders"
+ },
+ "Ngala": {
+  "wikipedia": "Bangala language",
+  "fr": "Ngala",
+  "es": "Ngala",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Fishers and traders of the great bend of the river. Their trade language grew into Lingala"
+ },
+ "Ngbaka": {
+  "wikipedia": "Ngbaka Minagende language",
+  "fr": "Ngbaka",
+  "es": "Ngbaka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the savanna south of the Ubangi, without kings"
+ },
+ "Ngbandi": {
+  "wikipedia": "Ngbandi people",
+  "fr": "Ngbandi",
+  "es": "Ngbandi",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers, fishers and smiths of the Ubangi in small states. President Mobutu came from this people"
+ },
+ "Ngombe": {
+  "wikipedia": "Ngombe language",
+  "fr": "Ngombe",
+  "es": "Ngombe",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest warriors, hunters and smiths on both sides of the Congo River"
+ },
+ "Mbudja": {
+  "wikipedia": "Budza language",
+  "fr": "Mbudja",
+  "es": "Mbudja",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the forest around Bumba. They rose again and again against the rubber companies, from 1898 to 1905"
+ },
+ "Soko and Topoke": {
+  "wikipedia": "Topoke people",
+  "fr": "Soko et Topoke",
+  "es": "Soko y topoke",
+  "notACountry": true,
+  "tribal": true,
+  "note": "River peoples around the mouths of the Aruwimi and Lomami, who met Stanley with a fleet of war canoes in 1877"
+ },
+ "Mbole": {
+  "wikipedia": "Mbole people",
+  "fr": "Mbole",
+  "es": "Mbole",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and hunters of the forest west of the Lualaba"
+ },
+ "Kumu": {
+  "wikipedia": "Komo language (Bantu)",
+  "fr": "Kumu",
+  "es": "Kumu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Hunters and farmers of the forest between Kisangani and the Kivu mountains. The Genya fished the rapids of the Falls beside them"
+ },
+ "Boa": {
+  "wikipedia": "Boa people",
+  "fr": "Boa",
+  "es": "Boa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and hunters of the forest south of the Uele, pushed there by the Zande"
+ },
+ "Mangbetu": {
+  "wikipedia": "Mangbetu people",
+  "fr": "Mangbetu",
+  "es": "Mangbetu",
+  "note": "A kingdom founded by Nabiembali about 1815 and famous for its great halls and its art. After King Mbunza was killed in 1873 it split between rival houses"
+ },
+ "Budu and Ndaka": {
+  "wikipedia": "Budu people",
+  "fr": "Budu et Ndaka",
+  "es": "Budu y ndaka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers in small villages of the north-eastern rain forest"
+ },
+ "Mbuti and Bira": {
+  "wikipedia": "Mbuti people",
+  "fr": "Mbuti et Bira",
+  "es": "Mbuti y bira",
+  "notACountry": true,
+  "indigenous": true,
+  "note": "The Mbuti, hunters of the Ituri rain forest, and the Bira, farmers with whom they trade"
+ },
+ "Hema": {
+  "wikipedia": "Hema people",
+  "fr": "Hema",
+  "es": "Hema",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Cattle herders who had come over Lake Albert from Bunyoro"
+ },
+ "Lendu": {
+  "wikipedia": "Lendu language",
+  "fr": "Lendu",
+  "es": "Lendu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the hills west of Lake Albert, without kings"
+ },
+ "Logo and Mamvu": {
+  "wikipedia": "Logo people",
+  "fr": "Logo et Mamvu",
+  "es": "Logo y mamvu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the far north-eastern savanna, raided by the Zande and by slave traders from the Nile"
+ },
+ "Nande": {
+  "wikipedia": "Nande people",
+  "fr": "Nande",
+  "es": "Nande",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and salt traders of the mountains west of Lake Edward, one people with the Konjo of Uganda"
+ },
+ "Bwisha and Bukumu": {
+  "wikipedia": "Rutshuru Territory",
+  "fr": "Bwisha et Bukumu",
+  "es": "Bwisha y bukumu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Small Hutu and Kumu chiefdoms at the foot of the volcanoes, some of them tied to the court of Rwanda"
+ },
+ "Hunde": {
+  "wikipedia": "Hunde people",
+  "fr": "Hunde",
+  "es": "Hunde",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the high hills of Masisi, in small chiefdoms"
+ },
+ "Nyanga": {
+  "wikipedia": "Nyanga people",
+  "fr": "Nyanga",
+  "es": "Nyanga",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest people of Walikale, whose bards sing the epic of the hero Mwindo"
+ },
+ "Havu": {
+  "wikipedia": "Havu language",
+  "fr": "Havu",
+  "es": "Havu",
+  "notACountry": true,
+  "note": "Small kingdoms on the western shore of Lake Kivu and on the island of Ijwi"
+ },
+ "Bushi": {
+  "wikipedia": "Bushi (region)",
+  "fr": "Bushi",
+  "es": "Bushi",
+  "note": "The kingdoms of the Shi in the hills above Lake Kivu, the largest of them Kabare and Ngweshe"
+ },
+ "Fuliiru and Vira": {
+  "wikipedia": "Fuliru people",
+  "fr": "Fuliiru et Vira",
+  "es": "Fuliiru y vira",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and herders between Lake Tanganyika and the mountains, in small kingdoms"
+ },
+ "Bembe": {
+  "wikipedia": "Bembe people",
+  "fr": "Bembe",
+  "es": "Bembe",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and hunters of the mountains west of Lake Tanganyika, without kings"
+ },
+ "Lega": {
+  "wikipedia": "Lega people",
+  "fr": "Lega",
+  "es": "Lega",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest people governed by the elders of a society called Bwami, for whom they carved ivory masks and figures"
+ },
+ "Tippu Tip’s State": {
+  "wikipedia": "Tippu Tip",
+  "fr": "État de Tippu Tip",
+  "es": "Estado de Tippu Tip",
+  "note": "The realm that the trader Hamed bin Muhammed, called Tippu Tip, built on ivory and slaves in Maniema. His son Sefu and his partners held it until the war of 1892 to 1894"
+ },
+ "Kusu and Zimba": {
+  "wikipedia": "Kusu language",
+  "fr": "Kusu et Zimba",
+  "es": "Kusu y zimba",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the Lualaba valley, many of whom later fought for Tippu Tip"
+ },
+ "Songola": {
+  "wikipedia": "Songola language",
+  "fr": "Songola",
+  "es": "Songola",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest farmers and river fishers around Kindu"
+ },
+ "Bangubangu": {
+  "wikipedia": "Bangubangu language",
+  "fr": "Bangubangu",
+  "es": "Bangubangu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the savanna around Kabambare"
+ },
+ "Hemba": {
+  "wikipedia": "Hemba people",
+  "fr": "Hemba",
+  "es": "Hemba",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers east of the upper Lualaba, known for the carved figures of their ancestors"
+ },
+ "Holoholo and Tumbwe": {
+  "wikipedia": "Holoholo language",
+  "fr": "Holoholo et Tumbwe",
+  "es": "Holoholo y tumbwe",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Fishers and farmers of the western shore of Lake Tanganyika"
+ },
+ "Ndengese": {
+  "wikipedia": "Dekese Territory",
+  "fr": "Ndengese",
+  "es": "Ndengese",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Forest people north of the Kuba, under sacred chiefs"
+ },
+ "Lele": {
+  "wikipedia": "Lele people",
+  "fr": "Lele",
+  "es": "Lele",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Hunters and weavers on the Kasai, western neighbours of the Kuba, without a central ruler"
+ },
+ "Kuba Kingdom": {
+  "wikipedia": "Kuba Kingdom",
+  "fr": "Royaume kuba",
+  "es": "Reino kuba",
+  "note": "A rich kingdom in the bend of the Sankuru and Kasai, with courts, officials and juries. Its cloth and royal statues are among the best known art of Africa"
+ },
+ "Lulua": {
+  "wikipedia": "Lulua people",
+  "fr": "Lulua",
+  "es": "Lulua",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers of the Lulua valley. In the 1870s their chief Kalamba traded with the Chokwe and with travellers from Angola"
+ },
+ "Sala Mpasu": {
+  "wikipedia": "Salampasu language",
+  "fr": "Sala Mpasu",
+  "es": "Sala mpasu",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Warriors of the hills by the Lulua who kept off the Lunda, the Chokwe and, for years, the Belgians"
+ },
+ "Tetela": {
+  "wikipedia": "Tetela people",
+  "fr": "Tetela",
+  "es": "Tetela",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers between the Sankuru and the Lomami. Patrice Lumumba came from this people"
+ },
+ "Songye": {
+  "wikipedia": "Songye people",
+  "fr": "Songye",
+  "es": "Songye",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Chiefdoms of smiths and farmers on the Lomami and Sankuru, with towns that astonished travellers"
+ },
+ "Luba of Kasai": {
+  "wikipedia": "Luba people",
+  "fr": "Luba du Kasaï",
+  "es": "Luba de Kasai",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Many small chiefdoms on the upper Sankuru, whose people had left the Luba lands in the east"
+ },
+ "Kanyok": {
+  "wikipedia": "Kanyok language",
+  "fr": "Kanyok",
+  "es": "Kanyok",
+  "note": "A kingdom between the Luba and the Lunda that had fought both"
+ },
+ "Luba Empire": {
+  "wikipedia": "Luba Empire",
+  "fr": "Empire luba",
+  "es": "Imperio luba",
+  "note": "A kingdom born by the lakes of the upper Lualaba, at its height about 1850 under Ilunga Kalala’s heirs. After King Kasongo Kalombo died in 1886 it split between two brothers, Kabongo and Kasongo Nyembo"
+ },
+ "Sanga": {
+  "wikipedia": "Sanga people",
+  "fr": "Sanga",
+  "es": "Sanga",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers and copper smelters of southern Katanga. Their revolt in 1891 weakened Msiri just before Stairs arrived"
+ },
+ "Yeke Kingdom": {
+  "wikipedia": "Yeke Kingdom",
+  "fr": "Royaume yeke",
+  "es": "Reino yeke",
+  "note": "The kingdom of Msiri, a trader from Unyamwezi, also called Garenganze. It lived on copper, ivory and slaves sent to both oceans"
+ },
+ "State of Katanga": {
+  "wikipedia": "State of Katanga",
+  "fr": "État du Katanga",
+  "es": "Estado de Katanga",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "A breakaway state under Moïse Tshombe, supported by Belgian officers and the mining company Union Minière"
+ },
+ "South Kasai": {
+  "wikipedia": "South Kasai",
+  "fr": "Sud-Kasaï",
+  "es": "Kasai del Sur",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "A breakaway state under Albert Kalonji, who had himself crowned as Mulopwe, king of the Luba"
+ },
+ "Free Republic of the Congo": {
+  "wikipedia": "Free Republic of the Congo",
+  "fr": "République libre du Congo",
+  "es": "República Libre del Congo",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The rival government of Antoine Gizenga, deputy of the ousted Patrice Lumumba, in Stanleyville"
+ },
+ "Simba rebels": {
+  "wikipedia": "Simba rebellion",
+  "fr": "Rebelles simba",
+  "es": "Rebeldes simba",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Followers of the murdered Patrice Lumumba. Their name means lion, and they believed that magic water made them bulletproof"
+ },
+ "Kwilu rebels": {
+  "wikipedia": "Kwilu rebellion",
+  "fr": "Rebelles du Kwilu",
+  "es": "Rebeldes de Kwilu",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Peasants led by Pierre Mulele, a former minister of Patrice Lumumba"
+ },
+ "Party of the People’s Revolution": {
+  "wikipedia": "Party of the People's Revolution",
+  "fr": "Parti de la révolution du peuple",
+  "es": "Partido de la Revolución del Pueblo",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The party that Laurent-Désiré Kabila founded in 1967, thirty years before he became president"
+ },
+ "AFDL": {
+  "wikipedia": "Alliance of Democratic Forces for the Liberation of Congo",
+  "fr": "AFDL",
+  "es": "AFDL",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Alliance of Democratic Forces for the Liberation of Congo, led by Laurent-Désiré Kabila and supported by Rwanda and Uganda"
+ },
+ "Rally for Congolese Democracy": {
+  "wikipedia": "Rally for Congolese Democracy",
+  "fr": "Rassemblement congolais pour la démocratie",
+  "es": "Agrupación Congoleña para la Democracia",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Rebels who rose against President Laurent-Désiré Kabila in August 1998. The main wing, in Goma, stood close to Rwanda"
+ },
+ "RCD–Liberation Movement": {
+  "wikipedia": "Forces for Renewal",
+  "fr": "RCD-Mouvement de libération",
+  "es": "RCD-Movimiento de Liberación",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The wing of the Rally for Congolese Democracy that broke with Goma in 1999. It ruled from Bunia and later Beni"
+ },
+ "RCD–National": {
+  "wikipedia": "Roger Lumbala",
+  "fr": "RCD-National",
+  "es": "RCD-Nacional",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "A small rebel group under Roger Lumbala. A French court put him on trial for its crimes in 2025"
+ },
+ "Movement for the Liberation of the Congo": {
+  "wikipedia": "Movement for the Liberation of the Congo",
+  "fr": "Mouvement de libération du Congo",
+  "es": "Movimiento de Liberación del Congo",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Founded in 1998 by the businessman Jean-Pierre Bemba, who became vice-president in 2003"
+ },
+ "CNDP": {
+  "wikipedia": "National Congress for the Defence of the People",
+  "fr": "CNDP",
+  "es": "CNDP",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The National Congress for the Defence of the People, led by General Laurent Nkunda. Its soldiers later founded M23"
+ },
+ "M23": {
+  "wikipedia": "March 23 Movement",
+  "fr": "M23",
+  "es": "M23",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The March 23 Movement, named after the day of a peace deal in 2009 that it says the government broke. UN experts have shown that Rwanda commands and arms it"
+ },
+ "Front for the Refoundation of the Nation": {
+  "wikipedia": "Congo River Alliance",
+  "fr": "Front pour la refondation de la nation",
+  "es": "Frente para la Refundación de la Nación",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "A rebel coalition announced in Goma on 12 October 2026. It took in M23 and the Congo River Alliance, and the former president Joseph Kabila leads it"
+ },
+ "Batetela mutineers": {
+  "wikipedia": "Batetela rebellion",
+  "fr": "Mutins batetela",
+  "es": "Amotinados batetela",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "African soldiers of the Congo Free State, many of them Tetela and Kusu, who killed their officers after a brutal march"
+ },
+ "Kasongo Nyembo": {
+  "wikipedia": "Luba Empire",
+  "fr": "Kasongo Nyembo",
+  "es": "Kasongo Nyembo",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "King of the southern Luba, who fought the colonial government for twelve years"
  }
 }
