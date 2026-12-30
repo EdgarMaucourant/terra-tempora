@@ -35,7 +35,6 @@
     "CIV",
     "TCD",
     "CAF",
-    "GAB",
     "MRT",
     "TGO",
     "CMR",
@@ -247,29 +246,6 @@
      "source": {
       "title": "Mali Federation (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-17",
-   "what": "Gabon becomes independent",
-   "source": {
-    "title": "Gabon (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Gabon"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Gabon (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GAB"
-     ],
-     "owner": "France",
-     "territory": "French Gabon",
-     "source": {
-      "title": "French Equatorial Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Equatorial_Africa"
      }
     }
    ]
@@ -957,28 +933,6 @@
        "title": "Saar Protectorate (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Saar_Protectorate"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-01-01",
-   "what": "Haut-Ogooué returns from Middle Congo to Gabon",
-   "source": {
-    "title": "Haut-Ogooué Province (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Haut-Ogooué_Province"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2627"
-     ],
-     "owner": "France",
-     "territory": "French Congo",
-     "source": {
-      "title": "French Congo (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Congo"
      }
     }
    ]
@@ -1925,28 +1879,6 @@
    ]
   },
   {
-   "date": "1925-01-01",
-   "what": "Haut-Ogooué is transferred from Gabon to Middle Congo",
-   "source": {
-    "title": "Haut-Ogooué Province (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Haut-Ogooué_Province"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2627"
-     ],
-     "owner": "France",
-     "territory": "French Gabon",
-     "source": {
-      "title": "Haut-Ogooué Province (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Haut-Ogooué_Province"
-     }
-    }
-   ]
-  },
-  {
    "date": "1920-12-04",
    "what": "Upper Senegal and Niger is renamed French Sudan, and Mauritania becomes a colony",
    "source": {
@@ -2257,14 +2189,12 @@
       "CAF-804",
       "CAF-801",
       "TCD-1484",
-      "neukamerun-estuaire",
       "neukamerun-lobaye",
       "neukamerun-logone-oriental",
       "neukamerun-mayo-kebbi-est",
       "neukamerun-ombella-m-poko",
       "neukamerun-ouham",
-      "neukamerun-tandjile",
-      "neukamerun-wouleu-ntem"
+      "neukamerun-tandjile"
      ],
      "owner": "Germany",
      "territory": "Kamerun",
@@ -2523,14 +2453,12 @@
       "CAF-804",
       "CAF-801",
       "TCD-1484",
-      "neukamerun-estuaire",
       "neukamerun-lobaye",
       "neukamerun-logone-oriental",
       "neukamerun-mayo-kebbi-est",
       "neukamerun-ombella-m-poko",
       "neukamerun-ouham",
-      "neukamerun-tandjile",
-      "neukamerun-wouleu-ntem"
+      "neukamerun-tandjile"
      ],
      "owner": "Germany",
      "territory": "Kamerun",
@@ -2717,18 +2645,6 @@
    },
    "confidence": "close",
    "before": [
-    {
-     "pieces": [
-      "neukamerun-estuaire",
-      "neukamerun-wouleu-ntem"
-     ],
-     "owner": "France",
-     "territory": "French Gabon",
-     "source": {
-      "title": "Gabon (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gabon"
-     }
-    },
     {
      "pieces": [
       "CAF-805",
@@ -2949,15 +2865,6 @@
    "before": [
     {
      "pieces": [
-      "GAB-2168",
-      "GAB-2186",
-      "GAB-2187",
-      "GAB-2621",
-      "GAB-2622",
-      "GAB-2623",
-      "GAB-2624",
-      "GAB-2627",
-      "GAB-2628",
       "CAF-1460",
       "CAF-4856",
       "CAF-794",
@@ -2970,8 +2877,6 @@
       "CAF-866",
       "CAF-867",
       "CAF-868",
-      "neukamerun-estuaire",
-      "neukamerun-wouleu-ntem",
       "CAF-805",
       "CAF-804",
       "neukamerun-ombella-m-poko",
@@ -3770,38 +3675,6 @@
    ]
   },
   {
-   "date": "1886-06-29",
-   "what": "Gabon is put under Brazza, commissioner of the French Congo, and soon merged into it",
-   "source": {
-    "title": "French Gabon (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Gabon"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2168",
-      "neukamerun-estuaire",
-      "GAB-2186",
-      "GAB-2187",
-      "neukamerun-wouleu-ntem",
-      "GAB-2621",
-      "GAB-2622",
-      "GAB-2623",
-      "GAB-2624",
-      "GAB-2627",
-      "GAB-2628"
-     ],
-     "owner": "France",
-     "territory": "French Gabon",
-     "source": {
-      "title": "French Gabon (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Gabon"
-     }
-    }
-   ]
-  },
-  {
    "date": "1886-04-21",
    "what": "The sultans of Grande Comore, Anjouan and Mohéli accept French protection (January to April 1886)",
    "source": {
@@ -3835,33 +3708,6 @@
      "source": {
       "title": "Merina Kingdom (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Merina_Kingdom"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1885-02-05",
-   "what": "A convention with the International Association of the Congo gives France the right bank of the Congo and the Ubangi",
-   "source": {
-    "title": "French Congo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Congo"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2186",
-      "GAB-2187",
-      "neukamerun-wouleu-ntem",
-      "GAB-2621",
-      "GAB-2622",
-      "GAB-2623",
-      "GAB-2628"
-     ],
-     "owner": null,
-     "source": {
-      "title": "French Gabon (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Gabon"
      }
     }
    ]
@@ -3995,27 +3841,6 @@
      "source": {
       "title": "Porto-Novo (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Porto-Novo"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1880-06-13",
-   "what": "Brazza founds Franceville on the upper Ogooué",
-   "source": {
-    "title": "Franceville (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franceville"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2627"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Franceville (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Franceville"
      }
     }
    ]
@@ -4424,27 +4249,6 @@
    ]
   },
   {
-   "date": "1862-01-01",
-   "what": "Chiefs of Cape Lopez and the Ogooué mouth sign treaties placing the coast south of the Gabon estuary under France",
-   "source": {
-    "title": "French Gabon (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Gabon"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2624"
-     ],
-     "owner": null,
-     "source": {
-      "title": "French Gabon (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Gabon"
-     }
-    }
-   ]
-  },
-  {
    "date": "1861-02-02",
    "what": "The Prince of Monaco sells Menton and Roquebrune, free towns since 1848, to France",
    "source": {
@@ -4759,28 +4563,6 @@
        "title": "Egyptian–Ottoman War (1831–1833) (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Ottoman_War_(1831%E2%80%931833)"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1839-02-09",
-   "what": "King Denis (Rapontchombo) cedes land on the south bank of the Gabon estuary to France",
-   "source": {
-    "title": "French Gabon (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Gabon"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "GAB-2168",
-      "neukamerun-estuaire"
-     ],
-     "owner": null,
-     "source": {
-      "title": "French Gabon (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Gabon"
      }
     }
    ]
