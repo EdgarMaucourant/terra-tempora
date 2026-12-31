@@ -2349,7 +2349,38 @@
     "wikipedia": "Republic of Upper Volta",
     "fr": "République de Haute-Volta",
     "es": "República del Alto Volta",
-    "note": "Independent Upper Volta",
+    "detail": "One-party state",
+    "detailFr": "État à parti unique",
+    "detailEs": "Estado de partido único",
+    "note": "Maurice Yaméogo and his party rule alone, until strikes bring him down",
+    "label": "Upper Volta",
+    "labelFr": "Haute-Volta",
+    "labelEs": "Alto Volta"
+   },
+   {
+    "from": "1966-01-03",
+    "name": "Republic of Upper Volta",
+    "wikipedia": "Republic of Upper Volta",
+    "fr": "République de Haute-Volta",
+    "es": "República del Alto Volta",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "Sangoulé Lamizana rules for almost 15 years, with elected parliaments from 1970 to 1974 and from 1978 to 1980. Two more coups follow",
+    "label": "Upper Volta",
+    "labelFr": "Haute-Volta",
+    "labelEs": "Alto Volta"
+   },
+   {
+    "from": "1983-08-04",
+    "name": "Republic of Upper Volta",
+    "wikipedia": "Republic of Upper Volta",
+    "fr": "République de Haute-Volta",
+    "es": "República del Alto Volta",
+    "detail": "Revolutionary council",
+    "detailFr": "Conseil révolutionnaire",
+    "detailEs": "Consejo revolucionario",
+    "note": "Captain Thomas Sankara and a National Council of the Revolution",
     "label": "Upper Volta",
     "labelFr": "Haute-Volta",
     "labelEs": "Alto Volta"
@@ -2358,7 +2389,34 @@
     "from": "1984-08-04",
     "name": "Burkina Faso",
     "wikipedia": "Burkina Faso",
-    "note": "Renamed by Thomas Sankara"
+    "fr": "Burkina Faso",
+    "es": "Burkina Faso",
+    "detail": "Revolutionary council",
+    "detailFr": "Conseil révolutionnaire",
+    "detailEs": "Consejo revolucionario",
+    "note": "Renamed by Thomas Sankara: “land of upright people”. Blaise Compaoré takes over in 1987"
+   },
+   {
+    "from": "1991-06-11",
+    "name": "Burkina Faso",
+    "wikipedia": "Burkina Faso",
+    "fr": "Burkina Faso",
+    "es": "Burkina Faso",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "A new constitution allows other parties. Compaoré stays president until the uprising of 2014, and Roch Marc Christian Kaboré is elected in 2015"
+   },
+   {
+    "from": "2022-01-24",
+    "name": "Burkina Faso",
+    "wikipedia": "Burkina Faso",
+    "fr": "Burkina Faso",
+    "es": "Burkina Faso",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "Paul-Henri Damiba, then from 30 September 2022 Captain Ibrahim Traoré"
    }
   ]
  },
@@ -29967,7 +30025,7 @@
   "es": "Gurma",
   "notACountry": true,
   "tribal": true,
-  "note": "The Gourmantché, on the eastern edge of the lands of the kings of Fada N’Gourma"
+  "note": "The Gourmantché chiefdoms of the east, which often defied the kings of Fada N’Gourma"
  },
  "Islamic State (Sahel)": {
   "wikipedia": "Islamic State – Sahel Province",
@@ -30461,7 +30519,7 @@
   "es": "Kasena",
   "notACountry": true,
   "tribal": true,
-  "note": "Farmers around Navrongo, known for their painted houses"
+  "note": "Farmers around Navrongo and Pô, known for their painted houses"
  },
  "Builsa": {
   "wikipedia": "Sandema",
@@ -30714,5 +30772,213 @@
   "notACountry": true,
   "hatchOnly": true,
   "note": "Rebels led by Guillaume Soro, who held the north from 2002. Soro became prime minister in 2007"
+ },
+ "Wogodogo": {
+  "wikipedia": "Mossi Kingdoms",
+  "fr": "Wogodogo",
+  "es": "Wogodogo",
+  "note": "The largest Mossi kingdom, ruled from Ouagadougou by the Mogho Naba. Its horsemen kept invaders out for centuries"
+ },
+ "Yatenga": {
+  "wikipedia": "Yatenga Province",
+  "fr": "Yatenga",
+  "es": "Yatenga",
+  "note": "The Mossi kingdom of the north, with its capital at Ouahigouya. Civil wars tore it apart in the 19th century"
+ },
+ "Yako": {
+  "wikipedia": "Yako, Burkina Faso",
+  "fr": "Yako",
+  "es": "Yako",
+  "note": "A small Mossi kingdom between two large ones, often at war with Yatenga"
+ },
+ "Boussouma": {
+  "wikipedia": "Mossi Kingdoms",
+  "fr": "Boussouma",
+  "es": "Boussouma",
+  "note": "A Mossi kingdom of hills around Kaya, one of the five largest"
+ },
+ "Boulsa": {
+  "wikipedia": "Boulsa",
+  "fr": "Boulsa",
+  "es": "Boulsa",
+  "note": "A Mossi kingdom that quarrelled with Ouagadougou over who should rule at Koupéla"
+ },
+ "Riziam and Ratenga": {
+  "wikipedia": "Mossi Kingdoms",
+  "fr": "Riziam et Ratenga",
+  "es": "Riziam y Ratenga",
+  "note": "Two small Mossi kingdoms by the lake of Bam"
+ },
+ "Tenkodogo": {
+  "wikipedia": "Tenkodogo",
+  "fr": "Tenkodogo",
+  "es": "Tenkodogo",
+  "note": "The oldest Mossi kingdom by tradition. Many of its people are Bissa"
+ },
+ "Fada N’Gourma": {
+  "wikipedia": "Fada N'gourma",
+  "fr": "Fada N’Gourma",
+  "es": "Fada N’Gourma",
+  "note": "The first kingdom of the Gourmantché, or Gulmu. Tradition calls its founder, Diaba Lompo, a kinsman of the Mossi kings"
+ },
+ "Oudalan Tuareg": {
+  "wikipedia": "Oudalan Province",
+  "fr": "Touaregs de l’Oudalan",
+  "es": "Tuareg del Oudalan",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Tuareg herders who came south from the bend of the Niger and made Liptako pay them tribute"
+ },
+ "Djelgodji": {
+  "wikipedia": "Djelgodji Province",
+  "fr": "Djelgodji",
+  "es": "Djelgodji",
+  "note": "Three small Fulani states, Djibo, Baraboulé and Tongomayel, that fought each other and their neighbours"
+ },
+ "Aribinda": {
+  "wikipedia": "Arbinda",
+  "fr": "Aribinda",
+  "es": "Aribinda",
+  "note": "A chiefdom of Kurumba and Songhay farmers among granite hills"
+ },
+ "Massina Empire": {
+  "wikipedia": "Caliphate of Hamdullahi",
+  "fr": "Empire du Macina",
+  "es": "Imperio de Macina",
+  "note": "The Fulani state of Seku Amadu, ruled by Muslim scholars from Hamdallahi, on the inner delta of the Niger"
+ },
+ "Barani": {
+  "wikipedia": "Barani, Burkina Faso",
+  "fr": "Barani",
+  "es": "Barani",
+  "note": "A Fulani chiefdom of the Sidibé. Its chief Widi sided with the French in the 1890s"
+ },
+ "Marka state of Al-Kari": {
+  "wikipedia": "Marka people",
+  "fr": "État marka d’Al-Kari",
+  "es": "Estado marka de Al-Kari",
+  "note": "The land that Al-Kari, a scholar of Boussé, won in his holy war of 1892 to 1894"
+ },
+ "Gwiriko": {
+  "wikipedia": "Gwiriko",
+  "fr": "Gwiriko",
+  "es": "Gwiriko",
+  "note": "The land of the Ouattara princes of Bobo-Dioulasso, cousins of the kings of Kong. Historians dispute whether it was a real kingdom"
+ },
+ "Kénédougou": {
+  "wikipedia": "Kénédougou Kingdom",
+  "fr": "Kénédougou",
+  "es": "Kénédougou",
+  "note": "The kingdom of the Traoré of Sikasso. Its walls held out against Samori for fifteen months"
+ },
+ "Gan": {
+  "wikipedia": "Loropéni",
+  "fr": "Gan",
+  "es": "Gan",
+  "note": "A small people with a king of their own at Obiré, near the old stone walls of Loropéni"
+ },
+ "Samo": {
+  "wikipedia": "Samo people",
+  "fr": "Samo",
+  "es": "Samo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming villages around Tougan and Toma. They had no king and fought off their neighbours’ horsemen"
+ },
+ "Bwa and Marka": {
+  "wikipedia": "Bwa people",
+  "fr": "Bwa et Marka",
+  "es": "Bwa y marka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages of the bend of the Black Volta. Each ruled itself and joined others only for war"
+ },
+ "Bobo": {
+  "wikipedia": "Bobo people",
+  "fr": "Bobo",
+  "es": "Bobo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming villages north of Bobo-Dioulasso, known for their masks"
+ },
+ "Tiéfo": {
+  "wikipedia": "Tiefo language",
+  "fr": "Tiéfo",
+  "es": "Tiéfo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A people of the cliffs south of Bobo-Dioulasso. Their fortress was Noumoudara"
+ },
+ "Toussian and Siamou": {
+  "wikipedia": "Siamou language",
+  "fr": "Toussian et Siamou",
+  "es": "Tusian y siamou",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming villages around Orodara"
+ },
+ "Turka and Senufo of Sindou": {
+  "wikipedia": "Turka language",
+  "fr": "Turka et Sénoufo de Sindou",
+  "es": "Turka y senufo de Sindou",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages under the rock towers of Sindou"
+ },
+ "Gouin and Karaboro": {
+  "wikipedia": "Cerma language",
+  "fr": "Gouin et Karaboro",
+  "es": "Guin y karaboro",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming villages around Banfora, with the Dogossé and other small peoples to the east"
+ },
+ "Lobi and Birifor": {
+  "wikipedia": "Lobi people",
+  "fr": "Lobi et Birifor",
+  "es": "Lobi y birifor",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farmers who crossed the Black Volta from the east from about 1770. They lived in fortified houses and had no chiefs"
+ },
+ "Dyan and Pougouli": {
+  "wikipedia": "Dyan language",
+  "fr": "Dyan et Pougouli",
+  "es": "Dyan y puguli",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming villages around Diébougou"
+ },
+ "Lela": {
+  "wikipedia": "Gurunsi people",
+  "fr": "Léla",
+  "es": "Lela",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A Gurunsi people around Réo, raided by the Mossi for captives"
+ },
+ "Nuna and Sisaala": {
+  "wikipedia": "Gurunsi people",
+  "fr": "Nouna et Sissala",
+  "es": "Nuna y sisaala",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Gurunsi farming villages around Léo and Sapouy"
+ },
+ "Bissa": {
+  "wikipedia": "Bissa people",
+  "fr": "Bissa",
+  "es": "Bissa",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A Mande people around Zabré, known for growing groundnuts"
+ },
+ "Volta-Bani rebels": {
+  "wikipedia": "Volta-Bani War",
+  "fr": "Insurgés du Bani-Volta",
+  "es": "Rebeldes del Volta-Bani",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "About a thousand villages that swore to drive the French out in November 1915"
  }
 }

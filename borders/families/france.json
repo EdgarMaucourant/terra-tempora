@@ -29,7 +29,6 @@
     "GIN",
     "SEN",
     "MLI",
-    "BFA",
     "MRT",
     "MDG"
    ],
@@ -205,29 +204,6 @@
      "source": {
       "title": "Mali Federation (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-05",
-   "what": "Upper Volta becomes independent",
-   "source": {
-    "title": "Burkina Faso (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Burkina_Faso"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Burkina Faso (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "BFA"
-     ],
-     "owner": "France",
-     "territory": "French Upper Volta",
-     "source": {
-      "title": "French Upper Volta (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
      }
     }
    ]
@@ -444,93 +420,6 @@
      "source": {
       "title": "Italy (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Italy"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1947-09-04",
-   "what": "Upper Volta is re-created with its 1932 borders",
-   "source": {
-    "title": "French Upper Volta (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Haute-Volta (Afrique-Occidentale française).png",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "BFA-2835",
-      "BFA-2836",
-      "BFA-2837",
-      "BFA-5989",
-      "BFA-2799",
-      "BFA-2800",
-      "BFA-2827",
-      "BFA-2826",
-      "BFA-2830",
-      "BFA-2820",
-      "BFA-2833",
-      "BFA-2819",
-      "BFA-2834",
-      "BFA-2832",
-      "BFA-2829",
-      "BFA-2828",
-      "BFA-2831",
-      "BFA-2821",
-      "BFA-2812",
-      "BFA-2815",
-      "BFA-2816",
-      "BFA-2814",
-      "BFA-2813",
-      "BFA-2824",
-      "BFA-2825",
-      "BFA-2811"
-     ],
-     "owner": "France",
-     "territory": "French Ivory Coast",
-     "source": {
-      "title": "French West Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_West_Africa"
-     }
-    },
-    {
-     "pieces": [
-      "BFA-2822",
-      "BFA-2823",
-      "BFA-2817",
-      "BFA-2818",
-      "BFA-2808",
-      "BFA-2802",
-      "BFA-2801",
-      "BFA-2803",
-      "BFA-2804",
-      "BFA-2807"
-     ],
-     "owner": "France",
-     "territory": "French Sudan",
-     "source": {
-      "title": "French Sudan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Sudan"
-     }
-    },
-    {
-     "pieces": [
-      "BFA-2878",
-      "BFA-2183",
-      "BFA-2875",
-      "BFA-2184",
-      "BFA-2874",
-      "BFA-2805",
-      "BFA-2806",
-      "BFA-2876",
-      "BFA-2877"
-     ],
-     "owner": "France",
-     "territory": "Colony of Niger",
-     "source": {
-      "title": "Colony of Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
      }
     }
    ]
@@ -1392,28 +1281,6 @@
    ]
   },
   {
-   "date": "1932-09-05",
-   "what": "Upper Volta is dissolved and shared out between Ivory Coast, French Sudan and Niger",
-   "source": {
-    "title": "French Upper Volta (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "BFA"
-     ],
-     "owner": "France",
-     "territory": "French Upper Volta",
-     "source": {
-      "title": "French Upper Volta (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
-     }
-    }
-   ]
-  },
-  {
    "date": "1925-01-01",
    "what": "The State of Aleppo and the State of Damascus are united as the State of Syria",
    "source": {
@@ -1580,28 +1447,6 @@
        "title": "Territory of the Saar Basin (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1919-03-01",
-   "what": "Upper Volta is made a colony of its own, out of Upper Senegal and Niger",
-   "source": {
-    "title": "French Upper Volta (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Upper_Volta"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "BFA"
-     ],
-     "owner": "France",
-     "territory": "Upper Senegal and Niger",
-     "source": {
-      "title": "Upper Senegal and Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
      }
     }
    ]
@@ -1934,7 +1779,6 @@
       "MLI-2688",
       "MLI-2690",
       "MLI-2794",
-      "BFA",
       "GIN-5657",
       "GIN-5641",
       "GIN-5647",
@@ -2045,37 +1889,6 @@
    ]
   },
   {
-   "date": "1897-09-25",
-   "what": "French troops take Bobo-Dioulasso and occupy the west of today's Burkina Faso",
-   "source": {
-    "title": "Bobo-Dioulasso (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bobo-Dioulasso"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "BFA-2799",
-      "BFA-2800",
-      "BFA-2834",
-      "BFA-2835",
-      "BFA-2836",
-      "BFA-2837",
-      "BFA-2832",
-      "BFA-2833",
-      "BFA-5989",
-      "BFA-2801",
-      "BFA-2802",
-      "BFA-2803",
-      "BFA-2804",
-      "BFA-2807",
-      "BFA-2808"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1896-11-14",
    "what": "French troops win at Porédaka and take the Fouta Djallon",
    "source": {
@@ -2109,23 +1922,6 @@
       "title": "Kédougou (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/K%C3%A9dougou"
      }
-    }
-   ]
-  },
-  {
-   "date": "1896-09-01",
-   "what": "The Voulet–Chanoine column takes Ouagadougou, the capital of the Mossi kingdom, and the French occupy the Mossi country",
-   "source": {
-    "title": "Kingdom of Ouagadougou (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Ouagadougou"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "BFA"
-     ],
-     "owner": null
     }
    ]
   },
