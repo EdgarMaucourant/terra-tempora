@@ -28,7 +28,6 @@
    "pieces": [
     "GIN",
     "SEN",
-    "MRT",
     "MDG"
    ],
    "from": 1815,
@@ -137,29 +136,6 @@
       "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Comoros-CIA WFB Map.png"
-    }
-   ]
-  },
-  {
-   "date": "1960-11-28",
-   "what": "Mauritania becomes independent",
-   "source": {
-    "title": "Mauritania (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mauritania"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mauritania (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MRT"
-     ],
-     "owner": "France",
-     "territory": "Colonial Mauritania",
-     "source": {
-      "title": "Colonial Mauritania (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Colonial_Mauritania"
-     }
     }
    ]
   },
@@ -735,29 +711,6 @@
    ]
   },
   {
-   "date": "1944-07-05",
-   "what": "The Hodh is moved from French Sudan to Mauritania",
-   "source": {
-    "title": "Hodh (French Wikipedia)",
-    "url": "https://fr.wikipedia.org/wiki/Hodh"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2796",
-      "MRT-2797"
-     ],
-     "owner": "France",
-     "territory": "French Sudan",
-     "source": {
-      "title": "Hodh (French Wikipedia)",
-      "url": "https://fr.wikipedia.org/wiki/Hodh"
-     }
-    }
-   ]
-  },
-  {
    "date": "1943-10-04",
    "what": "Corsica is liberated",
    "source": {
@@ -1230,23 +1183,6 @@
    ]
   },
   {
-   "date": "1934-05-31",
-   "what": "French troops occupy Tindouf; with the link-up of the columns from Morocco, Algeria and Mauritania, the far west of the Sahara, the last land out of French hands, is occupied",
-   "source": {
-    "title": "Tindouf (French Wikipedia)",
-    "url": "https://fr.wikipedia.org/wiki/Tindouf"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2783"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1925-01-01",
    "what": "The State of Aleppo and the State of Damascus are united as the State of Syria",
    "source": {
@@ -1275,29 +1211,6 @@
        "url": "https://en.wikipedia.org/wiki/Mandate_for_Syria_and_the_Lebanon"
       },
       "confirmed": "1923-09-29"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1920-12-04",
-   "what": "Upper Senegal and Niger is renamed French Sudan, and Mauritania becomes a colony",
-   "source": {
-    "title": "French Sudan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Sudan"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2796",
-      "MRT-2797"
-     ],
-     "owner": "France",
-     "territory": "Upper Senegal and Niger",
-     "source": {
-      "title": "Hodh (French Wikipedia)",
-      "url": "https://fr.wikipedia.org/wiki/Hodh"
      }
     }
    ]
@@ -1631,74 +1544,6 @@
    ]
   },
   {
-   "date": "1909-01-09",
-   "what": "Colonel Gouraud's column takes Atar and conquers the Adrar of Mauritania",
-   "source": {
-    "title": "Colonial Mauritania (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colonial_Mauritania"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2795",
-      "MRT-2786",
-      "MRT-2785"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1905-05-12",
-   "what": "The French occupy Tidjikja and the Tagant, where Xavier Coppolani is killed on 12 May 1905",
-   "source": {
-    "title": "Colonial Mauritania (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colonial_Mauritania"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2798",
-      "MRT-2789"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1904-10-18",
-   "what": "The Civil Territory of Mauritania is created, after Xavier Coppolani has brought the emirates of Trarza and Brakna under French protection (1902 to 1904)",
-   "source": {
-    "title": "Colonial Mauritania (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Colonial_Mauritania"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2788",
-      "MRT-2784",
-      "MRT-2787"
-     ],
-     "owner": null
-    },
-    {
-     "pieces": [
-      "MRT-2790",
-      "MRT-2791"
-     ],
-     "owner": "France",
-     "territory": "French Senegal",
-     "source": {
-      "title": "Mauritanie coloniale (French Wikipedia)",
-      "url": "https://fr.wikipedia.org/wiki/Mauritanie_coloniale"
-     }
-    }
-   ]
-  },
-  {
    "date": "1899-10-17",
    "what": "French Sudan is broken up: its southern districts go to Guinea, Ivory Coast and Dahomey, the rest becomes Upper Senegal and Middle Niger",
    "source": {
@@ -1725,18 +1570,6 @@
      "source": {
       "title": "French Sudan (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Sudan"
-     }
-    },
-    {
-     "pieces": [
-      "MRT-2796",
-      "MRT-2797"
-     ],
-     "owner": "France",
-     "territory": "French Sudan",
-     "source": {
-      "title": "Hodh (French Wikipedia)",
-      "url": "https://fr.wikipedia.org/wiki/Hodh"
      }
     }
    ]
@@ -1951,28 +1784,6 @@
       "GIN-5644"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1891-01-01",
-   "what": "Archinard takes Nioro, capital of the Toucouleur Kaarta; the Hodh to its north comes under French Sudan",
-   "source": {
-    "title": "Louis Archinard (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Louis_Archinard"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MRT-2796",
-      "MRT-2797"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Louis Archinard (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Louis_Archinard"
-     }
     }
    ]
   },
@@ -2879,9 +2690,7 @@
    "before": [
     {
      "pieces": [
-      "SEN-779",
-      "MRT-2790",
-      "MRT-2791"
+      "SEN-779"
      ],
      "owner": null,
      "source": {
