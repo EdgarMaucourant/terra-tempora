@@ -1,6 +1,6 @@
 {
  "family": "Portugal",
- "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Before its treaty borders (1885 to 1891), Guinea is drawn as the land Portugal actually held, growing with each treaty; the rest of today's country is left not reviewed until the African states there are drawn. Angola and Mozambique are in their own families. Not drawn yet: Ziguinchor (Portuguese until 1888, in today's Senegal), São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
+ "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Guinea-Bissau, Angola and Mozambique are in their own families. Not drawn yet: São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
  "reviewed": [
   {
    "pieces": [
@@ -15,40 +15,6 @@
    ],
    "from": 1822,
    "why": "Portugal with the Azores and Madeira, Macau, Cape Verde, São Tomé and Príncipe, and Goa, Daman, Diu, Dadra and Nagar Haveli, whose borders have not moved since 1822 (Macau took in Taipa in 1851 and Coloane in 1864, and China recognised Portuguese rule there only in the 1887 Treaty of Peking)"
-  },
-  {
-   "pieces": [
-    "GNB-771",
-    "GNB-769",
-    "GNB-5500"
-   ],
-   "from": 1822,
-   "why": "The land Portugal held in Africa in 1822: Cacheu and Bissau (rough, from the 1885 Petermann map)"
-  },
-  {
-   "pieces": [
-    "GNB-770"
-   ],
-   "from": 1870,
-   "why": "Bolama and the Bijagós, claimed by Britain until the 1870 award"
-  },
-  {
-   "pieces": [
-    "GNB-772",
-    "GNB-776",
-    "GNB-777",
-    "GNB-773",
-    "GNB-778"
-   ],
-   "from": 1886,
-   "why": "The whole of Portuguese Guinea, Portuguese by the 1886 convention with France"
-  },
-  {
-   "pieces": [
-    "GNB"
-   ],
-   "from": 1891,
-   "why": "Portuguese Guinea within today's borders"
   }
  ],
  "changes": [
@@ -119,30 +85,6 @@
      "source": {
       "title": "Portuguese Cape Verde (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Portuguese_Cape_Verde"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
-    }
-   ]
-  },
-  {
-   "date": "1974-09-10",
-   "what": "Portugal recognises Guinea-Bissau, whose independence the PAIGC had declared on 24 September 1973",
-   "source": {
-    "title": "Guinea-Bissau (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Guinea-Bissau"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Guinea-Bissau_(orthographic_projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GNB"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Guinea",
-     "source": {
-      "title": "Portuguese Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Guinea"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
@@ -227,75 +169,6 @@
       "url": "https://en.wikipedia.org/wiki/Portuguese_India"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
-    }
-   ]
-  },
-  {
-   "date": "1886-05-12",
-   "what": "A convention with France fixes the borders of Portuguese Guinea; Portugal gives up Ziguinchor and the Casamance",
-   "source": {
-    "title": "Guinea-Bissau–Senegal border (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Guinea-Bissau–Senegal_border"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Carte_de_la_d%C3%A9limitation_franco-portugaise_en_Guin%C3%A9e_-_par_E._Desbuissons_-_btv1b53022896z.jpg",
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "GNB-771",
-      "GNB-769",
-      "GNB-5500",
-      "GNB-770"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Guinea",
-     "source": {
-      "title": "Portuguese Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Guinea"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "GNB-772",
-      "GNB-776",
-      "GNB-777",
-      "GNB-773",
-      "GNB-778"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1870-04-21",
-   "what": "President Grant's arbitration gives Bolama to Portugal, against Britain's claim",
-   "source": {
-    "title": "Portuguese Guinea (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Portuguese_Guinea"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg",
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GNB-771",
-      "GNB-769",
-      "GNB-5500"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Guinea",
-     "source": {
-      "title": "Portuguese Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Guinea"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Afrika_Politische_Uebersicht_Maerz_1885.jpg"
-    },
-    {
-     "pieces": [
-      "GNB-770"
-     ],
-     "owner": null
     }
    ]
   }
