@@ -1,0 +1,1545 @@
+{
+ "family": "Mali",
+ "note": "Mali within today’s borders, walked back from 2026 to 1815. French rule is drawn from the day a post was set up or a town was taken, not from the first treaties. Mali has only nine provinces, so most lines inside the country are cuts drawn by hand and rough, like many dates before 1890. The areas held by armed groups since 2020 are shown by large blocks and are a guess at best. Kidal town, which the Azawad Liberation Front held from April to October 2026, shows as government land because each year shows its last day. Not drawn: the State of Azawad proclaimed on 6 April 2012, gone from the towns by the end of June; Tinzaouaten, which the rebels kept after 2023; the armed groups that block the roads around Bamako, Kayes, Nioro and Sikasso without a clear hold; the rebels of 1962 to 1964, 1990 to 1996 and 2006 to 2009; the clash with Upper Volta in 1974 and the villages of the Agacher Strip that changed hands in 1986; the revolts of the Bélédougou in 1915 and of Firhoun in 1916. Before the French: the Kunta sheikhs’ hold on Timbuktu, the years when Timbuktu and the Tuareg shook off Massina in the 1840s, Massina’s reach towards Gao, the Bambara fighters who kept up the war against the Toucouleurs near Ségou, the state of Mari Diarra at Ségou in April and May 1890, the fama of Sansanding, the five small kingdoms of Khasso one by one, Gajaaga around Kayes, the Diawara near Nioro, and the war of Mahmadu Lamine in 1885 to 1887.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MLI-2688",
+    "MLI-2689",
+    "MLI-2690",
+    "MLI-2792",
+    "MLI-2793",
+    "MLI-2794",
+    "MLI-2809",
+    "MLI-2810",
+    "MLI-4860",
+    "ml-ansongo",
+    "ml-bafoulabe",
+    "ml-bamako",
+    "ml-bambouk",
+    "ml-banamba",
+    "ml-bougouni",
+    "ml-bourem",
+    "ml-dioila",
+    "ml-dogon",
+    "ml-douentza",
+    "ml-gourma",
+    "ml-hombori",
+    "ml-kangaba",
+    "ml-kayes",
+    "ml-kita",
+    "ml-koniakary",
+    "ml-koundian",
+    "ml-koutiala",
+    "ml-macina",
+    "ml-menaka",
+    "ml-nara",
+    "ml-niafunke",
+    "ml-ouelessebougou",
+    "ml-san",
+    "ml-sokolo",
+    "ml-taghaza",
+    "ml-tessalit",
+    "ml-tessit",
+    "ml-timbuktu",
+    "ml-tominian",
+    "ml-yelimane"
+   ],
+   "from": 1815,
+   "why": "Mali, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-05-01",
+   "what": "Malian and Russian troops leave Tessalit. The Azawad Liberation Front and JNIM take the base",
+   "source": {
+    "title": "2026 Mali offensives (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2026_Mali_offensives"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-tessalit"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2023-11-14",
+   "what": "The Malian army and the Russian Wagner group take Kidal",
+   "source": {
+    "title": "Kidal offensive (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kidal_offensive"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2689",
+      "ml-tessalit"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     },
+     "hatch": {
+      "by": "Coordination of Azawad Movements",
+      "since": "2014-05-21",
+      "occupied": true,
+      "rough": true,
+      "note": "Run by former rebels, mostly Tuareg, after they beat the army at Kidal in May 2014. French and UN troops had bases there",
+      "source": {
+       "title": "Kidal offensive (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Kidal_offensive"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2023-04-12",
+   "what": "The Islamic State’s Sahel Province takes Tidermène, north of Ménaka",
+   "source": {
+    "title": "Islamic State – Sahel Province (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Islamic_State_–_Sahel_Province"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-ansongo",
+      "ml-menaka"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2020-07-01",
+   "what": "By 2020 some estimates give the government only a third of the country. JNIM holds much of the countryside in the centre (rough day and area)",
+   "source": {
+    "title": "Mali War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mali_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2809",
+      "ml-dogon",
+      "ml-douentza",
+      "ml-gourma",
+      "ml-hombori",
+      "ml-macina",
+      "ml-niafunke",
+      "ml-sokolo",
+      "ml-tessit"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2014-05-21",
+   "what": "The army tries to retake Kidal and is beaten. Former rebels hold the town and the region (21 May 2014)",
+   "source": {
+    "title": "Mali War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mali_War"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2689",
+      "ml-tessalit"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2013-01-30",
+   "what": "French troops enter Kidal",
+   "source": {
+    "title": "Operation Serval (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Serval"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2689",
+      "ml-tessalit"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     },
+     "hatch": {
+      "by": "Ansar Dine",
+      "since": "2012-06-28",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by Ansar Dine, the movement of Iyad Ag Ghali, after its break with the Tuareg rebels of the MNLA",
+      "source": {
+       "title": "Tuareg rebellion (2012) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2012)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2013-01-27",
+   "what": "French and Malian troops enter Timbuktu",
+   "source": {
+    "title": "Operation Serval (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Serval"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2688",
+      "ml-gourma",
+      "ml-niafunke",
+      "ml-taghaza",
+      "ml-timbuktu"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     },
+     "hatch": {
+      "by": "Ansar Dine",
+      "since": "2012-06-28",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by Ansar Dine and by al-Qaeda’s branch in the Maghreb, who drove out the Tuareg rebels of the MNLA, their former allies, in June 2012",
+      "source": {
+       "title": "Tuareg rebellion (2012) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2012)"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2013-01-26",
+   "what": "French and Malian troops take Gao",
+   "source": {
+    "title": "Operation Serval (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Operation_Serval"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2690",
+      "ml-ansongo",
+      "ml-bourem",
+      "ml-douentza",
+      "ml-hombori",
+      "ml-tessit"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     },
+     "hatch": {
+      "by": "Movement for Oneness and Jihad in West Africa",
+      "since": "2012-06-28",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by MUJAO, a jihadist group that drove the Tuareg rebels of the MNLA out of Gao in late June 2012",
+      "source": {
+       "title": "Tuareg rebellion (2012) (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2012)"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "ml-menaka"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     },
+     "hatch": {
+      "by": "Movement for Oneness and Jihad in West Africa",
+      "since": "2012-11-19",
+      "occupied": true,
+      "rough": true,
+      "note": "Taken by MUJAO from the Tuareg rebels of the MNLA on 19 November 2012",
+      "source": {
+       "title": "Ménaka (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ménaka"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2012-11-19",
+   "what": "MUJAO and al-Qaeda take Ménaka from the MNLA",
+   "source": {
+    "title": "Ménaka (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ménaka"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-menaka"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2012-06-28",
+   "what": "Jihadist groups have driven the Tuareg rebels of the MNLA out of Gao and Timbuktu",
+   "source": {
+    "title": "Tuareg rebellion (2012) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tuareg_rebellion_(2012)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2688",
+      "MLI-2689",
+      "MLI-2690",
+      "ml-ansongo",
+      "ml-bourem",
+      "ml-douentza",
+      "ml-gourma",
+      "ml-hombori",
+      "ml-niafunke",
+      "ml-taghaza",
+      "ml-tessalit",
+      "ml-tessit",
+      "ml-timbuktu"
+     ],
+     "owner": "Mali",
+     "source": {
+      "title": "Mali (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1960-09-22",
+   "what": "The Sudanese Republic, left alone in the Mali Federation, proclaims itself the Republic of Mali",
+   "source": {
+    "title": "Mali (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mali"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2688",
+      "MLI-2689",
+      "MLI-2690",
+      "MLI-2792",
+      "MLI-2793",
+      "MLI-2794",
+      "MLI-2809",
+      "MLI-2810",
+      "MLI-4860",
+      "ml-ansongo",
+      "ml-bafoulabe",
+      "ml-bamako",
+      "ml-bambouk",
+      "ml-banamba",
+      "ml-bougouni",
+      "ml-bourem",
+      "ml-dioila",
+      "ml-dogon",
+      "ml-douentza",
+      "ml-gourma",
+      "ml-hombori",
+      "ml-kangaba",
+      "ml-kayes",
+      "ml-kita",
+      "ml-koniakary",
+      "ml-koundian",
+      "ml-koutiala",
+      "ml-macina",
+      "ml-menaka",
+      "ml-nara",
+      "ml-niafunke",
+      "ml-ouelessebougou",
+      "ml-san",
+      "ml-sokolo",
+      "ml-taghaza",
+      "ml-tessalit",
+      "ml-tessit",
+      "ml-timbuktu",
+      "ml-tominian",
+      "ml-yelimane"
+     ],
+     "owner": "Mali Federation",
+     "source": {
+      "title": "Mali Federation (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mali_Federation"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1960-06-20",
+   "what": "The Mali Federation of Senegal and the Sudanese Republic becomes independent",
+   "source": {
+    "title": "Mali Federation (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mali_Federation"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2688",
+      "MLI-2689",
+      "MLI-2690",
+      "MLI-2792",
+      "MLI-2793",
+      "MLI-2794",
+      "MLI-2809",
+      "MLI-2810",
+      "MLI-4860",
+      "ml-ansongo",
+      "ml-bafoulabe",
+      "ml-bamako",
+      "ml-bambouk",
+      "ml-banamba",
+      "ml-bougouni",
+      "ml-bourem",
+      "ml-dioila",
+      "ml-dogon",
+      "ml-douentza",
+      "ml-gourma",
+      "ml-hombori",
+      "ml-kangaba",
+      "ml-kayes",
+      "ml-kita",
+      "ml-koniakary",
+      "ml-koundian",
+      "ml-koutiala",
+      "ml-macina",
+      "ml-menaka",
+      "ml-nara",
+      "ml-niafunke",
+      "ml-ouelessebougou",
+      "ml-san",
+      "ml-sokolo",
+      "ml-taghaza",
+      "ml-tessalit",
+      "ml-tessit",
+      "ml-timbuktu",
+      "ml-tominian",
+      "ml-yelimane"
+     ],
+     "owner": "France",
+     "territory": "French Sudan",
+     "source": {
+      "title": "French Sudan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Sudan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1934-05-31",
+   "what": "French columns from the north and the south meet, and the last nomads of the western Sahara submit. No earlier post is known in this corner",
+   "source": {
+    "title": "Reguibat (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Reguibat"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-taghaza"
+     ],
+     "owner": "Reguibat",
+     "source": {
+      "title": "Reguibat (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Reguibat"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1920-12-04",
+   "what": "Upper Senegal and Niger is renamed French Sudan",
+   "source": {
+    "title": "French Sudan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Sudan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2688",
+      "MLI-2689",
+      "MLI-2690",
+      "MLI-2792",
+      "MLI-2793",
+      "MLI-2794",
+      "MLI-2809",
+      "MLI-2810",
+      "MLI-4860",
+      "ml-ansongo",
+      "ml-bafoulabe",
+      "ml-bamako",
+      "ml-bambouk",
+      "ml-banamba",
+      "ml-bougouni",
+      "ml-bourem",
+      "ml-dioila",
+      "ml-dogon",
+      "ml-douentza",
+      "ml-gourma",
+      "ml-hombori",
+      "ml-kangaba",
+      "ml-kayes",
+      "ml-kita",
+      "ml-koniakary",
+      "ml-koundian",
+      "ml-koutiala",
+      "ml-macina",
+      "ml-menaka",
+      "ml-nara",
+      "ml-niafunke",
+      "ml-ouelessebougou",
+      "ml-san",
+      "ml-sokolo",
+      "ml-tessalit",
+      "ml-tessit",
+      "ml-timbuktu",
+      "ml-tominian",
+      "ml-yelimane"
+     ],
+     "owner": "France",
+     "territory": "Upper Senegal and Niger",
+     "source": {
+      "title": "Upper Senegal and Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1916-09-01",
+   "what": "French columns have crushed most of the Volta-Bani revolt (second half of 1916, rough day)",
+   "source": {
+    "title": "Volta-Bani War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Volta-Bani_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-san",
+      "ml-tominian"
+     ],
+     "owner": "France",
+     "territory": "Upper Senegal and Niger",
+     "source": {
+      "title": "Upper Senegal and Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
+     },
+     "hatch": {
+      "by": "Volta-Bani rebels",
+      "since": "1915-11-17",
+      "occupied": true,
+      "rough": true,
+      "note": "Held by the villages that rose against French rule in November 1915. The French kept San and other posts (rough area)",
+      "source": {
+       "title": "Volta-Bani War (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Volta-Bani_War"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1915-11-17",
+   "what": "Villages between the Bani and the Black Volta rise against French rule",
+   "source": {
+    "title": "Volta-Bani War (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Volta-Bani_War"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-san",
+      "ml-tominian"
+     ],
+     "owner": "France",
+     "territory": "Upper Senegal and Niger",
+     "source": {
+      "title": "Upper Senegal and Niger (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1909-02-16",
+   "what": "The governor-general creates supply posts at Araouane and Kidal. French camel troops had ridden through to Taoudenni in 1906",
+   "source": {
+    "title": "Guide de l’officier méhariste au territoire militaire du Niger (Gallica)",
+    "url": "https://gallica.bnf.fr/ark:/12148/bpt6k106058k/texteBrut"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2688"
+     ],
+     "owner": "Berabish",
+     "source": {
+      "title": "Araouane (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Araouane"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1908-07-01",
+   "what": "A first French post is set up at Kidal (1908, rough day)",
+   "source": {
+    "title": "Kidal (Wikipédia, in French)",
+    "url": "https://fr.wikipedia.org/wiki/Kidal"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2689",
+      "ml-tessalit"
+     ],
+     "owner": "Kel Adagh",
+     "source": {
+      "title": "Kel Adagh (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Kel_Adagh"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-01-23",
+   "what": "The Iwellemmeden of the west sign an act of submission",
+   "source": {
+    "title": "Iwellemmedan people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-menaka"
+     ],
+     "owner": "Kel Ataram",
+     "source": {
+      "title": "Iwellemmedan people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-10-17",
+   "what": "French Sudan is broken up. What is left becomes Upper Senegal and Middle Niger",
+   "source": {
+    "title": "French Sudan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/French_Sudan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2690",
+      "MLI-2792",
+      "MLI-2793",
+      "MLI-2794",
+      "MLI-2809",
+      "MLI-2810",
+      "MLI-4860",
+      "ml-ansongo",
+      "ml-bafoulabe",
+      "ml-bamako",
+      "ml-bambouk",
+      "ml-banamba",
+      "ml-bougouni",
+      "ml-bourem",
+      "ml-dioila",
+      "ml-dogon",
+      "ml-douentza",
+      "ml-gourma",
+      "ml-hombori",
+      "ml-kangaba",
+      "ml-kayes",
+      "ml-kita",
+      "ml-koniakary",
+      "ml-koundian",
+      "ml-koutiala",
+      "ml-macina",
+      "ml-nara",
+      "ml-niafunke",
+      "ml-ouelessebougou",
+      "ml-san",
+      "ml-sokolo",
+      "ml-tessit",
+      "ml-timbuktu",
+      "ml-tominian",
+      "ml-yelimane"
+     ],
+     "owner": "France",
+     "territory": "French Sudan",
+     "source": {
+      "title": "French Sudan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Sudan"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1899-01-01",
+   "what": "French troops occupy Gao and the bend of the Niger (1899, rough day)",
+   "source": {
+    "title": "Gao (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gao"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-hombori"
+     ],
+     "owner": "Songhay of Hombori",
+     "source": {
+      "title": "Hombori (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hombori"
+     }
+    },
+    {
+     "pieces": [
+      "ml-gourma"
+     ],
+     "owner": "Tuareg of the Niger bend",
+     "source": {
+      "title": "Kel Ansar (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Kel_Ansar"
+     }
+    },
+    {
+     "pieces": [
+      "MLI-2690",
+      "ml-ansongo",
+      "ml-tessit"
+     ],
+     "owner": "Kel Ataram",
+     "source": {
+      "title": "Iwellemmedan people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Iwellemmedan_people"
+     }
+    },
+    {
+     "pieces": [
+      "ml-bourem"
+     ],
+     "owner": "Kunta",
+     "source": {
+      "title": "Kunta (tribe) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kunta_(tribe)"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1898-05-01",
+   "what": "French troops storm Sikasso, the capital of Kénédougou. King Babemba dies",
+   "source": {
+    "title": "Kénédougou Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kénédougou_Kingdom"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2794",
+      "ml-koutiala"
+     ],
+     "owner": "Kénédougou",
+     "source": {
+      "title": "Kénédougou Kingdom (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kénédougou_Kingdom"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-05-05",
+   "what": "French troops hold the land between the Bani and the Black Volta from San and Sono (1897, rough day)",
+   "source": {
+    "title": "Bwa people (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bwa_people"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-tominian"
+     ],
+     "owner": "Bwa and Marka",
+     "source": {
+      "title": "Bwa people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bwa_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-07-10",
+   "what": "Bougouni becomes the seat of a French district, under Lieutenant Gouraud. Samori has moved east",
+   "source": {
+    "title": "Bougouni (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bougouni"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-bougouni",
+      "ml-ouelessebougou"
+     ],
+     "owner": "Wassoulou Empire",
+     "source": {
+      "title": "Wassoulou Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wassoulou_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-02-12",
+   "what": "Joffre’s column reaches Timbuktu through Goundam and the lakes",
+   "source": {
+    "title": "Goundam (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Goundam"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-niafunke"
+     ],
+     "owner": "Tuareg of the Niger bend",
+     "source": {
+      "title": "Kel Ansar (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Kel_Ansar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-12-16",
+   "what": "A French flotilla reaches Timbuktu",
+   "source": {
+    "title": "Timbuktu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Timbuktu"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-timbuktu"
+     ],
+     "owner": "Tuareg of the Niger bend",
+     "source": {
+      "title": "Kel Ansar (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Kel_Ansar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-04-29",
+   "what": "French troops under Archinard take Bandiagara. Aguibou Tall becomes king there under France on 4 May",
+   "source": {
+    "title": "Aguibou Tall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Aguibou_Tall"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-dogon",
+      "ml-douentza"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-04-12",
+   "what": "French troops storm Djenné, then enter Mopti. They hold San and Sokolo as well (April 1893)",
+   "source": {
+    "title": "Djenné (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Djenné"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2809",
+      "ml-macina",
+      "ml-san",
+      "ml-sokolo"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1891-01-01",
+   "what": "Archinard takes Nioro, the last capital of Ahmadu Tall",
+   "source": {
+    "title": "Nioro du Sahel (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nioro_du_Sahel"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2793",
+      "ml-nara",
+      "ml-yelimane"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-06-16",
+   "what": "Archinard takes Koniakary (June 1890)",
+   "source": {
+    "title": "Kouniakary (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kouniakary"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-koniakary"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-04-25",
+   "what": "Archinard storms Ouessébougou, on the edge of the Bélédougou (April 1890, rough day)",
+   "source": {
+    "title": "Ahmadu Tall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ahmadu_Tall"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MLI-4860"
+     ],
+     "owner": "Bambara of the Bélédougou",
+     "source": {
+      "title": "Beledougou (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Beledougou"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1890-04-06",
+   "what": "Archinard takes Ségou",
+   "source": {
+    "title": "Tukulor Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2810",
+      "ml-banamba",
+      "ml-dioila"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-02-18",
+   "what": "Archinard storms the Toucouleur fortress of Koundian (February 1889)",
+   "source": {
+    "title": "Ahmadu Tall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ahmadu_Tall"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-koundian"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1888-01-01",
+   "what": "The French settle at Naréna, in the Manding. Treaties and columns bring the Bambouk under them in the same years (1888, rough day)",
+   "source": {
+    "title": "Land, custom and politics in the canton of Naréna (Leiden University)",
+    "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3146032/view"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-bambouk"
+     ],
+     "owner": "Malinke of the Bambouk",
+     "source": {
+      "title": "Bambouk (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bambouk"
+     }
+    },
+    {
+     "pieces": [
+      "ml-kangaba"
+     ],
+     "owner": "Wassoulou Empire",
+     "source": {
+      "title": "Wassoulou Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wassoulou_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1885-07-01",
+   "what": "Tieba, king of Kénédougou, conquers the Minianka country (about 1885, rough date)",
+   "source": {
+    "title": "Kénédougou Kingdom (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kénédougou_Kingdom"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-koutiala"
+     ],
+     "owner": "Minianka",
+     "source": {
+      "title": "Koutiala (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Koutiala"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1883-02-01",
+   "what": "Borgnis-Desbordes enters Bamako and starts a fort",
+   "source": {
+    "title": "Gustave Borgnis-Desbordes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gustave_Borgnis-Desbordes"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2792",
+      "ml-bamako"
+     ],
+     "owner": "Bambara of the Bélédougou",
+     "source": {
+      "title": "Beledougou (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Beledougou"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1882-07-01",
+   "what": "Samori puts a governor over the Wassoulou and fights the French near the Niger (1882, rough day)",
+   "source": {
+    "title": "Wassoulou (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Wassoulou"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-kangaba"
+     ],
+     "owner": "Malinke of the Manding",
+     "source": {
+      "title": "Mandinka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandinka_people"
+     }
+    },
+    {
+     "pieces": [
+      "ml-ouelessebougou"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    },
+    {
+     "pieces": [
+      "ml-bougouni"
+     ],
+     "owner": "Peoples of the Wassoulou",
+     "source": {
+      "title": "Wassoulou (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Wassoulou"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1881-02-07",
+   "what": "Borgnis-Desbordes sets up his headquarters at Kita",
+   "source": {
+    "title": "Gustave Borgnis-Desbordes (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Gustave_Borgnis-Desbordes"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-kita"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1880-01-01",
+   "what": "The posts on the upper Senegal become the Upper River command. A new fort stands at Bafoulabé, where the Bafing and the Bakoy meet (late 1879 or early 1880)",
+   "source": {
+    "title": "Bafoulabé (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bafoulabé"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-kayes"
+     ],
+     "owner": "France",
+     "territory": "French Senegal",
+     "source": {
+      "title": "French Senegal (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Siege_of_Medina_Fort"
+     }
+    },
+    {
+     "pieces": [
+      "ml-bafoulabe"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1865-07-01",
+   "what": "The Bélédougou rises against the Toucouleurs and stays in revolt (after 1865, rough day)",
+   "source": {
+    "title": "Ahmadu Tall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ahmadu_Tall"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2792",
+      "MLI-4860",
+      "ml-bamako"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1864-02-14",
+   "what": "El Hadj Umar dies in the cliffs near Bandiagara. His nephew Tidiani, with Dogon help, wins back the land and rules from Bandiagara",
+   "source": {
+    "title": "Tidiani Tall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tidiani_Tall"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-dogon"
+     ],
+     "owner": "Dogon",
+     "source": {
+      "title": "Dogon people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Dogon_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1862-05-16",
+   "what": "Hamdallahi, the capital of Massina, falls to El Hadj Umar. Timbuktu soon shakes off his men",
+   "source": {
+    "title": "Caliphate of Hamdullahi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caliphate_of_Hamdullahi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2809",
+      "ml-douentza",
+      "ml-hombori",
+      "ml-macina",
+      "ml-niafunke",
+      "ml-timbuktu"
+     ],
+     "owner": "Massina Empire",
+     "source": {
+      "title": "Caliphate of Hamdullahi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Caliphate_of_Hamdullahi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-03-10",
+   "what": "El Hadj Umar enters Ségou",
+   "source": {
+    "title": "Ségou Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Ségou_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2810",
+      "ml-dioila",
+      "ml-ouelessebougou",
+      "ml-san",
+      "ml-sokolo"
+     ],
+     "owner": "Ségou Empire",
+     "source": {
+      "title": "Ségou Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ségou_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1860-05-25",
+   "what": "El Hadj Umar takes Nyamina, on the Niger, without a fight",
+   "source": {
+    "title": "Tukulor Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2792",
+      "MLI-4860",
+      "ml-bamako",
+      "ml-banamba"
+     ],
+     "owner": "Ségou Empire",
+     "source": {
+      "title": "Ségou Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ségou_Empire"
+     }
+    },
+    {
+     "pieces": [
+      "ml-nara"
+     ],
+     "owner": "Soninke of Wagadu",
+     "source": {
+      "title": "Soninke people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Soninke_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-08-01",
+   "what": "Beaten at Médine, the Toucouleurs lose the Bambouk. France works the gold mine of Kéniéba for two years (1858, rough day)",
+   "source": {
+    "title": "Bambouk (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Bambouk"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-bambouk"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1858-07-01",
+   "what": "El Hadj Umar marches east and leaves garrisons at Koundian and near Kita (1858, rough day)",
+   "source": {
+    "title": "Omar Saidou Tall (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Omar_Saidou_Tall"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-kita",
+      "ml-koundian"
+     ],
+     "owner": "Malinke of the Manding",
+     "source": {
+      "title": "Mandinka people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mandinka_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-09-01",
+   "what": "Faidherbe builds a fort at Médine and takes the Khasso of the left bank under French protection",
+   "source": {
+    "title": "Khasso (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khasso"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-kayes"
+     ],
+     "owner": "Toucouleur Empire",
+     "source": {
+      "title": "Tukulor Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Tukulor_Empire"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1855-04-11",
+   "what": "El Hadj Umar takes Nioro, the capital of Kaarta",
+   "source": {
+    "title": "Nioro du Sahel (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Nioro_du_Sahel"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2793",
+      "ml-yelimane"
+     ],
+     "owner": "Kaarta",
+     "source": {
+      "title": "Kaarta (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kaarta"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1854-11-30",
+   "what": "El Hadj Umar conquers the Bambouk, and the kings of Khasso submit (November 1854)",
+   "source": {
+    "title": "Khasso (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Khasso"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "ml-bafoulabe",
+      "ml-kayes",
+      "ml-koniakary"
+     ],
+     "owner": "Khasso",
+     "source": {
+      "title": "Khasso (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Khasso"
+     }
+    },
+    {
+     "pieces": [
+      "ml-bambouk"
+     ],
+     "owner": "Malinke of the Bambouk",
+     "source": {
+      "title": "Bambouk (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Bambouk"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-07-01",
+   "what": "Massina conquers Timbuktu and the lakes (1826 or 1827, rough day)",
+   "source": {
+    "title": "Caliphate of Hamdullahi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caliphate_of_Hamdullahi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "ml-douentza"
+     ],
+     "owner": "Fulani of the Hayre",
+     "source": {
+      "title": "Douentza (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Douentza"
+     }
+    },
+    {
+     "pieces": [
+      "ml-hombori"
+     ],
+     "owner": "Songhay of Hombori",
+     "source": {
+      "title": "Hombori (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Hombori"
+     }
+    },
+    {
+     "pieces": [
+      "ml-niafunke"
+     ],
+     "owner": "Tuareg of the Niger bend",
+     "source": {
+      "title": "Kel Ansar (Wikipédia, in French)",
+      "url": "https://fr.wikipedia.org/wiki/Kel_Ansar"
+     }
+    },
+    {
+     "pieces": [
+      "ml-timbuktu"
+     ],
+     "owner": "Pashalik of Timbuktu",
+     "source": {
+      "title": "Pashalik of Timbuktu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Pashalik_of_Timbuktu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1818-07-01",
+   "what": "Seku Amadu beats the army of Ségou at Noukouma and founds the empire of Massina (1818, rough day)",
+   "source": {
+    "title": "Caliphate of Hamdullahi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Caliphate_of_Hamdullahi"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "MLI-2809",
+      "ml-macina"
+     ],
+     "owner": "Ségou Empire",
+     "source": {
+      "title": "Ségou Empire (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ségou_Empire"
+     }
+    }
+   ]
+  }
+ ]
+}
