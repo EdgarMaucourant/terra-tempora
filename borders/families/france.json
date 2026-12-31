@@ -32,7 +32,6 @@
     "BFA",
     "CIV",
     "MRT",
-    "TGO",
     "MDG"
    ],
    "from": 1815,
@@ -314,39 +313,6 @@
    ]
   },
   {
-   "date": "1960-04-27",
-   "what": "Togo, a UN trust territory under French administration, becomes independent",
-   "source": {
-    "title": "Togo (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Togo"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Togo (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TGO"
-     ],
-     "owner": "France",
-     "territory": "French Togoland",
-     "source": {
-      "title": "French Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Togoland"
-     },
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "trust": true,
-      "note": "Administered by France, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "United Nations Trust Territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1960-04-01",
    "what": "The Scattered Islands are separated from Madagascar and placed under the French government",
    "source": {
@@ -589,39 +555,6 @@
      "source": {
       "title": "Colony of Niger (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Colony_of_Niger"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-12-13",
-   "what": "The UN General Assembly approves the trusteeship agreements: French Togoland becomes a UN trust territory",
-   "source": {
-    "title": "United Nations trust territories (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TGO"
-     ],
-     "owner": "France",
-     "territory": "French Togoland",
-     "source": {
-      "title": "French Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Togoland"
-     },
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "trust": true,
-      "note": "Administered by France under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "League of Nations mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/League_of_Nations_mandate"
-      },
-      "confirmed": "1922-07-20"
      }
     }
    ]
@@ -1572,37 +1505,6 @@
    ]
   },
   {
-   "date": "1920-10-01",
-   "what": "The United Kingdom hands Lomé and the coast of Togo to France under the Milner–Simon agreement",
-   "source": {
-    "title": "French Togoland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Togoland"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "TGO-87"
-     ],
-     "owner": "France",
-     "territory": "French Togoland",
-     "source": {
-      "title": "French Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Togoland"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1914-08-26",
-      "note": "Held by the United Kingdom since August 1914, its zone until 1 October 1920",
-      "source": {
-       "title": "Togoland campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1920-09-01",
    "what": "France divides its mandate into the states of Greater Lebanon, Damascus, Aleppo and the Alawites",
    "source": {
@@ -1701,49 +1603,6 @@
       "source": {
        "title": "Territory of the Saar Basin (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "TGO-87"
-     ],
-     "owner": "Germany",
-     "territory": "Togoland",
-     "source": {
-      "title": "Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Togoland"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1914-08-26",
-      "note": "Taken by British and French troops in August 1914",
-      "source": {
-       "title": "Togoland campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-      }
-     }
-    },
-    {
-     "pieces": [
-      "TGO-86",
-      "TGO-88",
-      "TGO-89",
-      "TGO-90"
-     ],
-     "owner": "Germany",
-     "territory": "Togoland",
-     "source": {
-      "title": "Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Togoland"
-     },
-     "hatch": {
-      "by": "France",
-      "since": "1914-08-26",
-      "note": "Taken by British and French troops in August 1914",
-      "source": {
-       "title": "Togoland campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
       }
      }
     }
@@ -1914,32 +1773,6 @@
        "title": "Western Front (World War I) (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/Western_Front_(World_War_I)"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1914-08-26",
-   "what": "The Germans in Togoland surrender to British and French troops",
-   "source": {
-    "title": "Togoland campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "TGO-87",
-      "TGO-86",
-      "TGO-88",
-      "TGO-89",
-      "TGO-90"
-     ],
-     "owner": "Germany",
-     "territory": "Togoland",
-     "source": {
-      "title": "Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Togoland"
      }
     }
    ]
@@ -2713,7 +2546,6 @@
    "before": [
     {
      "pieces": [
-      "TGO",
       "btog-volta",
       "btog-northern",
       "btog-upper-east"
