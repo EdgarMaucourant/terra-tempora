@@ -1,0 +1,653 @@
+{
+ "family": "Comoros",
+ "note": "The four islands of the Comoros, with Mayotte, walked back from 2026 to 1815. In 1815 Grande Comore is split between seven sultanates, Mohéli is under Anjouan, and Mayotte has its own sultan. France takes Mayotte in 1843, puts the other islands under its protection in 1886, joins all four to Madagascar in 1912 and makes them a territory of their own in 1946. Three islands become independent in 1975, and Mayotte stays French. The lines between the sultanates are estimates. Small vassal sultanates are drawn with their overlords: Hambu with Bambao, Hamanvu with Itsandra, Mbwankuu with Hamahame, Dimani with Washili and Domba with Badjini. The strongest sultan bore the title of tibe, but the others went on ruling their own land, so each keeps its own colour until 1886. The Comorian claim to Mayotte is not drawn.",
+ "reviewed": [
+  {
+   "pieces": [
+    "COM",
+    "FRA-4602",
+    "km-mitsamihuli",
+    "km-mbude",
+    "km-hamahame",
+    "km-itsandra",
+    "km-washili",
+    "km-badjini"
+   ],
+   "from": 1815,
+   "why": "The Comoros and Mayotte, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2008-03-25",
+   "what": "Comorian and African Union troops land on Anjouan and drive out Colonel Mohamed Bacar",
+   "source": {
+    "title": "2008 invasion of Anjouan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2008_invasion_of_Anjouan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4936"
+     ],
+     "owner": "Comoros",
+     "source": {
+      "title": "Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+     },
+     "hatch": {
+      "by": "State of Anjouan",
+      "since": "2007-06-10",
+      "occupied": true,
+      "note": "Colonel Mohamed Bacar held an election that the Union and the African Union rejected, and declared the island independent again. Comorian and African Union troops landed on 25 March 2008",
+      "source": {
+       "title": "State of Anjouan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/State_of_Anjouan"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "2007-06-10",
+   "what": "Mohamed Bacar holds an election on Anjouan that the Union rejects, and rules the island on his own",
+   "source": {
+    "title": "2008 invasion of Anjouan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/2008_invasion_of_Anjouan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COM-4936"
+     ],
+     "owner": "Comoros",
+     "source": {
+      "title": "Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2002-04-14",
+   "what": "Anjouan is back in the Comoros as a self-governing island of the new Union, with Mohamed Bacar as its president",
+   "source": {
+    "title": "State of Anjouan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/State_of_Anjouan"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COM-4936"
+     ],
+     "owner": "Comoros",
+     "source": {
+      "title": "Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+     },
+     "hatch": {
+      "by": "State of Anjouan",
+      "since": "1997-08-03",
+      "occupied": true,
+      "note": "Broke away on 3 August 1997 and asked to become French again, which France refused. No country recognised it. It came back as a self-governing island of the new Union in 2002",
+      "source": {
+       "title": "State of Anjouan (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/State_of_Anjouan"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1998-07-01",
+   "what": "Mohéli returns to the Comoros after talks (some time in 1998)",
+   "source": {
+    "title": "Mohéli (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mohéli"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934"
+     ],
+     "owner": "Comoros",
+     "source": {
+      "title": "Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+     },
+     "hatch": {
+      "by": "State of Mohéli",
+      "since": "1997-08-11",
+      "occupied": true,
+      "note": "Broke away on 11 August 1997, a week after Anjouan, and came back in 1998 after talks",
+      "source": {
+       "title": "Mohéli (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Mohéli"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1997-08-11",
+   "what": "Mohéli declares itself independent of the Comoros",
+   "source": {
+    "title": "Mohéli (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mohéli"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934"
+     ],
+     "owner": "Comoros",
+     "source": {
+      "title": "Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1997-08-03",
+   "what": "Anjouan declares itself independent of the Comoros",
+   "source": {
+    "title": "State of Anjouan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/State_of_Anjouan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4936"
+     ],
+     "owner": "Comoros",
+     "source": {
+      "title": "Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1975-07-06",
+   "what": "The Comoros declare independence. France keeps Mayotte, where most voters had chosen to stay French",
+   "source": {
+    "title": "Comoros (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Comoros"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934",
+      "COM-4935",
+      "COM-4936",
+      "FRA-4602",
+      "km-badjini",
+      "km-hamahame",
+      "km-itsandra",
+      "km-mbude",
+      "km-mitsamihuli",
+      "km-washili"
+     ],
+     "owner": "France",
+     "territory": "Territory of the Comoros",
+     "source": {
+      "title": "Territory of the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1946-05-09",
+   "what": "A French law separates the Comoros from Madagascar as a territory of their own",
+   "source": {
+    "title": "Territory of the Comoros (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934",
+      "COM-4935",
+      "COM-4936",
+      "FRA-4602",
+      "km-badjini",
+      "km-hamahame",
+      "km-itsandra",
+      "km-mbude",
+      "km-mitsamihuli",
+      "km-washili"
+     ],
+     "owner": "France",
+     "territory": "French Madagascar",
+     "source": {
+      "title": "French Madagascar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1943-01-08",
+   "what": "The British hand Madagascar and its dependencies, the Comoros among them, to the Free French",
+   "source": {
+    "title": "Battle of Madagascar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934",
+      "COM-4935",
+      "COM-4936",
+      "km-badjini",
+      "km-hamahame",
+      "km-itsandra",
+      "km-mbude",
+      "km-mitsamihuli",
+      "km-washili"
+     ],
+     "owner": "France",
+     "territory": "French Madagascar",
+     "source": {
+      "title": "French Madagascar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1942-09-25",
+      "occupied": true,
+      "note": "Taken by British forces on 25 September 1942. French officials went on running the island. In January 1943 Britain handed Madagascar and its dependencies to the Free French",
+      "source": {
+       "title": "Occupation of Madagascar (Omniatlas)",
+       "url": "https://omniatlas.com/maps/sub-saharan-africa/19420929/"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "France",
+     "territory": "French Madagascar",
+     "source": {
+      "title": "French Madagascar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1942-07-02",
+      "occupied": true,
+      "note": "Taken by British forces on 2 July 1942. French officials went on running the island. In January 1943 Britain handed Madagascar and its dependencies to the Free French",
+      "source": {
+       "title": "Battle of Madagascar (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-09-25",
+   "what": "British troops land on Grande Comore, Anjouan and Mohéli",
+   "source": {
+    "title": "Occupation of Madagascar (Omniatlas)",
+    "url": "https://omniatlas.com/maps/sub-saharan-africa/19420929/"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934",
+      "COM-4935",
+      "COM-4936",
+      "km-badjini",
+      "km-hamahame",
+      "km-itsandra",
+      "km-mbude",
+      "km-mitsamihuli",
+      "km-washili"
+     ],
+     "owner": "France",
+     "territory": "French Madagascar",
+     "source": {
+      "title": "French Madagascar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1942-07-02",
+   "what": "British troops take Mayotte and its radio station",
+   "source": {
+    "title": "Battle of Madagascar (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "France",
+     "territory": "French Madagascar",
+     "source": {
+      "title": "French Madagascar (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1912-07-25",
+   "what": "A French law annexes Grande Comore, Anjouan and Mohéli and joins them, with Mayotte, to the colony of Madagascar",
+   "source": {
+    "title": "Colonie de Mayotte et dépendances (French Wikipedia)",
+    "url": "https://fr.wikipedia.org/wiki/Colonie_de_Mayotte_et_dépendances"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4935",
+      "km-badjini",
+      "km-hamahame",
+      "km-itsandra",
+      "km-mbude",
+      "km-mitsamihuli",
+      "km-washili"
+     ],
+     "owner": "France",
+     "territory": "Grande Comore",
+     "source": {
+      "title": "Grande Comore (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Grande_Comore"
+     }
+    },
+    {
+     "pieces": [
+      "COM-4936"
+     ],
+     "owner": "France",
+     "territory": "Anjouan",
+     "source": {
+      "title": "Anjouan (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Anjouan"
+     }
+    },
+    {
+     "pieces": [
+      "COM-4934"
+     ],
+     "owner": "France",
+     "territory": "Mohéli",
+     "source": {
+      "title": "Mohéli (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mohéli"
+     }
+    },
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "France",
+     "territory": "Mayotte",
+     "source": {
+      "title": "Mayotte (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mayotte"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-01-15",
+   "what": "French sailors take Foumbouni, and Sultan Hachim of Badjini, who had refused the protectorate, loses his land (January 1887, day not known)",
+   "source": {
+    "title": "La résistance à la conquête et à la domination coloniale en Grande Comore, 1880-1940 (Said Mohamed Said Hassani)",
+    "url": "https://www.memoireonline.com/06/09/2115/m_La-resistance--la-conqute-et--la-domination-coloniale-en-Grande-Comore-1880-194013.html"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "km-badjini"
+     ],
+     "owner": "Badjini",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-04-26",
+   "what": "The ministers of Mohéli accept French protection",
+   "source": {
+    "title": "Protectorats français aux Comores, 1886 (Université de Perpignan)",
+    "url": "https://mjp.univ-perp.fr/constit/km1886.htm"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934"
+     ],
+     "owner": "Mohéli",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-04-21",
+   "what": "Sultan Abdallah III of Anjouan accepts French protection",
+   "source": {
+    "title": "Protectorats français aux Comores, 1886 (Université de Perpignan)",
+    "url": "https://mjp.univ-perp.fr/constit/km1886.htm"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "COM-4936"
+     ],
+     "owner": "Anjouan",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1886-01-06",
+   "what": "Said Ali of Bambao, now sultan of all Grande Comore in name, accepts French protection. Badjini in the south does not obey him",
+   "source": {
+    "title": "Protectorats français aux Comores, 1886 (Université de Perpignan)",
+    "url": "https://mjp.univ-perp.fr/constit/km1886.htm"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "COM-4935"
+     ],
+     "owner": "Bambao",
+     "source": {
+      "title": "Sultanate of Bambao (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sultanate_of_Bambao"
+     }
+    },
+    {
+     "pieces": [
+      "km-mitsamihuli"
+     ],
+     "owner": "Mitsamihuli",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    },
+    {
+     "pieces": [
+      "km-mbude"
+     ],
+     "owner": "Mbude",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    },
+    {
+     "pieces": [
+      "km-hamahame"
+     ],
+     "owner": "Hamahame",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    },
+    {
+     "pieces": [
+      "km-itsandra"
+     ],
+     "owner": "Itsandra",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    },
+    {
+     "pieces": [
+      "km-washili"
+     ],
+     "owner": "Washili",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1843-06-13",
+   "what": "France takes possession of Mayotte, sold by Sultan Andriantsoly on 25 April 1841",
+   "source": {
+    "title": "Histoire de Mayotte (French Wikipedia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Mayotte"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "Mayotte",
+     "source": {
+      "title": "Histoire de Mayotte (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_de_Mayotte"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1836-07-01",
+   "what": "Sultan Abdallah II of Anjouan dies a prisoner on Mohéli, and Andriantsoly rules Mayotte again (some time in 1836)",
+   "source": {
+    "title": "Histoire de Mayotte (French Wikipedia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Mayotte"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "Anjouan",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1835-11-19",
+   "what": "The sultan of Anjouan, allied with Andriantsoly, drives the men of Mohéli out of Mayotte and takes the island",
+   "source": {
+    "title": "Histoire de Mayotte (French Wikipedia)",
+    "url": "https://fr.wikipedia.org/wiki/Histoire_de_Mayotte"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "Mohéli",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1833-07-01",
+   "what": "Ramanetaka of Mohéli drives Andriantsoly from most of Mayotte (some time in 1833)",
+   "source": {
+    "title": "Essai sur les Comores, part 3 (Alfred Gevrey, 1870)",
+    "url": "https://fr.wikisource.org/wiki/Essai_sur_les_Comores/3"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "FRA-4602"
+     ],
+     "owner": "Mayotte",
+     "source": {
+      "title": "Histoire de Mayotte (French Wikipedia)",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_de_Mayotte"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1830-07-01",
+   "what": "Ramanetaka, a Merina prince in exile, makes himself sultan of Mohéli, until then under Anjouan (between 1828 and 1832)",
+   "source": {
+    "title": "Mohéli (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mohéli"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "COM-4934"
+     ],
+     "owner": "Anjouan",
+     "source": {
+      "title": "List of sultans on the Comoros (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sultans_on_the_Comoros"
+     }
+    }
+   ]
+  }
+ ]
+}
