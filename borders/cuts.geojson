@@ -468117,6 +468117,170 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "assumption-island",
+    "from": "aldabra-group",
+    "note": "Assumption, in the Aldabra group",
+    "source": {
+     "title": "Assumption Island (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Assumption_Island"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       46.4,
+       -9.9
+      ],
+      [
+       46.7,
+       -9.9
+      ],
+      [
+       46.7,
+       -9.6
+      ],
+      [
+       46.4,
+       -9.6
+      ],
+      [
+       46.4,
+       -9.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "cosmoledo",
+    "from": "aldabra-group",
+    "note": "Cosmoledo, in the Aldabra group",
+    "source": {
+     "title": "Cosmoledo (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Cosmoledo"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       47.3,
+       -10.0
+      ],
+      [
+       47.8,
+       -10.0
+      ],
+      [
+       47.8,
+       -9.5
+      ],
+      [
+       47.3,
+       -9.5
+      ],
+      [
+       47.3,
+       -10.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "silhouette-island",
+    "from": "SYC-5212",
+    "note": "Silhouette, the third largest of the inner islands",
+    "source": {
+     "title": "Silhouette Island (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Silhouette_Island"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       55.1,
+       -4.6
+      ],
+      [
+       55.35,
+       -4.6
+      ],
+      [
+       55.35,
+       -4.35
+      ],
+      [
+       55.1,
+       -4.35
+      ],
+      [
+       55.1,
+       -4.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "la-digue",
+    "from": "SYC-5212",
+    "note": "La Digue, near Praslin",
+    "source": {
+     "title": "La Digue (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/La_Digue"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       55.8,
+       -4.42
+      ],
+      [
+       55.862,
+       -4.42
+      ],
+      [
+       55.862,
+       -4.33
+      ],
+      [
+       55.8,
+       -4.33
+      ],
+      [
+       55.8,
+       -4.42
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

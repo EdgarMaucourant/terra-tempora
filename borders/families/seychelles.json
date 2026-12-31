@@ -1,0 +1,109 @@
+{
+ "family": "Seychelles",
+ "note": "Seychelles with its outer islands, walked back from 2026 to 1815. British since 1811, confirmed by the Treaty of Paris of 30 May 1814, and run from Mauritius until 1903. Coëtivy, with Mauritius until 1908, is in the Mauritius family. Farquhar and Desroches are missing from Natural Earth, so they are not drawn. The Glorioso Islands, which France took in 1892, are in the French family.",
+ "reviewed": [
+  {
+   "pieces": [
+    "SYC",
+    "aldabra-group",
+    "assumption-island",
+    "cosmoledo",
+    "silhouette-island",
+    "la-digue"
+   ],
+   "from": 1815,
+   "why": "Seychelles with the Aldabra group, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1976-06-29",
+   "what": "Seychelles becomes independent, and Aldabra, Farquhar and Desroches are handed back to it from the British Indian Ocean Territory",
+   "source": {
+    "title": "Seychelles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Seychelles"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SYC",
+      "silhouette-island",
+      "la-digue",
+      "coetivy"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Seychelles",
+     "source": {
+      "title": "Crown Colony of the Seychelles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_the_Seychelles"
+     }
+    },
+    {
+     "pieces": [
+      "aldabra-group",
+      "assumption-island",
+      "cosmoledo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Indian Ocean Territory",
+     "source": {
+      "title": "British Indian Ocean Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1965-11-08",
+   "what": "Britain takes Aldabra, Farquhar and Desroches from Seychelles and makes them part of a new British Indian Ocean Territory",
+   "source": {
+    "title": "British Indian Ocean Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "aldabra-group",
+      "assumption-island",
+      "cosmoledo"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Seychelles",
+     "source": {
+      "title": "Crown Colony of the Seychelles (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_the_Seychelles"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1903-08-31",
+   "what": "Seychelles is separated from Mauritius and becomes a colony of its own (letters patent of 31 August, in effect in November)",
+   "source": {
+    "title": "Crown Colony of the Seychelles (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_the_Seychelles"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "SYC",
+      "aldabra-group",
+      "assumption-island",
+      "cosmoledo",
+      "silhouette-island",
+      "la-digue"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Mauritius",
+     "source": {
+      "title": "British Mauritius (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
+     }
+    }
+   ]
+  }
+ ]
+}

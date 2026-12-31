@@ -1,6 +1,6 @@
 {
  "family": "United Kingdom",
- "note": "The United Kingdom with its Crown Dependencies, overseas territories, colonies, protectorates and protected states, walked back from 2026. Mauritius and the Chagos Archipelago are in their own family.",
+ "note": "The United Kingdom with its Crown Dependencies, overseas territories, colonies, protectorates and protected states, walked back from 2026. Mauritius with the Chagos Archipelago, and Seychelles, are in their own families.",
  "reviewed": [
   {
    "pieces": [
@@ -37,7 +37,6 @@
     "VCT",
     "LCA",
     "DMA",
-    "SYC",
     "weihaiwei"
    ],
    "from": 1815,
@@ -337,42 +336,6 @@
    ]
   },
   {
-   "date": "1976-06-29",
-   "what": "Seychelles becomes independent, and the Aldabra and Farquhar groups and Desroches are handed back to it from the British Indian Ocean Territory",
-   "source": {
-    "title": "Seychelles (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Seychelles"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Location Seychelles AU Africa.svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SYC"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Seychelles (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Seychelles"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Se-map.gif",
-     "territory": "Seychelles"
-    },
-    {
-     "pieces": [
-      "aldabra-group"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Indian Ocean Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Chagos map 2.svg",
-     "territory": "British Indian Ocean Territory"
-    }
-   ]
-  },
-  {
    "date": "1975-02-13",
    "what": "The Turkish Cypriot leadership proclaims the Turkish Federated State of Cyprus in the north held by the Turkish army",
    "source": {
@@ -580,28 +543,6 @@
       "url": "https://en.wikipedia.org/wiki/British_Guiana"
      },
      "territory": "British Guiana"
-    }
-   ]
-  },
-  {
-   "date": "1965-11-08",
-   "what": "Britain makes the British Indian Ocean Territory from the Chagos Archipelago, taken from Mauritius, and the Aldabra and Farquhar groups and Desroches, taken from Seychelles",
-   "source": {
-    "title": "British Indian Ocean Territory (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "aldabra-group"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Seychelles (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Seychelles"
-     },
-     "territory": "Seychelles"
     }
    ]
   },
@@ -1597,29 +1538,6 @@
       "url": "https://en.wikipedia.org/wiki/Newfoundland_Colony"
      },
      "territory": "Newfoundland Colony"
-    }
-   ]
-  },
-  {
-   "date": "1903-08-31",
-   "what": "Seychelles is separated from Mauritius and becomes a colony of its own",
-   "source": {
-    "title": "Seychelles (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Seychelles"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SYC",
-      "aldabra-group"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Mauritius (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
-     },
-     "territory": "British Mauritius"
     }
    ]
   },
