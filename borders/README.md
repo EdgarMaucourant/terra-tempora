@@ -33,6 +33,8 @@ Russia).
 - `cuts.geojson`: pieces cut out of a province along an older line. Each
   feature's `id` is the new piece, `from` the province it is cut from, and
   `source` where the line comes from. The rest of the province keeps its id.
+  `"keep": true` draws the piece however small it is; `"whole": true` takes
+  whole islands and leaves their outlines as they are.
 - `families/<country>.json`: one country with the land it held, walked back
   from 2026. `reviewed` lists the pieces it covers and the first year they are
   reviewed for; `changes` lists what happened, newest first:

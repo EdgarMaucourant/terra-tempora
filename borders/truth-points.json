@@ -3659,32 +3659,6 @@
    ]
   },
   {
-   "place": "Port Louis (colony)",
-   "lonLat": [
-    57.5,
-    -20.16
-   ],
-   "years": [
-    1965,
-    1967
-   ],
-   "realm": "British Mauritius",
-   "why": "British colony until 12 March 1968"
-  },
-  {
-   "place": "Port Louis",
-   "lonLat": [
-    57.5,
-    -20.16
-   ],
-   "years": [
-    1968,
-    2026
-   ],
-   "realm": "Mauritius",
-   "why": "Independent since 12 March 1968"
-  },
-  {
    "place": "Aldabra (BIOT)",
    "lonLat": [
     46.35,
@@ -222695,6 +222669,184 @@
    ],
    "realm": "Mayotte",
    "why": "Mayotte, French since 13 June 1843"
+  },
+  {
+   "place": "Port Louis (1815)",
+   "lonLat": [
+    57.5,
+    -20.16
+   ],
+   "years": [
+    1815,
+    1967
+   ],
+   "realm": "British Mauritius",
+   "why": "British from 1810, independent since 12 March 1968"
+  },
+  {
+   "place": "Port Louis (1968)",
+   "lonLat": [
+    57.5,
+    -20.16
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Mauritius",
+   "why": "British from 1810, independent since 12 March 1968"
+  },
+  {
+   "place": "Curepipe (1815)",
+   "lonLat": [
+    57.52,
+    -20.32
+   ],
+   "years": [
+    1815,
+    1967
+   ],
+   "realm": "British Mauritius",
+   "why": "On the main island of Mauritius"
+  },
+  {
+   "place": "Curepipe (1968)",
+   "lonLat": [
+    57.52,
+    -20.32
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Mauritius",
+   "why": "On the main island of Mauritius"
+  },
+  {
+   "place": "Rodrigues (1815)",
+   "lonLat": [
+    63.403,
+    -19.7204
+   ],
+   "years": [
+    1815,
+    1967
+   ],
+   "realm": "British Mauritius",
+   "why": "Always run from Mauritius, with its own assembly since 2002"
+  },
+  {
+   "place": "Rodrigues (1968)",
+   "lonLat": [
+    63.403,
+    -19.7204
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Mauritius",
+   "why": "Always run from Mauritius, with its own assembly since 2002"
+  },
+  {
+   "place": "Agaléga (1815)",
+   "lonLat": [
+    56.5478,
+    -10.3675
+   ],
+   "years": [
+    1815,
+    1967
+   ],
+   "realm": "British Mauritius",
+   "why": "A dependency of Mauritius"
+  },
+  {
+   "place": "Agaléga (1968)",
+   "lonLat": [
+    56.5478,
+    -10.3675
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Mauritius",
+   "why": "A dependency of Mauritius"
+  },
+  {
+   "place": "Diego Garcia (1815)",
+   "lonLat": [
+    72.3854,
+    -7.2905
+   ],
+   "years": [
+    1815,
+    1964
+   ],
+   "realm": "British Mauritius",
+   "why": "Taken from Mauritius on 8 November 1965 and still held by Britain"
+  },
+  {
+   "place": "Diego Garcia (1965)",
+   "lonLat": [
+    72.3854,
+    -7.2905
+   ],
+   "years": [
+    1965,
+    1967
+   ],
+   "realm": "British Indian Ocean Territory",
+   "why": "Taken from Mauritius on 8 November 1965 and still held by Britain"
+  },
+  {
+   "place": "Diego Garcia (1968)",
+   "lonLat": [
+    72.3854,
+    -7.2905
+   ],
+   "years": [
+    1968,
+    2026
+   ],
+   "realm": "Chagos Archipelago",
+   "why": "Taken from Mauritius on 8 November 1965 and still held by Britain",
+   "heldBy": [
+    {
+     "years": [
+      1968,
+      2026
+     ],
+     "by": "United Kingdom"
+    }
+   ]
+  },
+  {
+   "place": "Coëtivy (1815)",
+   "lonLat": [
+    56.2667,
+    -7.1467
+   ],
+   "years": [
+    1815,
+    1907
+   ],
+   "realm": "British Mauritius",
+   "why": "Passed from Mauritius to Seychelles in 1908"
+  },
+  {
+   "place": "Coëtivy (1908)",
+   "lonLat": [
+    56.2667,
+    -7.1467
+   ],
+   "years": [
+    1908,
+    2026
+   ],
+   "realm": "Seychelles",
+   "why": "Passed from Mauritius to Seychelles in 1908"
   }
  ]
 }
