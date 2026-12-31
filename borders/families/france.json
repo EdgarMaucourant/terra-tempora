@@ -27,7 +27,6 @@
   {
    "pieces": [
     "GIN",
-    "SEN",
     "MDG"
    ],
    "from": 1815,
@@ -140,28 +139,6 @@
    ]
   },
   {
-   "date": "1960-08-20",
-   "what": "Senegal leaves the Mali Federation",
-   "source": {
-    "title": "Senegal (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Senegal"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Senegal (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SEN"
-     ],
-     "owner": "Mali Federation",
-     "source": {
-      "title": "Mali Federation (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-     }
-    }
-   ]
-  },
-  {
    "date": "1960-06-26",
    "what": "Madagascar becomes independent as the Malagasy Republic",
    "source": {
@@ -180,28 +157,6 @@
      "source": {
       "title": "French Madagascar (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Madagascar"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-06-20",
-   "what": "The Mali Federation of Senegal and the Sudanese Republic becomes independent",
-   "source": {
-    "title": "Mali Federation (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SEN"
-     ],
-     "owner": "France",
-     "territory": "French Senegal",
-     "source": {
-      "title": "French West Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_West_Africa"
      }
     }
    ]
@@ -1641,16 +1596,6 @@
       "GIN-5660"
      ],
      "owner": null
-    },
-    {
-     "pieces": [
-      "SEN-5515"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Kédougou (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/K%C3%A9dougou"
-     }
     }
    ]
   },
@@ -1788,28 +1733,6 @@
    ]
   },
   {
-   "date": "1888-04-22",
-   "what": "Portugal hands over Ziguinchor, in the Casamance, as agreed in the convention of 1886",
-   "source": {
-    "title": "Ziguinchor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ziguinchor"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SEN-775"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Guinea",
-     "source": {
-      "title": "Portuguese Guinea (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Guinea"
-     }
-    }
-   ]
-  },
-  {
    "date": "1888-03-16",
    "what": "France annexes the Leeward Islands of Tahiti (Raiatea, Huahine, Bora Bora); fighting goes on until 1897",
    "source": {
@@ -1862,29 +1785,6 @@
    ]
   },
   {
-   "date": "1887-01-01",
-   "what": "The kingdoms of Sine and Saloum accept French protectorates",
-   "source": {
-    "title": "Kingdom of Saloum (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Saloum"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SEN-764",
-      "SEN-765",
-      "SEN-5516"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Kingdom of Sine (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Sine"
-     }
-    }
-   ]
-  },
-  {
    "date": "1886-04-21",
    "what": "The sultans of Grande Comore, Anjouan and Mohéli accept French protection (January to April 1886)",
    "source": {
@@ -1918,30 +1818,6 @@
      "source": {
       "title": "Merina Kingdom (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Merina_Kingdom"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1883-01-01",
-   "what": "French troops enter Cayor and Baol to protect the Dakar–Saint-Louis railway; Lat Dior is deposed, and Musa Molo's Fuladu accepts a protectorate",
-   "source": {
-    "title": "Lat Dior (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lat_Dior"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SEN-768",
-      "SEN-766",
-      "SEN-763",
-      "SEN-774"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Cayor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Cayor"
      }
     }
    ]
@@ -2103,25 +1979,13 @@
   },
   {
    "date": "1871-01-01",
-   "what": "France recognises Lat Dior as damel of Cayor and gives up the land it held there",
+   "what": "The Kingdom of Bavaria, with its Palatinate, joins the new German Empire",
    "source": {
-    "title": "Lat Dior (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Lat_Dior"
+    "title": "German Empire (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/German_Empire"
    },
    "confidence": "rough",
    "before": [
-    {
-     "pieces": [
-      "SEN-768",
-      "SEN-766"
-     ],
-     "owner": "France",
-     "territory": "French Senegal",
-     "source": {
-      "title": "French Senegal (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Senegal"
-     }
-    },
     {
      "pieces": [
       "saarpfalz"
@@ -2250,28 +2114,6 @@
    ]
   },
   {
-   "date": "1865-05-01",
-   "what": "After beating Lat Dior, Senegal's governor annexes the coast of Cayor between Saint-Louis and Dakar",
-   "source": {
-    "title": "Cayor (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Cayor"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SEN-768",
-      "SEN-766"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Cayor (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Cayor"
-     }
-    }
-   ]
-  },
-  {
    "date": "1864-01-01",
    "what": "France takes control of the Loyalty Islands",
    "source": {
@@ -2362,48 +2204,6 @@
      "source": {
       "title": "Clipperton Island (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Clipperton_Island"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1857-05-25",
-   "what": "France occupies Dakar, on the mainland facing Gorée",
-   "source": {
-    "title": "Dakar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Dakar"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "SEN-759"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Dakar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Dakar"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1857-01-01",
-   "what": "Faidherbe builds a fort at Matam, on the middle Senegal",
-   "source": {
-    "title": "French Senegal (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Senegal"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SEN-767"
-     ],
-     "owner": null,
-     "source": {
-      "title": "French Senegal (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Senegal"
      }
     }
    ]
@@ -2547,27 +2347,6 @@
    ]
   },
   {
-   "date": "1838-03-24",
-   "what": "France builds a post at Sédhiou, on the Casamance river",
-   "source": {
-    "title": "Sédhiou (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/S%C3%A9dhiou"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SEN-5514"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Sédhiou (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/S%C3%A9dhiou"
-     }
-    }
-   ]
-  },
-  {
    "date": "1834-09-22",
    "what": "Saxe-Coburg and Gotha sells the Principality of Lichtenberg around St. Wendel to Prussia",
    "source": {
@@ -2675,27 +2454,6 @@
      "source": {
       "title": "Radama I (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Radama_I"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1820-01-01",
-   "what": "France builds the fort of Bakel on the upper Senegal",
-   "source": {
-    "title": "Bakel (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bakel"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "SEN-779"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Bakel (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Bakel"
      }
     }
    ]
@@ -2867,37 +2625,6 @@
      "source": {
       "title": "Radama I (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Radama_I"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1817-01-25",
-   "what": "Britain hands Saint-Louis du Sénégal back to France",
-   "source": {
-    "title": "French Senegal (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Senegal"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "SEN-5517"
-     ],
-     "owner": "France",
-     "territory": "French Senegal",
-     "source": {
-      "title": "French Senegal (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Senegal"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1809-07-13",
-      "note": "Taken by the British in July 1809, and held until January 1817",
-      "source": {
-       "title": "French Senegal (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/French_Senegal"
-      }
      }
     }
    ]

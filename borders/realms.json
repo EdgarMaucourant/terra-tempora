@@ -5591,7 +5591,27 @@
   "withOwner": false,
   "group": "French West Africa",
   "groupUntil": "1958-10-05",
-  "groupFrom": "1895-06-16"
+  "groupFrom": "1895-06-16",
+  "periods": [
+   {
+    "from": "1815-01-01",
+    "name": "French Senegal",
+    "wikipedia": "French Senegal",
+    "fr": "Colonie du Sénégal",
+    "es": "Senegal francés"
+   },
+   {
+    "from": "1958-11-25",
+    "name": "Senegal",
+    "wikipedia": "Senegal",
+    "fr": "Sénégal",
+    "es": "Senegal",
+    "detail": "Republic within the French Community",
+    "detailFr": "République au sein de la Communauté française",
+    "detailEs": "República dentro de la Comunidad Francesa",
+    "note": "The Republic of Senegal, with its own government under Mamadou Dia. From April 1959 it is joined to the Sudanese Republic in the Mali Federation"
+   }
+  ]
  },
  "French Somaliland": {
   "wikipedia": "French Somaliland",
@@ -12784,7 +12804,53 @@
   "wikipedia": "Senegal",
   "wikidata": "Q1041",
   "fr": "Sénégal",
-  "es": "Senegal"
+  "es": "Senegal",
+  "periods": [
+   {
+    "from": "1960-08-20",
+    "name": "Senegal",
+    "wikipedia": "Senegal",
+    "fr": "Sénégal",
+    "es": "Senegal",
+    "detail": "Parliamentary republic",
+    "detailFr": "République parlementaire",
+    "detailEs": "República parlamentaria",
+    "note": "Léopold Sédar Senghor is president and Mamadou Dia leads the government, until the two fall out in December 1962"
+   },
+   {
+    "from": "1963-03-07",
+    "name": "Senegal",
+    "wikipedia": "Senegal",
+    "fr": "Sénégal",
+    "es": "Senegal",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "A new constitution gives the president the power. From 1966 Senghor’s party is the only legal one left"
+   },
+   {
+    "from": "1966-07-01",
+    "name": "Senegal",
+    "wikipedia": "Senegal",
+    "fr": "Sénégal",
+    "es": "Senegal",
+    "detail": "One-party state",
+    "detailFr": "État à parti unique",
+    "detailEs": "Estado de partido único",
+    "note": "Senghor’s party has swallowed or outlawed its rivals (rough day)"
+   },
+   {
+    "from": "1976-03-19",
+    "name": "Senegal",
+    "wikipedia": "Senegal",
+    "fr": "Sénégal",
+    "es": "Senegal",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Three parties are allowed, then all from 1981. Abdou Diouf follows Senghor in 1981. In 2000 he loses to Abdoulaye Wade and steps down, and later presidents have also come and gone by the vote"
+   }
+  ]
  },
  "Serbia": {
   "wikipedia": "Serbia",
@@ -15122,7 +15188,7 @@
     "wikipedia": "Senegambia and Niger",
     "fr": "Sénégambie et Niger",
     "es": "Senegambia y Níger",
-    "note": "The lands of the upper Senegal and the Niger (today's Mali, Burkina Faso and Niger), run directly from Dakar from 1902 to 1904; the colony of Senegal itself stayed separate"
+    "note": "The protectorate countries of Senegal and the lands of the upper Senegal and the Niger (today’s Mali, Burkina Faso and Niger), run directly by the governor-general from 1902 to 1904. The colony of Senegal kept only the coast and the other lands it ruled directly"
    },
    {
     "from": "1904-10-21",
@@ -31407,5 +31473,169 @@
   "notACountry": true,
   "tribal": true,
   "note": "Farming villages around Sélibaby, north of the Senegal, each under its own chief"
+ },
+ "Waalo": {
+  "wikipedia": "Waalo",
+  "fr": "Waalo",
+  "es": "Waalo",
+  "note": "The Wolof kingdom at the mouth of the Senegal. Its king, the brak, was chosen by nobles, and in its last years two sisters, Ndjeumbeut and Ndaté Yalla Mbodj, held the power as queens"
+ },
+ "Cayor": {
+  "wikipedia": "Cayor",
+  "fr": "Cayor",
+  "es": "Cayor",
+  "note": "The strongest Wolof kingdom, between Saint-Louis and Dakar, ruled by a damel. Lat Dior fought the French here on and off for more than twenty years"
+ },
+ "Jolof": {
+  "wikipedia": "Kingdom of Jolof",
+  "fr": "Djolof",
+  "es": "Yolof",
+  "note": "The dry inland kingdom of the Wolof, what was left of the old Jolof Empire. Alboury Ndiaye was its last independent king"
+ },
+ "Baol": {
+  "wikipedia": "Baol",
+  "fr": "Baol",
+  "es": "Baol",
+  "note": "A kingdom of Wolof and Serer farmers around Diourbel, ruled by a teigne. The damels of Cayor often claimed it"
+ },
+ "Sine": {
+  "wikipedia": "Kingdom of Sine",
+  "fr": "Sine",
+  "es": "Sine",
+  "note": "A Serer kingdom with its capital at Diakhao. It kept its old faith, and beat Maba Diakhou Bâ in 1867. Its kings kept their title under the French, until 1969"
+ },
+ "Saloum": {
+  "wikipedia": "Saloum",
+  "fr": "Saloum",
+  "es": "Saloum",
+  "note": "A Serer kingdom on the Saloum river, with its capital at Kahone, near Kaolack. Salt and peanuts made it rich, and war with the marabouts of the Rip cost it half its land"
+ },
+ "Rip": {
+  "wikipedia": "Maba Diakhou Bâ",
+  "fr": "Rip",
+  "es": "Rip",
+  "note": "The Muslim state that the marabout Maba Diakhou Bâ made in 1861 out of the old Badibu, with its capital at Nioro. He died in battle in 1867. His brother and then his son Saër Maty followed him"
+ },
+ "Bundu": {
+  "wikipedia": "Bundu (state)",
+  "fr": "Boundou",
+  "es": "Bundu",
+  "note": "A Fulani Muslim state between the Falémé and the upper Gambia, founded about 1690 and ruled by an almamy"
+ },
+ "Gajaaga": {
+  "wikipedia": "Gajaaga",
+  "fr": "Gadiaga",
+  "es": "Gajaaga",
+  "note": "The old Soninke kingdom on the upper Senegal, also called Galam. By the 1840s it had split into two halves, the Goye and the Kaméra"
+ },
+ "Niani": {
+  "wikipedia": "Kingdom of Niani",
+  "fr": "Niani",
+  "es": "Niani",
+  "note": "A Mandinka kingdom north of the Gambia river, worn down in the 19th century by raids and the wars of the marabouts"
+ },
+ "Wuli": {
+  "wikipedia": "Kingdom of Wuli",
+  "fr": "Ouli",
+  "es": "Wuli",
+  "note": "A Mandinka kingdom north of the upper Gambia, on the caravan road to the coast. The Bundu raided it again and again"
+ },
+ "Kaabu": {
+  "wikipedia": "Kaabu",
+  "fr": "Gabou",
+  "es": "Kaabu",
+  "note": "A league of Mandinka kingdoms between the Gambia and the Geba, once a part of the Mali Empire. Its capital, Kansala, lay in today’s Guinea-Bissau"
+ },
+ "Fuladu": {
+  "wikipedia": "Fuladu",
+  "fr": "Fouladou",
+  "es": "Fuladu",
+  "note": "The Fulani kingdom that Alfa Molo, the son of a slave, won from the Mandinka of Kaabu. His son Musa Molo played France, Britain and Portugal against each other until 1903"
+ },
+ "Lebu Republic": {
+  "wikipedia": "Lebu people",
+  "fr": "République léboue",
+  "es": "República lebú",
+  "note": "The fishing villages of Cape Verde, which broke away from Cayor about 1790 and ran themselves under a chief called the serigne of Ndakarou"
+ },
+ "Fulani of the Ferlo": {
+  "wikipedia": "Ferlo Desert",
+  "fr": "Peuls du Ferlo",
+  "es": "Fulani del Ferlo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Herders who moved their cattle over the dry plains between the Jolof, Futa Toro and the Bundu"
+ },
+ "Malinke of the Tenda and Dentilia": {
+  "wikipedia": "Kédougou",
+  "fr": "Malinké du Tenda et du Dentilia",
+  "es": "Malinké de Tenda y Dentilia",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Small walled villages on the upper Gambia, each with its own chief. Fulani armies from Futa Jallon and the Bundu raided them"
+ },
+ "Bassari and Bedik": {
+  "wikipedia": "Bassari people",
+  "fr": "Bassari et Bédik",
+  "es": "Bassari y bedik",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Hill peoples of the south-east, who took refuge on the heights from slave raiders. Their villages are now on the World Heritage list"
+ },
+ "Jola": {
+  "wikipedia": "Jola people",
+  "fr": "Diolas",
+  "es": "Diola",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Rice farmers of the mangroves and forests of the lower Casamance. Villages ran themselves, and in the south priest-kings, such as the one at Oussouye, watched over the shrines"
+ },
+ "Mandinka of the Pakao": {
+  "wikipedia": "Mandinka people",
+  "fr": "Mandingues du Pakao",
+  "es": "Mandinga de Pakao",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Muslim villages of the middle Casamance, in the Pakao, the Yacine and the Boudhié, who threw off the older Banyun chiefs about the 1840s"
+ },
+ "Balanta and Mandinka of the Souna": {
+  "wikipedia": "Balanta people",
+  "fr": "Balantes et Mandingues du Souna",
+  "es": "Balanta y mandinga de Souna",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages on the south bank of the middle Casamance, without a king"
+ },
+ "Mahmadu Lamine": {
+  "wikipedia": "Mahmadu Lamine",
+  "fr": "Mamadou Lamine",
+  "es": "Mamadu Lamine",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The followers of the Soninke marabout Mahmadu Lamine Dramé, who rose against the French and the kings allied with them in 1885"
+ },
+ "Fodé Kaba": {
+  "wikipedia": "Fode Kaba Doumbouya",
+  "fr": "Fodé Kaba",
+  "es": "Fodé Kaba",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The land raided by the Mandinka marabout Fodé Kaba Doumbouya from his fort at Medina. He was killed there in March 1901"
+ },
+ "Movement of Democratic Forces of Casamance": {
+  "wikipedia": "Movement of Democratic Forces of Casamance",
+  "fr": "Mouvement des forces démocratiques de Casamance",
+  "es": "Movimiento de las Fuerzas Democráticas de Casamanza",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Rebels who have fought since the 1980s for an independent Casamance"
+ },
+ "Dakar and Dependencies": {
+  "wikipedia": "Dakar",
+  "fr": "Dakar et dépendances",
+  "es": "Dakar y dependencias",
+  "withOwner": true,
+  "group": "French West Africa",
+  "note": "The capital of French West Africa with Rufisque and Gorée, run apart from Senegal from 1924 to 1946 by an administrator under the governor-general"
  }
 }
