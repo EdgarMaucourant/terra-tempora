@@ -1,19 +1,18 @@
 {
  "family": "Portugal",
- "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Cape Verde, Guinea-Bissau, Angola and Mozambique are in their own families. Not drawn yet: São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
+ "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Cape Verde, Guinea-Bissau, São Tomé and Príncipe, Angola and Mozambique are in their own families. Not drawn yet: São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
  "reviewed": [
   {
    "pieces": [
     "PRT",
     "MAC",
-    "STP",
     "IND-3265",
     "daman",
     "diu",
     "IND-2445"
    ],
    "from": 1822,
-   "why": "Portugal with the Azores and Madeira, Macau, São Tomé and Príncipe, and Goa, Daman, Diu, Dadra and Nagar Haveli, whose borders have not moved since 1822 (Macau took in Taipa in 1851 and Coloane in 1864, and China recognised Portuguese rule there only in the 1887 Treaty of Peking)"
+   "why": "Portugal with the Azores and Madeira, Macau, and Goa, Daman, Diu, Dadra and Nagar Haveli, whose borders have not moved since 1822 (Macau took in Taipa in 1851 and Coloane in 1864, and China recognised Portuguese rule there only in the 1887 Treaty of Peking)"
   }
  ],
  "changes": [
@@ -38,30 +37,6 @@
       "url": "https://en.wikipedia.org/wiki/Portuguese_Macau"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Macau_on_the_globe_(Macau_centered_with_inset).svg"
-    }
-   ]
-  },
-  {
-   "date": "1975-07-12",
-   "what": "São Tomé and Príncipe becomes independent",
-   "source": {
-    "title": "São Tomé and Príncipe (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/São_Tomé_and_Príncipe"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:São_Tomé_and_Príncipe_(orthographic_projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "STP"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese São Tomé and Príncipe",
-     "source": {
-      "title": "Portuguese São Tomé and Príncipe (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_São_Tomé_and_Príncipe"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
    ]
   },

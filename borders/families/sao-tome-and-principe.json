@@ -1,0 +1,62 @@
+{
+ "family": "São Tomé and Príncipe",
+ "note": "São Tomé and Príncipe walked back from 2026 to 1815. The islands belonged to Portugal until 12 July 1975. In the south of São Tomé the Angolares, descendants of people who had escaped from the plantations, ran their own affairs under a captain until Portuguese soldiers occupied their village of Santa Cruz (São João dos Angolares) in 1878, so that land is drawn as theirs until then. The line between them and the plantations is an estimate: no source gives one. Not drawn: São João Baptista de Ajudá, the small fort in today’s Benin that soldiers from São Tomé guarded until 1911.",
+ "reviewed": [
+  {
+   "pieces": [
+    "STP",
+    "st-angolares"
+   ],
+   "from": 1815,
+   "why": "São Tomé and Príncipe, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1975-07-12",
+   "what": "São Tomé and Príncipe becomes independent",
+   "source": {
+    "title": "São Tomé and Príncipe (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/São_Tomé_and_Príncipe"
+   },
+   "map": "https://commons.wikimedia.org/wiki/File:Sao_Tome_and_Principe_on_the_globe_(Africa_centered).svg",
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "STP",
+      "st-angolares"
+     ],
+     "owner": "Portugal",
+     "territory": "Portuguese São Tomé and Príncipe",
+     "source": {
+      "title": "Portuguese São Tomé and Príncipe (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_São_Tomé_and_Príncipe"
+     },
+     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
+    }
+   ]
+  },
+  {
+   "date": "1878-07-01",
+   "what": "Portuguese soldiers occupy Santa Cruz, the main village of the Angolares, and Portugal puts the south of São Tomé under a military commander (some time in 1878)",
+   "source": {
+    "title": "São Tomé’s ‘maroon’ community: the Angolares (Bradt Guides)",
+    "url": "https://www.bradtguides.com/articles/sao-tome-s-maroon-community-the-angolares/"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "st-angolares"
+     ],
+     "owner": "Angolares",
+     "source": {
+      "title": "São Tomé’s ‘maroon’ community: the Angolares (Bradt Guides)",
+      "url": "https://www.bradtguides.com/articles/sao-tome-s-maroon-community-the-angolares/"
+     }
+    }
+   ]
+  }
+ ]
+}
