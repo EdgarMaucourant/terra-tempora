@@ -1,6 +1,6 @@
 {
  "family": "France",
- "note": "France with its overseas departments, territories and colonies, walked back from 2026. Madagascar is in its own family.",
+ "note": "France with its overseas departments, territories and colonies, walked back from 2026. Madagascar and the Comoros with Mayotte are in their own families.",
  "reviewed": [
   {
    "pieces": [
@@ -16,13 +16,6 @@
    ],
    "from": 1815,
    "why": "Metropolitan France with Corsica, the overseas departments (Guadeloupe, Martinique, French Guiana, Réunion, and Mayotte since 2011) and the overseas territories (Saint Pierre and Miquelon, Saint Barthélemy, Saint Martin, New Caledonia, French Polynesia, Wallis and Futuna, the French Southern and Antarctic Lands, Clipperton), whose borders have not moved since 1957"
-  },
-  {
-   "pieces": [
-    "COM"
-   ],
-   "from": 1815,
-   "why": "The Comoros, French until their independence, with today's borders"
   },
   {
    "pieces": [
@@ -102,31 +95,6 @@
       "title": "Scattered Islands in the Indian Ocean (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Scattered_Islands_in_the_Indian_Ocean"
      }
-    }
-   ]
-  },
-  {
-   "date": "1975-07-06",
-   "what": "Grande Comore, Anjouan and Mohéli declare independence as the Comoros; Mayotte stays French",
-   "source": {
-    "title": "Comoros (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Comoros"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mahoré in Comoros (hatched).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COM",
-      "FRA-4602"
-     ],
-     "owner": "France",
-     "territory": "Territory of the Comoros",
-     "source": {
-      "title": "Territory of the Comoros (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Comoros-CIA WFB Map.png"
     }
    ]
   },
@@ -263,29 +231,6 @@
      "source": {
       "title": "Italy (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Italy"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-05-09",
-   "what": "The Comoros are separated from Madagascar as a territory of their own",
-   "source": {
-    "title": "Territory of the Comoros (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COM",
-      "FRA-4602"
-     ],
-     "owner": "France",
-     "territory": "French Madagascar",
-     "source": {
-      "title": "French Madagascar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
      }
     }
    ]
@@ -704,38 +649,6 @@
    ]
   },
   {
-   "date": "1943-01-08",
-   "what": "The British hand Madagascar, with the Comoros, over to the Free French",
-   "source": {
-    "title": "Battle of Madagascar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COM",
-      "FRA-4602"
-     ],
-     "owner": "France",
-     "territory": "French Madagascar",
-     "source": {
-      "title": "French Madagascar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
-     },
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1942-05-05",
-      "note": "Taken by British forces from May to November 1942",
-      "source": {
-       "title": "Battle of Madagascar (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1942-11-11",
    "what": "Germany and Italy occupy the free zone",
    "source": {
@@ -820,29 +733,6 @@
      "source": {
       "title": "Vichy France (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Vichy_France"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1942-05-05",
-   "what": "British forces land in Madagascar, and take Mayotte in July",
-   "source": {
-    "title": "Battle of Madagascar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COM",
-      "FRA-4602"
-     ],
-     "owner": "France",
-     "territory": "French Madagascar",
-     "source": {
-      "title": "French Madagascar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
      }
     }
    ]
@@ -1420,29 +1310,6 @@
    ]
   },
   {
-   "date": "1912-07-25",
-   "what": "Mayotte and the Comoros protectorates are annexed and joined to the colony of Madagascar",
-   "source": {
-    "title": "Colonie de Mayotte et dépendances (French Wikipedia)",
-    "url": "https://fr.wikipedia.org/wiki/Colonie_de_Mayotte_et_d%C3%A9pendances"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "COM",
-      "FRA-4602"
-     ],
-     "owner": "France",
-     "territory": "Mayotte",
-     "source": {
-      "title": "Colonie de Mayotte et dépendances (French Wikipedia)",
-      "url": "https://fr.wikipedia.org/wiki/Colonie_de_Mayotte_et_d%C3%A9pendances"
-     }
-    }
-   ]
-  },
-  {
    "date": "1898-04-22",
    "what": "French troops occupy Guangzhouwan, which China leases to France for 99 years in 1899",
    "source": {
@@ -1550,23 +1417,6 @@
     {
      "pieces": [
       "WLF-4996"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1886-04-21",
-   "what": "The sultans of Grande Comore, Anjouan and Mohéli accept French protection (January to April 1886)",
-   "source": {
-    "title": "Comoros (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Comoros"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "COM"
      ],
      "owner": null
     }
@@ -1919,27 +1769,6 @@
      "source": {
       "title": "New Caledonia (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/New_Caledonia"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1843-06-13",
-   "what": "France takes possession of Mayotte, bought from Sultan Andriantsoly in 1841",
-   "source": {
-    "title": "Mayotte (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mayotte"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "FRA-4602"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Mayotte (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mayotte"
      }
     }
    ]
