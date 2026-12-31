@@ -11,6 +11,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { makeGrid } from "./grid.mjs";
 
 const CODES = { Africa: "af", Asia: "as", Europe: "eu", "North America": "na", "South America": "sa", Oceania: "oc" };
+// Natural Earth files these under "Seven seas"; the rest of the ocean takes the nearest land.
+const AFRICAN_ISLANDS = ["MUS", "SYC"];
 // How far (in cells) land reaches out to sea.
 const REACH = 8;
 
@@ -19,7 +21,7 @@ const grid = new Uint8Array(COLS * ROWS);
 const letters = [" ", ...Object.values(CODES)];
 const { features } = JSON.parse(readFileSync(process.argv[2], "utf8"));
 for (const f of features) {
-  const code = CODES[f.properties.CONTINENT];
+  const code = AFRICAN_ISLANDS.includes(f.properties.ADM0_A3) ? "af" : CODES[f.properties.CONTINENT];
   if (!code) continue;
   const polygons = f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates;
   for (const polygon of polygons) {

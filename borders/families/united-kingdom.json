@@ -1,6 +1,6 @@
 {
  "family": "United Kingdom",
- "note": "The United Kingdom with its Crown Dependencies, overseas territories, colonies, protectorates and protected states, walked back from 2026.",
+ "note": "The United Kingdom with its Crown Dependencies, overseas territories, colonies, protectorates and protected states, walked back from 2026. Mauritius and the Chagos Archipelago are in their own family.",
  "reviewed": [
   {
    "pieces": [
@@ -21,12 +21,11 @@
     "SGS",
     "ESB",
     "WSB",
-    "IOT",
     "IRL",
     "heligoland"
    ],
    "from": 1815,
-   "why": "The United Kingdom with the Crown Dependencies (Guernsey, Jersey, the Isle of Man), its overseas territories and the Chagos Archipelago, whose land has not changed hands since 1965, and Ireland (the Irish Free State until 1937)"
+   "why": "The United Kingdom with the Crown Dependencies (Guernsey, Jersey, the Isle of Man), and its overseas territories, whose land has not changed hands since 1965, and Ireland (the Irish Free State until 1937)"
   },
   {
    "pieces": [
@@ -46,7 +45,6 @@
   },
   {
    "pieces": [
-    "MUS",
     "BRB",
     "GUY",
     "BHS",
@@ -520,39 +518,6 @@
    ]
   },
   {
-   "date": "1968-03-12",
-   "what": "Mauritius becomes independent, without the Chagos Archipelago that Britain kept as the British Indian Ocean Territory",
-   "source": {
-    "title": "Mauritius (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mauritius"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MUS"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Mauritius (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
-     },
-     "territory": "British Mauritius"
-    },
-    {
-     "pieces": [
-      "IOT"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Indian Ocean Territory (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
-     },
-     "territory": "British Indian Ocean Territory"
-    }
-   ]
-  },
-  {
    "date": "1967-05-30",
    "what": "Anguillans expel the St Kitts police and take control of their island",
    "source": {
@@ -627,17 +592,6 @@
    },
    "confidence": "exact",
    "before": [
-    {
-     "pieces": [
-      "IOT"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Mauritius (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
-     },
-     "territory": "British Mauritius"
-    },
     {
      "pieces": [
       "aldabra-group"

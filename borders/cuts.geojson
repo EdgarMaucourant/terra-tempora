@@ -467955,6 +467955,168 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "coetivy",
+    "from": "SYC-5197",
+    "note": "Coëtivy, a dependency of Mauritius until 1908",
+    "source": {
+     "title": "Coëtivy Island (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Coëtivy_Island"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       56.1,
+       -7.3
+      ],
+      [
+       56.4,
+       -7.3
+      ],
+      [
+       56.4,
+       -7.0
+      ],
+      [
+       56.1,
+       -7.0
+      ],
+      [
+       56.1,
+       -7.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "agalega",
+    "from": "MUS-5180",
+    "note": "Agaléga, kept on the map although it is tiny",
+    "source": {
+     "title": "Agaléga (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Agaléga"
+    },
+    "keep": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       56.3,
+       -10.7
+      ],
+      [
+       56.9,
+       -10.7
+      ],
+      [
+       56.9,
+       -10.1
+      ],
+      [
+       56.3,
+       -10.1
+      ],
+      [
+       56.3,
+       -10.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "diego-garcia",
+    "from": "IOT+00?",
+    "note": "Diego Garcia, the largest of the Chagos, with the American base",
+    "source": {
+     "title": "Diego Garcia (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Diego_Garcia"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.3,
+       -7.6
+      ],
+      [
+       72.6,
+       -7.6
+      ],
+      [
+       72.6,
+       -7.1
+      ],
+      [
+       72.3,
+       -7.1
+      ],
+      [
+       72.3,
+       -7.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "chagos-north",
+    "from": "IOT+00?",
+    "note": "The northern Chagos: Peros Banhos, the Salomon Islands, the Great Chagos Bank and the Egmont Islands",
+    "source": {
+     "title": "Chagos Archipelago (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Chagos_Archipelago"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       71.0,
+       -6.9
+      ],
+      [
+       72.6,
+       -6.9
+      ],
+      [
+       72.6,
+       -5.0
+      ],
+      [
+       71.0,
+       -5.0
+      ],
+      [
+       71.0,
+       -6.9
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

@@ -170,8 +170,13 @@ for (const cut of cuts.features) {
   if (!from) throw new Error(`cuts.geojson: no piece ${cut.properties.from}`);
   const outline = polygonsOf(cut.geometry);
   const lost = provincePoints(cut.properties.from);
-  const inside = orient(withLostPoints(polygonClipping.intersection(polygonsOf(from.geometry), outline), lost));
-  const outside = orient(withLostPoints(polygonClipping.difference(polygonsOf(from.geometry), outline), lost));
+  // A cut marked "whole" takes whole islands: their outlines stay as they are,
+  // since clipping starts a ring elsewhere, and a thin atoll (Diego Garcia)
+  // can lose an arm to simplifying that way.
+  const whole = cut.properties.whole && polygonsOf(from.geometry);
+  const taken = (poly) => outline.some((box) => inRing(poly[0][0], box[0]));
+  const inside = whole ? whole.filter(taken) : orient(withLostPoints(polygonClipping.intersection(polygonsOf(from.geometry), outline), lost));
+  const outside = whole ? whole.filter((poly) => !taken(poly)) : orient(withLostPoints(polygonClipping.difference(polygonsOf(from.geometry), outline), lost));
   rootOf.set(cut.properties.id, rootOf.get(cut.properties.from) ?? cut.properties.from);
   pieces.set(cut.properties.id, { ...from, id: cut.properties.id, name: cut.properties.note, keep: !!cut.properties.keep, geometry: { type: "MultiPolygon", coordinates: inside } });
   from.geometry = { type: "MultiPolygon", coordinates: outside };

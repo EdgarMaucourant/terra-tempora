@@ -1,0 +1,97 @@
+{
+ "family": "Mauritius",
+ "note": "Mauritius with Rodrigues, Agaléga and the Chagos Archipelago, walked back from 2026 to 1815. British since the capitulation of 3 December 1810, confirmed by the Treaty of Paris of 30 May 1814. Seychelles was run from Mauritius until 31 August 1903; that change is in the United Kingdom family. Coëtivy stayed with Mauritius until 1908. The Farquhar islands, with Mauritius until December 1921, and Saint Brandon (Cargados Carajos) are missing from Natural Earth, so they are not drawn. Tromelin, held by France and claimed by Mauritius since 1976, is drawn as French.",
+ "reviewed": [
+  {
+   "pieces": [
+    "MUS",
+    "IOT",
+    "coetivy",
+    "agalega",
+    "diego-garcia",
+    "chagos-north"
+   ],
+   "from": 1815,
+   "why": "Mauritius with its dependencies and the Chagos Archipelago, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1968-03-12",
+   "what": "Mauritius becomes independent, without the Chagos Archipelago, which Britain keeps as the British Indian Ocean Territory",
+   "source": {
+    "title": "Mauritius (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mauritius"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "MUS"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Mauritius",
+     "source": {
+      "title": "British Mauritius (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
+     }
+    },
+    {
+     "pieces": [
+      "IOT"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Indian Ocean Territory",
+     "source": {
+      "title": "British Indian Ocean Territory (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1965-11-08",
+   "what": "Britain takes the Chagos Archipelago from Mauritius and makes it part of a new British Indian Ocean Territory",
+   "source": {
+    "title": "British Indian Ocean Territory (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "IOT"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Mauritius",
+     "source": {
+      "title": "British Mauritius (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1908-07-01",
+   "what": "Coëtivy passes from Mauritius to Seychelles (some time in 1908)",
+   "source": {
+    "title": "Coëtivy Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Coëtivy_Island"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "coetivy"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Mauritius",
+     "source": {
+      "title": "History of the Chagos Archipelago (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_Chagos_Archipelago"
+     }
+    }
+   ]
+  }
+ ]
+}
