@@ -13,6 +13,8 @@ import { makeGrid } from "./grid.mjs";
 const CODES = { Africa: "af", Asia: "as", Europe: "eu", "North America": "na", "South America": "sa", Oceania: "oc" };
 // Natural Earth files these under "Seven seas"; the rest of the ocean takes the nearest land.
 const AFRICAN_ISLANDS = ["MUS", "SYC"];
+// Mayotte and Réunion, which Natural Earth draws as part of France.
+const inFrenchIndianOcean = (f, [lon, lat]) => f.properties.ADM0_A3 === "FRA" && lon > 40 && lat < 0;
 // How far (in cells) land reaches out to sea.
 const REACH = 8;
 
@@ -27,10 +29,11 @@ for (const f of features) {
   for (const polygon of polygons) {
     const cells = new Set();
     fillRing(polygon[0], cells);
+    const at = inFrenchIndianOcean(f, polygon[0][0]) ? "af" : code;
     for (const cell of cells) {
       const lon = ((cell % COLS) + 0.5) * 0.5 - 180;
       const asia = f.properties.ADM0_A3 === "RUS" && (lon > 60 || lon < -150);
-      grid[cell] = letters.indexOf(asia ? "as" : code);
+      grid[cell] = letters.indexOf(asia ? "as" : at);
     }
   }
 }
