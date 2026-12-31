@@ -1,6 +1,6 @@
 {
  "family": "France",
- "note": "France with its overseas departments, territories and colonies, walked back from 2026.",
+ "note": "France with its overseas departments, territories and colonies, walked back from 2026. Madagascar is in its own family.",
  "reviewed": [
   {
    "pieces": [
@@ -23,13 +23,6 @@
    ],
    "from": 1815,
    "why": "The Comoros, French until their independence, with today's borders"
-  },
-  {
-   "pieces": [
-    "MDG"
-   ],
-   "from": 1815,
-   "why": "French West Africa, French Equatorial Africa, French Togoland and Madagascar, with today's borders, from French rule to independence"
   },
   {
    "pieces": [
@@ -134,29 +127,6 @@
       "url": "https://en.wikipedia.org/wiki/Territory_of_the_Comoros"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Comoros-CIA WFB Map.png"
-    }
-   ]
-  },
-  {
-   "date": "1960-06-26",
-   "what": "Madagascar becomes independent as the Malagasy Republic",
-   "source": {
-    "title": "Madagascar (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Madagascar"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Madagascar (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MDG"
-     ],
-     "owner": "France",
-     "territory": "French Madagascar",
-     "source": {
-      "title": "French Madagascar (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Madagascar"
-     }
     }
    ]
   },
@@ -735,7 +705,7 @@
   },
   {
    "date": "1943-01-08",
-   "what": "The British hand Madagascar over to the Free French",
+   "what": "The British hand Madagascar, with the Comoros, over to the Free French",
    "source": {
     "title": "Battle of Madagascar (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
@@ -744,7 +714,6 @@
    "before": [
     {
      "pieces": [
-      "MDG",
       "COM",
       "FRA-4602"
      ],
@@ -857,7 +826,7 @@
   },
   {
    "date": "1942-05-05",
-   "what": "British forces land in Madagascar",
+   "what": "British forces land in Madagascar, and take Mayotte in July",
    "source": {
     "title": "Battle of Madagascar (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Madagascar"
@@ -866,7 +835,6 @@
    "before": [
     {
      "pieces": [
-      "MDG",
       "COM",
       "FRA-4602"
      ],
@@ -1496,74 +1464,6 @@
    ]
   },
   {
-   "date": "1895-09-30",
-   "what": "French troops take Antananarivo; Madagascar becomes a French protectorate, then a colony in 1896",
-   "source": {
-    "title": "Franco-Hova War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Hova_Wars"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MDG"
-     ],
-     "owner": "Madagascar",
-     "source": {
-      "title": "Merina Kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Merina_Kingdom"
-     }
-    },
-    {
-     "pieces": [
-      "MDG-5878",
-      "MDG-5876",
-      "MDG-5866",
-      "MDG-5864",
-      "MDG-5874"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Merina Kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Merina_Kingdom"
-     }
-    },
-    {
-     "pieces": [
-      "MDG-5872"
-     ],
-     "owner": "France",
-     "territory": "Diego-Suarez",
-     "source": {
-      "title": "Colonie de Diego-Suarez (French Wikipedia)",
-      "url": "https://fr.wikipedia.org/wiki/Colonie_de_Diego-Suarez"
-     }
-    },
-    {
-     "pieces": [
-      "nosy-be"
-     ],
-     "owner": "France",
-     "territory": "Nosy Be",
-     "source": {
-      "title": "Nosy Be (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nosy_Be"
-     }
-    },
-    {
-     "pieces": [
-      "sainte-marie"
-     ],
-     "owner": "France",
-     "territory": "Île Sainte-Marie",
-     "source": {
-      "title": "Île Sainte-Marie (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Île_Sainte-Marie"
-     }
-    }
-   ]
-  },
-  {
    "date": "1893-01-01",
    "what": "The French aviso Eure takes possession of the Kerguelen Islands again; Saint-Paul and Amsterdam are claimed in the same campaign, and the Crozet Islands are counted with them",
    "source": {
@@ -1669,27 +1569,6 @@
       "COM"
      ],
      "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1885-12-17",
-   "what": "After the first Franco-Hova War, a treaty gives France the bay of Diego-Suarez",
-   "source": {
-    "title": "Franco-Hova War (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Franco-Hova_Wars"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MDG-5872"
-     ],
-     "owner": "Madagascar",
-     "source": {
-      "title": "Merina Kingdom (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Merina_Kingdom"
-     }
     }
    ]
   },
@@ -2110,27 +1989,6 @@
    ]
   },
   {
-   "date": "1841-03-05",
-   "what": "France takes possession of Nosy Be, ceded by the Sakalava queen Tsiomeko",
-   "source": {
-    "title": "Nosy Be (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Nosy_Be"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "nosy-be"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Nosy Be (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Nosy_Be"
-     }
-    }
-   ]
-  },
-  {
    "date": "1840-12-29",
    "what": "Ibrahim Pasha's army leaves Damascus and withdraws from Syria, which goes back to the Ottoman Sultan",
    "source": {
@@ -2219,55 +2077,6 @@
      "source": {
       "title": "Principality of Lichtenberg (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Principality_of_Lichtenberg"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1825-03-01",
-   "what": "Radama I's armies take Fort-Dauphin and the south-east coast, and finish the conquest of the Betsileo highlands",
-   "source": {
-    "title": "Radama I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Radama_I"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MDG-5865",
-      "MDG-5867",
-      "MDG-5882",
-      "MDG-5873"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Radama I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Radama_I"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1824-06-01",
-   "what": "Radama I takes Mahajanga and the north-west from the Sakalava, then the north of the island",
-   "source": {
-    "title": "Radama I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Radama_I"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MDG-5870",
-      "MDG-5869",
-      "MDG-5880",
-      "MDG-5872",
-      "MDG-5879"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Radama I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Radama_I"
      }
     }
    ]
@@ -2369,27 +2178,6 @@
    ]
   },
   {
-   "date": "1818-10-15",
-   "what": "France takes back Île Sainte-Marie, off Madagascar",
-   "source": {
-    "title": "Île Sainte-Marie (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/%C3%8Ele_Sainte-Marie"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "sainte-marie"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Île Sainte-Marie (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/%C3%8Ele_Sainte-Marie"
-     }
-    }
-   ]
-  },
-  {
    "date": "1817-11-08",
    "what": "Portugal hands French Guiana back to France",
    "source": {
@@ -2416,29 +2204,6 @@
        "title": "French Guiana (Wikipedia)",
        "url": "https://en.wikipedia.org/wiki/French_Guiana"
       }
-     }
-    }
-   ]
-  },
-  {
-   "date": "1817-10-23",
-   "what": "Radama I signs a treaty with Britain, which recognises him as King of Madagascar, and takes Tamatave and the east coast",
-   "source": {
-    "title": "Radama I (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Radama_I"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MDG-5868",
-      "MDG-5863",
-      "MDG-5860"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Radama I (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Radama_I"
      }
     }
    ]

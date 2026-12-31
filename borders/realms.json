@@ -5577,7 +5577,47 @@
   "wikidata": "Q5501842",
   "fr": "Colonie de Madagascar et dépendances",
   "es": "Madagascar francés",
-  "withOwner": false
+  "withOwner": false,
+  "periods": [
+   {
+    "from": "1896-08-06",
+    "name": "French Madagascar",
+    "wikipedia": "French Madagascar",
+    "fr": "Colonie de Madagascar et dépendances",
+    "es": "Madagascar francés",
+    "withOwner": false,
+    "detail": "French colony",
+    "detailFr": "Colonie française",
+    "detailEs": "Colonia francesa",
+    "note": "General Joseph Gallieni rules until 1905. He ends the monarchy, conquers the west and the south, and makes the Malagasy pay a head tax and work on the roads"
+   },
+   {
+    "from": "1946-10-27",
+    "name": "French Madagascar",
+    "wikipedia": "French Madagascar",
+    "fr": "Colonie de Madagascar et dépendances",
+    "es": "Madagascar francés",
+    "withOwner": false,
+    "detail": "French overseas territory",
+    "detailFr": "Territoire français d’outre-mer",
+    "detailEs": "Territorio francés de ultramar",
+    "note": "The Malagasy become French citizens and elect three deputies to Paris, but few of them may vote. Forced labour ends"
+   },
+   {
+    "from": "1958-10-14",
+    "name": "Malagasy Republic",
+    "wikipedia": "Malagasy Republic",
+    "fr": "République malgache",
+    "es": "República Malgache",
+    "label": "Malagasy Republic",
+    "labelFr": "République malgache",
+    "labelEs": "República Malgache",
+    "detail": "Republic within the French Community",
+    "detailFr": "République au sein de la Communauté française",
+    "detailEs": "República dentro de la Comunidad Francesa",
+    "note": "Its own government runs home affairs. Philibert Tsiranana is president from May 1959"
+   }
+  ]
  },
  "French Morocco": {
   "wikipedia": "French protectorate in Morocco",
@@ -9005,12 +9045,15 @@
     "from": "1787-01-01",
     "name": "Kingdom of Imerina",
     "wikipedia": "Merina Kingdom",
-    "fr": "Royaume de l'Imerina",
+    "fr": "Royaume de l’Imerina",
     "es": "Reino de Imerina",
-    "note": "The Merina kingdom of the central highlands",
     "label": "Imerina",
     "labelFr": "Imerina",
-    "labelEs": "Imerina"
+    "labelEs": "Imerina",
+    "detail": "Monarchy",
+    "detailFr": "Monarchie",
+    "detailEs": "Monarquía",
+    "note": "The Merina kingdom of the central highlands, under Radama I since 1810. It already rules the Betsileo to the south"
    },
    {
     "from": "1817-10-23",
@@ -9018,10 +9061,54 @@
     "wikipedia": "Merina Kingdom",
     "fr": "Royaume de Madagascar",
     "es": "Reino de Madagascar",
-    "note": "The Merina kingdom, until the French conquest of 1895",
-    "detail": "Merina Kingdom",
-    "detailFr": "royaume merina",
-    "detailEs": "Reino merina"
+    "detail": "Monarchy",
+    "detailFr": "Monarchie",
+    "detailEs": "Monarquía",
+    "note": "Radama I signs a treaty with Britain, which calls him king of Madagascar and gives him guns and teachers"
+   },
+   {
+    "from": "1828-08-11",
+    "name": "Kingdom of Madagascar",
+    "wikipedia": "Ranavalona I",
+    "fr": "Royaume de Madagascar",
+    "es": "Reino de Madagascar",
+    "detail": "Monarchy",
+    "detailFr": "Monarchie",
+    "detailEs": "Monarquía",
+    "note": "Queen Ranavalona I drives out missionaries and most foreign traders. Forced labour and yearly wars cost very many lives"
+   },
+   {
+    "from": "1861-08-16",
+    "name": "Kingdom of Madagascar",
+    "wikipedia": "Radama II",
+    "fr": "Royaume de Madagascar",
+    "es": "Reino de Madagascar",
+    "detail": "Monarchy",
+    "detailFr": "Monarchie",
+    "detailEs": "Monarquía",
+    "note": "Radama II opens the country to foreigners again"
+   },
+   {
+    "from": "1863-05-12",
+    "name": "Kingdom of Madagascar",
+    "wikipedia": "Rainilaiarivony",
+    "fr": "Royaume de Madagascar",
+    "es": "Reino de Madagascar",
+    "detail": "Monarchy led by the prime minister",
+    "detailFr": "Monarchie dirigée par le Premier ministre",
+    "detailEs": "Monarquía dirigida por el primer ministro",
+    "note": "Three queens reign, but the prime minister rules. From 1864 it is Rainilaiarivony, who marries all three. The court becomes Protestant in 1869"
+   },
+   {
+    "from": "1895-10-01",
+    "name": "Kingdom of Madagascar",
+    "wikipedia": "Ranavalona III",
+    "fr": "Royaume de Madagascar",
+    "es": "Reino de Madagascar",
+    "detail": "French protectorate",
+    "detailFr": "Protectorat français",
+    "detailEs": "Protectorado francés",
+    "note": "Queen Ranavalona III keeps her palace, but a French resident-general gives the orders. She is sent into exile in February 1897"
    },
    {
     "from": "1960-06-26",
@@ -9029,27 +9116,87 @@
     "wikipedia": "Malagasy Republic",
     "fr": "République malgache",
     "es": "República Malgache",
-    "note": "First Republic",
-    "detail": "Malagasy Republic",
-    "detailFr": "République malgache",
-    "detailEs": "República Malgache"
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Philibert Tsiranana is president. French troops, advisers and companies stay"
    },
    {
-    "from": "1975-12-21",
+    "from": "1972-05-18",
+    "name": "Malagasy Republic",
+    "wikipedia": "Gabriel Ramanantsoa",
+    "fr": "République malgache",
+    "es": "República Malgache",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "General Gabriel Ramanantsoa governs after the student revolt. The French bases close in 1973. Two heads of state follow within months in 1975"
+   },
+   {
+    "from": "1975-06-15",
+    "name": "Malagasy Republic",
+    "wikipedia": "Didier Ratsiraka",
+    "fr": "République malgache",
+    "es": "República Malgache",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "Commander Didier Ratsiraka is head of state, chosen by the officers"
+   },
+   {
+    "from": "1975-12-30",
     "name": "Democratic Republic of Madagascar",
     "wikipedia": "Democratic Republic of Madagascar",
     "fr": "République démocratique de Madagascar",
     "es": "República Democrática de Madagascar",
-    "note": "Socialist state under Didier Ratsiraka",
-    "detail": "Democratic Republic",
-    "detailFr": "République démocratique",
-    "detailEs": "República Democrática"
+    "detail": "Socialist republic",
+    "detailFr": "République socialiste",
+    "detailEs": "República socialista",
+    "note": "Didier Ratsiraka rules. Banks and large firms belong to the state, and only parties of his front are allowed until 1990"
    },
    {
     "from": "1992-09-12",
     "name": "Madagascar",
-    "wikipedia": "Madagascar",
-    "note": "Third Republic"
+    "wikipedia": "Albert Zafy",
+    "fr": "Madagascar",
+    "es": "Madagascar",
+    "detail": "Semi-presidential republic",
+    "detailFr": "République semi-présidentielle",
+    "detailEs": "República semipresidencialista",
+    "note": "Voters approve the Third Republic. Albert Zafy is president from March 1993, Didier Ratsiraka again from 1997 and Marc Ravalomanana from 2002"
+   },
+   {
+    "from": "2009-03-17",
+    "name": "Madagascar",
+    "wikipedia": "2009 Malagasy political crisis",
+    "fr": "Madagascar",
+    "es": "Madagascar",
+    "detail": "Transitional government",
+    "detailFr": "Gouvernement de transition",
+    "detailEs": "Gobierno de transición",
+    "note": "Andry Rajoelina leads a High Transitional Authority after the army has pushed the president out. A new constitution is approved in 2010"
+   },
+   {
+    "from": "2014-01-25",
+    "name": "Madagascar",
+    "wikipedia": "Politics of Madagascar",
+    "fr": "Madagascar",
+    "es": "Madagascar",
+    "detail": "Semi-presidential republic",
+    "detailFr": "République semi-présidentielle",
+    "detailEs": "República semipresidencialista",
+    "note": "Hery Rajaonarimampianina is the elected president. Andry Rajoelina wins the elections of 2018 and 2023"
+   },
+   {
+    "from": "2025-10-17",
+    "name": "Madagascar",
+    "wikipedia": "Michael Randrianirina",
+    "fr": "Madagascar",
+    "es": "Madagascar",
+    "detail": "Transitional government",
+    "detailFr": "Gouvernement de transition",
+    "detailEs": "Gobierno de transición",
+    "note": "Colonel Michael Randrianirina is president after the army has sided with young protesters. The election commission says that a vote on a new constitution cannot take place before November 2027"
    }
   ]
  },
@@ -32831,5 +32978,167 @@
   "notACountry": true,
   "tribal": true,
   "note": "Fishing people of the south of the island, most likely descended from slaves who fled the plantations in the 1500s and 1600s. They have their own language and their own captain. The governor gives the captain a rank in the militia but does not run their villages"
+ },
+ "Boina": {
+  "wikipedia": "Boina Kingdom",
+  "fr": "Boina",
+  "es": "Boina",
+  "note": "The northern Sakalava kingdom, also called Iboina, with its port at Mahajanga. After 1824 its rulers fought on from the islands off the coast"
+ },
+ "Menabe": {
+  "wikipedia": "Menabe",
+  "fr": "Menabe",
+  "es": "Menabe",
+  "note": "The southern Sakalava kingdom, between the Mangoky and Manambolo rivers. Its north never came under the Merina"
+ },
+ "Antankarana": {
+  "wikipedia": "Antankarana",
+  "fr": "Antankarana",
+  "es": "Antankarana",
+  "note": "The kingdom of the far north. In the 1830s its king Tsimiaro hid with his people in the caves of Ankarana, then on the island of Nosy Mitsio"
+ },
+ "Ikongo": {
+  "wikipedia": "Tanala",
+  "fr": "Ikongo",
+  "es": "Ikongo",
+  "note": "The southern Tanala, people of the forest. From their steep rock they threw back several Merina armies"
+ },
+ "Fiherenana": {
+  "wikipedia": "Toliara",
+  "fr": "Fiherenana",
+  "es": "Fiherenana",
+  "note": "The kingdom around Tuléar and the lower Mangoky, home of the Masikoro farmers and the Vezo fishermen"
+ },
+ "Mahafaly": {
+  "wikipedia": "Mahafaly",
+  "fr": "Mahafaly",
+  "es": "Mahafaly",
+  "note": "Four small kingdoms of the dry south-west: Menarandra, Linta, Sakatovo and Onilahy"
+ },
+ "Bara": {
+  "wikipedia": "Bara people",
+  "fr": "Bara",
+  "es": "Bara",
+  "note": "Cattle herders of the southern plateau, under several kings of one family, the Zafimanely"
+ },
+ "Antemoro": {
+  "wikipedia": "Antemoro people",
+  "fr": "Antemoro",
+  "es": "Antemoro",
+  "note": "The kingdom of the Matitanana river, whose scribes wrote Malagasy in Arabic letters"
+ },
+ "Antesaka": {
+  "wikipedia": "Antaisaka people",
+  "fr": "Antesaka",
+  "es": "Antesaka",
+  "note": "Small kingdoms around Vangaindrano and Manambondro. The last strong king, Lengoabo, had ruled in the 1700s"
+ },
+ "Antefasy": {
+  "wikipedia": "Antaifasy",
+  "fr": "Antefasy",
+  "es": "Antefasy",
+  "note": "The people of the sands, around Farafangana. In 1852 the Merina killed most of their men at a feast"
+ },
+ "Betsimisaraka": {
+  "wikipedia": "Betsimisaraka people",
+  "fr": "Betsimisaraka",
+  "es": "Betsimisaraka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Many chiefs on the east coast, once united under Ratsimilaho. Tamatave has a chief of its own from 1811, Jean René, son of a Frenchman"
+ },
+ "Bezanozano": {
+  "wikipedia": "Bezanozano",
+  "fr": "Bezanozano",
+  "es": "Bezanozano",
+  "notACountry": true,
+  "tribal": true,
+  "note": "People of the Ankay valley, on the road from the highlands to the sea. They paid tribute to the Merina before 1815, but rose more than once"
+ },
+ "Sihanaka": {
+  "wikipedia": "Sihanaka",
+  "fr": "Sihanaka",
+  "es": "Sihanaka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Rice farmers and fishermen around Lake Alaotra. The Merina had made them pay tribute about 1800, and they broke away in 1810"
+ },
+ "Tsimihety": {
+  "wikipedia": "Tsimihety people",
+  "fr": "Tsimihety",
+  "es": "Tsimihety",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Herders and farmers of the northern hills, without a king"
+ },
+ "Antanosy": {
+  "wikipedia": "Antanosy people",
+  "fr": "Antanosy",
+  "es": "Antanosy",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Chiefs of the south-east corner, around Fort-Dauphin. After the Merina conquest tens of thousands moved west to the Onilahy valley"
+ },
+ "Antandroy": {
+  "wikipedia": "Antandroy",
+  "fr": "Antandroy",
+  "es": "Antandroy",
+  "notACountry": true,
+  "tribal": true,
+  "note": "The people of the thorn forest in the far south. The Merina never ruled them"
+ },
+ "Tanala": {
+  "wikipedia": "Tanala",
+  "fr": "Tanala",
+  "es": "Tanala",
+  "notACountry": true,
+  "tribal": true,
+  "note": "The northern Tanala, forest villages around Ifanadiana and Ambohimanga"
+ },
+ "Ambongo Sakalava": {
+  "wikipedia": "Sakalava people",
+  "fr": "Sakalava de l’Ambongo",
+  "es": "Sakalava del Ambongo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Small Sakalava chiefs between the kingdoms of Boina and Menabe, and people who had fled from the Merina"
+ },
+ "Betsiriry": {
+  "wikipedia": "Betsiriry",
+  "fr": "Betsiriry",
+  "es": "Betsiriry",
+  "notACountry": true,
+  "tribal": true,
+  "note": "The valley around Miandrivazo, a refuge for Sakalava and for Merina who had run away. Bands from here raided the highlands"
+ },
+ "Antambahoaka": {
+  "wikipedia": "Antambahoaka",
+  "fr": "Antambahoaka",
+  "es": "Antambahoaka",
+  "notACountry": true,
+  "tribal": true,
+  "note": "People of the coast around Mananjary, who trace themselves to one ancestor, Raminia"
+ },
+ "Menalamba": {
+  "wikipedia": "Menalamba rebellion",
+  "fr": "Menalamba",
+  "es": "Menalamba",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The Red Shawls, who rose in 1895 and 1896 against the French, the churches and forced labour. The last great chief, Rabozaka, gave up early in 1898"
+ },
+ "Malagasy insurgents": {
+  "wikipedia": "Malagasy Uprising",
+  "fr": "Insurgés malgaches",
+  "es": "Insurgentes malgaches",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "The rebels of 1947, in two groups, one in the forests south of Moramanga and one farther south among the Tanala"
+ },
+ "Fort-Dauphin": {
+  "wikipedia": "Fort-Dauphin (Madagascar)",
+  "fr": "Fort-Dauphin",
+  "es": "Fort-Dauphin",
+  "note": "A French post of a handful of soldiers, on the site of the colony of the 1600s"
  }
 }
