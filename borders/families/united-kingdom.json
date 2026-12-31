@@ -74,16 +74,6 @@
   },
   {
    "pieces": [
-    "GHA",
-    "btog-volta",
-    "btog-northern",
-    "btog-upper-east"
-   ],
-   "from": 1815,
-   "why": "The Gold Coast and British Togoland (Ghana), which Britain ruled in the 1950s, with today's borders"
-  },
-  {
-   "pieces": [
     "CAN-686"
    ],
    "from": 1815,
@@ -1179,62 +1169,6 @@
    ]
   },
   {
-   "date": "1957-03-06",
-   "what": "The Gold Coast becomes independent as Ghana, with British Togoland",
-   "source": {
-    "title": "Ghana (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ghana"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GHA"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Gold Coast (British colony) (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gold_Coast_(British_colony)"
-     },
-     "territory": "Gold Coast"
-    }
-   ]
-  },
-  {
-   "date": "1956-12-13",
-   "what": "British Togoland joins the Gold Coast after the May 1956 plebiscite",
-   "source": {
-    "title": "British Togoland (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/British_Togoland"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "btog-volta",
-      "btog-northern",
-      "btog-upper-east"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Togoland"
-     },
-     "territory": "British Togoland",
-     "hatch": {
-      "by": "United Nations",
-      "since": "1946-12-13",
-      "trust": true,
-      "note": "Administered by the United Kingdom with the Gold Coast, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "United Nations trust territories (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1956-07-01",
    "what": "The British Virgin Islands leave the Leeward Islands colony and become a separate colony",
    "source": {
@@ -1273,41 +1207,6 @@
      "source": {
       "title": "Dominion of Newfoundland (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Dominion_of_Newfoundland"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1946-12-13",
-   "what": "Togoland under British rule becomes a UN trust territory instead of League of Nations a mandate",
-   "source": {
-    "title": "United Nations trust territories (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/United_Nations_trust_territories"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "btog-volta",
-      "btog-northern",
-      "btog-upper-east"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "British Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/British_Togoland"
-     },
-     "territory": "British Togoland",
-     "hatch": {
-      "by": "League of Nations",
-      "since": "1920-01-10",
-      "trust": true,
-      "note": "Administered by the United Kingdom with the Gold Coast, under a League of Nations mandate from 1920, given out under the Treaty of Versailles",
-      "source": {
-       "title": "League of Nations mandate (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/League_of_Nations_mandate"
-      },
-      "confirmed": "1922-07-20"
      }
     }
    ]
@@ -1739,39 +1638,6 @@
    ]
   },
   {
-   "date": "1920-01-10",
-   "what": "The Treaty of Versailles comes into force: Germany gives up its colonies",
-   "source": {
-    "title": "Treaty of Versailles (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Versailles"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "btog-volta",
-      "btog-northern",
-      "btog-upper-east"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Togoland campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-     },
-     "territory": "Togoland",
-     "hatch": {
-      "by": "United Kingdom",
-      "since": "1914-08-26",
-      "note": "Taken by British and French troops in August 1914",
-      "source": {
-       "title": "Togoland campaign (Wikipedia)",
-       "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-      }
-     }
-    }
-   ]
-  },
-  {
    "date": "1914-11-05",
    "what": "The United Kingdom annexes Cyprus when the Ottoman Empire enters the war",
    "source": {
@@ -1801,30 +1667,6 @@
        "url": "https://en.wikipedia.org/wiki/Cyprus_Convention"
       }
      }
-    }
-   ]
-  },
-  {
-   "date": "1914-08-26",
-   "what": "The Germans in Togoland surrender to British and French troops",
-   "source": {
-    "title": "Togoland campaign (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "btog-volta",
-      "btog-northern",
-      "btog-upper-east"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Togoland campaign (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Togoland_campaign"
-     },
-     "territory": "Togoland"
     }
    ]
   },
@@ -1935,41 +1777,6 @@
    ]
   },
   {
-   "date": "1897-01-01",
-   "what": "British posts are set up in the lands north of Ashanti, later the Northern Territories",
-   "source": {
-    "title": "Northern Territories of the Gold Coast (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Northern_Territories_of_the_Gold_Coast"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GHA-2155",
-      "GHA-2156",
-      "GHA-2157"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Northern Territories of the Gold Coast (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Northern_Territories_of_the_Gold_Coast"
-     }
-    },
-    {
-     "pieces": [
-      "btog-northern",
-      "btog-upper-east"
-     ],
-     "owner": "Germany",
-     "source": {
-      "title": "Togoland (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Togoland"
-     },
-     "territory": "Togoland"
-    }
-   ]
-  },
-  {
    "date": "1896-08-31",
    "what": "Britain declares a protectorate over the hinterland of Sierra Leone",
    "source": {
@@ -1988,28 +1795,6 @@
      "source": {
       "title": "Sierra Leone Colony and Protectorate (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Sierra_Leone_Colony_and_Protectorate"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1896-01-20",
-   "what": "British troops occupy Kumasi and exile the Asantehene Prempeh I",
-   "source": {
-    "title": "Anglo-Ashanti wars (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Anglo-Ashanti_wars"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "GHA-2158",
-      "GHA-2159"
-     ],
-     "owner": "Ashanti Empire",
-     "source": {
-      "title": "Ashanti Empire (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Ashanti_Empire"
      }
     }
    ]
