@@ -1,12 +1,11 @@
 {
  "family": "Portugal",
- "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Guinea-Bissau, Angola and Mozambique are in their own families. Not drawn yet: São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
+ "note": "Portugal with the Azores and Madeira, and the land it held overseas. Reviewed from 2026 back to 1822 (the map on 31 December 1822, after Brazil's independence). Cape Verde, Guinea-Bissau, Angola and Mozambique are in their own families. Not drawn yet: São João Baptista de Ajudá (a fort in today's Benin), the Portuguese posts on Flores and Solor (given to the Netherlands in 1859), the Dutch enclave of Maucatar in Portuguese Timor and the Portuguese enclave of Noimuti in Dutch Timor (exchanged in 1916).",
  "reviewed": [
   {
    "pieces": [
     "PRT",
     "MAC",
-    "CPV",
     "STP",
     "IND-3265",
     "daman",
@@ -14,7 +13,7 @@
     "IND-2445"
    ],
    "from": 1822,
-   "why": "Portugal with the Azores and Madeira, Macau, Cape Verde, São Tomé and Príncipe, and Goa, Daman, Diu, Dadra and Nagar Haveli, whose borders have not moved since 1822 (Macau took in Taipa in 1851 and Coloane in 1864, and China recognised Portuguese rule there only in the 1887 Treaty of Peking)"
+   "why": "Portugal with the Azores and Madeira, Macau, São Tomé and Príncipe, and Goa, Daman, Diu, Dadra and Nagar Haveli, whose borders have not moved since 1822 (Macau took in Taipa in 1851 and Coloane in 1864, and China recognised Portuguese rule there only in the 1887 Treaty of Peking)"
   }
  ],
  "changes": [
@@ -61,30 +60,6 @@
      "source": {
       "title": "Portuguese São Tomé and Príncipe (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Portuguese_São_Tomé_and_Príncipe"
-     },
-     "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
-    }
-   ]
-  },
-  {
-   "date": "1975-07-05",
-   "what": "Cape Verde becomes independent",
-   "source": {
-    "title": "Cape Verde (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Cape_Verde"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Cape_Verde_(orthographic_projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "CPV"
-     ],
-     "owner": "Portugal",
-     "territory": "Portuguese Cape Verde",
-     "source": {
-      "title": "Portuguese Cape Verde (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Portuguese_Cape_Verde"
      },
      "map": "https://commons.wikimedia.org/wiki/File:Portuguese_Empire_20th_century.png"
     }
