@@ -57,7 +57,6 @@
   },
   {
    "pieces": [
-    "GMB",
     "MDV",
     "fuvahmulah",
     "MLT",
@@ -693,28 +692,6 @@
       "url": "https://en.wikipedia.org/wiki/Maldives"
      },
      "territory": "Maldives"
-    }
-   ]
-  },
-  {
-   "date": "1965-02-18",
-   "what": "The Gambia becomes independent",
-   "source": {
-    "title": "The Gambia (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/The_Gambia"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "GMB"
-     ],
-     "owner": "United Kingdom",
-     "source": {
-      "title": "Gambia Colony and Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate"
-     },
-     "territory": "Gambia Colony and Protectorate"
     }
    ]
   },
@@ -1821,31 +1798,6 @@
    ]
   },
   {
-   "date": "1894-01-01",
-   "what": "Britain declares a protectorate over the lands along the Gambia river",
-   "source": {
-    "title": "Gambia Colony and Protectorate (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "GMB-2151",
-      "GMB-5513",
-      "GMB-2152",
-      "GMB-2154",
-      "GMB-5512"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Gambia Colony and Protectorate (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate"
-     }
-    }
-   ]
-  },
-  {
    "date": "1890-08-09",
    "what": "Britain hands Heligoland to Germany under the Heligoland–Zanzibar Treaty",
    "source": {
@@ -2435,27 +2387,6 @@
      "source": {
       "title": "Tristan da Cunha (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1816-04-23",
-   "what": "Britain founds Bathurst (Banjul) on St Mary's Island at the mouth of the Gambia",
-   "source": {
-    "title": "Banjul (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Banjul"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "GMB-2153"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Banjul (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Banjul"
      }
     }
    ]

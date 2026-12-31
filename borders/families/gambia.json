@@ -1,0 +1,582 @@
+{
+ "family": "The Gambia",
+ "note": "The Gambia within today’s borders, walked back from 2026 to 1815. Until 1893 Britain held only Bathurst, MacCarthy Island and a few strips bought or taken from the kings of Kombo and Niumi. The kingdoms along the river are drawn under their own names. The lines between them are rough, and so are many dates. Britain and France agreed on the border in August 1889 and marked it in 1891, but the map keeps the kingdoms until Britain sent someone to govern them. Not drawn: the old British fort on James Island and the French trading post of Albreda, given up in 1857, which are too small for this map; Hutton’s cession of Fattatenda in 1829, which London threw out; the months in 1831 when Niumi held the fort at Barra; Amer Faal’s hold on parts of Niumi from 1862 to 1866; Jokadu, a small kingdom drawn with Niumi; Sandu, drawn with Wuli; Eropina, drawn with Niamina; Upper and Lower Niani, two rival kingdoms drawn as one; the chiefs who shared Badibu during the civil war of 1877 to 1887; the rebels who held Bathurst for a week in 1981; the Senegalese and other West African troops invited in after 1981 and in 2017.",
+ "reviewed": [
+  {
+   "pieces": [
+    "GMB-2151",
+    "GMB-2152",
+    "GMB-2153",
+    "GMB-2154",
+    "GMB-5512",
+    "GMB-5513",
+    "gm-ceded-mile",
+    "gm-foni",
+    "gm-jarra",
+    "gm-jimara",
+    "gm-kantora",
+    "gm-maccarthy",
+    "gm-niamina",
+    "gm-niumi",
+    "gm-sabbajee",
+    "gm-saloum",
+    "gm-st-marys",
+    "gm-tumana",
+    "gm-west-kiang"
+   ],
+   "from": 1815,
+   "why": "The Gambia, rebuilt back to 1815"
+  }
+ ],
+ "changes": [
+  {
+   "date": "1965-02-18",
+   "what": "The Gambia becomes independent",
+   "source": {
+    "title": "The Gambia (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/The_Gambia"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "GMB-2151",
+      "GMB-2152",
+      "GMB-2153",
+      "GMB-2154",
+      "GMB-5512",
+      "GMB-5513",
+      "gm-ceded-mile",
+      "gm-foni",
+      "gm-jarra",
+      "gm-jimara",
+      "gm-kantora",
+      "gm-maccarthy",
+      "gm-niamina",
+      "gm-niumi",
+      "gm-sabbajee",
+      "gm-saloum",
+      "gm-st-marys",
+      "gm-tumana",
+      "gm-west-kiang"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Gambia Colony and Protectorate",
+     "source": {
+      "title": "Gambia Colony and Protectorate (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Gambia_Colony_and_Protectorate"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1902-07-01",
+   "what": "The Protectorate Ordinance of 1902 brings Fuladu, on the south bank of the upper river, under British administration (1902, rough day)",
+   "source": {
+    "title": "Colonial Reports: Gambia 1937 (University of Illinois)",
+    "url": "https://libsysdigi.library.illinois.edu/ilharvest/Africana/Books2011-05/466568/466568_1937/466568_1937_opt.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-jimara",
+      "gm-kantora",
+      "gm-niamina",
+      "gm-tumana"
+     ],
+     "owner": "Fuladu",
+     "source": {
+      "title": "Fuladu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fuladu"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1901-06-07",
+      "note": "Under British protection by the agreement of June 1901. Musa Molo went on ruling for a yearly payment of 500 pounds (rough day)",
+      "source": {
+       "title": "Colonial Reports: Gambia 1937 (University of Illinois)",
+       "url": "https://libsysdigi.library.illinois.edu/ilharvest/Africana/Books2011-05/466568/466568_1937/466568_1937_opt.pdf"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1901-06-07",
+   "what": "Musa Molo, the king of Fuladu, puts his land on the Gambia under British protection (June 1901, rough day)",
+   "source": {
+    "title": "Colonial Reports: Gambia 1937 (University of Illinois)",
+    "url": "https://libsysdigi.library.illinois.edu/ilharvest/Africana/Books2011-05/466568/466568_1937/466568_1937_opt.pdf"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-jimara",
+      "gm-kantora",
+      "gm-niamina",
+      "gm-tumana"
+     ],
+     "owner": "Fuladu",
+     "source": {
+      "title": "Fuladu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Fuladu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1897-01-02",
+   "what": "Maranta Sonko, the king of Niumi, signs a protectorate treaty with Britain. Jokadu, next to it, is drawn with it (rough)",
+   "source": {
+    "title": "Kingdom of Niumi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gm-niumi"
+     ],
+     "owner": "Niumi",
+     "source": {
+      "title": "Kingdom of Niumi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1894-03-10",
+   "what": "British sailors and West Indian troops take Gunjur, and Foday Sillah flees. Kombo comes under British rule",
+   "source": {
+    "title": "The Spectator, 17 March 1894",
+    "url": "https://archive.spectator.co.uk/article/17th-march-1894/2/the-affair-on-the-gambia-has-ended-in-a-complete"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GMB-5512"
+     ],
+     "owner": "Kombo",
+     "source": {
+      "title": "Kombo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kombo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1893-01-21",
+   "what": "Britain appoints its first two travelling commissioners, one for each bank of the river. The lands inside the border agreed with France, Kombo, Niumi and Fuladu apart, are drawn as British from this day (rough: chiefs came in one after another, until the ordinance of December 1894)",
+   "source": {
+    "title": "Historical Dictionary of The Gambia, by Arnold Hughes and David Perfect",
+    "url": "https://www.scribd.com/document/685835882/655332"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-foni"
+     ],
+     "owner": "Jola",
+     "source": {
+      "title": "Jola people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jola_people"
+     },
+     "hatch": {
+      "by": "United Kingdom",
+      "since": "1887-07-01",
+      "note": "Most of the Jola chiefs asked for British protection in 1887, against the raids of Fodé Kaba. Nobody was sent to govern them until 1893 (rough first day)",
+      "source": {
+       "title": "Historical Dictionary of The Gambia, by Arnold Hughes and David Perfect",
+       "url": "https://www.scribd.com/document/685835882/655332"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "GMB-5513",
+      "gm-saloum"
+     ],
+     "owner": "Badibu",
+     "source": {
+      "title": "Badibu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Badibu"
+     }
+    },
+    {
+     "pieces": [
+      "GMB-2154",
+      "gm-west-kiang"
+     ],
+     "owner": "Kiang",
+     "source": {
+      "title": "Kiang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kiang"
+     }
+    },
+    {
+     "pieces": [
+      "gm-jarra"
+     ],
+     "owner": "Jarra",
+     "source": {
+      "title": "Jarra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jarra"
+     }
+    },
+    {
+     "pieces": [
+      "GMB-2151"
+     ],
+     "owner": "Niani",
+     "source": {
+      "title": "Kingdom of Niani (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Niani"
+     }
+    },
+    {
+     "pieces": [
+      "GMB-2152"
+     ],
+     "owner": "Wuli",
+     "source": {
+      "title": "Kingdom of Wuli (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Wuli"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1892-01-02",
+   "what": "British troops drive Fodé Kaba out of Kiang. He settles in the French Casamance",
+   "source": {
+    "title": "Historical Dictionary of The Gambia, by Arnold Hughes and David Perfect",
+    "url": "https://www.scribd.com/document/685835882/655332"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GMB-2154"
+     ],
+     "owner": "Kiang",
+     "source": {
+      "title": "Kiang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kiang"
+     },
+     "hatch": {
+      "by": "Fodé Kaba",
+      "since": "1878-07-01",
+      "occupied": true,
+      "rough": true,
+      "note": "Held or raided by the marabout Fodé Kaba and his followers. British troops drove him out into the Casamance in January 1892 (rough area and first day)",
+      "source": {
+       "title": "Foday Kaba Dumbuya, the jihadist from Upper Gambia (The Standard)",
+       "url": "https://standard.gm/the-jihadist-from-upper-gambia"
+      }
+     }
+    },
+    {
+     "pieces": [
+      "gm-jarra"
+     ],
+     "owner": "Jarra",
+     "source": {
+      "title": "Jarra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jarra"
+     },
+     "hatch": {
+      "by": "Fodé Kaba",
+      "since": "1878-07-01",
+      "occupied": true,
+      "rough": true,
+      "note": "Held or raided by the marabout Fodé Kaba and his followers. British troops drove him out into the Casamance in January 1892 (rough area and first day)",
+      "source": {
+       "title": "Foday Kaba Dumbuya, the jihadist from Upper Gambia (The Standard)",
+       "url": "https://standard.gm/the-jihadist-from-upper-gambia"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-07-01",
+   "what": "Most of the Jola chiefs of Foni accept British protection (1887, rough day)",
+   "source": {
+    "title": "Historical Dictionary of The Gambia, by Arnold Hughes and David Perfect",
+    "url": "https://www.scribd.com/document/685835882/655332"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-foni"
+     ],
+     "owner": "Jola",
+     "source": {
+      "title": "Jola people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jola_people"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1887-05-11",
+   "what": "French troops beat Saër Maty, the ruler of the Rip, who flees to the British on the Ceded Mile. The part of his land on the Gambia is left to its own chiefs",
+   "source": {
+    "title": "Historical Dictionary of The Gambia, by Arnold Hughes and David Perfect",
+    "url": "https://www.scribd.com/document/685835882/655332"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GMB-5513",
+      "gm-saloum"
+     ],
+     "owner": "Rip",
+     "source": {
+      "title": "Maba Diakhou Bâ (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Maba_Diakhou_Bâ"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1878-07-01",
+   "what": "Fodé Kaba, driven out of the upper river by Alfa Molo, takes hold of Jarra and eastern Kiang (about 1878, rough day)",
+   "source": {
+    "title": "Fode Kaba Doumbouya (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Fode_Kaba_Doumbouya"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GMB-2154"
+     ],
+     "owner": "Kiang",
+     "source": {
+      "title": "Kiang (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kiang"
+     }
+    },
+    {
+     "pieces": [
+      "gm-jarra"
+     ],
+     "owner": "Jarra",
+     "source": {
+      "title": "Jarra (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Jarra"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1875-07-01",
+   "what": "Alfa Molo and his son Musa extend Fuladu to Eropina, Niamina and Kantora (the 1870s, rough day)",
+   "source": {
+    "title": "Historical Dictionary of The Gambia, by Arnold Hughes and David Perfect",
+    "url": "https://www.scribd.com/document/685835882/655332"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-niamina"
+     ],
+     "owner": "Niamina",
+     "source": {
+      "title": "Niamina (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Niamina"
+     }
+    },
+    {
+     "pieces": [
+      "gm-kantora"
+     ],
+     "owner": "Kantora",
+     "source": {
+      "title": "Kantora (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kantora"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1867-07-01",
+   "what": "The Fulani of Jimara and Tomani rise against their Mandinka kings under Alfa Molo, and Kaabu falls (about 1867, rough day)",
+   "source": {
+    "title": "Alfa Molo (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Alfa_Molo"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-jimara",
+      "gm-kantora",
+      "gm-tumana"
+     ],
+     "owner": "Kaabu",
+     "source": {
+      "title": "Kaabu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kaabu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1863-07-01",
+   "what": "The marabouts of the Rip take the east of the Saloum, down to the river at Kaur (1862 to 1864, rough day)",
+   "source": {
+    "title": "Saloum (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Saloum"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-saloum"
+     ],
+     "owner": "Saloum",
+     "source": {
+      "title": "Saloum (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Saloum"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1861-07-01",
+   "what": "Maba Diakhou Bâ overthrows the king of Badibu and calls the land the Rip (1861, rough day)",
+   "source": {
+    "title": "Badibu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Badibu"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "GMB-5513"
+     ],
+     "owner": "Badibu",
+     "source": {
+      "title": "Badibu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Badibu"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1853-05-24",
+   "what": "Suling Jatta, the king of Kombo, gives up a second strip, with the town of Sabbajee, today’s Sukuta",
+   "source": {
+    "title": "Soninke-Marabout War (Kombo) (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Soninke-Marabout_War_(Kombo)"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gm-sabbajee"
+     ],
+     "owner": "Kombo",
+     "source": {
+      "title": "Kombo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kombo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1840-07-18",
+   "what": "Suling Jatta, the king of Kombo, cedes the north of his kingdom to Britain as land for freed Africans",
+   "source": {
+    "title": "Suling Jatta (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Suling_Jatta"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "GMB-2153"
+     ],
+     "owner": "Kombo",
+     "source": {
+      "title": "Kombo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kombo"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1826-06-09",
+   "what": "Burungai Sonko, the king of Niumi, hands over a strip one mile wide along the north bank, with a British warship at anchor",
+   "source": {
+    "title": "Kingdom of Niumi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gm-ceded-mile"
+     ],
+     "owner": "Niumi",
+     "source": {
+      "title": "Kingdom of Niumi (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Niumi"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1823-04-14",
+   "what": "Kolli Camara, the king of Lower Niani, lets Britain have Lemain Island, renamed MacCarthy Island (1823, rough day)",
+   "source": {
+    "title": "Janjanbureh (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Janjanbureh"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "gm-maccarthy"
+     ],
+     "owner": "Niani",
+     "source": {
+      "title": "Kingdom of Niani (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Niani"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1816-04-23",
+   "what": "Captain Alexander Grant leases Saint Mary’s Island from the king of Kombo and founds Bathurst, today’s Banjul",
+   "source": {
+    "title": "Banjul (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Banjul"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gm-st-marys"
+     ],
+     "owner": "Kombo",
+     "source": {
+      "title": "Kombo (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kombo"
+     }
+    }
+   ]
+  }
+ ]
+}
