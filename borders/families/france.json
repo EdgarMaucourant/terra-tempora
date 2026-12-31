@@ -30,7 +30,6 @@
     "SEN",
     "MLI",
     "BFA",
-    "CIV",
     "MRT",
     "MDG"
    ],
@@ -206,29 +205,6 @@
      "source": {
       "title": "Mali Federation (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1960-08-07",
-   "what": "Ivory Coast becomes independent",
-   "source": {
-    "title": "Ivory Coast (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ivory_Coast"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Côte d'Ivoire (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "CIV"
-     ],
-     "owner": "France",
-     "territory": "French Ivory Coast",
-     "source": {
-      "title": "French West Africa (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_West_Africa"
      }
     }
    ]
@@ -1968,12 +1944,7 @@
       "GIN-5632",
       "GIN-5636",
       "GIN-5644",
-      "GIN-5627",
-      "CIV-3431",
-      "CIV-3437",
-      "CIV-3449",
-      "CIV-3443",
-      "CIV-3440"
+      "GIN-5627"
      ],
      "owner": "France",
      "territory": "French Sudan",
@@ -2015,7 +1986,7 @@
   },
   {
    "date": "1898-09-29",
-   "what": "Samory Touré is captured at Guélémou, ending the Wassoulou Empire: France takes the forest of Guinea and the north of Ivory Coast",
+   "what": "Samory Touré is captured at Guélémou, ending the Wassoulou Empire: France takes the forest of Guinea",
    "source": {
     "title": "Samori Ture (Wikipedia)",
     "url": "https://en.wikipedia.org/wiki/Samori_Ture"
@@ -2030,16 +2001,6 @@
       "GIN-5650",
       "GIN-5640",
       "GIN-5659"
-     ],
-     "owner": null
-    },
-    {
-     "pieces": [
-      "CIV-3431",
-      "CIV-3437",
-      "CIV-3449",
-      "CIV-3443",
-      "CIV-3440"
      ],
      "owner": null
     }
@@ -2265,32 +2226,6 @@
     {
      "pieces": [
       "MLI-2809"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1893-03-10",
-   "what": "Ivory Coast is made a colony of its own, with the land inland of the coast placed under French protection by treaties",
-   "source": {
-    "title": "Ivory Coast (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Ivory_Coast"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "CIV-3460",
-      "CIV-3452",
-      "CIV-3461",
-      "CIV-3450",
-      "CIV-3445",
-      "CIV-3444",
-      "CIV-3446",
-      "CIV-3448",
-      "CIV-3459",
-      "CIV-3441"
      ],
      "owner": null
     }
@@ -3105,29 +3040,6 @@
    ]
   },
   {
-   "date": "1853-06-01",
-   "what": "A fort is built at Dabou, west of the Ébrié lagoon, and posts on the lagoons",
-   "source": {
-    "title": "French Ivory Coast (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Ivory_Coast"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "CIV-3451",
-      "CIV-3447",
-      "CIV-3458"
-     ],
-     "owner": null,
-     "source": {
-      "title": "French Ivory Coast (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Ivory_Coast"
-     }
-    }
-   ]
-  },
-  {
    "date": "1843-06-13",
    "what": "France takes possession of Mayotte, bought from Sultan Andriantsoly in 1841",
    "source": {
@@ -3144,27 +3056,6 @@
      "source": {
       "title": "Mayotte (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Mayotte"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1843-01-01",
-   "what": "France builds forts at Grand-Bassam and Assinie, on the Ivory Coast",
-   "source": {
-    "title": "French Ivory Coast (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Ivory_Coast"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "CIV-3462"
-     ],
-     "owner": null,
-     "source": {
-      "title": "French Ivory Coast (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Ivory_Coast"
      }
     }
    ]

@@ -5429,7 +5429,25 @@
   "withOwner": false,
   "group": "French West Africa",
   "groupUntil": "1958-10-05",
-  "groupFrom": "1895-06-16"
+  "groupFrom": "1895-06-16",
+  "periods": [
+   {
+    "from": "1843-07-04",
+    "name": "French settlements on the Gold Coast",
+    "wikipedia": "History of Ivory Coast",
+    "fr": "Établissements français de la Côte d'Or",
+    "es": "Establecimientos franceses de la Costa de Oro",
+    "withOwner": false,
+    "note": "Forts and trading posts at Assinie, Grand-Bassam and Dabou. The name Ivory Coast came into use about 1891"
+   },
+   {
+    "from": "1893-03-10",
+    "name": "French Ivory Coast",
+    "wikipedia": "History of Ivory Coast",
+    "fr": "Colonie de Côte d'Ivoire",
+    "es": "Costa de Marfil francesa"
+   }
+  ]
  },
  "French Laos": {
   "wikipedia": "French protectorate of Laos",
@@ -7576,7 +7594,53 @@
   "wikipedia": "Ivory Coast",
   "wikidata": "Q1008",
   "fr": "Côte d'Ivoire",
-  "es": "Costa de Marfil"
+  "es": "Costa de Marfil",
+  "periods": [
+   {
+    "from": "1960-08-07",
+    "name": "Ivory Coast",
+    "wikipedia": "Ivory Coast",
+    "fr": "Côte d'Ivoire",
+    "es": "Costa de Marfil",
+    "detail": "One-party state",
+    "detailFr": "État à parti unique",
+    "detailEs": "Estado de partido único",
+    "note": "Félix Houphouët-Boigny and his Democratic Party of Ivory Coast rule alone. Other parties exist only on paper"
+   },
+   {
+    "from": "1990-05-03",
+    "name": "Ivory Coast",
+    "wikipedia": "Ivory Coast",
+    "fr": "Côte d'Ivoire",
+    "es": "Costa de Marfil",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Other parties are allowed. Houphouët-Boigny wins the first contested election and dies in office in 1993. Henri Konan Bédié follows him"
+   },
+   {
+    "from": "1999-12-24",
+    "name": "Ivory Coast",
+    "wikipedia": "Ivory Coast",
+    "fr": "Côte d'Ivoire",
+    "es": "Costa de Marfil",
+    "detail": "Military rule",
+    "detailFr": "Régime militaire",
+    "detailEs": "Régimen militar",
+    "note": "Robert Guéï takes power in the country’s first coup"
+   },
+   {
+    "from": "2000-10-26",
+    "name": "Ivory Coast",
+    "wikipedia": "Ivory Coast",
+    "fr": "Côte d'Ivoire",
+    "es": "Costa de Marfil",
+    "detail": "Presidential republic",
+    "detailFr": "République présidentielle",
+    "detailEs": "República presidencialista",
+    "note": "Laurent Gbagbo becomes president after street protests force Guéï out. Alassane Ouattara follows him in 2011"
+   }
+  ]
  },
  "Jabal Druze State": {
   "wikipedia": "Jabal Druze State",
@@ -30422,5 +30486,233 @@
   "notACountry": true,
   "tribal": true,
   "note": "Farmers around Bawku, a town founded by the Mamprusi"
+ },
+ "Kong Empire": {
+  "wikipedia": "Kong Empire",
+  "fr": "Empire de Kong",
+  "es": "Imperio de Kong",
+  "note": "A Muslim trading state of the Dyula, ruled by the Ouattara family. In the 18th century its horsemen reached the Niger, but by 1815 its princes went their own ways"
+ },
+ "Kabadougou": {
+  "wikipedia": "Kabadougou Kingdom",
+  "fr": "Kabadougou",
+  "es": "Kabadougou",
+  "note": "The kingdom of the Touré of Odienné, founded by Vakaba. From 1881 it was an ally of Samori"
+ },
+ "Nafana": {
+  "wikipedia": "Kabadougou Kingdom",
+  "fr": "Nafana",
+  "es": "Nafana",
+  "note": "The kingdom of the Diarrassouba, around Odienné, until the Touré took it over"
+ },
+ "Bouna": {
+  "wikipedia": "Bouna, Ivory Coast",
+  "fr": "Royaume de Bouna",
+  "es": "Reino de Bouna",
+  "note": "A kingdom of the Koulango, whose kings came from Dagbon. Its town was known for its Muslim scholars"
+ },
+ "Djimini": {
+  "wikipedia": "Djimini people",
+  "fr": "Djimini",
+  "es": "Djimini",
+  "note": "Senufo chiefdoms that shook off the rule of Kong about 1850"
+ },
+ "Sanwi": {
+  "wikipedia": "Kingdom of Sanwi",
+  "fr": "Sanwi",
+  "es": "Sanwi",
+  "note": "The kingdom of the southern Agni, with its king at Krindjabo"
+ },
+ "Indénié": {
+  "wikipedia": "Indénié-Djuablin",
+  "fr": "Indénié",
+  "es": "Indénié",
+  "note": "An Agni kingdom, first at Zaranou, then at Abengourou"
+ },
+ "Bettié": {
+  "wikipedia": "Bettié",
+  "fr": "Bettié",
+  "es": "Bettié",
+  "note": "A small Agni kingdom that lived from the trade on the river Comoé"
+ },
+ "Djuablin": {
+  "wikipedia": "Agnibilékrou",
+  "fr": "Djuablin",
+  "es": "Djuablin",
+  "note": "A small Agni kingdom around Agnibilékrou"
+ },
+ "Kingdom of Grand-Bassam": {
+  "wikipedia": "Grand-Bassam",
+  "fr": "Royaume de Grand-Bassam",
+  "es": "Reino de Grand-Bassam",
+  "note": "The town and shore of a king known to the French as Peter"
+ },
+ "Baoulé": {
+  "wikipedia": "Baoulé people",
+  "fr": "Baoulé",
+  "es": "Baulé",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Many chiefdoms that look back to Queen Abla Pokou. The king at Sakassou was honoured, but did not rule them all"
+ },
+ "Moronou": {
+  "wikipedia": "Anyi people",
+  "fr": "Moronou",
+  "es": "Moronou",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Agni chiefdoms around Bongouanou, without a common king"
+ },
+ "Senufo": {
+  "wikipedia": "Senufo people",
+  "fr": "Sénoufo",
+  "es": "Senufo",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Farming chiefdoms around Korhogo, Ferkessédougou and Boundiali. Korhogo looked to the kings of Sikasso"
+ },
+ "Tagbana": {
+  "wikipedia": "Senufo people",
+  "fr": "Tagbana",
+  "es": "Tagbana",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A Senufo people around Katiola"
+ },
+ "Folon": {
+  "wikipedia": "Kabadougou Kingdom",
+  "fr": "Folon",
+  "es": "Folon",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Malinke villages around Minignan"
+ },
+ "Worodougou": {
+  "wikipedia": "Worodougou",
+  "fr": "Worodougou",
+  "es": "Worodougou",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Malinke and Koyaka chiefdoms around Séguéla and Mankono, the “land of kola”"
+ },
+ "Mahou": {
+  "wikipedia": "Touba, Ivory Coast",
+  "fr": "Mahou",
+  "es": "Mahou",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A Mande people around Touba"
+ },
+ "Dan": {
+  "wikipedia": "Dan people",
+  "fr": "Dan",
+  "es": "Dan",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages of the western mountains, known for their masks. Neighbours call them Yacouba"
+ },
+ "Wè": {
+  "wikipedia": "Guere language",
+  "fr": "Wè",
+  "es": "Wè",
+  "notACountry": true,
+  "tribal": true,
+  "note": "The Guéré and Wobé of the western forest"
+ },
+ "Gouro": {
+  "wikipedia": "Guro language",
+  "fr": "Gouro",
+  "es": "Guro",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages between the Bandama and the forest, with the Gagou around Oumé"
+ },
+ "Bété": {
+  "wikipedia": "Bété people",
+  "fr": "Bété",
+  "es": "Bété",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages of the western forest, without chiefs above them"
+ },
+ "Dida": {
+  "wikipedia": "Dida language",
+  "fr": "Dida",
+  "es": "Dida",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A forest people around Lakota and Divo"
+ },
+ "Bakwé": {
+  "wikipedia": "Bakwé language",
+  "fr": "Bakwé",
+  "es": "Bakwé",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A forest people of the lower Sassandra"
+ },
+ "Krumen": {
+  "wikipedia": "Krumen people",
+  "fr": "Kroumen",
+  "es": "Krumen",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Fishermen and sailors from San-Pédro to the Cavally, hired by ships all along the coast"
+ },
+ "Neyo and Godié": {
+  "wikipedia": "Neyo language",
+  "fr": "Néyo et Godié",
+  "es": "Neyo y godié",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Peoples of the shore around Sassandra and Fresco"
+ },
+ "Alladian and Avikam": {
+  "wikipedia": "Avikam people",
+  "fr": "Alladian et Avikam",
+  "es": "Alladian y avikam",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Towns on the strip of sand between the lagoon and the sea. They sold palm oil to English ships"
+ },
+ "Adjoukrou": {
+  "wikipedia": "Adjoukrou people",
+  "fr": "Adioukrou",
+  "es": "Adjoukrou",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Palm oil producers around Dabou"
+ },
+ "Ébrié": {
+  "wikipedia": "Tchaman",
+  "fr": "Ébrié",
+  "es": "Ebrié",
+  "notACountry": true,
+  "tribal": true,
+  "note": "Villages on the lagoon, where Abidjan stands today"
+ },
+ "Attié": {
+  "wikipedia": "Attie people",
+  "fr": "Attié",
+  "es": "Attié",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A forest people around Adzopé and Alépé"
+ },
+ "Abé": {
+  "wikipedia": "Abbé people",
+  "fr": "Abbey",
+  "es": "Abbé",
+  "notACountry": true,
+  "tribal": true,
+  "note": "A forest people around Agboville"
+ },
+ "Forces Nouvelles": {
+  "wikipedia": "Forces Nouvelles de Côte d'Ivoire",
+  "fr": "Forces nouvelles",
+  "es": "Fuerzas Nuevas",
+  "notACountry": true,
+  "hatchOnly": true,
+  "note": "Rebels led by Guillaume Soro, who held the north from 2002. Soro became prime minister in 2007"
  }
 }
