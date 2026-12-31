@@ -28,7 +28,6 @@
    "pieces": [
     "GIN",
     "SEN",
-    "MLI",
     "MRT",
     "MDG"
    ],
@@ -165,28 +164,6 @@
    ]
   },
   {
-   "date": "1960-09-22",
-   "what": "The Sudanese Republic, left alone in the Mali Federation, proclaims itself the Republic of Mali",
-   "source": {
-    "title": "Mali (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Mali"
-   },
-   "map": "https://commons.wikimedia.org/wiki/File:Mali (orthographic projection).svg",
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MLI"
-     ],
-     "owner": "Mali Federation",
-     "source": {
-      "title": "Mali Federation (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Mali_Federation"
-     }
-    }
-   ]
-  },
-  {
    "date": "1960-08-20",
    "what": "Senegal leaves the Mali Federation",
    "source": {
@@ -249,17 +226,6 @@
      "source": {
       "title": "French West Africa (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_West_Africa"
-     }
-    },
-    {
-     "pieces": [
-      "MLI"
-     ],
-     "owner": "France",
-     "territory": "French Sudan",
-     "source": {
-      "title": "French Sudan (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Sudan"
      }
     }
    ]
@@ -1324,17 +1290,6 @@
    "before": [
     {
      "pieces": [
-      "MLI"
-     ],
-     "owner": "France",
-     "territory": "Upper Senegal and Niger",
-     "source": {
-      "title": "Upper Senegal and Niger (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Upper_Senegal_and_Niger"
-     }
-    },
-    {
-     "pieces": [
       "MRT-2796",
       "MRT-2797"
      ],
@@ -1695,23 +1650,6 @@
    ]
   },
   {
-   "date": "1908-01-01",
-   "what": "A first French post is set up at Kidal, in the Adrar des Ifoghas (1908)",
-   "source": {
-    "title": "Adrar des Ifoghas (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Adrar_des_Ifoghas"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2689"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1905-05-12",
    "what": "The French occupy Tidjikja and the Tagant, where Xavier Coppolani is killed on 12 May 1905",
    "source": {
@@ -1771,14 +1709,6 @@
    "before": [
     {
      "pieces": [
-      "MLI-2793",
-      "MLI-4860",
-      "MLI-2792",
-      "MLI-2810",
-      "MLI-2809",
-      "MLI-2688",
-      "MLI-2690",
-      "MLI-2794",
       "GIN-5657",
       "GIN-5641",
       "GIN-5647",
@@ -1812,23 +1742,6 @@
    ]
   },
   {
-   "date": "1899-01-01",
-   "what": "French troops occupy Gao, on the Niger east of Timbuktu (1899)",
-   "source": {
-    "title": "Gao (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Gao"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2690"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1898-09-29",
    "what": "Samory Touré is captured at Guélémou, ending the Wassoulou Empire: France takes the forest of Guinea",
    "source": {
@@ -1845,23 +1758,6 @@
       "GIN-5650",
       "GIN-5640",
       "GIN-5659"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1898-05-01",
-   "what": "French troops take Sikasso, the capital of the Kénédougou Kingdom",
-   "source": {
-    "title": "Kénédougou Kingdom (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/K%C3%A9n%C3%A9dougou_Kingdom"
-   },
-   "confidence": "exact",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2794"
      ],
      "owner": null
     }
@@ -1994,40 +1890,6 @@
    ]
   },
   {
-   "date": "1893-12-16",
-   "what": "A French flotilla reaches Timbuktu; Colonel Joffre's column arrives in February 1894",
-   "source": {
-    "title": "Timbuktu (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Timbuktu"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2688"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
-   "date": "1893-04-12",
-   "what": "French troops take Djenné, then Bandiagara, in the inland delta of the Niger",
-   "source": {
-    "title": "Djenné (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Djenn%C3%A9"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2809"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1893-01-01",
    "what": "The French aviso Eure takes possession of the Kerguelen Islands again; Saint-Paul and Amsterdam are claimed in the same campaign, and the Crozet Islands are counted with them",
    "source": {
@@ -2111,23 +1973,6 @@
       "title": "Louis Archinard (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Louis_Archinard"
      }
-    }
-   ]
-  },
-  {
-   "date": "1890-04-06",
-   "what": "Colonel Archinard takes Ségou, the capital of the Toucouleur Empire",
-   "source": {
-    "title": "Toucouleur Empire (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Toucouleur_Empire"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2810"
-     ],
-     "owner": null
     }
    ]
   },
@@ -2267,24 +2112,6 @@
    ]
   },
   {
-   "date": "1883-02-01",
-   "what": "Colonel Borgnis-Desbordes founds the fort of Bamako on the Niger",
-   "source": {
-    "title": "Bamako (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Bamako"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2792",
-      "MLI-4860"
-     ],
-     "owner": null
-    }
-   ]
-  },
-  {
    "date": "1883-01-01",
    "what": "French troops enter Cayor and Baol to protect the Dakar–Saint-Louis railway; Lat Dior is deposed, and Musa Molo's Fuladu accepts a protectorate",
    "source": {
@@ -2327,28 +2154,6 @@
       "GIN-5637",
       "GIN-5643",
       "GIN-5638"
-     ],
-     "owner": "France",
-     "territory": "French Senegal",
-     "source": {
-      "title": "French Senegal (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/French_Senegal"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1880-01-01",
-   "what": "The posts on the upper Senegal around Médine and Kayes become the Upper River command, under its own military commander",
-   "source": {
-    "title": "French Sudan (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/French_Sudan"
-   },
-   "confidence": "rough",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2793"
      ],
      "owner": "France",
      "territory": "French Senegal",
@@ -2788,27 +2593,6 @@
      "source": {
       "title": "French Senegal (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/French_Senegal"
-     }
-    }
-   ]
-  },
-  {
-   "date": "1855-09-01",
-   "what": "Faidherbe builds a fort at Médine, on the upper Senegal; it holds out against El Hadj Umar's siege in 1857",
-   "source": {
-    "title": "Siege of Medina Fort (Wikipedia)",
-    "url": "https://en.wikipedia.org/wiki/Siege_of_Medina_Fort"
-   },
-   "confidence": "close",
-   "before": [
-    {
-     "pieces": [
-      "MLI-2793"
-     ],
-     "owner": null,
-     "source": {
-      "title": "Siege of Medina Fort (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Siege_of_Medina_Fort"
      }
     }
    ]
