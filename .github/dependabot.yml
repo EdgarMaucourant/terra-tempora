@@ -1,0 +1,19 @@
+# Dependabot proposes updates of the libraries and of the GitHub Actions, each
+# month in one pull request per kind; security fixes come as soon as they exist
+# when "Dependabot security updates" is on in the repository's settings.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      libraries:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]

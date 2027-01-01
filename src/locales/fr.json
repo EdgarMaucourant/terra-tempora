@@ -37,7 +37,9 @@
   "hint": {
     "after": "Les frontières sont cartographiées jusqu’en {year}.",
     "before": "Aucune frontière n’est cartographiée avant {year}.",
-    "none": "Aucune frontière n’est cartographiée pour cette année."
+    "failed": "Les frontières de cette année n’ont pas pu être chargées.",
+    "none": "Aucune frontière n’est cartographiée pour cette année.",
+    "retry": "Réessayer"
   },
   "home": {
     "panel": {

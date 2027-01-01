@@ -24,7 +24,7 @@ import "@fontsource-variable/newsreader/opsz.css";
 import "./style.css";
 import "./cesiumFixes";
 import { AxisLock } from "./axisLock";
-import { setView, track, watchTime } from "./analytics";
+import { setView, track, trackError, watchTime } from "./analytics";
 import { civEraText, civYears, Civilizations, type Civilization } from "./civilizations";
 import { formatNumber, initLanguage, lang, languageMenu, t, translatePage, withText, type MessageKey } from "./i18n";
 import { highlightColors, TODAY_COLOURS } from "./colors";
@@ -195,6 +195,7 @@ scene.renderError.addEventListener((_scene: unknown, error: unknown) => {
   }
   const canvas = scene.canvas;
   if (canvas.clientWidth > 0 && canvas.clientHeight > 0 && ++renderRetries > 5) {
+    trackError(error);
     widget.showErrorPanel("An error occurred while rendering. Rendering has stopped.", undefined, String(error));
     return;
   }
@@ -588,10 +589,22 @@ function updateHint() {
   if (data && year < data.from) text = t("hint.before", { year: formatYear(data.from) });
   else if (data && year > data.to + 0.5) text = t("hint.after", { year: formatYear(data.to) });
   else if (loading) text = t("status.loading");
-  else if (data && visible === 0) text = t("hint.none");
-  hintEl.textContent = text;
+  const failed = !text && !!data?.hasFailed(Math.floor(year), Math.ceil(year));
+  if (failed) text = t("hint.failed");
+  else if (!text && data && visible === 0) text = t("hint.none");
+  // Called on each frame while drawing: the page only changes with the text.
+  if (hintEl.textContent === (failed ? `${text} ${t("hint.retry")}` : text)) return;
+  hintEl.replaceChildren(text);
+  if (failed) {
+    const retry = el("button", undefined, t("hint.retry"));
+    retry.type = "button";
+    retry.addEventListener("click", ensureBorders);
+    hintEl.append(" ", retry);
+  }
   hintEl.hidden = !text;
 }
+// The connection is back: the borders that failed are asked for again.
+window.addEventListener("online", ensureBorders);
 
 let drawing = false;
 function render() {
@@ -3313,6 +3326,7 @@ Promise.all([
       render();
       window.terraTemporaLoading?.reach("borders");
     };
+    borders.onFailure = updateHint;
     window.terraTemporaLoading?.reach("lists");
     statusEl.textContent = "";
     landing = new Landing(

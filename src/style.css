@@ -1801,6 +1801,18 @@ a {
   pointer-events: none;
 }
 
+.hint button {
+  min-height: 32px;
+  margin-left: 4px;
+  padding: 0 6px;
+  border: 0;
+  background: none;
+  color: var(--steppe);
+  font: 600 13px var(--font-ui);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
 .status {
   position: absolute;
   left: calc((100% - var(--panel-space, 0px)) / 2);

@@ -37,7 +37,9 @@
   "hint": {
     "after": "Las fronteras están trazadas hasta {year}.",
     "before": "No hay fronteras trazadas antes de {year}.",
-    "none": "No hay fronteras trazadas para este año."
+    "failed": "No se pudieron cargar las fronteras de este año.",
+    "none": "No hay fronteras trazadas para este año.",
+    "retry": "Reintentar"
   },
   "home": {
     "panel": {

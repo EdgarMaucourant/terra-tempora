@@ -393,8 +393,16 @@ function render(stats: Stats, names: Names) {
   const arrivals = card("First view", "What each visit opened on: a shared link or today's world.");
   arrivals.append(bars(rows(stats, "arrivals").map((r) => ({ label: String(r.kind), value: Number(r.n) }))));
 
+  const errors = card("Errors in the page", "What went wrong in visitors' browsers, and where in the code.");
+  errors.append(
+    bars(
+      rows(stats, "errors").map((r) => ({ label: `${r.message} (${r.place}, ${r.version})`, value: Number(r.n) })),
+      "No errors.",
+    ),
+  );
+
   const failed = Object.entries(stats).filter(([, v]) => v === null).map(([k]) => k);
-  main.replaceChildren(tiles, visits, periods, travel, civCard, countryCard, features, lists, clicks, searches, audience, people, arrivals);
+  main.replaceChildren(tiles, visits, periods, travel, civCard, countryCard, features, lists, clicks, searches, audience, people, arrivals, errors);
   if (failed.length) main.prepend(el("p", "notice", `Some counts could not be read (${failed.join(", ")}); see the Worker's logs.`));
 }
 

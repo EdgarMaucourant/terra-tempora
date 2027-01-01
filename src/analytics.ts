@@ -25,7 +25,8 @@ export type EventName =
   | "period"
   | "travel"
   | "travel-pause"
-  | "travel-card";
+  | "travel-card"
+  | "error";
 
 export interface TrackedEvent {
   /** What it is about: a feature, a civilization id, a turning point… */
@@ -179,6 +180,23 @@ export function searched(section: string, query: string, results: number) {
 export function sessionKey(): string {
   return Math.random().toString(36).slice(2, 10);
 }
+
+// Errors of the page itself, so a fault that only some browsers meet gets seen:
+// its message and the place in our code, nothing about the visitor. Each is
+// counted once per visit, and errors of browser extensions are left out.
+const MAX_ERRORS = 5;
+const errors = new Set<string>();
+
+export function trackError(error: unknown) {
+  const { message = String(error), stack = "" } = error instanceof Error ? error : {};
+  const place = stack.split(location.origin)[1]?.match(/^[^\s)]*/)?.[0].split("/").pop() ?? "";
+  if (!place || errors.has(message) || errors.size >= MAX_ERRORS) return;
+  errors.add(message);
+  // Addresses are left out: they could hold what the visitor was looking at.
+  track("error", { subject: message.replace(/https?:\S+/g, "(address)").slice(0, 80), detail: place.slice(0, 80) });
+}
+window.addEventListener("error", (event) => trackError(event.error));
+window.addEventListener("unhandledrejection", (event) => trackError(event.reason));
 
 // Hiding the page (switching tabs, closing it, locking a phone) is the last
 // moment a page can be sure to send anything.
