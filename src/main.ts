@@ -28,7 +28,6 @@ import { setView, track, watchTime } from "./analytics";
 import { civEraText, civYears, Civilizations, type Civilization } from "./civilizations";
 import { formatNumber, initLanguage, lang, languageMenu, t, translatePage, withText, type MessageKey } from "./i18n";
 import { highlightColors, TODAY_COLOURS } from "./colors";
-import { disclaimer } from "./disclaimer";
 import { Documentaries, renderDocumentaries } from "./documentaries";
 import { countryCivIds, loadCountries, type Country, type CountryView } from "./countries";
 import { BorderData, type BorderSource, type Polity } from "./data";
@@ -42,7 +41,7 @@ import { Feedback } from "./feedback";
 import { badgeSvg, eventLinks, kindLabel, loadEvents, localPage, pageUrl, type HistoryEvent } from "./events";
 import { Landing } from "./landing";
 import type { FoundEvent } from "./search";
-import { Tour, setupWelcome } from "./tour";
+import { Tour } from "./tour";
 import { MapView, PROJECTIONS } from "./mapView";
 import { articleMedia, renderGallery } from "./media";
 import { Overview } from "./overview";
@@ -66,7 +65,6 @@ import { RealmList } from "./realmList";
 import { wikidataEvents } from "./wikiEvents";
 import { era, formatRange, formatYear, yearNumber } from "./years";
 import { VERSION } from "./version";
-import { setupWhatsNew } from "./whatsNew";
 import { attachYearStep } from "./yearStep";
 
 const FIRST_YEAR = ERAS[0].from;
@@ -79,26 +77,24 @@ if (document.documentElement.hasAttribute("data-unsupported")) throw new Error("
 declare global {
   interface Window {
     terraTemporaUnsupported?: (reason: "webgl" | "old") => void;
-    /** The loading screen (public/loading.js). */
-    terraTemporaLoading?: { reach: (step: "code" | "lists" | "borders") => void; done: () => void };
+    /** The loading screen (src/loadingScreen.js). */
+    terraTemporaLoading?: { reach: (step: "code" | "lists" | "borders") => void; done: (closed: (tour: boolean) => void) => void; close: () => void };
   }
 }
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
 window.terraTemporaLoading?.reach("code");
-// Settled once the loading screen has lifted (liftLoading): what the first
-// picture doesn't need, the events and the stars, is downloaded after it.
+// The opening, in two moments. `drawn`: the first picture is ready, and what it
+// didn't need, the events and the stars, is downloaded. `opened`: the loading
+// screen is gone, at once or when the visitor has read its message; it tells
+// whether they asked for the guided tour.
+let setDrawn = () => {};
+const drawn = new Promise<void>((resolve) => (setDrawn = resolve));
 let lifted = false;
-let lift = () => {};
-const opened = new Promise<void>((resolve) => {
-  lift = () => {
-    if (lifted) return;
-    lifted = true;
-    window.terraTemporaLoading?.done();
-    resolve();
-  };
-});
+const opened = drawn
+  .then(() => new Promise<boolean>((resolve) => (window.terraTemporaLoading ? window.terraTemporaLoading.done(resolve) : resolve(false))))
+  .then((tour) => ((lifted = true), tour));
 
 // A page left open across a release reloads when its files are gone.
 reloadOnMissingChunks();
@@ -2192,7 +2188,7 @@ function showHighlight() {
 let allEvents: HistoryEvent[] = [];
 // They are many, so the borders don't wait for them: the badges come after.
 let eventsLoaded = false;
-const eventsAsked = Promise.all([bordersOpened, opened])
+const eventsAsked = Promise.all([bordersOpened, drawn])
   .then(() => loadEvents(base))
   .catch((error: unknown) => (console.error(error), [] as HistoryEvent[]))
   .then((events) => {
@@ -3000,34 +2996,28 @@ for (const button of document.querySelectorAll<HTMLButtonElement>("[data-menu]")
   });
 }
 
-// The guided tour, offered by the "New here?" prompt shortly after the site
-// opens, then from the "Open tour" button (in the menu on phones).
+// The guided tour, offered by the loading screen on the first visit, then from
+// the "Open tour" button (in the menu on phones).
 const tour = new Tour({
   prepare: () => {
     setMenu(false);
     setViewTools(false);
     setTimelineMore(false);
     aboutEl.hidden = true;
-    whatsNew.hidden = true;
     // On phones the text panel is a popup that would hide the page.
     if (compactQuery.matches) panel.setOpen(false, false);
   },
 });
-const welcome = $("welcome");
-welcome.querySelector(".welcome-actions")!.before(disclaimer(() => feedback.open({ kind: "app" })));
-const whatsNew = $("whats-new");
-const startBusy = () => (compactQuery.matches && panel.isOpen) || !landingEl.hidden || !aboutEl.hidden || document.body.classList.contains("traveling");
 // On computers every pop-up moves by its header, to see the map behind it.
 for (const panel of document.querySelectorAll<HTMLElement>(".picker-panel")) {
   makeDraggable(panel, panel.querySelector(".picker-head")!, panel.closest<HTMLElement>(".picker")!);
 }
 makeDraggable(landingEl.querySelector(".landing-dialog")!, landingEl.querySelector(".dialog-bar")!, landingEl);
-for (const card of [welcome, whatsNew]) makeDraggable(card, card);
-// Returning visitors may get "What's new" instead of the "New here?" prompt.
-void opened.then(() => setupWelcome(welcome, tour, startBusy, setupWhatsNew(whatsNew, startBusy)));
-// On phones the prompts step aside when the text panel opens over them.
+void opened.then((tourAsked) => {
+  $("tour-button").hidden = false;
+  if (tourAsked) tour.start();
+});
 new MutationObserver(() => {
-  if (compactQuery.matches && panel.isOpen) welcome.hidden = whatsNew.hidden = true;
   // Once the panel is open, "More details" has done its work.
   if (panel.isOpen) detailsHere.hide();
 }).observe($("panel"), { attributes: true, attributeFilter: ["hidden"] });
@@ -3408,7 +3398,9 @@ Promise.all([
     void liftLoading();
   })
   .catch((error: unknown) => {
-    lift();
+    setDrawn();
+    // The page says what went wrong, rather than a welcome.
+    window.terraTemporaLoading?.close();
     statusEl.textContent = t("status.failed");
     console.error(error);
   });
@@ -3427,9 +3419,15 @@ async function liftLoading() {
     const years: [number, number] = [Math.min(data.to, Math.floor(year)), Math.min(data.to, Math.ceil(year))];
     return data.hasArrived(...years) || !data.hasYears(...years);
   };
+  // Behind the loading screen nothing holds the drawing back: the graphics chip
+  // would be left with a pile of frames to catch up on, and the page would
+  // freeze as the screen lifts. Reading a pixel waits for each frame to be done.
+  const gl = scene.canvas.getContext("webgl2") ?? scene.canvas.getContext("webgl");
+  const pixel = new Uint8Array(4);
+  const stopWaiting = scene.postRender.addEventListener(() => gl?.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel));
   while (!settled()) await frame();
   const latest = performance.now() + 10_000;
-  const drawn = async () => {
+  const settle = async () => {
     // A few frames in a row, as the ground under a new view is asked for while it draws.
     for (let steady = 0; steady < 3 && performance.now() < latest; ) {
       scene.requestRender();
@@ -3437,18 +3435,19 @@ async function liftLoading() {
       steady = map.active || (!drawing && scene.globe.tilesLoaded) ? steady + 1 : 0;
     }
   };
-  await drawn();
+  await settle();
   // The globe opens by turning from the far side of the world to the visitor's
   // (showHome): the ground there is made ready too, so the turn shows it whole.
   const place = location.hash || map.active ? null : await placeAsked;
   if (place) {
     spinView(...place);
-    await drawn();
+    await settle();
     spinView(place[0] - 180, place[1]);
-    await drawn();
+    await settle();
   }
-  lift();
+  setDrawn();
   showSky();
+  void opened.then(stopWaiting);
 }
 
 // A hook for automated checks.

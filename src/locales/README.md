@@ -45,14 +45,15 @@ move a key unless you change the code that uses it too.
 | `travel` | History travel |
 | `masthead`, `toolbar` | Title at the top left and the tools under it |
 | `view`, `axis`, `projection`, `globe`, `map` | Globe and map views and their settings (`globe.blank`: the note on land with no borders yet, asking for a source) |
-| `panel`, `welcome`, `tour`, `overview` | The side panel on the right, the small "New here?" prompt shown at start, and the guided tour it offers (`tour.*.phone` are the phone versions of its texts) |
+| `loading` | The loading screen, with its offer of the guided tour on a first visit |
+| `panel`, `tour`, `overview` | The side panel on the right, and the guided tour it offers (`tour.*.phone` are the phone versions of its texts) |
 | `info`, `event`, `kind` | Realm details, event cards and the kinds of events |
 | `docs`, `media`, `picture` | Documentaries, photos and videos |
 | `timeline`, `controls`, `lanes` | The timeline at the bottom, play controls and its rows |
 | `era`, `year` | Era names and how years are written |
 | `tooltip`, `picker` | Hover labels and the civilization picker |
 | `sources`, `github`, `support`, `feedback` | The Sources panel, the GitHub link, the Support pop-up (Ko-fi, GitHub Sponsors and the kind-word form) and the feedback form |
-| `versions` | The "What's new" card shown to returning visitors (`versions.news`) and the versions page, versions.html (`versions.page`). The changes themselves are in `src/changelog.json` |
+| `versions` | The latest changes on the loading screen (`versions.news`) and the versions page, versions.html (`versions.page`). The changes themselves are in `src/changelog.json` |
 
 ## Checking your edits
 

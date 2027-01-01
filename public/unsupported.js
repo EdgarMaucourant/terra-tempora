@@ -78,7 +78,7 @@
     return "en";
   }
 
-  // The loading screen speaks the same language (public/loading.js).
+  // The loading screen speaks the same language (src/loadingScreen.js).
   window.terraTemporaLanguage = language;
 
   // The globe lost its graphics memory less than half an hour ago (the app

@@ -108,8 +108,7 @@
     <script src="/unsupported.js"></script>
   </head>
   <body>
-    <!-- The loading screen, up until the globe is ready. -->
-    <script src="/loading.js"></script>
+    <!-- The build adds the loading screen here (scripts/loading-screen.ts). -->
     <!-- For readers and crawlers that don't run scripts: what the site is. -->
     <noscript>
       <section class="noscript" style="max-width: 40rem; margin: 2rem auto; padding: 0 1rem; background: #07090d; color: #f3f1ec; font: 1rem/1.5 sans-serif">
@@ -372,27 +371,6 @@
           </section>
         </div>
       </aside>
-      <section id="welcome" class="welcome" hidden role="dialog" aria-labelledby="welcome-title">
-        <button class="icon-button welcome-close" type="button" data-close aria-label="Close" data-i18n-label="common.close">×</button>
-        <h2 id="welcome-title" data-i18n="welcome.title">New here?</h2>
-        <p data-i18n="welcome.text">Would you like a quick introduction to the site?</p>
-        <div class="welcome-actions">
-          <button class="primary" type="button" data-guide data-i18n="welcome.yes">Yes, show me around</button>
-          <button class="ghost" type="button" data-close data-i18n="welcome.no">No thanks, I’ll explore on my own</button>
-        </div>
-        <label class="welcome-off"><input type="checkbox" /> <span data-i18n="welcome.off">Don’t show this again</span></label>
-      </section>
-      <section id="whats-new" class="welcome whats-new" hidden role="dialog" aria-labelledby="whats-new-title">
-        <button class="icon-button welcome-close" type="button" data-close aria-label="Close" data-i18n-label="common.close">×</button>
-        <h2 id="whats-new-title" data-i18n="versions.news.title">What’s new</h2>
-        <p data-i18n="versions.news.intro">Since your last visit:</p>
-        <div class="whats-new-list"></div>
-        <p class="whats-new-all"><a href="versions.html" target="_blank" rel="noopener" data-i18n="versions.news.all">See every version</a></p>
-        <div class="welcome-actions">
-          <button class="primary" type="button" data-close data-i18n="versions.news.ok">Got it</button>
-        </div>
-        <label class="welcome-off"><input type="checkbox" /> <span data-i18n="welcome.off">Don’t show this again</span></label>
-      </section>
       <button id="panel-open" class="panel-open" type="button" hidden title="Show the text panel" data-i18n-title="panel.openTitle">
         <span class="panel-open-arrow" aria-hidden="true">‹</span> <span class="panel-open-text" data-i18n="panel.open">Details</span>
       </button>
