@@ -2,6 +2,7 @@ import { execFileSync } from "node:child_process";
 import { cpSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { defineConfig, type Plugin } from "vite";
+import { loadingScript } from "./scripts/loading-screen.ts";
 
 const cesiumSource = "node_modules/cesium/Build/Cesium";
 // Only the Cesium runtime files the globe needs: web workers, the Natural Earth
@@ -45,6 +46,27 @@ function commit(): string {
   }
 }
 
+/** Adds the loading screen to the globe's page, before anything else in it. */
+function loadingScreen(): Plugin {
+  return {
+    name: "loading-screen",
+    transformIndexHtml: {
+      order: "post",
+      handler: (_, page) =>
+        page.path === "/index.html" ? [{ tag: "script", attrs: { src: "/loading.js" }, injectTo: "body-prepend" as const }] : [],
+    },
+    configureServer(server) {
+      server.middlewares.use("/loading.js", (_, response) => {
+        response.setHeader("Content-Type", "text/javascript");
+        response.end(loadingScript(version));
+      });
+    },
+    generateBundle() {
+      this.emitFile({ type: "asset", fileName: "loading.js", source: loadingScript(version) });
+    },
+  };
+}
+
 export default defineConfig(({ command }) => ({
   base: "./",
   define: {
@@ -57,5 +79,5 @@ export default defineConfig(({ command }) => ({
     // The globe, the list of versions, and the maintainers' /stats page.
     rollupOptions: { input: { main: "index.html", versions: "versions.html", stats: "stats.html" } },
   },
-  plugins: [copyCesiumAssets()],
+  plugins: [loadingScreen(), copyCesiumAssets()],
 }));

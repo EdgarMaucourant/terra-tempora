@@ -3,19 +3,14 @@
 // panel), with Back and Next. Phones get their own texts, since the timeline,
 // the view buttons and the panel work differently there.
 //
-// The "New here?" prompt offers it shortly after the site opens, on every
-// device, unless the visitor asked not to see that prompt again. When the
-// prompt or the tour closes, it shrinks into the "Open tour" button beside
-// Sources (on phones, into the menu, which holds an "Open tour" line).
+// The loading screen offers it on the first visit (src/loadingScreen.js). When
+// the tour closes, it shrinks into the "Open tour" button beside Sources (on
+// phones, into the menu, which holds an "Open tour" line).
 
 import { el } from "./dom";
 import { t, type MessageKey } from "./i18n";
 import { compactQuery } from "./layout";
-import { store, stored } from "./storage";
 
-const WELCOME_OFF_KEY = "terra-tempora:welcome-off";
-/** How long the globe shows alone before the welcome prompt. */
-const WELCOME_DELAY = 1500;
 /** Room kept between the card, the highlighted part and the window's edges. */
 const GAP = 12;
 const EDGE = 16;
@@ -260,38 +255,4 @@ export class Tour {
     card.style.left = `${Math.round(x)}px`;
     card.style.top = `${Math.round(y)}px`;
   }
-}
-
-/**
- * Shortly after the site opens, asks newcomers whether they want the tour,
- * unless they asked not to see the prompt again. `busy` says when the page is
- * showing something else that the prompt would cover; `news` resolves to true
- * when the "What's new" card took its place.
- */
-export function setupWelcome(welcome: HTMLElement, tour: Tour, busy: () => boolean, news: Promise<boolean>) {
-  const off = welcome.querySelector<HTMLInputElement>("input[type=checkbox]")!;
-  off.addEventListener("change", () => store(WELCOME_OFF_KEY, off.checked ? "1" : null));
-  // Turned down: the prompt shrinks into the "Open tour" button.
-  const refuse = () => {
-    if (welcome.hidden) return;
-    dock(welcome);
-    welcome.hidden = true;
-  };
-  welcome.querySelector("[data-guide]")!.addEventListener("click", () => {
-    welcome.hidden = true;
-    tour.start();
-  });
-  for (const b of welcome.querySelectorAll("[data-close]")) b.addEventListener("click", refuse);
-  welcome.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") refuse();
-  });
-  const button = $("#tour-button")!;
-  if (stored(WELCOME_OFF_KEY)) {
-    button.hidden = false;
-    return;
-  }
-  setTimeout(async () => {
-    if (!(await news) && !busy() && !tour.running) welcome.hidden = false;
-    else button.hidden = false;
-  }, WELCOME_DELAY);
 }

@@ -133,12 +133,16 @@ when Vite reports a missing chunk (`vite:preloadError`). The view is in the
 address, so the visitor stays where they were.
 
 Every entry shows on the versions page (`versions.html`, linked from the About
-pop-up). Returning visitors also get a "What's new" card (`src/whatsNew.ts`)
-listing the releases since their last visit, at most the last two, skipping
-bug-fix releases (z only); first visits get the "New here?" prompt instead.
+pop-up). The loading screen (`src/loadingScreen.js`) gives visitors something
+to read while the globe gets ready: a welcome on the first visit, with an offer
+of the guided tour, then the changes since their last visit (at most the last
+two releases, skipping bug-fix releases, z only). Both stay until the visitor
+moves on. With nothing new, the latest release shows and leaves with the
+loading. Its words come from the locales and the changelog when the site is
+built (`scripts/loading-screen.ts`), so remember to build after changing them.
 The browser remembers the last version shown in `terra-tempora:version-seen`,
-and `terra-tempora:whats-new-off` when the visitor asked not to see the card
-again.
+and `terra-tempora:whats-new-off` when the visitor asked not to see the
+changes again.
 
 ## Layout
 
@@ -171,6 +175,7 @@ again.
 | `src/mapView.ts` | The flat map: projections, drawing, pan, zoom and hit testing |
 | `src/eras.ts` | The eras of world history and their boundary years |
 | `src/main.ts` | Links, globe setup, highlighting, hover and click, playback, details card |
+| `src/loadingScreen.js`, `scripts/loading-screen.ts` | The loading screen: its progress bar and its welcome or latest changes, up until the globe is drawn (`liftLoading` in `src/main.ts`); the script that puts its words in |
 | `src/years.ts` | Year formatting (negative years are BCE) |
 | `src/feedback.ts` | The report form and what it sends |
 | `src/contactKey.ts` | The public key that encrypts the email visitors leave with a report |

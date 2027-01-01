@@ -33,6 +33,178 @@ body {
   height: 100%;
 }
 
+/* The loading screen (src/loadingScreen.js), until the globe is ready. The page
+   behind it is laid out and drawn, but can't be seen or reached. */
+[data-loading] #app {
+  visibility: hidden;
+}
+
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: calc(var(--safe-top) + 28px) 20px calc(var(--safe-bottom) + 28px);
+  background: var(--space);
+  transition: opacity 0.5s;
+}
+
+.loading-over {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loading-screen p {
+  margin: 0;
+}
+
+/* The name and the message on top; a long message scrolls, so the bar or the
+   buttons under it are always in view. */
+.loading-head {
+  display: flex;
+  flex-direction: column;
+  width: min(560px, 100%);
+  min-height: 0;
+  text-align: center;
+}
+
+.loading-head .loading-eyebrow {
+  margin-bottom: 4px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.loading-head .loading-title {
+  font: 600 38px / 1.1 var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+.loading-message {
+  min-height: 0;
+  margin-top: 20px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel-solid);
+  overflow-y: auto;
+  font-size: 15px;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.loading-message h2 {
+  margin: 0;
+  font: 600 22px / 1.2 var(--font-display);
+}
+
+.loading-message h3 {
+  margin: 12px 0 4px;
+  color: var(--steppe);
+  font: 600 16px / 1.3 var(--font-display);
+}
+
+.loading-message h3 span {
+  color: var(--ink-soft);
+  font: 400 13px var(--font-ui);
+}
+
+.loading-message ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.loading-message li + li {
+  margin-top: 4px;
+}
+
+.loading-message .loading-since {
+  margin-top: 4px;
+  color: var(--ink-soft);
+}
+
+.loading-message .loading-all {
+  margin-top: 12px;
+}
+
+.loading-message a {
+  color: var(--steppe);
+}
+
+.loading-foot {
+  flex: none;
+  /* Room for the buttons from the start, so the message stays where it is. */
+  min-height: 150px;
+  width: min(320px, 100%);
+  text-align: center;
+}
+
+.loading-text {
+  font-size: 16px;
+}
+
+.loading-bar {
+  height: 4px;
+  margin: 16px 0 12px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.loading-fill {
+  height: 100%;
+  background: var(--steppe);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s linear;
+}
+
+.loading-wait {
+  color: var(--ink-soft);
+}
+
+.loading-foot button {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 8px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: 600 14px var(--font-ui);
+  cursor: pointer;
+}
+
+.loading-foot .loading-go {
+  border-color: var(--steppe);
+  background: var(--steppe);
+  color: #14100c;
+}
+
+.loading-off {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-screen,
+  .loading-fill {
+    transition: none;
+  }
+}
+
 #globe {
   position: absolute;
   inset: 0 var(--panel-space, 0px) 0 0;
@@ -518,113 +690,6 @@ a.ghost {
 
 /* A small card above the timeline, in the middle of the globe, asking
    newcomers if they want the guided tour. */
-.welcome[hidden] {
-  display: none;
-}
-
-.welcome {
-  position: absolute;
-  z-index: 7;
-  left: calc((100% - var(--panel-space, 0px) - 340px) / 2);
-  bottom: calc(var(--safe-bottom) + var(--gutter) + var(--timeline-height, 190px) + 16px);
-  width: 340px;
-  box-sizing: border-box;
-  padding: 16px 18px 14px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--panel-solid);
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
-  animation: welcome-in 0.3s ease-out;
-}
-
-.welcome h2 {
-  margin: 0 36px 4px 0;
-  font-size: 20px;
-}
-
-.welcome p {
-  margin: 0 0 14px;
-  color: var(--ink-soft);
-}
-
-.welcome-close {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-}
-
-.welcome-actions {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.welcome-actions button {
-  min-height: 40px;
-}
-
-.welcome-off {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 12px;
-  font-size: 13px;
-  color: var(--ink-soft);
-  cursor: pointer;
-}
-
-/* "What's new": the same card, for returning visitors, with the changes of
-   the last releases in a list that scrolls when it is long. */
-.whats-new {
-  display: flex;
-  flex-direction: column;
-  max-height: calc(100% - var(--safe-top) - var(--safe-bottom) - var(--timeline-height, 190px) - 2 * var(--gutter) - 32px);
-}
-
-.whats-new[hidden] {
-  display: none;
-}
-
-.whats-new p {
-  margin-bottom: 8px;
-}
-
-.whats-new-list {
-  min-height: 0;
-  overflow-y: auto;
-  font-size: 14px;
-  line-height: 1.5;
-}
-
-.whats-new-list h3 {
-  margin: 4px 0 4px;
-  font: 600 15px/1.3 var(--font-display);
-  color: var(--steppe);
-}
-
-.whats-new-date {
-  font: 400 13px var(--font-ui);
-  color: var(--ink-soft);
-}
-
-.whats-new-list ul {
-  margin: 0 0 10px;
-  padding-left: 18px;
-}
-
-.whats-new-list li + li {
-  margin-top: 4px;
-}
-
-.whats-new .whats-new-all {
-  margin: 4px 0 12px;
-  font-size: 14px;
-}
-
-.whats-new-all a {
-  color: var(--steppe);
-}
-
 /* The version, small, at the end of the About pop-up. */
 .about-body .about-version {
   margin: 8px 0 0;
@@ -634,14 +699,6 @@ a.ghost {
 
 .about-version a {
   color: inherit;
-}
-
-.welcome-off input {
-  width: 18px;
-  height: 18px;
-  margin: 0;
-  flex: none;
-  accent-color: var(--steppe);
 }
 
 .panel-open {
@@ -3030,17 +3087,6 @@ a {
     box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
   }
 
-  /* On phones it spans the width, just above the timeline, and scrolls when
-     it is taller than the room left under the top bar (phones held sideways). */
-  .welcome {
-    left: var(--gutter);
-    right: var(--gutter);
-    bottom: calc(var(--safe-bottom) + var(--gutter) + var(--timeline-height, 190px) + 10px);
-    width: auto;
-    max-height: calc(100% - var(--safe-top) - var(--safe-bottom) - 2 * var(--gutter) - var(--timeline-height, 190px) - 70px);
-    overflow-y: auto;
-  }
-
   .panel-bar {
     min-height: 36px;
     padding-top: 2px;
@@ -3143,16 +3189,6 @@ a {
     transition: none;
   }
 
-  .welcome:not([hidden]) {
-    animation: none;
-  }
-}
-
-@keyframes welcome-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
 }
 
 /* History travel: cards that sit beside each turning point's badge on the globe. */
@@ -3163,11 +3199,9 @@ a {
 
 .traveling .side-panel,
 .traveling .panel-backdrop,
-.traveling .welcome,
 .traveling .panel-open {
   display: none;
 }
-
 /* While travelling, the tools for picking civilizations step aside. */
 .traveling .view-mode,
 .traveling #projection-field,
@@ -4090,10 +4124,6 @@ body:not(.home) .search-button span {
   color: var(--ink-soft);
 }
 
-.welcome p.disclaimer {
-  margin: 0 0 14px;
-}
-
 .disclaimer-report {
   display: inline;
   padding: 0;
@@ -4340,12 +4370,6 @@ body:not(.home) .search-button span {
    held upright: the popups keep a readable width, centred, instead of
    spanning the screen, and the menu keeps its four cards in one row. */
 @media (hover: none) and (pointer: coarse) and (min-width: 641px) {
-  .welcome {
-    left: calc(50% - 190px);
-    right: auto;
-    width: 380px;
-  }
-
   .side-panel {
     left: 0;
     right: 0;

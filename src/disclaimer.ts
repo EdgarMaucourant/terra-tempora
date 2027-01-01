@@ -1,7 +1,7 @@
 // The note on the site: a free, amateur project still under construction,
 // with wrong borders being fixed and parts of history still missing, then a
-// way to report a mistake. Shown in the "New here?" prompt and on the home
-// side panel.
+// way to report a mistake. Shown on the home side panel; the loading
+// screen welcomes first visits with the same text.
 
 import { el } from "./dom";
 import { t } from "./i18n";

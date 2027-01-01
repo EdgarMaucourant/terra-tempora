@@ -1,6 +1,7 @@
 // What each version brought, from src/changelog.json, in the reader's
 // language. The list is downloaded only by the pages that show it: the
-// What's new card (for returning visitors) and the versions page.
+// versions page; the loading screen has the latest ones built in
+// (scripts/loading-screen.ts).
 
 import { lang } from "./i18n";
 
