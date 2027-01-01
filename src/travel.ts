@@ -4,6 +4,7 @@
 // crowd together, time slows so each can be read; in long quiet stretches it
 // speeds up. Hovering a card or its badge stops time and opens the full story.
 
+import { siteJson } from "./siteFile";
 import { Cartesian3, Ellipsoid, EllipsoidalOccluder, SceneTransforms, type Scene } from "cesium";
 import { onLeave, sessionKey, track } from "./analytics";
 import { el, externalLink } from "./dom";
@@ -25,9 +26,7 @@ export interface TravelEvent extends HistoryEvent {
 }
 
 export async function loadTravel(base: string): Promise<TravelEvent[]> {
-  const response = await fetch(new URL("travel.json", base));
-  if (!response.ok) throw new Error(`Could not load the history travel (${response.status})`);
-  const { events } = (await response.json()) as { events: TravelEvent[] };
+  const { events } = await siteJson<{ events: TravelEvent[] }>(new URL("travel.json", base));
   const translated = await withText(base, "travel.json", events);
   return translated.map((e) => ({ ...e, civs: [] })).sort((a, b) => a.year - b.year);
 }

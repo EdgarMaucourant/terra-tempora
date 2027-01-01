@@ -6,10 +6,13 @@
 # form's bot check, when it is turned on). Nothing else can run or be loaded,
 # so text from the data or from Wikimedia can never become a script. Pictures
 # and videos may come from any *.wikimedia.org host: Commons moves thumbnails
-# between them (upload., thumb.).
+# between them (upload., thumb.). No other site may show this one inside its own
+# pages (frame-ancestors, and X-Frame-Options for older browsers): to allow it,
+# take both out.
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com; worker-src 'self' blob:; connect-src 'self' data: blob: https://*.wikipedia.org https://query.wikidata.org https://commons.wikimedia.org https://challenges.cloudflare.com; img-src 'self' data: blob: https://*.wikimedia.org; media-src 'self' https://*.wikimedia.org; style-src 'self' 'unsafe-inline'; font-src 'self'; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com; worker-src 'self' blob:; connect-src 'self' data: blob: https://*.wikipedia.org https://query.wikidata.org https://commons.wikimedia.org https://challenges.cloudflare.com; img-src 'self' data: blob: https://*.wikimedia.org; media-src 'self' https://*.wikimedia.org; style-src 'self' 'unsafe-inline'; font-src 'self'; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
   X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Cross-Origin-Opener-Policy: same-origin

@@ -37,7 +37,9 @@
   "hint": {
     "after": "Borders are mapped up to {year}.",
     "before": "No borders are mapped before {year}.",
-    "none": "No borders are mapped for this year."
+    "failed": "The borders of this year could not load.",
+    "none": "No borders are mapped for this year.",
+    "retry": "Try again"
   },
   "home": {
     "panel": {

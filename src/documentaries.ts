@@ -3,6 +3,7 @@
 // each tied to the civilizations, events, turning points or countries it is
 // about, and linked to its page on the platform.
 
+import { siteJson } from "./siteFile";
 import { el, externalLink } from "./dom";
 import { lang, t } from "./i18n";
 
@@ -45,9 +46,7 @@ export class Documentaries {
   constructor(readonly list: Documentary[]) {}
 
   static async load(base: string): Promise<Documentaries> {
-    const response = await fetch(new URL("documentaries.json", base));
-    if (!response.ok) throw new Error(`Could not load the documentaries (${response.status})`);
-    return new Documentaries(((await response.json()) as { documentaries: Documentary[] }).documentaries);
+    return new Documentaries((await siteJson<{ documentaries: Documentary[] }>(new URL("documentaries.json", base))).documentaries);
   }
 
   /** The documentaries about any of these, the most specific first: events, then countries, then civilizations. */

@@ -1,3 +1,4 @@
+import { siteJson } from "./siteFile";
 import { Cartesian3, Color, GeometryInstance, Material, MaterialAppearance, Math as CesiumMath, PolygonGeometry, PolygonHierarchy, Primitive, type Scene } from "cesium";
 import { decodeRing } from "./data";
 import { shapeOpacity } from "./polityLayer";
@@ -42,9 +43,7 @@ export function lakeOpacity(lake: Lake, year: number): number {
 /** Downloads the lakes; the map does without them when that fails. */
 export async function loadLakes(): Promise<Lake[]> {
   try {
-    const response = await fetch(`${import.meta.env.BASE_URL}data/lakes.json`);
-    if (!response.ok) throw new Error(`lakes.json: ${response.status}`);
-    const { lakes } = (await response.json()) as { lakes: Lake[] };
+    const { lakes } = await siteJson<{ lakes: Lake[] }>(`${import.meta.env.BASE_URL}data/lakes.json`);
     return lakes.map((l) => ({ ...l, rings: l.rings.map(decodeRing), ...(l.holes && { holes: l.holes.map((hs) => hs.map(decodeRing)) }) }));
   } catch (error) {
     console.error("The lakes could not load.", error);

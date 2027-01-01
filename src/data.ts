@@ -1,3 +1,4 @@
+import { siteJson, SiteFileError } from "./siteFile";
 import { reloadForNewRelease } from "./newRelease";
 import { NOW } from "./eras";
 import { inShape } from "./frame";
@@ -196,6 +197,10 @@ export class BorderData {
   private loaded = new Map<string, Promise<Polity[]>>();
   /** Files whose shapes have arrived, not just been asked for. */
   private arrivedFiles = new Set<string>();
+  /** Windows whose last download failed, until they are asked for again. */
+  private failedFiles = new Set<string>();
+  /** Called when a window could not be downloaded. */
+  onFailure: () => void = () => {};
   private detailed = false;
   /** The outlines of each level: a coarse one is built otherwise, so it is never shared with a full one. */
   private rings = { coarse: new RingStore(), full: new RingStore() };
@@ -217,9 +222,7 @@ export class BorderData {
    * as the index is in, while the rest of the page is still being set up.
    */
   static async open(base: string, year?: number): Promise<BorderData> {
-    const response = await fetch(new URL("index.json", base));
-    if (!response.ok) throw new Error(`Could not load the border index (${response.status})`);
-    const data = new BorderData(base, await response.json());
+    const data = new BorderData(base, await siteJson<Index>(new URL("index.json", base)));
     if (year !== undefined) data.load(year, year).catch(() => {});
     return data;
   }
@@ -266,6 +269,11 @@ export class BorderData {
     return this.windowsFor(from, to).every((w) => this.arrivedFiles.has(w.coarse) || this.arrivedFiles.has(w.file));
   }
 
+  /** True when borders of these years are missing because their download failed. */
+  hasFailed(from: number, to: number): boolean {
+    return !this.hasArrived(from, to) && this.windowsFor(from, to).some((w) => this.failedFiles.has(this.fileOf(w)));
+  }
+
   /**
    * Whether windows asked for from now on come in full detail; true when that
    * changed. A window here in coarse form comes again in full when its years
@@ -285,9 +293,7 @@ export class BorderData {
   async loadNames(lang: string): Promise<void> {
     if (lang === "en") return;
     try {
-      const response = await fetch(new URL(`names.${lang}.json`, this.base));
-      if (!response.ok) throw new Error(`Could not load the names (${response.status})`);
-      this.names = await response.json();
+      this.names = await siteJson(new URL(`names.${lang}.json`, this.base));
     } catch (error) {
       console.error(error);
     }
@@ -308,11 +314,7 @@ export class BorderData {
     const file = where.window.sources;
     let pending = this.sourceLists.get(file);
     if (!pending) {
-      pending = fetch(new URL(file, this.base)).then((r) => {
-        if (r.status === 404) this.checkRelease(file);
-        if (!r.ok) throw new Error(`Could not load ${file} (${r.status})`);
-        return r.json() as Promise<BorderSource[]>;
-      });
+      pending = this.download<BorderSource[]>(file);
       this.sourceLists.set(file, pending);
     }
     try {
@@ -336,24 +338,19 @@ export class BorderData {
     const file = this.index.blank;
     this.blank ??= !file
       ? Promise.resolve(() => false)
-      : fetch(new URL(file, this.base))
-          .then((r) => {
-            if (!r.ok) throw new Error(`Could not load ${file} (${r.status})`);
-            return r.json() as Promise<WindowFile>;
-          })
-          .then((data) => {
-            const rings = data.rings.map(decodeRing);
-            const shapes = data.shapes.map((s) => ({
-              from: s.from,
-              to: s.to,
-              rings: s.rings.map((i) => rings[i]),
-              holes: s.holes?.map((hs) => hs.map((i) => rings[i])),
-            }));
-            return (lon: number, lat: number, year: number) => {
-              const y = Math.round(year);
-              return shapes.some((s) => y >= s.from && y <= s.to && inShape(s, lon, lat));
-            };
-          });
+      : this.download<WindowFile>(file).then((data) => {
+          const rings = data.rings.map(decodeRing);
+          const shapes = data.shapes.map((s) => ({
+            from: s.from,
+            to: s.to,
+            rings: s.rings.map((i) => rings[i]),
+            holes: s.holes?.map((hs) => hs.map((i) => rings[i])),
+          }));
+          return (lon: number, lat: number, year: number) => {
+            const y = Math.round(year);
+            return shapes.some((s) => y >= s.from && y <= s.to && inShape(s, lon, lat));
+          };
+        });
     // A failed download can be retried on the next hover.
     this.blank.catch(() => (this.blank = undefined));
     return this.blank;
@@ -371,6 +368,16 @@ export class BorderData {
     return this.index.windows.filter((w) => w.from <= Math.min(to, last) && w.to >= Math.min(from, last));
   }
 
+  /** A file whose name changes with each release; one that is gone may mean there is a new release. */
+  private async download<T>(file: string): Promise<T> {
+    try {
+      return await siteJson<T>(new URL(file, this.base));
+    } catch (error) {
+      if (error instanceof SiteFileError && error.status === 404) this.checkRelease(file);
+      throw error;
+    }
+  }
+
   /**
    * A window that is gone usually means a new release was published since
    * this page opened: when the current index no longer names the file, the
@@ -380,7 +387,7 @@ export class BorderData {
     fetch(new URL("index.json", this.base), { cache: "no-store" })
       .then((r) => (r.ok ? (r.json() as Promise<Index>) : null))
       .then((index) => {
-        if (index && !index.windows.some((w) => [w.file, w.coarse, w.sources].includes(file))) reloadForNewRelease();
+        if (index && !index.windows.some((w) => [w.file, w.coarse, w.sources, index.blank].includes(file))) reloadForNewRelease();
       })
       .catch(() => {});
   }
@@ -390,12 +397,8 @@ export class BorderData {
     const coarse = file === w.coarse;
     let pending = this.loaded.get(file);
     if (!pending) {
-      pending = fetch(new URL(file, this.base))
-        .then((r) => {
-          if (r.status === 404) this.checkRelease(file);
-          if (!r.ok) throw new Error(`Could not load ${file} (${r.status})`);
-          return r.json() as Promise<WindowFile>;
-        })
+      this.failedFiles.delete(file);
+      pending = this.download<WindowFile>(file)
         .then((data) => {
           // Shapes that share a ring share its decoded copy too.
           const store = coarse ? this.rings.coarse : this.rings.full;
@@ -414,7 +417,11 @@ export class BorderData {
         })
         .then((shapes) => (this.arrivedFiles.add(file), this.arrive(shapes), shapes));
       // A failed download can be retried on the next request.
-      pending.catch(() => this.loaded.delete(file));
+      pending.catch(() => {
+        this.loaded.delete(file);
+        this.failedFiles.add(file);
+        this.onFailure();
+      });
       this.loaded.set(file, pending);
     }
     return pending;

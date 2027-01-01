@@ -7,6 +7,7 @@
 // Translated data (events, turning points, …) sits in public/data/i18n/<code>/,
 // see `withText`.
 
+import { siteJson } from "./siteFile";
 import english from "./locales/en.json";
 import { store, stored } from "./storage";
 
@@ -175,9 +176,7 @@ export function textFor(base: string, file: string): Promise<Record<string, Reco
   if (lang === "en") return Promise.resolve({});
   let pending = texts.get(file);
   if (!pending) {
-    pending = fetch(new URL(`i18n/${lang}/${file}`, base))
-      .then((r) => (r.ok ? r.json() : {}))
-      .catch(() => ({}));
+    pending = siteJson<Record<string, Record<string, string>>>(new URL(`i18n/${lang}/${file}`, base)).catch(() => ({}));
     texts.set(file, pending);
   }
   return pending;

@@ -3,6 +3,7 @@
 // from Wikidata by scripts/fetch-events.mjs and saved in public/data/wd-events/
 // in 16 files, so only the files of the civilizations on show are loaded.
 
+import { siteJson } from "./siteFile";
 import type { Civilization } from "./civilizations";
 import type { EventKind, HistoryEvent } from "./events";
 import { t, textFor } from "./i18n";
@@ -32,9 +33,7 @@ const shards = new Map<number, Promise<Record<string, SavedEvent[]>>>();
 function loadShard(base: string, n: number): Promise<Record<string, SavedEvent[]>> {
   let pending = shards.get(n);
   if (!pending) {
-    pending = fetch(new URL(`wd-events/${n}.json`, base))
-      .then((r) => (r.ok ? r.json() : {}))
-      .catch(() => ({}));
+    pending = siteJson<Record<string, SavedEvent[]>>(new URL(`wd-events/${n}.json`, base)).catch(() => ({}));
     shards.set(n, pending);
   }
   return pending;

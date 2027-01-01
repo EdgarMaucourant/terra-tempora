@@ -5,6 +5,7 @@
 // marked `alongside` (a single event added to the ones read from Wikidata).
 // Pictures come from the event's Wikipedia article in the browser (src/media.ts).
 
+import { siteJson } from "./siteFile";
 import { lang, t, withText, type MessageKey } from "./i18n";
 
 export type EventKind =
@@ -200,9 +201,7 @@ export function supersededYears(events: HistoryEvent[]): Map<HistoryEvent, numbe
 
 /** The hand-written events, in the reader's language where translated. */
 export async function loadEvents(base: string): Promise<HistoryEvent[]> {
-  const response = await fetch(new URL("events.json", base));
-  if (!response.ok) throw new Error(`Could not load the events (${response.status})`);
-  const { events } = (await response.json()) as { events: HistoryEvent[] };
+  const { events } = await siteJson<{ events: HistoryEvent[] }>(new URL("events.json", base));
   return withText(base, "events.json", events);
 }
 

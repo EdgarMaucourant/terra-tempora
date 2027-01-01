@@ -1,3 +1,4 @@
+import { siteJson } from "./siteFile";
 import { eraAt, eraLabel, NOW, type Era } from "./eras";
 import { t, withText } from "./i18n";
 
@@ -96,9 +97,7 @@ export class Civilizations {
   }
 
   static async load(base: string): Promise<Civilizations> {
-    const response = await fetch(new URL("civilizations.json", base));
-    if (!response.ok) throw new Error(`Could not load the civilizations (${response.status})`);
-    const json = (await response.json()) as { civilizations: Civilization[] };
+    const json = await siteJson<{ civilizations: Civilization[] }>(new URL("civilizations.json", base));
     // Names in the reader's language; the realm names in `names` stay as in the border data.
     return new Civilizations(await withText(base, "civilizations.json", json.civilizations));
   }
@@ -108,9 +107,7 @@ export class Civilizations {
    * landing page's cards draw them, so a link straight to the globe skips them.
    */
   static outlines(base: string): Promise<Outlines> {
-    outlinesLoading ??= fetch(new URL("civilization-shapes.json", base))
-      .then((r) => (r.ok ? (r.json() as Promise<Outlines>) : {}))
-      .catch((error: unknown) => (console.error(error), {}));
+    outlinesLoading ??= siteJson<Outlines>(new URL("civilization-shapes.json", base)).catch((error: unknown) => (console.error(error), {}));
     return outlinesLoading;
   }
 

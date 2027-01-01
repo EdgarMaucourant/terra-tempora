@@ -92,7 +92,8 @@ For a report made by right-clicking a spot, the link carries that spot
 or map.
 
 `worker/index.js` receives the reports at `/api/feedback` and files them; it
-limits each visitor to 5 reports a minute and ignores bots that fill a hidden
+limits each visitor to 5 reports a minute, everyone together to 20 a minute
+and 100 a day (`MAX_REPORTS_A_DAY`), and ignores bots that fill a hidden
 field. To turn it on, set its secrets with Wrangler from the project folder
 (the dashboard may refuse, saying the Worker only has static assets):
 
@@ -178,6 +179,7 @@ page at `/stats`:
 - the time the timeline spends on each century while the page is seen and in
   use, or the travel plays;
 - searches in the lists that found nothing, to show what is missing;
+- errors of the page itself: the message and the place in the code;
 - per visit: where it came from (`?ref=` or `?utm_source=` in the link, else
   the referring site), the country, the language and the kind of device.
 

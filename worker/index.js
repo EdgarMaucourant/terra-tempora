@@ -49,6 +49,8 @@ const TYPES = {
 const HOME_PAGES = new Set(["/", "/fr", "/es"]);
 const MIN_MESSAGE = 10;
 const MAX_MESSAGE = 3000;
+// Reports filed in 24 hours, from everyone.
+const MAX_REPORTS_A_DAY = 100;
 // A report is a few kilobytes at most; anything much larger is refused unread.
 const MAX_BODY = 16_384;
 // An email sealed by the page: "tt1:<key id>:<base64 of 512 bytes>".
@@ -138,8 +140,9 @@ function viewLink(value, origin) {
 }
 
 /**
- * Reports and kind words come from our own pages only, and at most 5 a
- * minute from one address. Returns the refusal, or null.
+ * Reports and kind words come from our own pages only, at most 5 a minute from
+ * one address, and 20 a minute from everyone together, should someone send them
+ * from many addresses. Returns the refusal, or null.
  */
 async function visitorCheck(request, env) {
   const origin = request.headers.get("Origin");
@@ -149,15 +152,37 @@ async function visitorCheck(request, env) {
     const { success } = await env.FEEDBACK_LIMIT.limit({ key: ip });
     if (!success) return json({ error: "too-many" }, 429);
   }
+  if (env.ALL_FEEDBACK_LIMIT) {
+    const { success } = await env.ALL_FEEDBACK_LIMIT.limit({ key: "all" });
+    if (!success) return json({ error: "too-many" }, 429);
+  }
   return null;
+}
+
+/**
+ * The request's text, or null when it is over `max` bytes. It is counted as it
+ * comes in, since the length a sender announces may be missing or untrue.
+ */
+async function readText(request, max) {
+  if (Number(request.headers.get("Content-Length")) > max) return null;
+  if (!request.body) return "";
+  const decoder = new TextDecoder();
+  let size = 0;
+  let text = "";
+  // Leaving the loop early cancels the rest of the upload.
+  for await (const chunk of request.body) {
+    size += chunk.byteLength;
+    if (size > max) return null;
+    text += decoder.decode(chunk, { stream: true });
+  }
+  return text + decoder.decode();
 }
 
 /** The request's JSON object, or the refusal when it is too large or not an object. */
 async function readJson(request) {
-  if (Number(request.headers.get("Content-Length")) > MAX_BODY) return json({ error: "too-large" }, 413);
   try {
-    const text = await request.text();
-    if (text.length > MAX_BODY) return json({ error: "too-large" }, 413);
+    const text = await readText(request, MAX_BODY);
+    if (text === null) return json({ error: "too-large" }, 413);
     const body = JSON.parse(text);
     if (body && typeof body === "object" && !Array.isArray(body)) return body;
   } catch {
@@ -178,6 +203,22 @@ async function turnstileCheck(request, env, body) {
     .then((r) => r.json())
     .catch(() => ({ success: false }));
   return check.success ? null : json({ error: "turnstile" }, 403);
+}
+
+/**
+ * Whether the day's reports are used up, so a flood can't bury the repository
+ * in issues: the repository itself is the count. When GitHub doesn't say, the
+ * report goes ahead.
+ */
+async function dayIsFull(issues, headers) {
+  const query = `labels=feedback&state=all&sort=created&direction=desc&per_page=1&page=${MAX_REPORTS_A_DAY}`;
+  try {
+    const response = await fetch(`${issues}?${query}`, { headers });
+    const [oldest] = response.ok ? await response.json() : [];
+    return !!oldest && Date.now() - Date.parse(oldest.created_at) < 86_400_000;
+  } catch {
+    return false;
+  }
 }
 
 async function feedback(request, env) {
@@ -234,16 +275,18 @@ async function feedback(request, env) {
   };
 
   const api = env.GITHUB_API || "https://api.github.com";
-  const response = await fetch(`${api}/repos/${env.GITHUB_REPO}/issues`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
-      Accept: "application/vnd.github+json",
-      "User-Agent": "terra-tempora-feedback",
-      "X-GitHub-Api-Version": "2022-11-28",
-    },
-    body: JSON.stringify(issue),
-  });
+  const issues = `${api}/repos/${env.GITHUB_REPO}/issues`;
+  const headers = {
+    Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+    Accept: "application/vnd.github+json",
+    "User-Agent": "terra-tempora-feedback",
+    "X-GitHub-Api-Version": "2022-11-28",
+  };
+  if (await dayIsFull(issues, headers)) {
+    console.error(`Report refused: ${MAX_REPORTS_A_DAY} were filed in the last 24 hours`);
+    return json({ error: "too-many" }, 429);
+  }
+  const response = await fetch(issues, { method: "POST", headers, body: JSON.stringify(issue) });
   if (!response.ok) {
     console.error("GitHub refused the issue", response.status, await response.text());
     return json({ error: "github" }, 502);
@@ -338,6 +381,7 @@ const EVENTS = new Set([
   "travel",
   "travel-pause",
   "travel-card",
+  "error",
 ]);
 // A batch holds 25 events, plus the time spent on up to 40 centuries.
 const MAX_TRACKED = 80;
@@ -361,11 +405,10 @@ async function trackEvents(request, env) {
     const { success } = await env.TRACK_LIMIT.limit({ key: ip });
     if (!success) return done;
   }
-  if (Number(request.headers.get("Content-Length")) > MAX_TRACK_BODY) return done;
   let body;
   try {
-    const text = await request.text();
-    if (text.length > MAX_TRACK_BODY) return done;
+    const text = await readText(request, MAX_TRACK_BODY);
+    if (text === null) return done;
     body = JSON.parse(text);
   } catch {
     return done;
@@ -433,6 +476,8 @@ const STATS_QUERIES = {
   sources: `SELECT blob9 AS name, SUM(_sample_interval) AS n FROM {ds} WHERE blob1 = 'visit' AND {since} GROUP BY name ORDER BY n DESC LIMIT 25`,
   countries: `SELECT blob8 AS name, SUM(_sample_interval) AS n FROM {ds} WHERE blob1 = 'visit' AND {since} GROUP BY name ORDER BY n DESC LIMIT 25`,
   languages: `SELECT blob6 AS name, SUM(_sample_interval) AS n FROM {ds} WHERE blob1 = 'visit' AND {since} GROUP BY name ORDER BY n DESC`,
+  errors: `SELECT blob2 AS message, blob3 AS place, blob11 AS version, SUM(_sample_interval) AS n FROM {ds} WHERE blob1 = 'error' AND {since}
+    GROUP BY message, place, version ORDER BY n DESC LIMIT 25`,
   devices: `SELECT blob7 AS name, SUM(_sample_interval) AS n FROM {ds} WHERE blob1 = 'visit' AND {since} GROUP BY name ORDER BY n DESC`,
 };
 

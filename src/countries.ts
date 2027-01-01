@@ -1,3 +1,4 @@
+import { siteJson } from "./siteFile";
 import type { Continent } from "./civilizations";
 
 // Countries of today, each with the civilizations that led to it. The list is
@@ -38,7 +39,5 @@ export function countryCivIds(country: Country, view: CountryView): string[] {
 }
 
 export async function loadCountries(base: string): Promise<Country[]> {
-  const response = await fetch(new URL("countries.json", base));
-  if (!response.ok) throw new Error(`Could not load the countries (${response.status})`);
-  return ((await response.json()) as { countries: Country[] }).countries;
+  return (await siteJson<{ countries: Country[] }>(new URL("countries.json", base))).countries;
 }
