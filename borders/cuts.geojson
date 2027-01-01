@@ -468281,6 +468281,301 @@
      ]
     ]
    }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "gambier-islands",
+    "from": "PYF-4965",
+    "note": "The Gambier Islands with Mangareva, a kingdom of their own until 1871",
+    "source": {
+     "title": "Gambier Islands (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Gambier_Islands"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -135.6,
+       -23.6
+      ],
+      [
+       -134.3,
+       -23.6
+      ],
+      [
+       -134.3,
+       -22.6
+      ],
+      [
+       -135.6,
+       -22.6
+      ],
+      [
+       -135.6,
+       -23.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rurutu",
+    "from": "PYF-4966",
+    "note": "Rurutu, a kingdom of its own until 1889",
+    "source": {
+     "title": "Rurutu (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rurutu"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -151.8,
+       -22.8
+      ],
+      [
+       -151.0,
+       -22.8
+      ],
+      [
+       -151.0,
+       -22.2
+      ],
+      [
+       -151.8,
+       -22.2
+      ],
+      [
+       -151.8,
+       -22.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "rapa",
+    "from": "PYF-4966",
+    "note": "Rapa, a kingdom of its own until 1867",
+    "source": {
+     "title": "Rapa Iti (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Rapa_Iti"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -144.8,
+       -28.0
+      ],
+      [
+       -143.8,
+       -28.0
+      ],
+      [
+       -143.8,
+       -27.2
+      ],
+      [
+       -144.8,
+       -27.2
+      ],
+      [
+       -144.8,
+       -28.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "huahine",
+    "from": "PYF-4964",
+    "note": "Huahine, a kingdom of its own until 1888",
+    "source": {
+     "title": "Huahine (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Huahine"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -151.2,
+       -16.95
+      ],
+      [
+       -150.8,
+       -16.95
+      ],
+      [
+       -150.8,
+       -16.6
+      ],
+      [
+       -151.2,
+       -16.6
+      ],
+      [
+       -151.2,
+       -16.95
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "raiatea-tahaa",
+    "from": "PYF-4964",
+    "note": "Raiatea and Tahaa, a kingdom of their own until 1888",
+    "source": {
+     "title": "Raiatea (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Raiatea"
+    },
+    "keep": true,
+    "whole": true
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -151.62,
+       -17.0
+      ],
+      [
+       -151.3,
+       -17.0
+      ],
+      [
+       -151.3,
+       -16.56
+      ],
+      [
+       -151.62,
+       -16.56
+      ],
+      [
+       -151.62,
+       -17.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "aysen-kawesqar",
+    "from": "CHL-2691",
+    "note": "The coast of Aysén south of the Gulf of Penas: Kawésqar waters, roughly",
+    "source": {
+     "title": "Kawésqar (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Kawésqar"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.5,
+       -46.9
+      ],
+      [
+       -73.9,
+       -46.9
+      ],
+      [
+       -73.4,
+       -47.3
+      ],
+      [
+       -73.2,
+       -49.5
+      ],
+      [
+       -76.5,
+       -49.5
+      ],
+      [
+       -76.5,
+       -46.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "aysen-steppe",
+    "from": "CHL-2691",
+    "note": "The open valleys and steppe along the eastern edge of Aysén: Tehuelche hunting land, roughly",
+    "source": {
+     "title": "Tehuelche people (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/Tehuelche_people"
+    }
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -72.2,
+       -43.5
+      ],
+      [
+       -70.5,
+       -43.5
+      ],
+      [
+       -70.5,
+       -49.0
+      ],
+      [
+       -72.5,
+       -49.0
+      ],
+      [
+       -72.4,
+       -47.0
+      ],
+      [
+       -72.1,
+       -45.6
+      ],
+      [
+       -72.2,
+       -43.5
+      ]
+     ]
+    ]
+   }
   }
  ]
 }

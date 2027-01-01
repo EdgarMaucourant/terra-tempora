@@ -50,6 +50,13 @@
    ],
    "from": 1815,
    "why": "North Korea, drawn with the South since both were one country until 1945"
+  },
+  {
+   "pieces": [
+    "liancourt"
+   ],
+   "from": 1815,
+   "why": "The Liancourt Rocks, back to 1815"
   }
  ],
  "changes": [
@@ -178,6 +185,37 @@
       },
       "occupied": true,
       "rough": true
+     }
+    }
+   ]
+  },
+  {
+   "date": "1952-01-18",
+   "what": "President Syngman Rhee puts the Liancourt Rocks on the Korean side of a line at sea; Korean guards land in the years after",
+   "source": {
+    "title": "Syngman Rhee Line (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Syngman_Rhee_Line"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "liancourt"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Liancourt Rocks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Liancourt_Rocks"
+     },
+     "hatch": {
+      "by": "United States",
+      "since": "1945-09-02",
+      "note": "Occupied with Japan. An Allied order of January 1946 took the rocks out of Japanese administration without saying whose they were",
+      "source": {
+       "title": "Liancourt Rocks (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Liancourt_Rocks"
+      },
+      "occupied": true
      }
     }
    ]
@@ -521,6 +559,27 @@
    ]
   },
   {
+   "date": "1945-09-02",
+   "what": "Japan surrenders, and the Allies occupy it",
+   "source": {
+    "title": "Occupation of Japan (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Occupation_of_Japan"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "liancourt"
+     ],
+     "owner": "Japan",
+     "source": {
+      "title": "Liancourt Rocks (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Liancourt_Rocks"
+     }
+    }
+   ]
+  },
+  {
    "date": "1945-08-24",
    "what": "Soviet troops enter Pyongyang and hold Korea north of the 38th parallel",
    "source": {
@@ -800,6 +859,24 @@
       },
       "occupied": true
      }
+    }
+   ]
+  },
+  {
+   "date": "1905-02-22",
+   "what": "Japan joins the Liancourt Rocks to Shimane Prefecture",
+   "source": {
+    "title": "Liancourt Rocks (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Liancourt_Rocks"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "liancourt"
+     ],
+     "owner": null,
+     "note": "Bare rocks with nobody on them. Korea and Japan both say they were theirs"
     }
    ]
   },

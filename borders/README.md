@@ -35,6 +35,11 @@ Russia).
   `source` where the line comes from. The rest of the province keeps its id.
   `"keep": true` draws the piece however small it is; `"whole": true` takes
   whole islands and leaves their outlines as they are.
+- `islands.geojson`: islands missing from Natural Earth's provinces, mostly
+  taken from its country file with minor islands (a few are drawn by hand, and
+  say so). `piece` is the piece an island goes with; with an `id`, a `unit` and
+  a `name` instead, it is a piece of its own. Islands under 20 km² are drawn
+  only when they lie more than 0.25° from larger land, or with `"keep": true`.
 - `families/<country>.json`: one country with the land it held, walked back
   from 2026. `reviewed` lists the pieces it covers and the first year they are
   reviewed for; `changes` lists what happened, newest first:

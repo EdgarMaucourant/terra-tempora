@@ -107,6 +107,13 @@
    ],
    "from": 1815,
    "why": "Australia and the colonies it grew from, back to 1815"
+  },
+  {
+   "pieces": [
+    "torres-strait"
+   ],
+   "from": 1815,
+   "why": "The Torres Strait islands off Papua, back to 1815"
   }
  ],
  "changes": [
@@ -679,6 +686,17 @@
       "url": "https://en.wikipedia.org/wiki/Colony_of_Tasmania"
      },
      "territory": "Tasmania"
+    },
+    {
+     "pieces": [
+      "torres-strait"
+     ],
+     "owner": "United Kingdom",
+     "territory": "Queensland",
+     "source": {
+      "title": "Queensland (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Queensland"
+     }
     }
    ]
   },
@@ -880,6 +898,27 @@
      "source": {
       "title": "Jawoyn (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Jawoyn"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1879-07-21",
+   "what": "Queensland annexes the Torres Strait islands up to the coast of Papua",
+   "source": {
+    "title": "Torres Strait Islands (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Torres_Strait_Islands"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "torres-strait"
+     ],
+     "owner": "Torres Strait Islanders",
+     "source": {
+      "title": "Torres Strait Islanders (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Torres_Strait_Islanders"
      }
     }
    ]

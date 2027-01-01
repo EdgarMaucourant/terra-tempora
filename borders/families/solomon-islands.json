@@ -26,6 +26,13 @@
    ],
    "from": 1815,
    "why": "The Solomon Islands, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "ontong-java"
+   ],
+   "from": 1815,
+   "why": "Ontong Java Atoll, back to 1815"
   }
  ],
  "changes": [
@@ -280,7 +287,8 @@
    "before": [
     {
      "pieces": [
-      "SLB-1264"
+      "SLB-1264",
+      "ontong-java"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -366,7 +374,8 @@
      "pieces": [
       "SLB-3507",
       "SLB-1264",
-      "SLB-3508"
+      "SLB-3508",
+      "ontong-java"
      ],
      "owner": "United Kingdom",
      "source": {
@@ -456,7 +465,8 @@
       "SLB-1264",
       "SLB-3508",
       "solomons-shortlands",
-      "solomons-ndai"
+      "solomons-ndai",
+      "ontong-java"
      ],
      "owner": "Germany",
      "source": {
@@ -651,6 +661,16 @@
      "source": {
       "title": "Malaita (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Malaita"
+     }
+    },
+    {
+     "pieces": [
+      "ontong-java"
+     ],
+     "owner": "Chiefs of Ontong Java",
+     "source": {
+      "title": "Ontong Java Atoll (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Ontong_Java_Atoll"
      }
     }
    ]

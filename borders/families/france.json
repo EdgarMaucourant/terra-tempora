@@ -48,6 +48,18 @@
    ],
    "from": 1815,
    "why": "Guangzhouwan, leased to France until 1945, then part of China"
+  },
+  {
+   "pieces": [
+    "gambier-islands",
+    "rurutu",
+    "rimatara",
+    "rapa",
+    "huahine",
+    "raiatea-tahaa"
+   ],
+   "from": 1815,
+   "why": "The small kingdoms of French Polynesia, back to 1815"
   }
  ],
  "changes": [
@@ -1371,6 +1383,48 @@
    ]
   },
   {
+   "date": "1889-03-29",
+   "what": "The queen of Rimatara places her island under French protection",
+   "source": {
+    "title": "Rimatara (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rimatara"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "rimatara"
+     ],
+     "owner": "Kingdom of Rimatara",
+     "source": {
+      "title": "Rimatara (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rimatara"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1889-03-27",
+   "what": "The king of Rurutu places his island under French protection",
+   "source": {
+    "title": "Rurutu (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rurutu"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "rurutu"
+     ],
+     "owner": "Kingdom of Rurutu",
+     "source": {
+      "title": "Rurutu (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rurutu"
+     }
+    }
+   ]
+  },
+  {
    "date": "1888-03-16",
    "what": "France annexes the Leeward Islands of Tahiti (Raiatea, Huahine, Bora Bora); fighting goes on until 1897",
    "source": {
@@ -1381,9 +1435,33 @@
    "before": [
     {
      "pieces": [
+      "raiatea-tahaa"
+     ],
+     "owner": "Kingdom of Raiatea and Tahaa",
+     "source": {
+      "title": "French annexation of the Leeward Islands (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/French_annexation_of_the_Leeward_Islands"
+     }
+    },
+    {
+     "pieces": [
+      "huahine"
+     ],
+     "owner": "Kingdom of Huahine",
+     "source": {
+      "title": "Kingdom of Huahine (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Huahine"
+     }
+    },
+    {
+     "pieces": [
       "PYF-4964"
      ],
-     "owner": null
+     "owner": "Kingdom of Bora Bora",
+     "source": {
+      "title": "Kingdom of Bora Bora (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kingdom_of_Bora_Bora"
+     }
     }
    ]
   },
@@ -1398,10 +1476,23 @@
    "before": [
     {
      "pieces": [
-      "WLF-4995",
+      "WLF-4995"
+     ],
+     "owner": "Kingdom of Sigave",
+     "source": {
+      "title": "Sigave (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Sigave"
+     }
+    },
+    {
+     "pieces": [
       "WLF-4997"
      ],
-     "owner": null
+     "owner": "Kingdom of Alo",
+     "source": {
+      "title": "Alo (Wallis and Futuna) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Alo_(Wallis_and_Futuna)"
+     }
     }
    ]
   },
@@ -1418,7 +1509,11 @@
      "pieces": [
       "WLF-4996"
      ],
-     "owner": null
+     "owner": "Kingdom of Uvea",
+     "source": {
+      "title": "Uvea (Wallis and Futuna) (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Uvea_(Wallis_and_Futuna)"
+     }
     }
    ]
   },
@@ -1479,6 +1574,27 @@
        "title": "Occupation de la France à la suite de la guerre de 1870 (French Wikipedia)",
        "url": "https://fr.wikipedia.org/wiki/Occupation_de_la_France_%C3%A0_la_suite_de_la_guerre_de_1870"
       }
+     }
+    }
+   ]
+  },
+  {
+   "date": "1871-11-30",
+   "what": "Mangareva and the French in Tahiti sign an agreement of protection for the Gambier Islands, annexed in 1881",
+   "source": {
+    "title": "Mangareva (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Mangareva"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "gambier-islands"
+     ],
+     "owner": "Kingdom of Mangareva",
+     "source": {
+      "title": "Mangareva (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Mangareva"
      }
     }
    ]
@@ -1657,6 +1773,27 @@
    ]
   },
   {
+   "date": "1867-04-27",
+   "what": "Rapa comes under French protection (day rough); France annexes it in 1881",
+   "source": {
+    "title": "Rapa Iti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Rapa_Iti"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "rapa"
+     ],
+     "owner": "Kingdom of Rapa",
+     "source": {
+      "title": "Rapa Iti (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Rapa_Iti"
+     }
+    }
+   ]
+  },
+  {
    "date": "1864-01-01",
    "what": "France takes control of the Loyalty Islands",
    "source": {
@@ -1669,10 +1806,10 @@
      "pieces": [
       "NCL-1258"
      ],
-     "owner": null,
+     "owner": "Kanak chiefdoms",
      "source": {
-      "title": "Loyalty Islands (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/Loyalty_Islands"
+      "title": "Kanak people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kanak_people"
      }
     }
    ]
@@ -1765,10 +1902,10 @@
       "NCL-1259",
       "NCL-559"
      ],
-     "owner": null,
+     "owner": "Kanak chiefdoms",
      "source": {
-      "title": "New Caledonia (Wikipedia)",
-      "url": "https://en.wikipedia.org/wiki/New_Caledonia"
+      "title": "Kanak people (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Kanak_people"
      }
     }
    ]
@@ -1788,7 +1925,7 @@
       "PYF-4965",
       "PYF-4966"
      ],
-     "owner": null,
+     "owner": "Kingdom of Tahiti",
      "source": {
       "title": "Kingdom of Tahiti (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Kingdom_of_Tahiti"
@@ -1809,7 +1946,7 @@
      "pieces": [
       "PYF-4967"
      ],
-     "owner": null,
+     "owner": "Marquesan chiefdoms",
      "source": {
       "title": "Marquesas Islands (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Marquesas_Islands"

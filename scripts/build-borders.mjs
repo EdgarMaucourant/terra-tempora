@@ -38,6 +38,7 @@ const read = (path) => JSON.parse(readFileSync(path, "utf8"));
 const today = read("borders/2026.json");
 const realms = read("borders/realms.json");
 const cuts = read("borders/cuts.geojson");
+const islands = read("borders/islands.geojson");
 const families = readdirSync("borders/families")
   .filter((f) => f.endsWith(".json"))
   .sort()
@@ -186,6 +187,17 @@ for (const cut of cuts.features) {
     const largest = Math.max(...areas);
     side.forEach((poly, i) => areas[i] < SLIVER_AREA && areas[i] < largest && sliverPoints.push(polylabel(poly, 0.001)));
   }
+}
+// Islands the provinces leave out: each is added to the piece it goes with, or
+// makes a piece of its own (the Tunbs). "keep" draws one however small it is.
+const smallToKeep = [];
+for (const { properties: p, geometry } of islands.features) {
+  const id = p.piece ?? p.id;
+  if (p.piece && !pieces.has(id)) throw new Error(`islands.geojson: no piece ${id}`);
+  const piece = pieces.get(id) ?? { id, unit: p.unit, ground: p.unit, name: p.name, keep: true, geometry: { type: "MultiPolygon", coordinates: [] } };
+  piece.geometry = { type: "MultiPolygon", coordinates: [...polygonsOf(piece.geometry), ...orient([geometry.coordinates])] };
+  pieces.set(id, piece);
+  if (p.keep) smallToKeep.push({ id, poly: geometry.coordinates });
 }
 // A later cut can drop from one piece a point of an earlier cut's line that
 // the piece on the other side keeps (where the line crosses the province's
@@ -648,6 +660,42 @@ function banded(ring) {
  */
 const unitSize = new Map();
 for (const p of pieces.values()) unitSize.set(p.unit, (unitSize.get(p.unit) ?? 0) + 1);
+/**
+ * The small islands drawn although simplifying leaves them under
+ * MIN_PART_AREA: those that are larger than that on the full map, and those far
+ * from any larger land (Lampedusa, Yonaguni), where nothing else stands for them.
+ */
+const islandsToKeep = (() => {
+  const near = 0.25;
+  const grid = new Map();
+  const small = [];
+  for (const p of pieces.values())
+    for (const poly of polygonsOf(p.geometry)) {
+      const area = sphereArea(poly[0]);
+      if (area < 1.5 * MIN_PART_AREA && area >= 1) small.push({ id: p.id, poly, area });
+      if (area < MIN_PART_AREA) continue;
+      for (const [x, y] of poly[0]) {
+        const key = `${Math.floor(x / near)},${Math.floor(y / near)}`;
+        (grid.get(key) ?? grid.set(key, []).get(key)).push([x, y]);
+      }
+    }
+  const alone = ([x, y]) => {
+    const wide = Math.cos(y * RAD);
+    const reach = Math.min(40, Math.ceil(1 / wide));
+    const [cx, cy] = [Math.floor(x / near), Math.floor(y / near)];
+    for (let i = -reach; i <= reach; i++)
+      for (let j = -1; j <= 1; j++)
+        if (grid.get(`${cx + i},${cy + j}`)?.some(([a, b]) => Math.hypot((a - x) * wide, b - y) < near)) return false;
+    return true;
+  };
+  const out = new Map(smallToKeep.map(({ id }) => [id, []]));
+  for (const { id, poly } of smallToKeep) out.get(id).push(polylabel(poly, 0.001));
+  for (const { id, poly, area } of small) {
+    const mark = polylabel(poly, 0.001);
+    if (area >= MIN_PART_AREA || alone(mark)) (out.get(id) ?? out.set(id, []).get(id)).push(mark);
+  }
+  return out;
+})();
 const keptPoint = new Map(
   [...pieces.values()]
     .map((p) => ({ p, polys: polygonsOf(p.geometry).sort((a, b) => sphereArea(b[0]) - sphereArea(a[0])) }))
@@ -656,6 +704,11 @@ const keptPoint = new Map(
     .filter(({ p, tiny }) => tiny || p.keep || (today.units[p.unit] && unitSize.get(p.unit) === 1))
     .map(({ p, polys, tiny }) => [p.id, (tiny ? polys : polys.slice(0, 1)).map((poly) => polylabel(poly, 0.001))]),
 );
+
+for (const [id, marks] of islandsToKeep) {
+  const had = keptPoint.get(id) ?? [];
+  keptPoint.set(id, [...had, ...marks.filter((m) => !had.some((h) => Math.hypot(h[0] - m[0], h[1] - m[1]) < 0.01))]);
+}
 
 /** Whether two points are within 0.05° of each other. */
 const beside = (a, b) => Math.abs(a[0] - b[0]) < 0.05 && Math.abs(a[1] - b[1]) < 0.05;
