@@ -61,14 +61,15 @@
     },
   };
 
-  // The same choice as the app: ?lang=, the reader's earlier choice, the browser.
+  // The same choice as the app: ?lang=, the page (/fr, /es), the reader's earlier choice, the browser.
   function language() {
     var asked = (/[?&]lang=([a-z]+)/.exec(location.search) || [])[1];
+    var page = (/\/(fr|es)(\.html)?$/.exec(location.pathname) || [])[1];
     var chosen = null;
     try {
       chosen = localStorage.getItem("terra-tempora:language");
     } catch (e) {}
-    var wanted = [asked, chosen].concat(
+    var wanted = [asked, page, chosen].concat(
       navigator.languages || [navigator.language]
     );
     for (var i = 0; i < wanted.length; i++) {

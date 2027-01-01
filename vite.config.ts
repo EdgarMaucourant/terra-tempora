@@ -1,7 +1,8 @@
 import { execFileSync } from "node:child_process";
-import { cpSync, readFileSync } from "node:fs";
+import { cpSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { defineConfig, type Plugin } from "vite";
+import { HOME_TEXT, homePage } from "./scripts/home-pages.ts";
 import { loadingScript } from "./scripts/loading-screen.ts";
 
 const cesiumSource = "node_modules/cesium/Build/Cesium";
@@ -27,6 +28,22 @@ function copyCesiumAssets(): Plugin {
       for (const path of cesiumAssets) {
         cpSync(`${cesiumSource}/${path}`, `${outDir}/cesium/${path}`, { recursive: true });
       }
+    },
+  };
+}
+
+/** Writes the French and Spanish home pages beside the English one. */
+function translateHomePage(): Plugin {
+  let outDir = "dist";
+  return {
+    name: "translate-home-page",
+    apply: "build",
+    configResolved(config) {
+      outDir = resolve(config.root, config.build.outDir);
+    },
+    closeBundle() {
+      const html = readFileSync(`${outDir}/index.html`, "utf8");
+      for (const lang of Object.keys(HOME_TEXT)) writeFileSync(`${outDir}/${lang}.html`, homePage(html, lang));
     },
   };
 }
@@ -79,5 +96,5 @@ export default defineConfig(({ command }) => ({
     // The globe, the list of versions, and the maintainers' /stats page.
     rollupOptions: { input: { main: "index.html", versions: "versions.html", stats: "stats.html" } },
   },
-  plugins: [loadingScreen(), copyCesiumAssets()],
+  plugins: [loadingScreen(), copyCesiumAssets(), translateHomePage()],
 }));

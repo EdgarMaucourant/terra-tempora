@@ -59,6 +59,9 @@ let numbers = new Intl.NumberFormat("en");
 /** The language in use, e.g. "fr". */
 export let lang = "en";
 
+/** The language of the home page opened: /fr and /es are French and Spanish (scripts/home-pages.ts), / is any. */
+const pageLanguage = /\/(fr|es)(?:\.html)?$/.exec(location.pathname)?.[1];
+
 function supported(code: string | null | undefined): string | undefined {
   const short = code?.toLowerCase().split("-")[0];
   return LANGUAGES.find((l) => l.code === short)?.code;
@@ -66,14 +69,14 @@ function supported(code: string | null | undefined): string | undefined {
 
 /**
  * Picks the language, first match wins: ?lang= in the address (handy for
- * testers and shared links), the reader's earlier choice, the browser's
- * languages, then English. Loads its messages before the page draws.
+ * testers and older shared links), the page (/fr, /es), the reader's earlier
+ * choice, the browser's languages, then English. Loads its messages before the page draws.
  */
 export async function initLanguage(): Promise<void> {
   const chosen = stored(LANGUAGE_KEY);
   const asked = new URLSearchParams(location.search).get("lang");
   const code =
-    supported(asked) ?? supported(chosen) ?? navigator.languages.map((l) => supported(l)).find(Boolean) ?? "en";
+    supported(asked) ?? pageLanguage ?? supported(chosen) ?? navigator.languages.map((l) => supported(l)).find(Boolean) ?? "en";
   if (code !== "en") {
     const load = others[`./locales/${code}.json`];
     try {
@@ -97,8 +100,12 @@ function setLanguage(code: string) {
   // Where storage is blocked, the address carries the choice instead.
   store(LANGUAGE_KEY, code);
   const url = new URL(location.href);
-  if (!url.searchParams.has("lang")) return location.reload();
-  url.searchParams.set("lang", code);
+  if (pageLanguage) {
+    url.pathname = url.pathname.replace(/[^/]*$/, code === "en" ? "" : code);
+    url.searchParams.delete("lang");
+  } else if (url.searchParams.has("lang")) url.searchParams.set("lang", code);
+  // The address is the same: only the remembered choice changes the page.
+  else return location.reload();
   location.replace(url.href);
 }
 

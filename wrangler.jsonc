@@ -17,9 +17,11 @@
     // status, not the globe: the app's views live after the #, so only
     // scanners probing for /.env, /wp-config.php and the like end up there.
     "not_found_handling": "404-page",
-    // The Worker answers /api/* and serves the home page in the language
-    // ?lang= asks for (its title and link previews); see worker/index.js.
-    "run_worker_first": ["/api/*", "/"]
+    // The paths the Worker answers; the rest are plain files, which Cloudflare
+    // serves without counting a request. The home pages are here only so that
+    // MAINTENANCE below can show the "back soon" page: when it goes "off",
+    // leave just "/api/*" (`npm run check` reminds you).
+    "run_worker_first": ["/api/*", "/", "/fr", "/es"]
   },
   "vars": {
     // "on" shows the "back soon" page (public/maintenance.html) instead of the
