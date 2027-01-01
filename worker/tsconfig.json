@@ -1,0 +1,12 @@
+{
+  // Checks the Worker's types (npm run types): Cloudflare's own, not the browser's.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "strict": false,
+    "lib": ["ES2022"],
+    "types": ["@cloudflare/workers-types"]
+  },
+  "include": ["."]
+}

@@ -13,12 +13,6 @@ export const PIN_URL = `data:image/svg+xml,${encodeURIComponent(
     `<circle cx="15" cy="14" r="5" fill="#fff"/></svg>`,
 )}`;
 
-/** Reads "lon,lat" from a link, or null when it isn't a place on Earth. */
-export function parsePin(value: string | null): [number, number] | null {
-  const [lon, lat] = (value ?? "").split(",").map(Number);
-  return Number.isFinite(lon) && Number.isFinite(lat) && Math.abs(lon) <= 180 && Math.abs(lat) <= 90 ? [lon, lat] : null;
-}
-
 /** The pin on the globe. */
 export class PinLayer {
   private collection: BillboardCollection;

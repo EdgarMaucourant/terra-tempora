@@ -1,0 +1,6 @@
+{
+  // The unit tests, which also read the Worker and the build's scripts.
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "allowJs": true, "checkJs": false, "noImplicitAny": false, "types": ["node"] },
+  "include": ["*.ts", "../src/vite-env.d.ts", "../src/d3-geo-projection.d.ts"]
+}

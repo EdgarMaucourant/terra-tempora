@@ -161,6 +161,35 @@ export function watchTime(year: () => number, mode: () => string, playing: () =>
   }, 1000);
 }
 
+/** Counts the controls pressed, the choices made in them and the links followed out. */
+export function watchControls() {
+  document.addEventListener(
+    "click",
+    (e) => {
+      const target = (e.target as Element).closest<HTMLElement>("[data-track], button[id], a[href]");
+      if (!target) return;
+      if (target instanceof HTMLAnchorElement && !target.id && !target.dataset.track) {
+        if (target.hostname && target.hostname !== location.hostname) track("link", { subject: target.hostname.replace(/^www\./, "") });
+        return;
+      }
+      track("feature", { subject: target.dataset.track ?? target.id });
+    },
+    true,
+  );
+  document.addEventListener(
+    "change",
+    (e) => {
+      const target = e.target as HTMLElement;
+      if (!(target instanceof HTMLSelectElement || (target instanceof HTMLInputElement && target.type === "checkbox"))) return;
+      const name = target.dataset.track ?? target.id;
+      if (!name) return;
+      const value = target instanceof HTMLSelectElement ? target.value : target.checked ? "on" : "off";
+      track("feature", { subject: name, detail: value });
+    },
+    true,
+  );
+}
+
 // Searches typed in the lists, sent once the visitor stops typing.
 const searchTimers = new Map<string, number>();
 
