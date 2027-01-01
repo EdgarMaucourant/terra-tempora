@@ -33,6 +33,85 @@ body {
   height: 100%;
 }
 
+/* The loading screen (public/loading.js), until the globe is ready. The page
+   behind it is laid out and drawn, but can't be seen or reached. */
+[data-loading] #app {
+  visibility: hidden;
+}
+
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--space);
+  text-align: center;
+  transition: opacity 0.5s;
+}
+
+.loading-over {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loading-box {
+  width: min(320px, 100%);
+}
+
+.loading-box p {
+  margin: 0;
+}
+
+.loading-box .loading-title {
+  font: 600 38px / 1.1 var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+.loading-box .loading-text {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.loading-bar {
+  height: 4px;
+  margin: 20px 0 12px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.loading-fill {
+  height: 100%;
+  background: var(--steppe);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s linear;
+}
+
+.loading-wait {
+  color: var(--ink-soft);
+}
+
+.loading-retry {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--steppe);
+  color: #14100c;
+  font: 600 14px var(--font-ui);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-screen,
+  .loading-fill {
+    transition: none;
+  }
+}
+
 #globe {
   position: absolute;
   inset: 0 var(--panel-space, 0px) 0 0;

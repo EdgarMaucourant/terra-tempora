@@ -171,6 +171,7 @@ again.
 | `src/mapView.ts` | The flat map: projections, drawing, pan, zoom and hit testing |
 | `src/eras.ts` | The eras of world history and their boundary years |
 | `src/main.ts` | Links, globe setup, highlighting, hover and click, playback, details card |
+| `public/loading.js` | The loading screen and its progress bar, up until the globe is drawn (`liftLoading` in `src/main.ts`) |
 | `src/years.ts` | Year formatting (negative years are BCE) |
 | `src/feedback.ts` | The report form and what it sends |
 | `src/contactKey.ts` | The public key that encrypts the email visitors leave with a report |

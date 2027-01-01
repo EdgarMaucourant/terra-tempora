@@ -78,6 +78,9 @@
     return "en";
   }
 
+  // The loading screen speaks the same language (public/loading.js).
+  window.terraTemporaLanguage = language;
+
   // The globe lost its graphics memory less than half an hour ago (the app
   // notes the time): the browser may be blocking WebGL for the site because
   // of it, which is not something to fix in the settings.
