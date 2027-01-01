@@ -191,9 +191,12 @@ for (const cut of cuts.features) {
 // Islands the provinces leave out: each is added to the piece it goes with, or
 // makes a piece of its own (the Tunbs). "keep" draws one however small it is.
 const smallToKeep = [];
+const ownPieces = new Set();
 for (const { properties: p, geometry } of islands.features) {
   const id = p.piece ?? p.id;
   if (p.piece && !pieces.has(id)) throw new Error(`islands.geojson: no piece ${id}`);
+  if (p.id && pieces.has(id) && !ownPieces.has(id)) throw new Error(`islands.geojson: ${id} is already a piece`);
+  if (p.id) ownPieces.add(id);
   const piece = pieces.get(id) ?? { id, unit: p.unit, ground: p.unit, name: p.name, keep: true, geometry: { type: "MultiPolygon", coordinates: [] } };
   piece.geometry = { type: "MultiPolygon", coordinates: [...polygonsOf(piece.geometry), ...orient([geometry.coordinates])] };
   pieces.set(id, piece);
@@ -317,7 +320,7 @@ const changes = families
   .sort((a, b) => b.date.localeCompare(a.date));
 
 /** The first year each piece is reviewed back to (today's map is reviewed for every piece). */
-// Land nobody owns today (Antarctica, the Spratly Islands) is left out.
+// Land nobody owns today (Antarctica) is left out.
 const reviewedFrom = new Map([...pieces.keys()].map((id) => [id, state.get(id) === null ? -Infinity : TODAY]));
 for (const f of families) {
   for (const r of f.reviewed) {
@@ -665,6 +668,7 @@ for (const p of pieces.values()) unitSize.set(p.unit, (unitSize.get(p.unit) ?? 0
  * MIN_PART_AREA: those that are larger than that on the full map, and those far
  * from any larger land (Lampedusa, Yonaguni), where nothing else stands for them.
  */
+const exactMarks = new Set();
 const islandsToKeep = (() => {
   const near = 0.25;
   const grid = new Map();
@@ -689,9 +693,14 @@ const islandsToKeep = (() => {
     return true;
   };
   const out = new Map(smallToKeep.map(({ id }) => [id, []]));
-  for (const { id, poly } of smallToKeep) out.get(id).push(polylabel(poly, 0.001));
+  for (const { id, poly } of smallToKeep) {
+    const mark = polylabel(poly, 0.001);
+    exactMarks.add(mark);
+    out.get(id).push(mark);
+  }
   for (const { id, poly, area } of small) {
     const mark = polylabel(poly, 0.001);
+    if (out.get(id)?.some((m) => exactMarks.has(m) && Math.hypot(m[0] - mark[0], m[1] - mark[1]) < 0.01)) continue;
     if (area >= MIN_PART_AREA || alone(mark)) (out.get(id) ?? out.set(id, []).get(id)).push(mark);
   }
   return out;
@@ -706,12 +715,19 @@ const keptPoint = new Map(
 );
 
 for (const [id, marks] of islandsToKeep) {
-  const had = keptPoint.get(id) ?? [];
-  keptPoint.set(id, [...had, ...marks.filter((m) => !had.some((h) => Math.hypot(h[0] - m[0], h[1] - m[1]) < 0.01))]);
+  const same = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) < 0.01;
+  const had = (keptPoint.get(id) ?? []).filter((h) => !marks.some((m) => exactMarks.has(m) && same(h, m)));
+  keptPoint.set(id, [...had, ...marks.filter((m) => !had.some((h) => same(h, m)))]);
 }
 
-/** Whether two points are within 0.05° of each other. */
-const beside = (a, b) => Math.abs(a[0] - b[0]) < 0.05 && Math.abs(a[1] - b[1]) < 0.05;
+/**
+ * How far from a mark a ring can lie and still be its island, in degrees.
+ * Islands marked "keep" can be neighbours (the cays of North Danger Reef in
+ * the Spratly Islands), and each is drawn.
+ */
+const reachOf = (mark) => (exactMarks.has(mark) ? 0.015 : 0.05);
+/** Whether a point lies by a mark. */
+const beside = (mark, p) => Math.abs(mark[0] - p[0]) < reachOf(mark) && Math.abs(mark[1] - p[1]) < reachOf(mark);
 
 /** The marks that fall outside what simplifying leaves of their piece (Marakei, a thin ring round a lagoon). */
 const wornAway = new Map();
@@ -727,8 +743,7 @@ const allMarks = [...keptPoint.values()].flat();
 /** Whether a point lies in a ring, or by it when the ring is a few points only (Diu once simplified). */
 function atRing(point, ring) {
   if (inRing(point, ring)) return true;
-  const near = (v, i) => Math.abs(v - point[i]) < 0.05;
-  return ring.every(([x, y]) => near(x, 0) && near(y, 1));
+  return ring.every((p) => beside(point, p));
 }
 
 function inRing([x, y], ring) {

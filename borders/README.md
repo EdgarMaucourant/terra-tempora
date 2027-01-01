@@ -40,6 +40,8 @@ Russia).
   say so). `piece` is the piece an island goes with; with an `id`, a `unit` and
   a `name` instead, it is a piece of its own. Islands under 20 km² are drawn
   only when they lie more than 0.25° from larger land, or with `"keep": true`.
+  The Spratly Islands are here too, each shown under the country that occupies
+  it, which says nothing about who it belongs to.
 - `families/<country>.json`: one country with the land it held, walked back
   from 2026. `reviewed` lists the pieces it covers and the first year they are
   reviewed for; `changes` lists what happened, newest first:
