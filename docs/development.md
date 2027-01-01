@@ -25,6 +25,23 @@ The borders are rebuilt by hand in `borders/` (see
 window files in `public/data/`. `npm run geojson` exports those as GeoJSON
 (see the README).
 
+Each window covers 20 years from 1815 on (`WINDOW_YEARS` in
+`scripts/build-borders.mjs`), with one before 1815 and one for the last year
+alone, the one the home page opens on. A shape that stands across several
+windows is in each of them, under the same id, so a year needs only its own
+window. Shorter windows make each visit lighter and the site bigger; keep
+every file well under Cloudflare's 25 MB limit. A window has three files:
+
+| File | What it holds | When the page asks for it |
+| --- | --- | --- |
+| `borders-A-B.coarse.<hash>.json` | Its shapes with simpler outlines | The timeline reaches its years |
+| `borders-A-B.<hash>.json` | The same shapes in full detail | The reader has zoomed in |
+| `borders-A-B.sources.<hash>.json` | Where each border comes from | A tooltip or panel shows a source |
+
+`index.json` lists the windows; `names.fr.json` and `names.es.json` hold the
+realm names, each downloaded only in its language. The page fetches the
+windows beside the year shown once the reader reaches for the timeline.
+
 The list (`civilizations.json`) carries no outlines: the Civilizations popup's card
 outlines are in `civilization-shapes.json`, downloaded only once the landing
 page shows, so a link straight to the globe skips them.
@@ -130,7 +147,7 @@ again.
 | `scripts/build-borders.mjs` | Builds the border windows from `borders/`: regroups Natural Earth's provinces by owner year by year, cuts them where needed, keeps holes, picks label points |
 | `scripts/build-lakes.mjs` | Builds the lakes, each with the years it existed (`npm run lakes`) |
 | `scripts/export-geojson.mjs` | Writes the built borders as GeoJSON (`npm run geojson`) |
-| `scripts/border-files.mjs` | Reads and writes the border window files: each distinct ring once, file names hashed so browsers keep them for good, and a coarse copy of each window |
+| `scripts/border-files.mjs` | Reads and writes the border window files: each distinct ring once, file names hashed so browsers keep them for good, a coarse copy of each window, and the sources beside it |
 | `scripts/build-civilizations.mjs` | One entry per civilization: dates, largest extent, outline, family. |
 | `src/landing.ts` | The Civilizations, Countries and Nations popups, with multi-select |
 | `scripts/build-countries.mjs` | Countries of today and the civilizations that led to each, from the borders |

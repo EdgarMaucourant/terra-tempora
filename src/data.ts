@@ -58,7 +58,7 @@ export interface Polity {
   note?: string;
   /** For "hatch": a UN trust territory or a League of Nations mandate, run by its owner for `by`. */
   trust?: boolean;
-  /** Where this border comes from, and the change that made it. */
+  /** Where this border comes from, and the change that made it, once asked for (BorderData.loadSource). */
   source?: BorderSource;
   /** [longitude, latitude] of the label. */
   label: [number, number] | null;
@@ -116,6 +116,8 @@ interface DataWindow {
   file: string;
   /** The same shapes with simpler rings (about 22 km rather than 5). */
   coarse: string;
+  /** Where the borders come from: a list its shapes point into. */
+  sources: string;
   count: number;
 }
 
@@ -128,8 +130,6 @@ interface Index {
   blank?: string;
   /** Every realm's first and last year in the whole dataset. */
   realms: Record<string, [number, number]>;
-  /** Names of realms, territories and periods in other languages. */
-  names?: Record<string, Partial<Record<string, string>>>;
   /**
    * Each place of today (a country, or a territory such as Macau) with the
    * realms and territories that held its land, oldest first.
@@ -149,7 +149,7 @@ interface Index {
  */
 interface WindowFile {
   rings: number[][];
-  shapes: (Omit<Polity, "rings" | "holes"> & { rings: number[]; holes?: number[][] })[];
+  shapes: (Omit<Polity, "rings" | "holes" | "source"> & { rings: number[]; holes?: number[][]; source?: number })[];
 }
 
 /** Turns a delta-encoded ring of 0.01° steps back into degrees. */
@@ -167,15 +167,42 @@ export function decodeRing(encoded: number[]): number[] {
 }
 
 /**
+ * Decodes rings, giving the same array for the same outline whichever window
+ * it comes from: a border that stands across two windows is then built only
+ * once on the globe, which knows an outline by its array (PolityLayer).
+ */
+export class RingStore {
+  private known = new Map<number, number[][]>();
+
+  decode(encoded: number[]): number[] {
+    let hash = encoded.length;
+    for (const n of encoded) hash = (Math.imul(hash, 31) + n) | 0;
+    const ring = decodeRing(encoded);
+    const alike = this.known.get(hash);
+    const same = alike?.find((r) => r.length === ring.length && r.every((v, i) => v === ring[i]));
+    if (same) return same;
+    if (alike) alike.push(ring);
+    else this.known.set(hash, [ring]);
+    return ring;
+  }
+}
+
+/**
  * Border data split into time windows, downloaded only when a year needs them.
  * Borders still standing in the data's last year are taken to stand until now.
- * Windows come coarse until the view comes close (see showDetail), then in full.
+ * Windows come coarse until the view comes close (see setDetail), then in full.
  */
 export class BorderData {
   private loaded = new Map<string, Promise<Polity[]>>();
   /** Files whose shapes have arrived, not just been asked for. */
   private arrivedFiles = new Set<string>();
   private detailed = false;
+  /** The outlines of each level: a coarse one is built otherwise, so it is never shared with a full one. */
+  private rings = { coarse: new RingStore(), full: new RingStore() };
+  /** Where a shape's source is, until it is asked for. */
+  private sourceAt = new WeakMap<Polity, { window: DataWindow; at: number }>();
+  private sourceLists = new Map<string, Promise<BorderSource[]>>();
+  private names: Record<string, string> = {};
   /** Windows that arrived before anyone listened for them. */
   private arrived: Polity[][] = [];
   private listener: ((shapes: Polity[]) => void) | null = null;
@@ -240,19 +267,62 @@ export class BorderData {
   }
 
   /**
-   * From now on, windows come in full detail; those already here in coarse
-   * form are downloaded again in full, and replace them as they arrive.
+   * Whether windows asked for from now on come in full detail; true when that
+   * changed. A window here in coarse form comes again in full when its years
+   * are next asked for; one here in full stays so.
    */
-  showDetail() {
-    if (this.detailed) return;
-    this.detailed = true;
-    for (const w of this.index.windows) {
-      if (this.loaded.has(w.coarse)) this.loadWindow(w).catch((error: unknown) => console.error(error));
-    }
+  setDetail(on: boolean): boolean {
+    if (this.detailed === on) return false;
+    this.detailed = on;
+    return true;
   }
 
   private fileOf(w: DataWindow): string {
-    return this.detailed ? w.file : w.coarse;
+    return this.detailed || this.loaded.has(w.file) ? w.file : w.coarse;
+  }
+
+  /** Downloads the names of realms, territories and periods in the reader's language; they stay in English when that fails. */
+  async loadNames(lang: string): Promise<void> {
+    if (lang === "en") return;
+    try {
+      const response = await fetch(new URL(`names.${lang}.json`, this.base));
+      if (!response.ok) throw new Error(`Could not load the names (${response.status})`);
+      this.names = await response.json();
+    } catch (error) {
+      console.error(error);
+    }
+  }
+
+  /** A realm's, territory's or period's name in the reader's language, when it has its own there. */
+  nameOf(name: string): string | undefined {
+    return Object.hasOwn(this.names, name) ? this.names[name] : undefined;
+  }
+
+  /**
+   * Fills in where a shape's border comes from, downloading its window's
+   * sources the first time; undefined when it has none or that fails.
+   */
+  async loadSource(p: Polity): Promise<BorderSource | undefined> {
+    const where = this.sourceAt.get(p);
+    if (p.source || !where) return p.source;
+    const file = where.window.sources;
+    let pending = this.sourceLists.get(file);
+    if (!pending) {
+      pending = fetch(new URL(file, this.base)).then((r) => {
+        if (r.status === 404) this.checkRelease(file);
+        if (!r.ok) throw new Error(`Could not load ${file} (${r.status})`);
+        return r.json() as Promise<BorderSource[]>;
+      });
+      this.sourceLists.set(file, pending);
+    }
+    try {
+      p.source = (await pending)[where.at];
+    } catch (error) {
+      // It can be retried the next time a source is asked for.
+      this.sourceLists.delete(file);
+      console.error(error);
+    }
+    return p.source;
   }
 
   private blank?: Promise<(lon: number, lat: number, year: number) => boolean>;
@@ -310,14 +380,14 @@ export class BorderData {
     fetch(new URL("index.json", this.base), { cache: "no-store" })
       .then((r) => (r.ok ? (r.json() as Promise<Index>) : null))
       .then((index) => {
-        if (index && !index.windows.some((w) => w.file === file || w.coarse === file)) reloadForNewRelease();
+        if (index && !index.windows.some((w) => [w.file, w.coarse, w.sources].includes(file))) reloadForNewRelease();
       })
       .catch(() => {});
   }
 
   private loadWindow(w: DataWindow): Promise<Polity[]> {
     const file = this.fileOf(w);
-    const coarse = !this.detailed;
+    const coarse = file === w.coarse;
     let pending = this.loaded.get(file);
     if (!pending) {
       pending = fetch(new URL(file, this.base))
@@ -328,14 +398,19 @@ export class BorderData {
         })
         .then((data) => {
           // Shapes that share a ring share its decoded copy too.
-          const rings = data.rings.map(decodeRing);
-          return data.shapes.map((p) => ({
-            ...p,
-            to: this.until(p.to),
-            rings: p.rings.map((i) => rings[i]),
-            holes: p.holes?.map((hs) => hs.map((i) => rings[i])),
-            coarse,
-          }));
+          const store = coarse ? this.rings.coarse : this.rings.full;
+          const rings = data.rings.map((ring) => store.decode(ring));
+          return data.shapes.map(({ source, ...p }) => {
+            const shape: Polity = {
+              ...p,
+              to: this.until(p.to),
+              rings: p.rings.map((i) => rings[i]),
+              holes: p.holes?.map((hs) => hs.map((i) => rings[i])),
+              coarse,
+            };
+            if (source !== undefined) this.sourceAt.set(shape, { window: w, at: source });
+            return shape;
+          });
         })
         .then((shapes) => (this.arrivedFiles.add(file), this.arrive(shapes), shapes));
       // A failed download can be retried on the next request.

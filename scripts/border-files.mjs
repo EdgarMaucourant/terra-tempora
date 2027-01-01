@@ -4,6 +4,9 @@
 // and each shape points at its rings by position. The file name carries a hash
 // of its content, so browsers can keep a window for good (see public/_headers).
 // Each window also comes coarse, for the globe seen from afar (coarsen below).
+// Where each border comes from sits in a file beside the window, shared by its
+// two levels: only the tooltip and the panel need it, so the page downloads it
+// when one of them first asks.
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -11,10 +14,32 @@ import { readFileSync, writeFileSync } from "node:fs";
 // 22 km, a pixel or less on the whole globe.
 const COARSE_TOLERANCE = 20;
 
+/** Writes a file named after its window, its level (when given) and its content; returns its name and size. */
+function writeHashed(dir, w, level, content) {
+  const json = JSON.stringify(content);
+  const hash = createHash("sha256").update(json).digest("hex").slice(0, 10);
+  const file = `borders-${w.from}-${w.to}.${level ? `${level}.` : ""}${hash}.json`;
+  writeFileSync(`${dir}/${file}`, json);
+  return { file, size: json.length };
+}
+
 /**
- * Writes one window's shapes, named after its years, its level (when given)
- * and its content; returns the file name and size.
+ * Writes the distinct sources of a window's shapes as a list; returns the file
+ * name and the shapes, each naming its source by position in that list.
  */
+export function writeSources(dir, w, shapes) {
+  const sources = [];
+  const seen = new Map();
+  const pointing = shapes.map((s) => {
+    if (!s.source) return s;
+    const key = JSON.stringify(s.source);
+    if (!seen.has(key)) seen.set(key, sources.push(s.source) - 1);
+    return { ...s, source: seen.get(key) };
+  });
+  return { ...writeHashed(dir, w, "sources", sources), shapes: pointing };
+}
+
+/** Writes one window's shapes, at a level (when given); returns the file name and size. */
 export function writeWindow(dir, w, shapes, level = "") {
   const rings = [];
   const seen = new Map();
@@ -29,21 +54,32 @@ export function writeWindow(dir, w, shapes, level = "") {
     rings: s.rings.map(at),
     ...(s.holes && { holes: s.holes.map((hs) => hs.map(at)) }),
   }));
-  const json = JSON.stringify({ rings, shapes: list });
-  const hash = createHash("sha256").update(json).digest("hex").slice(0, 10);
-  const file = `borders-${w.from}-${w.to}.${level ? `${level}.` : ""}${hash}.json`;
-  writeFileSync(`${dir}/${file}`, json);
-  return { file, size: json.length };
+  return writeHashed(dir, w, level, { rings, shapes: list });
 }
 
-/** One window's shapes, each with its own rings (delta-encoded, as in toShape). */
-export function readWindow(dir, file) {
-  const { rings, shapes } = JSON.parse(readFileSync(`${dir}/${file}`, "utf8"));
+/** The shapes of a window of the index, each with its source and its own rings (delta-encoded, as in toShape). */
+function readWindow(dir, w) {
+  const read = (file) => JSON.parse(readFileSync(`${dir}/${file}`, "utf8"));
+  const { rings, shapes } = read(w.file);
+  const sources = read(w.sources);
   return shapes.map((s) => ({
     ...s,
+    ...(s.source !== undefined && { source: sources[s.source] }),
     rings: s.rings.map((i) => rings[i]),
     ...(s.holes && { holes: s.holes.map((hs) => hs.map((i) => rings[i])) }),
   }));
+}
+
+/**
+ * Every shape of the index's windows once (a shape can sit in several), in the
+ * order they were built, those new in the last year after the others: of a
+ * realm's equal extents the civilization list shows the first.
+ */
+export function readShapes(dir, index) {
+  const shapes = new Map();
+  for (const w of index.windows) for (const s of readWindow(dir, w)) if (!shapes.has(s.id)) shapes.set(s.id, s);
+  const isNew = (s) => Number(s.from >= index.to);
+  return [...shapes.values()].sort((a, b) => isNew(a) - isNew(b) || a.id - b.id);
 }
 
 /**

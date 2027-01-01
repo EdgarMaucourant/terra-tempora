@@ -41,6 +41,10 @@
 /cesium/*
   Cache-Control: public, max-age=604800
 
+# The star field behind the globe.
+/sky/*
+  Cache-Control: public, max-age=604800
+
 # The site's icons and link-preview pictures: browsers and social sites may
 # keep them a week.
 /icons/*

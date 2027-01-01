@@ -7,7 +7,7 @@
 // members count as its land.
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import polylabel from "polylabel";
-import { readWindow } from "./border-files.mjs";
+import { readShapes } from "./border-files.mjs";
 import { loadContinents } from "./grid.mjs";
 
 // Realms that belong together beyond what Wikidata records as predecessors and
@@ -99,10 +99,7 @@ function formerNames(name, from, to) {
   const drawn = periods.filter((p, i) => start(p) <= to && (periods[i + 1] ? start(periods[i + 1]) : Infinity) > from);
   return [...new Set(drawn.flatMap((p) => [p.label, p.labelFr, p.labelEs]))].filter((n) => n && n !== name);
 }
-const shapes = new Map();
-for (const w of index.windows) {
-  for (const s of readWindow("public/data", w.file)) shapes.set(s.id, s);
-}
+const shapes = new Map(readShapes("public/data", index).map((s) => [s.id, s]));
 
 function decodeRing(encoded) {
   const out = [];
@@ -394,12 +391,11 @@ civilizations.sort((a, b) => b.area - a.area);
 
 const json = JSON.stringify({ source: index.source, families: FAMILIES, civilizations });
 writeFileSync("public/data/civilizations.json", json);
-// The names in French and Spanish, from borders/realms.json by way of the index.
-if (index.names) {
-  for (const l of ["fr", "es"]) {
-    const text = Object.fromEntries(civilizations.map((c) => [c.id, { name: index.names[c.name]?.[l] ?? c.name }]));
-    writeFileSync(`public/data/i18n/${l}/civilizations.json`, JSON.stringify(text, null, 1) + "\n");
-  }
+// The names in French and Spanish, from borders/realms.json by way of build-borders.mjs.
+for (const l of ["fr", "es"]) {
+  const names = JSON.parse(readFileSync(`public/data/names.${l}.json`, "utf8"));
+  const text = Object.fromEntries(civilizations.map((c) => [c.id, { name: names[c.name] ?? c.name }]));
+  writeFileSync(`public/data/i18n/${l}/civilizations.json`, JSON.stringify(text, null, 1) + "\n");
 }
 // Outlines in the same order as the list.
 const shapesJson = JSON.stringify(Object.fromEntries(civilizations.map((c) => [c.id, outlines[c.id]])));

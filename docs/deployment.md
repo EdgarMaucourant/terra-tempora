@@ -4,8 +4,8 @@ How the site is hosted on Cloudflare, and how to turn on the Worker features: re
 
 ## Hosting
 
-The site is static: `npm run build` writes it to `dist/` (about 170 files,
-33 MB, none over 2 MB), and every data file downloads only when needed. It is
+The site is static: `npm run build` writes it to `dist/` (about 270 files,
+60 MB, none over 5 MB), and every data file downloads only when needed. It is
 served by Cloudflare Workers as static files (`wrangler.jsonc`), which costs
 nothing on the free plan:
 

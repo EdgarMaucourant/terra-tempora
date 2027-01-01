@@ -8,7 +8,7 @@
 // borders over a grid of quarter-degree cells. Some lineages are hand-picked
 // instead (CURATED), to take in realms that shaped a country from elsewhere.
 import { readFileSync, writeFileSync } from "node:fs";
-import { readWindow } from "./border-files.mjs";
+import { readShapes } from "./border-files.mjs";
 import { decodeRing, loadContinents, makeGrid } from "./grid.mjs";
 
 const CELL = 0.25;
@@ -182,33 +182,31 @@ const area = (cells) => {
 const held = new Map();
 const todayRings = new Map();
 const lastYear = index.to;
-for (const w of index.windows) {
-  for (const shape of readWindow("public/data", w.file)) {
-    if (shape.kind) continue;
-    const civ = civOfRealm.get(shape.name);
-    if (!civ) continue;
-    const rings = shape.rings.map(decodeRing);
-    // Land of another realm inside this one (a hole) is not held.
-    const own = new Set();
-    for (const ring of rings) fillRing(ring, own);
-    if (shape.holes) {
-      const inner = new Set();
-      for (const hole of shape.holes.flat()) fillRing(decodeRing(hole), inner);
-      for (const cell of inner) own.delete(cell);
-    }
-    // A group (the Spanish Empire) holds its members' land too (the Kingdom of Spain).
-    for (const holder of [civ, ...(shape.groups ?? []).map((g) => civOfRealm.get(g)).filter(Boolean)]) {
-      let cells = held.get(holder.id);
-      if (!cells) held.set(holder.id, (cells = new Set()));
-      for (const cell of own) cells.add(cell);
-    }
-    // Today's land: the realm's own shapes, not its group's other members.
-    // A dependency (Greenland, Puerto Rico) is not a country of its own.
-    // A territory (Greenland, Puerto Rico) is its owner's, outside its main land.
-    if (shape.to >= lastYear && (!shape.partOf || civ.partOf)) {
-      if (!todayRings.has(civ.id)) todayRings.set(civ.id, []);
-      todayRings.get(civ.id).push(...rings);
-    }
+for (const shape of readShapes("public/data", index)) {
+  if (shape.kind) continue;
+  const civ = civOfRealm.get(shape.name);
+  if (!civ) continue;
+  const rings = shape.rings.map(decodeRing);
+  // Land of another realm inside this one (a hole) is not held.
+  const own = new Set();
+  for (const ring of rings) fillRing(ring, own);
+  if (shape.holes) {
+    const inner = new Set();
+    for (const hole of shape.holes.flat()) fillRing(decodeRing(hole), inner);
+    for (const cell of inner) own.delete(cell);
+  }
+  // A group (the Spanish Empire) holds its members' land too (the Kingdom of Spain).
+  for (const holder of [civ, ...(shape.groups ?? []).map((g) => civOfRealm.get(g)).filter(Boolean)]) {
+    let cells = held.get(holder.id);
+    if (!cells) held.set(holder.id, (cells = new Set()));
+    for (const cell of own) cells.add(cell);
+  }
+  // Today's land: the realm's own shapes, not its group's other members.
+  // A dependency (Greenland, Puerto Rico) is not a country of its own.
+  // A territory (Greenland, Puerto Rico) is its owner's, outside its main land.
+  if (shape.to >= lastYear && (!shape.partOf || civ.partOf)) {
+    if (!todayRings.has(civ.id)) todayRings.set(civ.id, []);
+    todayRings.get(civ.id).push(...rings);
   }
 }
 
