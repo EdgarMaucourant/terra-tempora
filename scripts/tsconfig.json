@@ -1,0 +1,13 @@
+{
+  // Checks the types of the scripts run by Node (npm run types).
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "strict": false,
+    "noUnusedLocals": true,
+    "allowImportingTsExtensions": true,
+    "types": ["node"]
+  },
+  "include": ["*.mjs", "../tests/smoke.mjs"]
+}

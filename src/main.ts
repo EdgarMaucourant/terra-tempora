@@ -24,15 +24,17 @@ import "@fontsource-variable/newsreader/opsz.css";
 import "./style.css";
 import "./cesiumFixes";
 import { AxisLock } from "./axisLock";
-import { setView, track, trackError, watchTime } from "./analytics";
+import { setView, track, watchControls, watchTime } from "./analytics";
+import { keepDrawing } from "./graphics";
 import { civEraText, civYears, Civilizations, type Civilization } from "./civilizations";
 import { formatNumber, initLanguage, lang, languageMenu, t, translatePage, withText, type MessageKey } from "./i18n";
-import { highlightColors, TODAY_COLOURS } from "./colors";
+import { highlightColors } from "./colors";
+import { HomeColours, realmOf } from "./homeColours";
 import { Documentaries, renderDocumentaries } from "./documentaries";
 import { countryCivIds, loadCountries, type Country, type CountryView } from "./countries";
 import { BorderData, type BorderSource, type Polity } from "./data";
 import { formatDate } from "./changelog";
-import { announce, el, externalLink } from "./dom";
+import { announce, byId as $, el, externalLink } from "./dom";
 import { eraAt, eraName, ERAS, NOW } from "./eras";
 import { frameRealm, inShape } from "./frame";
 import { EventLayer } from "./eventLayer";
@@ -44,9 +46,12 @@ import type { FoundEvent } from "./search";
 import { Tour } from "./tour";
 import { MapView, PROJECTIONS } from "./mapView";
 import { articleMedia, renderGallery } from "./media";
+import { visitorPlace } from "./visitorPlace";
+import { fitTopBars, setUpTimelinePanel } from "./pageFit";
 import { Overview } from "./overview";
 import { Picker } from "./picker";
-import { parsePin, PinLayer } from "./pin";
+import { hashFor, parseHash, type Route } from "./links";
+import { PinLayer } from "./pin";
 import { lakeAt, LakeLayer, loadLakes, type Lake } from "./lakes";
 import { PolityLayer } from "./polityLayer";
 import { Timeline, type Lane, type LaneLink } from "./timeline";
@@ -68,8 +73,6 @@ import { VERSION } from "./version";
 import { attachYearStep } from "./yearStep";
 
 const FIRST_YEAR = ERAS[0].from;
-// Old links (#y1241) open on the Mongol Empire, the first prototype's subject.
-const DEFAULT_CIV = "mongol-empire";
 
 // public/unsupported.js has already told this browser it can't run the globe.
 document.documentElement.setAttribute("data-started", "");
@@ -81,8 +84,6 @@ declare global {
     terraTemporaLoading?: { reach: (step: "code" | "lists" | "borders") => void; done: (closed: (tour: boolean) => void) => void; close: () => void };
   }
 }
-
-const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 
 window.terraTemporaLoading?.reach("code");
 // The opening, in two moments. `drawn`: the first picture is ready, and what it
@@ -98,13 +99,11 @@ const opened = drawn
 
 // A page left open across a release reloads when its files are gone.
 reloadOnMissingChunks();
-// When the globe last lost its graphics memory (read by public/unsupported.js).
-const GRAPHICS_LOST = "terra-tempora:graphics-lost";
 
 // The borders are asked for first, before the globe is set up: the index, and
 // the window of the year the page opens on when the link alone tells it.
 const base = new URL("data/", document.baseURI).href;
-const opening = readHash();
+const opening = parseHash(location.hash);
 const bordersOpened = BorderData.open(
   base,
   opening.year ?? (opening.travel || opening.civs || opening.country ? undefined : NOW),
@@ -163,53 +162,8 @@ function showSky() {
   });
   widget.scene.sun = new Sun();
 }
-// The globe started, so an earlier loss of graphics memory is over.
-store(GRAPHICS_LOST, null);
 const scene = widget.scene;
-// Phones can take the WebGL context away (the tab goes to the background, the
-// browser runs short of graphics memory). Its drawing buffer is then 0 pixels
-// wide, Cesium fails to make its frame buffers and stops drawing for good.
-// The page reloads instead, keeping its place from the address, as soon as the
-// browser gives the context back (or when the page is shown again). A canvas
-// laid out 0 pixels wide for a moment just draws again once it has a size; an
-// error that keeps coming back still shows Cesium's error box.
-// The time of the loss is noted: Chrome may then block WebGL for the site for
-// a while, and the page that can't start explains it (public/unsupported.js).
-let contextLost = false;
-scene.canvas.addEventListener("webglcontextlost", (event) => {
-  event.preventDefault(); // lets the browser restore the context
-  contextLost = true;
-  store(GRAPHICS_LOST, String(Date.now()));
-});
-scene.canvas.addEventListener("webglcontextrestored", () => location.reload());
-document.addEventListener("visibilitychange", () => {
-  if (contextLost && document.visibilityState === "visible") setTimeout(() => location.reload(), 1500);
-});
-let renderRetries = 0;
-scene.renderError.addEventListener((_scene: unknown, error: unknown) => {
-  if (contextLost || scene.drawingBufferWidth === 0) {
-    if (!contextLost) store(GRAPHICS_LOST, String(Date.now()));
-    contextLost = true;
-    if (document.visibilityState === "visible") setTimeout(() => location.reload(), 1500);
-    return;
-  }
-  const canvas = scene.canvas;
-  if (canvas.clientWidth > 0 && canvas.clientHeight > 0 && ++renderRetries > 5) {
-    trackError(error);
-    widget.showErrorPanel("An error occurred while rendering. Rendering has stopped.", undefined, String(error));
-    return;
-  }
-  const restart = () => {
-    if (canvas.clientWidth === 0 || canvas.clientHeight === 0) return void requestAnimationFrame(restart);
-    widget.resize();
-    widget.useDefaultRenderLoop = true;
-    scene.requestRender();
-  };
-  requestAnimationFrame(restart);
-});
-scene.postRender.addEventListener(() => {
-  renderRetries = 0;
-});
+keepDrawing(widget);
 scene.globe.showGroundAtmosphere = true;
 const camera = scene.screenSpaceCameraController;
 // The bundled imagery is low resolution, so stop zooming at regional scale.
@@ -240,23 +194,6 @@ widget.camera.setView({
 });
 
 const axisLock = new AxisLock(scene, widget.camera, orientation);
-
-// Time zones south of the equator, where the globe opens further south.
-const SOUTHERN_ZONES =
-  /^(Australia|Antarctica|America\/(Argentina|Sao_Paulo|Bahia|Fortaleza|Recife|Maceio|Belem|Araguaina|Campo_Grande|Cuiaba|Manaus|Porto_Velho|Rio_Branco|Noronha|Asuncion|Montevideo|Santiago|Punta_Arenas|La_Paz|Lima|Buenos_Aires)|Africa\/(Johannesburg|Maputo|Harare|Lusaka|Windhoek|Gaborone|Luanda|Lubumbashi|Blantyre|Maseru|Mbabane|Dar_es_Salaam)|Indian\/(Antananarivo|Mauritius|Reunion|Mayotte|Comoro)|Asia\/(Jakarta|Makassar|Jayapura|Dili)|Pacific\/(Auckland|Chatham|Fiji|Tongatapu|Apia|Noumea|Port_Moresby|Guadalcanal|Efate|Tahiti))/;
-
-/**
- * Roughly where the visitor is, from their device's time zone, so that nothing
- * is asked of them or of the server: the longitude its standard time is set by,
- * and the side of the equator.
- */
-function visitorPlace(): [number, number] {
-  const year = new Date().getFullYear();
-  // Summer time puts a clock an hour ahead: the smaller lead is the standard one.
-  const minutes = Math.max(new Date(year, 0, 1).getTimezoneOffset(), new Date(year, 6, 1).getTimezoneOffset());
-  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? "";
-  return [-minutes / 4, SOUTHERN_ZONES.test(zone) ? -20 : 30];
-}
 
 let spinFrame = 0;
 /** The camera over a longitude, at a latitude that keeps the poles and the far south out of the middle. */
@@ -464,57 +401,8 @@ let countryView: CountryView = "nationality";
 let countries: Country[] = [];
 let colors = new Map<string, string>();
 
-// Links: #c=mongol-empire&y=1241 opens a civilization on a year, with its
-// related realms; #c=a,b,c&m=1 opens exactly those civilizations. An empty hash
-// opens the landing page. #y1241 (and #y-500 for 500 BCE) still work.
-interface Route {
-  /** A country, by id: its lineage (#k=) or its territory (#t=). */
-  country?: string;
-  view?: CountryView;
-  civs?: string[];
-  /** Exactly these civilizations, without their related realms. */
-  multi?: boolean;
-  year?: number;
-  /** The history travel. */
-  travel?: boolean;
-  /** A spot to mark with a pin (#…&p=<lon>,<lat>), as in a report's link. */
-  pin?: [number, number] | null;
-}
-
 /** The reported spot, kept in the link while it is shown. */
 let pinned: [number, number] | null = null;
-
-function readHash(): Route {
-  const legacy = /^#y(-?\d{1,5})$/.exec(location.hash);
-  if (legacy) return { civs: [DEFAULT_CIV], year: Number(legacy[1]) };
-  const params = new URLSearchParams(location.hash.slice(1));
-  const y = params.get("y");
-  if (params.has("travel")) return { travel: true, year: y && /^-?\d{1,5}$/.test(y) ? Number(y) : undefined };
-  const ids = params.get("c")?.split(",").filter(Boolean);
-  return {
-    pin: parsePin(params.get("p")),
-    country: params.get("t") ?? params.get("k") ?? undefined,
-    view: params.has("t") ? "territory" : "nationality",
-    civs: ids?.length ? ids : undefined,
-    multi: params.get("m") === "1" || (ids?.length ?? 0) > 1,
-    year: y && /^-?\d{1,5}$/.test(y) ? Number(y) : undefined,
-  };
-}
-
-function hashFor(route: Route): string {
-  const hash = routeHash(route);
-  return route.pin && hash.startsWith("#") ? `${hash}&p=${route.pin.map((n) => n.toFixed(3)).join(",")}` : hash;
-}
-
-function routeHash(route: Route): string {
-  if (route.travel) return "#travel";
-  if (route.country)
-    return `#${route.view === "territory" ? "t" : "k"}=${route.country}${route.year !== undefined ? `&y=${Math.round(route.year)}` : ""}`;
-  // The world with no country chosen, in a year of the past (#y=1950).
-  if (!route.civs?.length) return route.year !== undefined ? `#y=${Math.round(route.year)}` : location.pathname + location.search;
-  const multi = route.multi && route.civs.length === 1 ? "&m=1" : "";
-  return `#c=${route.civs.join(",")}${multi}${route.year !== undefined ? `&y=${Math.round(route.year)}` : ""}`;
-}
 
 function go(route: Route, push: boolean) {
   try {
@@ -1576,26 +1464,8 @@ let documentaries: Documentaries | null = null;
 /** English country names, for their Wikipedia articles. */
 const englishCountry = new Map<string, string>();
 
-// On phones the title stays on one line, smaller when it is long.
-const TITLE_SIZES = [26, 24, 22, 20, 18, 16];
-const titleEl = $("civ-title");
-function fitTitle() {
-  titleEl.style.fontSize = "";
-  if (!compactQuery.matches) return;
-  for (const size of TITLE_SIZES) {
-    titleEl.style.fontSize = `${size}px`;
-    if (titleEl.scrollWidth <= titleEl.clientWidth) return;
-  }
-}
-new MutationObserver(fitTitle).observe(titleEl, { childList: true, characterData: true, subtree: true });
-window.addEventListener("resize", fitTitle);
-document.fonts?.ready.then(fitTitle);
-
-// Cards on phones sit just above the timeline, whose height changes as lanes fold.
-const footer = document.querySelector("footer")!;
-new ResizeObserver(() => {
-  document.documentElement.style.setProperty("--timeline-height", `${footer.offsetHeight}px`);
-}).observe(footer);
+fitTopBars();
+const timelinePanel = setUpTimelinePanel();
 
 // The highlighted civilization
 
@@ -1944,17 +1814,6 @@ function setViewTools(out: boolean) {
 viewTab.addEventListener("click", () => setViewTools(!globeTools.classList.contains("out")));
 compactQuery.addEventListener("change", () => setViewTools(globeTools.classList.contains("out")));
 setViewTools(false);
-
-// The side tabs sit just under the top bar, which grows with a long title or
-// the way back, so they follow its bottom edge.
-const topBars = [document.querySelector<HTMLElement>(".masthead")!, document.querySelector<HTMLElement>(".toolbar")!];
-const placeSideTabs = () => {
-  const bottom = Math.max(...topBars.map((bar) => bar.getBoundingClientRect().bottom));
-  document.documentElement.style.setProperty("--side-tabs-top", `${Math.round(bottom + 16)}px`);
-};
-const topBarsObserver = new ResizeObserver(placeSideTabs);
-for (const bar of topBars) topBarsObserver.observe(bar);
-window.addEventListener("resize", placeSideTabs);
 
 /** Civilizations Wikidata records before and after each one, by id. */
 const neighbours = new Map<string, { before: Civilization[]; after: Civilization[] }>();
@@ -2650,92 +2509,18 @@ function countryOf(c: Civilization): Country | undefined {
   return countries.find((k) => k.civ === c.id);
 }
 
-// Colours of the realms on the home globe, by main name. They are given out
-// as the timeline reaches each realm, and kept, so a country keeps its colour
-// while the playhead moves.
-let homeColours = new Map<string, string>();
-// The same colours by full realm name, as handed to the layers.
-let homeRealms = new Map<string, string>();
-const homePlaced: { at: [number, number]; from: number; to: number; colour: string }[] = [];
+// The colours given out since the world opened (src/homeColours.ts).
+let homeColours = new HomeColours();
 // Decades whose realms have been coloured, so scrubbing does not redo them.
 const homeDecades = new Set<number>();
 // The colouring of the year the world opened on, which the other years wait for.
 let homeColoured: Promise<void> = Promise.resolve();
 
-/** The realm a shape is coloured as on the home globe: its largest group, or itself. */
-const realmOf = (p: Polity) => p.groups?.[0] ?? p.partOf ?? p.name;
-
-/** Colours the realms of these shapes that have none yet, neighbours apart where it can. */
-function colourRealms(shapes: Polity[]) {
-  // Members of a group (the Kingdom of Spain in the Spanish Empire) take the
-  // group's colour. A realm's seat is where its own name is written, or a
-  // member's for a group without a realm of its name.
-  const seats = new Map<string, [number, number]>();
-  const named = new Set<string>();
-  // A realm's size is its largest snapshot, with its group's members.
-  const snapshots = new Map<string, number>();
-  const areas = new Map<string, number>();
-  const spans = new Map<string, [number, number]>();
-  for (const p of shapes) {
-    const name = realmOf(p);
-    if (p.kind || homeColours.has(name)) continue;
-    const key = `${name}|${p.from}`;
-    const area = (snapshots.get(key) ?? 0) + p.area;
-    snapshots.set(key, area);
-    areas.set(name, Math.max(areas.get(name) ?? 0, area));
-    const span = spans.get(name);
-    spans.set(name, span ? [Math.min(span[0], p.from), Math.max(span[1], p.to)] : [p.from, p.to]);
-    if (p.label && !named.has(name) && (p.name === name || !seats.has(name))) {
-      seats.set(name, p.label);
-      if (p.name === name) named.add(name);
-    }
-  }
-  if (!areas.size) return false;
-  const palette = TODAY_COLOURS;
-  const distance = ([a, b]: [number, number], [c, d]: [number, number]) =>
-    Math.hypot((a - c) * Math.cos((((b + d) / 2) * Math.PI) / 180), b - d);
-  // Largest first; each takes the colour its nearest coloured neighbours of
-  // the same years use least.
-  for (const name of [...areas.keys()].sort((a, b) => areas.get(b)! - areas.get(a)!)) {
-    const at = seats.get(name);
-    const [from, to] = spans.get(name)!;
-    // The build gives every rebuilt realm its colour, the same on every visit.
-    const fixed = data?.index.homeColours?.[name];
-    let colour = palette[(fixed ?? homeColours.size) % palette.length];
-    if (fixed !== undefined) {
-      if (at) homePlaced.push({ at, from, to, colour });
-    } else if (at) {
-      const near = homePlaced
-        .filter((x) => x.from <= to && x.to >= from)
-        .map((x) => ({ colour: x.colour, d: distance(at, x.at) }))
-        .sort((a, b) => a.d - b.d)
-        .slice(0, 8);
-      const score = (c: string) => near.reduce((sum, n, i) => sum + (n.colour === c ? 8 - i : 0), 0);
-      colour = palette.reduce((best, c) => (score(c) < score(best) ? c : best), palette[0]);
-      homePlaced.push({ at, from, to, colour });
-    }
-    homeColours.set(name, colour);
-  }
-  return true;
-}
-
 /** Highlights the coloured realms among these shapes. */
 function showHomeColours(shapes: Polity[]) {
-  for (const p of shapes) {
-    // A holder with no land of its own in these years (the Chinese Communists,
-    // Egypt under the Ottomans) has its colour from the build, so its hatching
-    // stands apart from other holders'.
-    for (const holder of p.kind === "hatch" ? [p.by, p.with] : []) {
-      const fixed = holder ? data?.index.homeColours?.[holder] : undefined;
-      if (holder && fixed !== undefined && !homeColours.has(holder) && !homeRealms.has(holder))
-        homeRealms.set(holder, TODAY_COLOURS[fixed % TODAY_COLOURS.length]);
-    }
-    if (p.kind) continue;
-    const colour = homeColours.get(realmOf(p));
-    if (colour) homeRealms.set(realmOf(p), colour);
-  }
-  layer.setHighlight(homeRealms, true);
-  map.setHighlight(homeRealms, true);
+  homeColours.show(shapes);
+  layer.setHighlight(homeColours.shown, true);
+  map.setHighlight(homeColours.shown, true);
   render();
 }
 
@@ -2745,17 +2530,15 @@ function showHomeColours(shapes: Polity[]) {
  */
 function colourWorld(at: number): Promise<void> {
   if (!data) return Promise.resolve();
-  homeColours = new Map();
-  homeRealms = new Map();
-  homePlaced.length = 0;
+  homeColours = new HomeColours(data.index.homeColours);
   homeDecades.clear();
   return (homeColoured = data
     .load(at, at)
     .then((shapes) => {
       if (!home) return;
       // The realms of this year first.
-      colourRealms(shapes.filter((p) => p.from <= at && p.to >= at));
-      colourRealms(shapes);
+      homeColours.give(shapes.filter((p) => p.from <= at && p.to >= at));
+      homeColours.give(shapes);
       showHomeColours(shapes);
     })
     .catch((error: unknown) => console.error(error)));
@@ -2775,7 +2558,7 @@ function colourAround(at: number) {
     .then(() => borders.load(Math.max(borders.from, years[0]), Math.min(borders.to, years[1])))
     .then((shapes) => {
       // Skipped if the home globe was left, or opened again, meanwhile.
-      if (home && run === homeColoured && colourRealms(shapes)) showHomeColours(shapes);
+      if (home && run === homeColoured && homeColours.give(shapes)) showHomeColours(shapes);
     })
     .catch((error: unknown) => {
       homeDecades.delete(decade);
@@ -2918,44 +2701,6 @@ $("landing-close").addEventListener("click", closeExplore);
 landingEl.addEventListener("click", (e) => {
   if (e.target === landingEl) closeExplore();
 });
-// On phones the timeline starts as a slim bar (the year, play and the ruler);
-// its tab unfolds the realms and events, and the speed joins the ⋯ menu.
-const UNFOLDED_KEY = "terra-tempora:timeline-unfolded";
-const timelineFold = $<HTMLButtonElement>("timeline-fold");
-function setFolded(folded: boolean) {
-  footer.classList.toggle("folded", folded);
-  timelineFold.setAttribute("aria-expanded", String(!folded));
-  timelineFold.setAttribute("aria-label", t(folded ? "timeline.unfold" : "timeline.fold"));
-}
-setFolded(!stored(UNFOLDED_KEY));
-timelineFold.addEventListener("click", () => {
-  // A drag on the tab resized the timeline; only a tap folds it.
-  if (timelineFold.dataset.dragged !== undefined) return;
-  const folded = !footer.classList.contains("folded");
-  setFolded(folded);
-  store(UNFOLDED_KEY, folded ? null : "1");
-});
-const speedLabel = speedSelect.closest("label")!;
-const placeSpeed = () => {
-  if (compactQuery.matches) $("timeline-views").append(speedLabel);
-  else $("play").after(speedLabel);
-};
-compactQuery.addEventListener("change", placeSpeed);
-placeSpeed();
-
-// On phones the timeline's view buttons wait behind ⋯, in a small menu above it.
-const timelineMore = $<HTMLButtonElement>("timeline-more");
-function setTimelineMore(open: boolean) {
-  footer.classList.toggle("more-open", open);
-  timelineMore.setAttribute("aria-expanded", String(open));
-}
-timelineMore.addEventListener("click", () => setTimelineMore(!footer.classList.contains("more-open")));
-document.addEventListener("click", (e) => {
-  const target = e.target as Element;
-  if (target.closest("#timeline-more, .zoom-chip")) return;
-  if (!target.closest(".views") || target.closest("button")) setTimelineMore(false);
-});
-
 // The menu by the title: the explore page's sections and the history travel.
 const exploreToggle = $<HTMLButtonElement>("explore-toggle");
 const exploreList = $("explore-list");
@@ -3017,7 +2762,7 @@ const tour = new Tour({
   prepare: () => {
     setMenu(false);
     setViewTools(false);
-    setTimelineMore(false);
+    timelinePanel.setMore(false);
     aboutEl.hidden = true;
     // On phones the text panel is a popup that would hide the page.
     if (compactQuery.matches) panel.setOpen(false, false);
@@ -3160,7 +2905,7 @@ function showTravelRealms(events: TravelEvent[]) {
 function route() {
   if (!civs) return;
   const list = civs;
-  const r = readHash();
+  const r = parseHash(location.hash);
   if (r.travel) return startTravel(r.year);
   const k = r.country ? countries.find((c) => c.id === r.country) : undefined;
   const found = (r.civs ?? []).map((id) => list.get(id)).filter((c): c is Civilization => !!c);
@@ -3244,47 +2989,18 @@ $("back").addEventListener("click", (e) => {
   leaveForWorld(false);
 });
 renderCrumbs();
-// On phones the breadcrumb shares its row with the toolbar, whose width it needs.
-const toolbarEl = document.querySelector<HTMLElement>(".toolbar");
-if (toolbarEl) {
-  new ResizeObserver(() => document.documentElement.style.setProperty("--toolbar-width", `${toolbarEl.offsetWidth}px`)).observe(toolbarEl);
-}
 window.addEventListener("popstate", route);
 
 // Usage counts (src/analytics.ts): the controls pressed, the links followed
 // out, and the time spent on each century.
-document.addEventListener(
-  "click",
-  (e) => {
-    const target = (e.target as Element).closest<HTMLElement>("[data-track], button[id], a[href]");
-    if (!target) return;
-    if (target instanceof HTMLAnchorElement && !target.id && !target.dataset.track) {
-      if (target.hostname && target.hostname !== location.hostname) track("link", { subject: target.hostname.replace(/^www\./, "") });
-      return;
-    }
-    track("feature", { subject: target.dataset.track ?? target.id });
-  },
-  true,
-);
-document.addEventListener(
-  "change",
-  (e) => {
-    const target = e.target as HTMLElement;
-    if (!(target instanceof HTMLSelectElement || (target instanceof HTMLInputElement && target.type === "checkbox"))) return;
-    const name = target.dataset.track ?? target.id;
-    if (!name) return;
-    const value = target instanceof HTMLSelectElement ? target.value : target.checked ? "on" : "off";
-    track("feature", { subject: name, detail: value });
-  },
-  true,
-);
+watchControls();
 watchTime(
   () => year,
   () => (!civs ? "" : travel?.active ? "travel" : home ? "home" : "view"),
   () => playing || !!travel?.running,
 );
 {
-  const first = readHash();
+  const first = parseHash(location.hash);
   track("visit", { subject: first.travel ? "travel" : first.country ? first.view : first.civs?.length ? "civ" : "home" });
 }
 window.addEventListener("hashchange", route);
@@ -3391,9 +3107,9 @@ Promise.all([
       },
     });
     const line = timeline;
-    attachTimelineGrip($("timeline-grip"), footer, $("track"), line, {
-      el: timelineFold,
-      canDrag: () => !footer.classList.contains("folded"),
+    attachTimelineGrip($("timeline-grip"), timelinePanel.footer, $("track"), line, {
+      el: timelinePanel.fold,
+      canDrag: () => !timelinePanel.footer.classList.contains("folded"),
     });
     attachTimelineEdges($("timeline-left"), $("timeline-right"));
     $("view-focus").addEventListener("click", () => {

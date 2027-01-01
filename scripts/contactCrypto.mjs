@@ -16,6 +16,7 @@ export const SEALED = /tt1:([0-9a-f]{12}):([A-Za-z0-9+/=\s]+)/g;
 
 /** Asks a question on the terminal; with `hidden`, what is typed isn't shown. */
 export function ask(question, hidden = false) {
+  /** @type {any} The typing is hidden through a part of Node that its types leave out. */
   const rl = createInterface({ input: process.stdin, output: process.stdout, terminal: true });
   if (hidden) {
     rl._writeToOutput = (s) => {

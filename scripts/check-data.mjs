@@ -241,7 +241,7 @@ const localeCodes = readdirSync("src/locales").filter((f) => f.endsWith(".json")
 if (existsSync(`${DATA}/i18n`)) {
   for (const lang of readdirSync(`${DATA}/i18n`)) {
     if (!localeCodes.includes(lang)) fail(`i18n/${lang}`, `no interface translation src/locales/${lang}.json for this language`);
-    const files = readdirSync(`${DATA}/i18n/${lang}`, { recursive: true }).filter((f) => f.endsWith(".json"));
+    const files = readdirSync(`${DATA}/i18n/${lang}`, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".json"));
     for (const file of files) {
       const where = `i18n/${lang}/${file}`;
       const rule = TRANSLATABLE[file.replaceAll("\\", "/")];

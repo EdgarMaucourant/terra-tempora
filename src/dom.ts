@@ -1,6 +1,9 @@
 // Small helpers for building the page's elements. Text always goes in as text,
 // never as markup, and links to other sites only take web addresses.
 
+/** An element of the page by its id, which the page is known to have. */
+export const byId = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+
 /** An element with an optional class and text. */
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, className?: string, text?: string): HTMLElementTagNameMap[K] {
   const node = document.createElement(tag);

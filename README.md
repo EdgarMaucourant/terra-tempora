@@ -8,11 +8,12 @@ timeline that runs from 10,000 BCE to today.
 
 ## What it does
 
-- Shows the borders of 1,560 civilizations, from 3400 BCE to 2024, on a globe
-  or on a map in ten projections.
+- Shows the borders of 2,154 states, territories and peoples from 1815 to 2026,
+  on a globe or on a map in ten projections. The centuries before 1815 are being
+  rebuilt from reviewed sources.
 - Opens a civilization at its largest extent, coloured together with its
   predecessors and successors, each with its own lane on the timeline.
-- Lists the 184 present-day countries, either by the land ("Countries") or by
+- Lists the 254 present-day countries and territories, either by the land ("Countries") or by
   the civilizations that led to the nation ("Nations").
 - Places key events (battles, treaties, rulers, capitals) on the globe and the
   timeline, with pictures and links to Wikipedia, Britannica and World History
@@ -22,7 +23,7 @@ timeline that runs from 10,000 BCE to today.
 - Plays time at 2 to 500 years a second, works on phones, and is available in
   English, French and Spanish.
 
-Links open a view directly, for example `#c=mongol-empire&y=1241` (use a
+Links open a view directly, for example `#c=french-west-africa&y=1930` (use a
 negative year for BCE).
 
 ## Run it locally
@@ -32,11 +33,13 @@ npm install
 npm run dev       # http://localhost:5173
 npm run build     # static site in dist/
 npm run check     # checks the data files and translations
+npm test          # unit tests
 ```
 
 The border data in `public/data/` is committed, so nothing else is needed.
 To rebuild the data, translate the interface, or find your way around the
-code, see [docs/development.md](docs/development.md). Hosting and the
+code, see [docs/architecture.md](docs/architecture.md) for an overview, then
+[docs/development.md](docs/development.md). Hosting and the
 Cloudflare Worker setup are in [docs/deployment.md](docs/deployment.md).
 
 ## Use the borders elsewhere
@@ -63,7 +66,7 @@ to 0.01°. The data is shared under CC BY-SA 4.0 (see below).
 Found a mistake, missing data or have an idea? Use "Report a problem" on the
 site (or right-click a spot on the globe), or
 [open an issue](https://github.com/EdgarMaucourant/terra-tempora/issues).
-Pull requests are welcome; `npm run check` and the build run on each one.
+Pull requests are welcome; the checks, tests and build run on each one.
 
 ## Support
 

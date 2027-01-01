@@ -8,7 +8,14 @@ How to build Terra Tempora, rebuild its data, translate it, and find your way ar
 npm install
 npm run dev       # http://localhost:5173
 npm run build     # static site in dist/
+npm run check     # checks the data files and translations
+npm test          # unit tests
+npm run smoke     # opens the built site in Chrome (after npm run build)
 ```
+
+All of these run on every pull request (`.github/workflows/check.yml`).
+`npm run types`, part of the build, checks the types of the page, the Worker,
+the scripts and the tests. New here? Start with [architecture.md](architecture.md).
 
 The border data in `public/data/` is already committed, so the app runs without
 rebuilding it. `npm run data` rebuilds it from the rebuilt borders in
@@ -50,8 +57,7 @@ page shows, so a link straight to the globe skips them.
 known, years and places in range, event kinds known, links https, translations
 matching the English, and markup only in the messages shown as markup, limited
 to simple tags and https links), and that the map still draws the checked
-realm at each truth point (`borders/truth-points.json`). It runs on every pull
-request with the build (`.github/workflows/check.yml`).
+realm at each truth point (`borders/truth-points.json`).
 
 `npm run audit` looks over the whole map for likely mistakes and writes them to
 `docs/audit/report.md`; [data-review.md](data-review.md) explains how the
@@ -149,6 +155,7 @@ changes again.
 | Path | What it is |
 | --- | --- |
 | `scripts/build-borders.mjs` | Builds the border windows from `borders/`: regroups Natural Earth's provinces by owner year by year, cuts them where needed, keeps holes, picks label points |
+| `scripts/geometry.mjs` | The geometry it uses: areas, rings as the files store them, points in rings |
 | `scripts/build-lakes.mjs` | Builds the lakes, each with the years it existed (`npm run lakes`) |
 | `scripts/export-geojson.mjs` | Writes the built borders as GeoJSON (`npm run geojson`) |
 | `scripts/border-files.mjs` | Reads and writes the border window files: each distinct ring once, file names hashed so browsers keep them for good, a coarse copy of each window, and the sources beside it |
@@ -168,6 +175,7 @@ changes again.
 | `src/civilizations.ts` | Loads the civilization list; era labels and outlines |
 | `src/wikidata.ts` | Pictures, key figures and predecessor/successor links from Wikimedia |
 | `src/data.ts` | Downloads and decodes the time windows on demand |
+| `src/siteFile.ts` | Downloads a data file, trying again when the connection fails |
 | `src/polityLayer.ts` | Builds, fades and frees the border shapes and labels on the globe |
 | `src/lakes.ts` | The lakes, drawn over the realms on the globe and the flat map |
 | `src/timeline.ts` | The zoomable time axis: eras, lanes, ticks, playhead and gestures |
@@ -175,6 +183,11 @@ changes again.
 | `src/mapView.ts` | The flat map: projections, drawing, pan, zoom and hit testing |
 | `src/eras.ts` | The eras of world history and their boundary years |
 | `src/main.ts` | Links, globe setup, highlighting, hover and click, playback, details card |
+| `src/links.ts` | What the page's address opens, and the address of what is shown |
+| `src/homeColours.ts` | Gives each realm of the home globe its colour |
+| `src/pageFit.ts` | Fits the title, the side tabs and the slim timeline of phones to the page |
+| `src/graphics.ts` | Brings the globe back after the browser took its graphics away |
+| `src/visitorPlace.ts` | The part of the world the globe opens on, from the time zone |
 | `src/loadingScreen.js`, `scripts/loading-screen.ts` | The loading screen: its progress bar and its welcome or latest changes, up until the globe is drawn (`liftLoading` in `src/main.ts`); the script that puts its words in |
 | `src/years.ts` | Year formatting (negative years are BCE) |
 | `src/feedback.ts` | The report form and what it sends |
@@ -187,6 +200,7 @@ changes again.
 | `src/i18n.ts` | Languages: picks one, loads its text, fills in messages and translated data |
 | `src/locales/` | Interface text, one file per language |
 | `scripts/check-data.mjs` | Checks the data and translations (`npm run check`) |
+| `tests/` | The unit tests (`npm test`) and a short visit to the built site (`smoke.mjs`) |
 | `scripts/audit.mjs`, `scripts/who.mjs`, `scripts/shapes.mjs` | The data audit (`npm run audit`), what the map draws at a place, and the shape reader they share |
 | `scripts/fetch-wikidata-facts.mjs` | Saves the Wikidata facts the audit compares the realms with |
 | `src/colors.ts` | Highlight colours and the grey for other realms |
