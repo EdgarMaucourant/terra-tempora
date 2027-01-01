@@ -47,6 +47,13 @@
    ],
    "from": 1815,
    "why": "Taiwan: today's counties rebuilt back to 1815, taken over from the China rebuild, with the lands of the Indigenous peoples, the French occupation of Keelung and the last Qing outpost in the east"
+  },
+  {
+   "pieces": [
+    "pratas"
+   ],
+   "from": 1815,
+   "why": "Pratas, back to 1815"
   }
  ],
  "changes": [
@@ -109,7 +116,8 @@
     },
     {
      "pieces": [
-      "TWN-3415"
+      "TWN-3415",
+      "pratas"
      ],
      "owner": "China",
      "source": {
@@ -190,7 +198,8 @@
    "before": [
     {
      "pieces": [
-      "TWN-3415"
+      "TWN-3415",
+      "pratas"
      ],
      "owner": "China",
      "source": {
@@ -221,7 +230,8 @@
    "before": [
     {
      "pieces": [
-      "TWN-3415"
+      "TWN-3415",
+      "pratas"
      ],
      "owner": "China",
      "source": {
@@ -410,6 +420,24 @@
       "title": "Seediq people (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Seediq_people"
      }
+    }
+   ]
+  },
+  {
+   "date": "1909-10-11",
+   "what": "China makes the Japanese trader Nishizawa Yoshizi leave Pratas and takes the island over (day rough)",
+   "source": {
+    "title": "Pratas Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pratas_Island"
+   },
+   "confidence": "rough",
+   "before": [
+    {
+     "pieces": [
+      "pratas"
+     ],
+     "owner": null,
+     "note": "Visited by Chinese fishermen; a Japanese trader dug guano there from 1907"
     }
    ]
   },

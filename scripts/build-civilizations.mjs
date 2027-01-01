@@ -50,6 +50,9 @@ const KM2_PER_SQ_DEGREE = 111.32 * 111.32;
 // lay there, or this much of it (km²): the Russian Empire's Alaska counts.
 const CONTINENT_SHARE = 0.05;
 const CONTINENT_KM2 = 100_000;
+// Small islands off another continent count as much as a mainland cell there:
+// San Andrés does not make Colombia North American, nor Navassa the US islands of the Pacific.
+const CONTINENT_FIXES = { colombia: ["sa"], "united-states-minor-outlying-islands": ["oc"] };
 // Pictures from each realm's Wikipedia article, by article (see fetch-pictures.mjs).
 const PICTURES = existsSync("scripts/civ-pictures.json") ? JSON.parse(readFileSync("scripts/civ-pictures.json", "utf8")) : {};
 
@@ -378,7 +381,7 @@ for (const g of groups.values()) {
     // A realm's own land comes first: Bahrain, not the larger Qatar it held.
     home: heartland(g.own.length ? g.own : g.shapes),
     family: familyOf.get(g.name) ?? null,
-    continents: continentsOf(g.shapes),
+    continents: CONTINENT_FIXES[slug] ?? continentsOf(g.shapes),
     ...(PICTURES[wikipedia] && { picture: PICTURES[wikipedia] }),
   });
   const former = formerNames(g.name, civilizations.at(-1).from, civilizations.at(-1).to);

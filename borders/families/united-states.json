@@ -726,6 +726,13 @@
    ],
    "from": 1815,
    "why": "The United States from 1815, with Spanish Florida, New Spain, Mexico, Texas, the Oregon Country and the British Red River basin before they became American"
+  },
+  {
+   "pieces": [
+    "ASM-5001"
+   ],
+   "from": 1815,
+   "why": "Swains Island, back to 1815"
   }
  ],
  "changes": [
@@ -987,6 +994,24 @@
       "title": "Wake Island (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Wake_Island"
      }
+    }
+   ]
+  },
+  {
+   "date": "1925-03-04",
+   "what": "The United States annexes Swains Island and joins it to American Samoa",
+   "source": {
+    "title": "Swains Island (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Swains_Island"
+   },
+   "confidence": "exact",
+   "before": [
+    {
+     "pieces": [
+      "ASM-5001"
+     ],
+     "owner": null,
+     "note": "Home of the Jennings family since 1856, under the American flag but ruled by no state; claimed by Britain in 1907"
     }
    ]
   },

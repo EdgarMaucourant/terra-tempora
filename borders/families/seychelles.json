@@ -1,6 +1,6 @@
 {
  "family": "Seychelles",
- "note": "Seychelles with its outer islands, walked back from 2026 to 1815. British since 1811, confirmed by the Treaty of Paris of 30 May 1814, and run from Mauritius until 1903. Coëtivy, with Mauritius until 1908, is in the Mauritius family. Farquhar and Desroches are missing from Natural Earth, so they are not drawn. The Glorioso Islands, which France took in 1892, are in the French family.",
+ "note": "Seychelles with its outer islands, walked back from 2026 to 1815. British since 1811, confirmed by the Treaty of Paris of 30 May 1814, and run from Mauritius until 1903. Coëtivy, with Mauritius until 1908, is in the Mauritius family. Farquhar was with Mauritius until 1921. The Glorioso Islands, which France took in 1892, are in the French family.",
  "reviewed": [
   {
    "pieces": [
@@ -13,6 +13,14 @@
    ],
    "from": 1815,
    "why": "Seychelles with the Aldabra group, rebuilt back to 1815"
+  },
+  {
+   "pieces": [
+    "farquhar",
+    "desroches"
+   ],
+   "from": 1815,
+   "why": "Farquhar and Desroches, back to 1815"
   }
  ],
  "changes": [
@@ -43,7 +51,9 @@
      "pieces": [
       "aldabra-group",
       "assumption-island",
-      "cosmoledo"
+      "cosmoledo",
+      "farquhar",
+      "desroches"
      ],
      "owner": "United Kingdom",
      "territory": "British Indian Ocean Territory",
@@ -67,13 +77,37 @@
      "pieces": [
       "aldabra-group",
       "assumption-island",
-      "cosmoledo"
+      "cosmoledo",
+      "farquhar",
+      "desroches"
      ],
      "owner": "United Kingdom",
      "territory": "Seychelles",
      "source": {
       "title": "Crown Colony of the Seychelles (Wikipedia)",
       "url": "https://en.wikipedia.org/wiki/Crown_Colony_of_the_Seychelles"
+     }
+    }
+   ]
+  },
+  {
+   "date": "1921-12-31",
+   "what": "Farquhar passes from Mauritius to Seychelles (December 1921, day unknown)",
+   "source": {
+    "title": "Farquhar Atoll (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Farquhar_Atoll"
+   },
+   "confidence": "close",
+   "before": [
+    {
+     "pieces": [
+      "farquhar"
+     ],
+     "owner": "United Kingdom",
+     "territory": "British Mauritius",
+     "source": {
+      "title": "British Mauritius (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/British_Mauritius"
      }
     }
    ]
@@ -94,7 +128,9 @@
       "assumption-island",
       "cosmoledo",
       "silhouette-island",
-      "la-digue"
+      "la-digue",
+      "desroches",
+      "farquhar"
      ],
      "owner": "United Kingdom",
      "territory": "British Mauritius",
