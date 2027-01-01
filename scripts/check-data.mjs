@@ -6,7 +6,7 @@
 // point (borders/truth-points.json). Run by `npm run check` and on every pull request.
 // Prints each problem and exits with an error if there is any.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { holdersAt, loadShapes, realmsAt, shapeHas, unreviewedAt } from "./shapes.mjs";
+import { holdersIn, loadShapes, realmsIn, shapeHas, unreviewedIn } from "./shapes.mjs";
 
 const DATA = "public/data";
 const errors = [];
@@ -52,6 +52,12 @@ function checkYears(where, item) {
 
 // Border windows
 const index = read(`${DATA}/index.json`);
+// The realms' names in the other languages, by English name.
+for (const lang of ["fr", "es"]) {
+  for (const [name, text] of Object.entries(read(`${DATA}/names.${lang}.json`) ?? {})) {
+    if (!isText(text)) fail(`names.${lang}.json`, `"${name}" has no name`);
+  }
+}
 // While the borders are rebuilt (borders/), the realms change names, so events,
 // documentaries and translations still name realms not rebuilt yet: those are
 // counted, not errors.
@@ -66,10 +72,13 @@ for (const w of index?.windows ?? []) {
   if (!existsSync(`${DATA}/${w.file}`)) fail("index.json", `window file ${w.file} is missing`);
   if (!w.coarse || !existsSync(`${DATA}/${w.coarse}`)) fail("index.json", `the coarse copy of ${w.file} is missing`);
   if (w.from > w.to) fail("index.json", `window ${w.file} ends before it starts`);
+  const sources = (w.sources && existsSync(`${DATA}/${w.sources}`) && read(`${DATA}/${w.sources}`)) || null;
+  if (!sources) fail("index.json", `the sources of ${w.file} are missing`);
   const file = existsSync(`${DATA}/${w.file}`) && read(`${DATA}/${w.file}`);
   if (!file) continue;
   for (const s of file.shapes ?? []) {
     const isRing = (i) => Number.isInteger(i) && i >= 0 && i < file.rings.length;
+    if (sources && s.source !== undefined && !sources[s.source]) fail(w.file, `"${s.name}" points at a source that isn't there`);
     if (!s.rings.every(isRing)) fail(w.file, `"${s.name}" points at a ring that isn't there`);
     if (s.holes && (s.holes.length !== s.rings.length || !s.holes.every((hs) => Array.isArray(hs) && hs.every(isRing)))) {
       fail(w.file, `"${s.name}" has holes that don't match its rings`);
@@ -92,15 +101,15 @@ if (truth.length && index) {
     const here = shapes.filter((s) => s.from <= to && from <= s.to && shapeHas(s, t.lonLat));
     for (let year = from; year <= Math.min(to, index.to); year++) {
       if (year === 0) continue;
-      const drawn = realmsAt(here, t.lonLat, year);
+      const drawn = realmsIn(here, year);
       const ok = t.realm === null ? !drawn.length : drawn.includes(t.realm);
       if (!ok) {
-        const unreviewed = unreviewedAt(here, t.lonLat, year) ? " (not yet reviewed)" : "";
+        const unreviewed = unreviewedIn(here, year) ? " (not yet reviewed)" : "";
         fail(where, `in ${year} the map draws ${drawn.join(", ") || "nothing"}${unreviewed}, not ${t.realm ?? "blank land"} (${t.why})`);
         break;
       }
       // Land held by another state than its owner is hatched as that state's, and only then.
-      const holders = holdersAt(here, t.lonLat, year);
+      const holders = holdersIn(here, year);
       const held = t.heldBy?.find((h) => h.years[0] <= year && year <= h.years[1])?.by ?? null;
       if (held ? !holders.includes(held) : holders.length) {
         fail(where, `in ${year} the map hatches ${holders.join(", ") || "nothing"}, not ${held ?? "nothing"} (${t.why})`);

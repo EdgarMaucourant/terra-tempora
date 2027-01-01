@@ -5,11 +5,11 @@ import { defineConfig, type Plugin } from "vite";
 
 const cesiumSource = "node_modules/cesium/Build/Cesium";
 // Only the Cesium runtime files the globe needs: web workers, the Natural Earth
-// imagery shipped with Cesium, the star field and a terrain height table.
+// imagery shipped with Cesium and a terrain height table. The star field is ours,
+// the same pictures compressed further (public/sky).
 const cesiumAssets = [
   "Workers",
   "Assets/Textures/NaturalEarthII",
-  "Assets/Textures/SkyBox",
   "Assets/Images",
   "Assets/approximateTerrainHeights.json",
 ];

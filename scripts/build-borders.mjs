@@ -6,8 +6,9 @@
 //         pieces cut along an older line; borders/families/*.json, each
 //         country's changes walked back from 2026; borders/realms.json, the
 //         realms' names and links.
-// Output: public/data/index.json plus public/data/borders-*.json, one file per
-//         time window (format: scripts/border-files.mjs).
+// Output: public/data/index.json plus public/data/borders-*.json, three files per
+//         time window (format: scripts/border-files.mjs), and the names in
+//         French and Spanish, names.fr.json and names.es.json.
 //
 // A year shows the map as it stood on 31 December of that year. Land no
 // family has reviewed for a year is drawn as "not yet reviewed".
@@ -17,7 +18,7 @@ import polylabel from "polylabel";
 import { topology } from "topojson-server";
 import { presimplify, simplify } from "topojson-simplify";
 import { merge } from "topojson-client";
-import { coarsen, writeWindow } from "./border-files.mjs";
+import { coarsen, writeSources, writeWindow } from "./border-files.mjs";
 import { homeColoursOf } from "./home-colours.mjs";
 
 const PIECES_FILE = "data-raw/ne_10m_admin_1_states_provinces.geojson";
@@ -907,20 +908,26 @@ const homeColours = homeColoursOf(shapes, realms, TODAY);
 // ---------------------------------------------------------------- windows
 
 for (const f of readdirSync(OUT)) if (/^borders-.*\.json$/.test(f)) rmSync(`${OUT}/${f}`);
-// Today on its own (every country is drawn), the reviewed years before it, and
-// the years before any review (all land not yet reviewed).
-const WINDOWS = [
-  { from: FIRST_YEAR, to: firstReviewed - 1 },
-  { from: firstReviewed, to: TODAY - 1 },
-  { from: TODAY, to: TODAY },
-];
+// Today on its own (every country is drawn), the reviewed years before it a
+// generation at a time, so a visitor downloads only the years they look at, and
+// the years before any review (all land not yet reviewed). The windows keep
+// their years as the review goes further back: 1815-1834, 1835-1854…
+const WINDOW_YEARS = 20;
+const WINDOW_ANCHOR = 1815;
+const WINDOWS = [{ from: FIRST_YEAR, to: firstReviewed - 1 }];
+for (let from = firstReviewed; from < TODAY; from = WINDOWS.at(-1).to + 1) {
+  const next = WINDOW_ANCHOR + (Math.floor((from - WINDOW_ANCHOR) / WINDOW_YEARS) + 1) * WINDOW_YEARS;
+  WINDOWS.push({ from, to: Math.min(next, TODAY) - 1 });
+}
+WINDOWS.push({ from: TODAY, to: TODAY });
 const windows = [];
 for (const w of WINDOWS) {
   const inside = shapes.filter((s) => s.from <= w.to && s.to >= w.from);
   if (!inside.length) continue;
-  const full = writeWindow(OUT, w, inside);
-  const coarse = writeWindow(OUT, w, coarsen(inside), "coarse");
-  windows.push({ ...w, file: full.file, coarse: coarse.file, count: inside.length });
+  const sources = writeSources(OUT, w, inside);
+  const full = writeWindow(OUT, w, sources.shapes);
+  const coarse = writeWindow(OUT, w, coarsen(sources.shapes), "coarse");
+  windows.push({ ...w, file: full.file, coarse: coarse.file, sources: sources.file, count: inside.length });
   console.log(`${w.from}..${w.to}: ${inside.length} shapes, ${(full.size / 1e6).toFixed(2)} MB (coarse ${(coarse.size / 1e6).toFixed(2)} MB)`);
 }
 
@@ -1013,6 +1020,11 @@ for (const [key, area] of handovers) {
   if (area / ownLand(after) >= MIN_LINK_SHARE) link(after, "before", before);
 }
 
+// One file per language, downloaded only by its readers.
+for (const l of ["fr", "es"]) {
+  writeFileSync(`${OUT}/names.${l}.json`, JSON.stringify(Object.fromEntries(Object.entries(names).map(([name, in_]) => [name, in_[l]]))));
+}
+
 writeFileSync(
   `${OUT}/index.json`,
   JSON.stringify({
@@ -1032,7 +1044,6 @@ writeFileSync(
     windows,
     ...(blankFile && { blank: blankFile }),
     realms: spans,
-    names,
     notCountries: Object.keys(realms).filter((n) => realms[n].notACountry),
     // Groups of territories (French Indochina), drawn only as their members, with their own links.
     groups: Object.fromEntries(

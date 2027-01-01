@@ -13,6 +13,8 @@ import {
   ScreenSpaceEventHandler,
   ScreenSpaceEventType,
   SceneTransforms,
+  SkyBox,
+  Sun,
   TileMapServiceImageryProvider,
 } from "cesium";
 import "cesium/Build/Cesium/Widgets/CesiumWidget/CesiumWidget.css";
@@ -128,6 +130,8 @@ try {
     ),
     terrainProvider: new EllipsoidTerrainProvider(),
     creditContainer: $("credits"),
+    // The stars come after the borders (showSky).
+    skyBox: false,
     requestRenderMode: true,
     maximumRenderTimeChange: Infinity,
     // Render errors are handled below (renderError).
@@ -137,6 +141,15 @@ try {
   // WebGL is there but the globe still can't start (blocked, or no graphics memory).
   window.terraTemporaUnsupported?.("webgl");
   throw error;
+}
+/** The stars and the sun behind the globe, once its borders are in: CesiumJS's own star field, compressed further. */
+function showSky() {
+  if (widget.scene.skyBox) return;
+  const face = (name: string) => `${import.meta.env.BASE_URL}sky/${name}.webp`;
+  widget.scene.skyBox = new SkyBox({
+    sources: { positiveX: face("px"), negativeX: face("mx"), positiveY: face("py"), negativeY: face("my"), positiveZ: face("pz"), negativeZ: face("mz") },
+  });
+  widget.scene.sun = new Sun();
 }
 // The globe started, so an earlier loss of graphics memory is over.
 store(GRAPHICS_LOST, null);
@@ -361,7 +374,7 @@ let mapHover = 0;
 // CSS pixels, then in full detail.
 const DETAIL_PIXELS = 2.5;
 function showDetailAt(pixelsPerDegree: number) {
-  if (data && pixelsPerDegree * 0.2 > DETAIL_PIXELS) data.showDetail();
+  if (data?.setDetail(pixelsPerDegree * 0.2 > DETAIL_PIXELS)) ensureBorders();
 }
 // The globe keeps its scale when its canvas narrows (the side panel opening on
 // a click): the field of view, 60° across the whole window, shrinks with it.
@@ -525,12 +538,15 @@ function showYear() {
   yearPeriodEl.textContent = eraName(eraAt(year));
 }
 
-// Border downloads: fetch the years around the playhead, and further ahead while playing.
+// Border downloads: the year shown; the years around it too once the reader
+// reaches for the timeline, and further ahead while playing.
 let loading = 0;
+let changesYears = false;
 function ensureBorders() {
   if (!data) return;
-  const ahead = travel?.active ? Math.max(10, travel.speed * 4) : playing ? Number(speedSelect.value) * 3 : 10;
-  const from = Math.max(data.from, Math.floor(year) - 10);
+  const near = changesYears ? 10 : 0;
+  const ahead = travel?.active ? Math.max(10, travel.speed * 4) : playing ? Number(speedSelect.value) * 3 : near;
+  const from = Math.max(data.from, Math.floor(year) - near);
   const to = Math.min(data.to, Math.ceil(year) + ahead);
   if (from > to || data.hasYears(from, to)) return;
   loading++;
@@ -544,6 +560,14 @@ function ensureBorders() {
       updateHint();
     });
 }
+
+/** The reader is about to change the year: the years nearby are made ready. */
+function expectYears() {
+  if (changesYears) return;
+  changesYears = true;
+  ensureBorders();
+}
+for (const type of ["pointerenter", "focusin"]) document.querySelector("footer")!.addEventListener(type, expectYears, { once: true });
 
 let visible = 0;
 function updateHint() {
@@ -1028,7 +1052,7 @@ function openPlace(p: Polity, place: Country | undefined, spot?: [number, number
  * its civilization's name, a territory or a period by its own.
  */
 function placeName(name: string): string {
-  const own = lang === "en" ? undefined : data?.index.names?.[name]?.[lang];
+  const own = lang === "en" ? undefined : data?.nameOf(name);
   if (own) return own;
   const civ = civs?.ofRealm(name);
   return civ && civ.names[0] === name ? civ.name : name;
@@ -1050,9 +1074,14 @@ function shortSource(s: BorderSource): string {
   return t(s.until ? "tooltip.until" : "tooltip.since", { source: s.title, date: formatDate(s.date) });
 }
 
+/** The shape each source line is about, in case its source arrives after another took its place. */
+const sourceShown = new WeakMap<HTMLElement, Polity>();
 /** The panel's line on where the shown border comes from, with links to the map and the source. */
 function showSource(p: Polity, el = $("info-source")) {
   const s = p.source;
+  sourceShown.set(el, p);
+  // The source comes with its own download, the first time in these years.
+  if (!s) void data?.loadSource(p).then((found) => found && sourceShown.get(el) === p && showSource(p, el));
   el.replaceChildren();
   el.hidden = !s && !p.by && !p.native;
   if (p.native) el.append(`${t(p.native === "tribes" ? "info.tribes" : "info.native")} `);
@@ -1108,6 +1137,24 @@ function hoverUnreviewed(x: number, y: number) {
   scene.canvas.style.cursor = "";
   mapCanvas.style.cursor = "";
   render();
+}
+
+/** The tooltip's lines on where a border comes from; they fill in by themselves when they are still on their way. */
+function sourceLines(p: Polity, line: (text: string) => HTMLElement): HTMLElement[] {
+  if (p.source) {
+    return [
+      line(t("tooltip.border", { source: shortSource(p.source) })),
+      // Lines drawn as an estimate say so (an active war already does).
+      ...(p.source.confidence === "rough" && !p.rough ? [line(t("tooltip.rough"))] : []),
+      line(t("tooltip.borderHint")),
+    ];
+  }
+  const place = line("");
+  place.hidden = true;
+  void data?.loadSource(p).then((found) => {
+    if (found && place.isConnected) place.replaceWith(...sourceLines(p, line));
+  });
+  return [place];
 }
 
 // Hovering a realm names it; a greyed realm also lights up.
@@ -1166,10 +1213,7 @@ function hoverRealm(p: Polity | null | undefined, x: number, y: number) {
           .map((h) => line(t(h.whole ? "tooltip.heldBy" : "tooltip.partlyHeldBy", { by: placeName(h.by), year: h.since?.slice(0, 4) ?? "" })))
       : []),
     ...(p.rough ? [line(t("map.activeWar"))] : []),
-    ...(p.source ? [line(t("tooltip.border", { source: shortSource(p.source) }))] : []),
-    // Lines drawn as an estimate say so (an active war already does).
-    ...(p.source?.confidence === "rough" && !p.rough ? [line(t("tooltip.rough"))] : []),
-    ...(p.source ? [line(t("tooltip.borderHint"))] : []),
+    ...sourceLines(p, line),
     Object.assign(document.createElement("span"), {
       textContent: home
         ? countryOf(civ)
@@ -2062,9 +2106,14 @@ function applyHeld(colours: Map<string, string>) {
 function refreshHeld() {
   if (!country || !active || focusedMember || !data) return;
   const asked = ++heldAsked;
-  const at = Math.round(year);
-  void data.load(at, at).then((shapes) => {
-    if (asked !== heldAsked || !country || !active || focusedMember) return;
+  const borders = data;
+  const settled = () => asked === heldAsked && !!country && !!active && !focusedMember;
+  // Opening a country colours it, then sets its year: only that year is loaded.
+  void Promise.resolve().then(async () => {
+    if (!settled()) return;
+    const at = Math.round(year);
+    const shapes = await borders.load(at, at);
+    if (!settled()) return;
     const drawn = new Set(shapes.filter((q) => !q.kind && q.from <= at && at <= q.to).map((q) => q.name));
     applyHeld(heldNow(viewColours, drawn));
   });
@@ -2125,6 +2174,16 @@ function showHighlight() {
 // Events: the badges of the highlighted civilizations' battles, treaties and
 // so on, on the globe, the map and the timeline.
 let allEvents: HistoryEvent[] = [];
+// They are many, so the borders don't wait for them: the badges come after.
+let eventsLoaded = false;
+const eventsAsked = bordersOpened
+  .then(() => loadEvents(base))
+  .catch((error: unknown) => (console.error(error), [] as HistoryEvent[]))
+  .then((events) => {
+    allEvents = events;
+    eventsLoaded = true;
+    if (civs && !travel?.active) showEvents();
+  });
 let shownEvents: HistoryEvent[] = [];
 let openedEvent: HistoryEvent | null = null;
 
@@ -2145,6 +2204,8 @@ function highlightedEvents(): HistoryEvent[] {
 }
 
 function showEvents() {
+  // Shown once they are here (eventsAsked).
+  if (!eventsLoaded) return;
   renderEvents(highlightedEvents());
   const curated = new Set(allEvents.filter((e) => !e.alongside).flatMap((e) => e.civs));
   const wanted = highlighted.filter((c) => !curated.has(c.id));
@@ -2178,6 +2239,7 @@ function keepFetched(events: HistoryEvent[]): HistoryEvent[] {
 let findable: Promise<FoundEvent[]> | undefined;
 function findableEvents(): Promise<FoundEvent[]> {
   findable ??= (async () => {
+    await eventsAsked;
     const curated = new Set(allEvents.filter((e) => !e.alongside).flatMap((e) => e.civs));
     const wanted = civs ? civs.list.filter((c) => !curated.has(c.id)) : [];
     const read = keepFetched(await wikidataEvents(base, wanted));
@@ -2571,7 +2633,7 @@ let homeRealms = new Map<string, string>();
 const homePlaced: { at: [number, number]; from: number; to: number; colour: string }[] = [];
 // Decades whose realms have been coloured, so scrubbing does not redo them.
 const homeDecades = new Set<number>();
-// Today's colouring, which the other years wait for so today keeps its colours.
+// The colouring of the year the world opened on, which the other years wait for.
 let homeColoured: Promise<void> = Promise.resolve();
 
 /** The realm a shape is coloured as on the home globe: its largest group, or itself. */
@@ -2634,11 +2696,13 @@ function colourRealms(shapes: Polity[]) {
 /** Highlights the coloured realms among these shapes. */
 function showHomeColours(shapes: Polity[]) {
   for (const p of shapes) {
-    // A holder with no land of its own (the Chinese Communists) has its own
-    // colour from the build, so its hatching stands apart from other holders'.
-    if (p.kind === "hatch" && p.by && !homeRealms.has(p.by)) {
-      const fixed = data?.index.homeColours?.[p.by];
-      if (fixed !== undefined && !homeColours.has(p.by)) homeRealms.set(p.by, TODAY_COLOURS[fixed % TODAY_COLOURS.length]);
+    // A holder with no land of its own in these years (the Chinese Communists,
+    // Egypt under the Ottomans) has its colour from the build, so its hatching
+    // stands apart from other holders'.
+    for (const holder of p.kind === "hatch" ? [p.by, p.with] : []) {
+      const fixed = holder ? data?.index.homeColours?.[holder] : undefined;
+      if (holder && fixed !== undefined && !homeColours.has(holder) && !homeRealms.has(holder))
+        homeRealms.set(holder, TODAY_COLOURS[fixed % TODAY_COLOURS.length]);
     }
     if (p.kind) continue;
     const colour = homeColours.get(realmOf(p));
@@ -2663,7 +2727,7 @@ function colourWorld(at: number): Promise<void> {
     .load(at, at)
     .then((shapes) => {
       if (!home) return;
-      // Today's countries first, so they get the same colours as ever.
+      // The realms of this year first.
       colourRealms(shapes.filter((p) => p.from <= at && p.to >= at));
       colourRealms(shapes);
       showHomeColours(shapes);
@@ -2676,11 +2740,13 @@ function colourAround(at: number) {
   if (!data || !home) return;
   const decade = Math.floor(at / 10);
   if (homeDecades.has(decade)) return;
-  homeDecades.add(decade);
+  // Until the reader reaches for the timeline, the year shown is enough.
+  if (changesYears) homeDecades.add(decade);
   const borders = data;
   const run = homeColoured;
+  const years: [number, number] = changesYears ? [decade * 10 - 10, decade * 10 + 19] : [at, at];
   run
-    .then(() => borders.load(Math.max(borders.from, decade * 10 - 10), Math.min(borders.to, decade * 10 + 19)))
+    .then(() => borders.load(Math.max(borders.from, years[0]), Math.min(borders.to, years[1])))
     .then((shapes) => {
       // Skipped if the home globe was left, or opened again, meanwhile.
       if (home && run === homeColoured && colourRealms(shapes)) showHomeColours(shapes);
@@ -2728,8 +2794,8 @@ function showHome(options: { year?: number; fly?: boolean } = {}) {
   timeline?.setFeatured([], t("lanes.today"));
   // Staying in a year keeps the timeline as it was.
   if (options.year === undefined) timeline?.setView(now - 400, NOW + 20);
-  // Today's countries are coloured first, so they keep their colours in every year.
-  const coloured = colourWorld(now);
+  // Each realm's colour comes from the build, the same whichever year opens first.
+  const coloured = colourWorld(options.year ?? now);
   setYear(options.year ?? now);
   timeline?.setYear(year);
   $("civ-title").textContent = t("page.title");
@@ -3202,7 +3268,8 @@ showYear();
 // Load the civilizations and the border index, then start.
 Promise.all([
   Civilizations.load(base),
-  bordersOpened,
+  // The names of the realms in the reader's language come with the borders.
+  bordersOpened.then(async (borders) => (await borders.loadNames(lang), borders)),
   // The countries are a bonus; the page works without them.
   loadCountries(base)
     .then((list) => {
@@ -3210,12 +3277,11 @@ Promise.all([
       return withText(base, "countries.json", list);
     })
     .catch((error: unknown) => (console.error(error), [] as Country[])),
-  loadEvents(base).catch((error: unknown) => (console.error(error), [] as HistoryEvent[])),
   loadTravel(base).catch((error: unknown) => (console.error(error), [] as TravelEvent[])),
   // Documentaries are a bonus too.
   Documentaries.load(base).catch((error: unknown) => (console.error(error), null)),
 ])
-  .then(([list, borders, loaded, events, turningPoints, docs]) => {
+  .then(([list, borders, loaded, turningPoints, docs]) => {
     documentaries = overview.documentaries = docs;
     travelEvents = turningPoints;
     civs = list;
@@ -3224,7 +3290,6 @@ Promise.all([
       const civ = home ? list.ofRealm(realm) : undefined;
       return (civ && civ.names[0] === realm && countryOf(civ)?.name) || placeName(realm);
     };
-    allEvents = events;
     countries = loaded;
     data = borders;
     // Every downloaded window goes on the globe and the map, whichever part of
@@ -3233,6 +3298,7 @@ Promise.all([
       layer.add(shapes);
       map.add(shapes);
       render();
+      showSky();
     };
     statusEl.textContent = "";
     landing = new Landing(
@@ -3291,6 +3357,7 @@ Promise.all([
           return travel.seek(next);
         }
         if (playing) setPlaying(false);
+        expectYears();
         setYear(next);
         if (settled) writeHash();
       },
