@@ -1,13 +1,10 @@
 // The Cloudflare Worker in front of the static site. It answers /api/*
 // itself; every other path is served straight from the built files in dist/
-// (see `run_worker_first` in wrangler.jsonc), and a path that matches no file
-// gets the site's 404 page.
+// (see `run_worker_first` in wrangler.jsonc) without running this script, and a
+// path that matches no file gets the site's 404 page.
 //
-// The home page (/) passes through here too: for /?lang=fr and /?lang=es it
-// swaps the page's title, description and link-preview lines for that
-// language, so search engines index each language and a shared French or
-// Spanish link previews in French or Spanish. Any other address gets the page
-// as it is.
+// While the site is in maintenance, the home pages (/, /fr and /es) pass
+// through here too, to show the "back soon" page instead.
 //
 // POST /api/feedback files a visitor's report as a GitHub issue, with what
 // they were looking at, so reviewers can triage it where they already work.
@@ -21,11 +18,6 @@
 // It is never published, and nothing about the visitor is sent with it but
 // the name and email they chose to give and the site's language. Their email
 // becomes the Reply-To, so the author can answer with the Reply button.
-//
-// GET /api/where gives the visitor's rough whereabouts as Cloudflare reads
-// them from their connection (country and the city's coordinates), so the
-// globe can turn to their part of the world without asking for their
-// location. Nothing is stored.
 //
 // POST /api/track takes the page's anonymous usage counts (src/analytics.ts)
 // and writes them to Cloudflare Analytics Engine: no cookie, no visitor id and
@@ -53,6 +45,8 @@ const TYPES = {
   missing: { label: "feedback: missing data", title: "Missing" },
   idea: { label: "feedback: improvement", title: "Idea" },
 };
+// The home page in each language (scripts/home-pages.ts writes the French and Spanish ones).
+const HOME_PAGES = new Set(["/", "/fr", "/es"]);
 const MIN_MESSAGE = 10;
 const MAX_MESSAGE = 3000;
 // A report is a few kilobytes at most; anything much larger is refused unread.
@@ -71,44 +65,14 @@ export default {
       if (request.method !== "POST") return json({ error: "method" }, 405, { Allow: "POST" });
       return kindWord(request, env);
     }
-    if (url.pathname === "/api/where") return where(request);
     if (url.pathname === "/api/track") {
       if (request.method !== "POST") return json({ error: "method" }, 405, { Allow: "POST" });
       return trackEvents(request, env);
     }
     if (url.pathname === "/api/stats") return stats(request, env, url);
     if (url.pathname.startsWith("/api/")) return json({ error: "not-found" }, 404);
-    if (url.pathname === "/") {
-      if (env.MAINTENANCE === "on") return maintenancePage(request, env, url);
-      return homePage(request, env, url);
-    }
+    if (HOME_PAGES.has(url.pathname) && env.MAINTENANCE === "on") return maintenancePage(request, env, url);
     return env.ASSETS.fetch(request);
-  },
-};
-
-// The home page's lines that change with the language (index.html holds the
-// English ones). Keep them in step with index.html and src/locales/*.json
-// (page.home).
-const HOME_TEXT = {
-  fr: {
-    locale: "fr_FR",
-    title: "Terra Tempora · 5000 ans d’histoire du monde sur un globe",
-    description:
-      "Revivez 5000 ans d’histoire du monde sur un globe interactif : les frontières de plus de 1 500 civilisations de 3400 av. J.-C. à nos jours, les événements clés et 141 tournants. Gratuit, sans pub.",
-    preview:
-      "Les frontières de plus de 1 500 civilisations de 3400 av. J.-C. à nos jours, les événements clés et un voyage à travers 141 tournants de l’histoire, sur un globe interactif. Gratuit, sans pub ni cookies.",
-    imageAlt:
-      "Terra Tempora : un globe où l’Empire mongol est dessiné en orange, et les mots 5 000 ans d’histoire du monde sur un seul globe.",
-  },
-  es: {
-    locale: "es_ES",
-    title: "Terra Tempora · 5000 años de historia mundial en un globo",
-    description:
-      "Recorre 5000 años de historia mundial en un globo interactivo: las fronteras de más de 1500 civilizaciones desde el 3400 a. C. hasta hoy, acontecimientos clave y 141 momentos decisivos. Gratis, sin anuncios.",
-    preview:
-      "Las fronteras de más de 1500 civilizaciones desde el 3400 a. C. hasta hoy, acontecimientos clave y un viaje por 141 momentos decisivos de la historia, en un globo interactivo. Gratis, sin anuncios ni cookies.",
-    imageAlt:
-      "Terra Tempora: un globo con el Imperio mongol dibujado en naranja y las palabras 5000 años de historia mundial en un solo globo.",
   },
 };
 
@@ -125,44 +89,6 @@ async function maintenancePage(request, env, url) {
   headers.set("Cache-Control", "no-store");
   headers.set("Retry-After", "86400");
   return new Response(page.body, { status: 503, headers });
-}
-
-/** The home page, with its title, description and preview in the language ?lang= asks for. */
-async function homePage(request, env, url) {
-  const response = await env.ASSETS.fetch(request);
-  const lang = url.searchParams.get("lang");
-  const text = Object.hasOwn(HOME_TEXT, lang ?? "") ? HOME_TEXT[lang] : null;
-  if (!text || response.status !== 200 || !response.headers.get("Content-Type")?.includes("text/html")) return response;
-  const address = `https://terra-tempora.com/?lang=${lang}`;
-  const set = (name, value) => ({ element: (el) => el.setAttribute(name, value) });
-  return new HTMLRewriter()
-    .on("html", set("lang", lang))
-    .on("title", { element: (el) => el.setInnerContent(text.title) })
-    .on('meta[name="description"]', set("content", text.description))
-    .on('link[rel="canonical"]', set("href", address))
-    .on('meta[property="og:url"]', set("content", address))
-    .on('meta[property="og:title"]', set("content", text.title))
-    .on('meta[property="og:description"]', set("content", text.preview))
-    .on('meta[property="og:image"]', set("content", `https://terra-tempora.com/social/og-${lang}.jpg`))
-    .on('meta[property="og:image:alt"]', set("content", text.imageAlt))
-    .on('meta[property="og:locale"]', set("content", text.locale))
-    .on('meta[property="og:locale:alternate"]', {
-      element: (el) => {
-        // The other two languages: English takes the place of this one.
-        if (el.getAttribute("content") === text.locale) el.setAttribute("content", "en_US");
-      },
-    })
-    .transform(response);
-}
-
-function where(request) {
-  const cf = request.cf ?? {};
-  const lat = Number(cf.latitude);
-  const lon = Number(cf.longitude);
-  return json({
-    country: typeof cf.country === "string" ? cf.country : null,
-    lonLat: Number.isFinite(lat) && Number.isFinite(lon) ? [lon, lat] : null,
-  });
 }
 
 function json(body, status = 200, headers = {}) {

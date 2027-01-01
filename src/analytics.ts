@@ -1,8 +1,10 @@
 // Anonymous usage counts, so the maintainers can see what visitors use: the
 // buttons they press, the civilizations and countries they open, how far they
 // follow the history travel and which periods they spend time on. Events go in
-// small batches to the site's own Worker (POST /api/track), which files them
-// in Cloudflare Analytics Engine; the private /stats page reads them back.
+// one batch to the site's own Worker (POST /api/track) as the visitor leaves,
+// sooner only when 25 have gathered: each batch counts against the host's daily
+// limit. The Worker files them in Cloudflare Analytics Engine; the private
+// /stats page reads them back.
 //
 // Nothing identifies a visitor: no cookie, nothing stored in the browser, no
 // visitor id and no IP address. Browsers that ask sites not to track them (Do
@@ -48,7 +50,6 @@ interface Sent extends TrackedEvent {
 // A page sends at most this many events, so a stuck loop can't flood the counts.
 const MAX_EVENTS = 400;
 const BATCH = 25;
-const FLUSH_EVERY = 30_000;
 // Seconds without a key press, click, scroll or touch after which time spent no
 // longer counts, unless the history travel is playing.
 const IDLE = 120;
@@ -59,7 +60,6 @@ const enabled =
 
 let queue: Sent[] = [];
 let sent = 0;
-let flushTimer = 0;
 let view = "globe";
 const leaving: (() => void)[] = [];
 
@@ -101,7 +101,6 @@ export function track(name: EventName, event: TrackedEvent = {}) {
   if (!enabled || sent + queue.length >= MAX_EVENTS) return;
   queue.push({ name, view, ...event });
   if (queue.length >= BATCH) flush(false);
-  else if (!flushTimer) flushTimer = window.setTimeout(() => flush(false), FLUSH_EVERY);
 }
 
 /** Runs just before the last events are sent as the visitor leaves or hides the page. */
@@ -110,8 +109,6 @@ export function onLeave(run: () => void) {
 }
 
 function flush(final: boolean) {
-  clearTimeout(flushTimer);
-  flushTimer = 0;
   if (!queue.length) return;
   const body = JSON.stringify({
     lang: document.documentElement.lang || "en",

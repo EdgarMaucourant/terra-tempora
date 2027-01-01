@@ -240,19 +240,21 @@ widget.camera.setView({
 
 const axisLock = new AxisLock(scene, widget.camera, orientation);
 
-// Opening on today's world, the globe turns from the far side of the Earth to
-// the visitor's part of it. Where they are comes from Cloudflare's reading of
-// their connection (/api/where, no permission asked), else from their time
-// zone's offset, which gives a longitude.
-async function visitorPlace(): Promise<[number, number]> {
-  try {
-    const response = await fetch("/api/where", { cache: "no-store", signal: AbortSignal.timeout(3000) });
-    const body = response.ok ? ((await response.json()) as { lonLat?: [number, number] | null }) : null;
-    if (body?.lonLat?.every(Number.isFinite)) return body.lonLat;
-  } catch {
-    // No Worker in front (local development) or no answer in time.
-  }
-  return [-new Date().getTimezoneOffset() / 4, 30];
+// Time zones south of the equator, where the globe opens further south.
+const SOUTHERN_ZONES =
+  /^(Australia|Antarctica|America\/(Argentina|Sao_Paulo|Bahia|Fortaleza|Recife|Maceio|Belem|Araguaina|Campo_Grande|Cuiaba|Manaus|Porto_Velho|Rio_Branco|Noronha|Asuncion|Montevideo|Santiago|Punta_Arenas|La_Paz|Lima|Buenos_Aires)|Africa\/(Johannesburg|Maputo|Harare|Lusaka|Windhoek|Gaborone|Luanda|Lubumbashi|Blantyre|Maseru|Mbabane|Dar_es_Salaam)|Indian\/(Antananarivo|Mauritius|Reunion|Mayotte|Comoro)|Asia\/(Jakarta|Makassar|Jayapura|Dili)|Pacific\/(Auckland|Chatham|Fiji|Tongatapu|Apia|Noumea|Port_Moresby|Guadalcanal|Efate|Tahiti))/;
+
+/**
+ * Roughly where the visitor is, from their device's time zone, so that nothing
+ * is asked of them or of the server: the longitude its standard time is set by,
+ * and the side of the equator.
+ */
+function visitorPlace(): [number, number] {
+  const year = new Date().getFullYear();
+  // Summer time puts a clock an hour ahead: the smaller lead is the standard one.
+  const minutes = Math.max(new Date(year, 0, 1).getTimezoneOffset(), new Date(year, 6, 1).getTimezoneOffset());
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone ?? "";
+  return [-minutes / 4, SOUTHERN_ZONES.test(zone) ? -20 : 30];
 }
 
 let spinFrame = 0;
@@ -292,11 +294,10 @@ function spinTo([lon, lat]: [number, number]) {
   spinFrame = requestAnimationFrame(step);
 }
 
-// Asked at once, so the globe already faces the far side while the borders load.
-const placeAsked = location.hash ? null : visitorPlace();
-void placeAsked?.then(([lon, lat]) => {
-  if (!spinFrame && !location.hash) spinView(lon - 180, lat);
-});
+// Opening on today's world, the globe turns from the far side of the Earth to
+// the visitor's part of it. It faces the far side while the borders load.
+const openingPlace = location.hash ? null : visitorPlace();
+if (openingPlace) spinView(openingPlace[0] - 180, openingPlace[1]);
 
 const layer = new PolityLayer(scene);
 // Phones and tablets have little graphics memory: stepping quickly through
@@ -2828,8 +2829,9 @@ function showHome(options: { year?: number; fly?: boolean } = {}) {
   // whole world again.
   if (!fly) {
     // The camera stays where it is.
-  } else if (!homeVisited && placeAsked && !map.active) {
-    void Promise.all([placeAsked, coloured, opened]).then(([place]) => {
+  } else if (!homeVisited && openingPlace && !map.active) {
+    const place = openingPlace;
+    void Promise.all([coloured, opened]).then(() => {
       // Wait until today's shapes are drawn, so the turn runs smoothly.
       const ready = () => {
         if (!home || !landingEl.hidden) return;
@@ -3438,7 +3440,7 @@ async function liftLoading() {
   await settle();
   // The globe opens by turning from the far side of the world to the visitor's
   // (showHome): the ground there is made ready too, so the turn shows it whole.
-  const place = location.hash || map.active ? null : await placeAsked;
+  const place = location.hash || map.active ? null : openingPlace;
   if (place) {
     spinView(...place);
     await settle();

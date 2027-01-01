@@ -28,20 +28,35 @@ Branches, add a rule for `main`: require a pull request with one approval,
 require review from Code Owners (`.github/CODEOWNERS`), and require the
 "Check" status to pass.
 
+## Maintenance, and going live
+
+`MAINTENANCE` in `wrangler.jsonc` shows the "back soon" page
+(`public/maintenance.html`) instead of the globe on the live site; branch
+previews always show the globe. The free plan allows the Worker 100,000
+requests a day, while plain files are unlimited, so the home pages should go
+through the Worker only during maintenance:
+
+- To go live: set `MAINTENANCE` to `"off"` and leave only `"/api/*"` in
+  `run_worker_first`.
+- To close again: set it to `"on"` and put `"/"`, `"/fr"` and `"/es"` back.
+
+`npm run check` fails when maintenance is on but a home page is missing from
+that list (the globe would show), and warns when it is off and one is still there.
+
 ## Search engines and link previews
 
 What search engines, AI assistants and social sites read about the site:
 
 - `index.html` head: title, description, canonical address, the three
-  languages (`hreflang`: `/`, `/?lang=fr`, `/?lang=es`), Open Graph and
+  languages (`hreflang`: `/`, `/fr`, `/es`), Open Graph and
   Twitter/Mastodon preview lines, and JSON-LD (the website, the app, its
   publisher and the border dataset). A `<noscript>` block describes the site
   for crawlers that don't run scripts.
-- `worker/index.js` swaps the language lines (title, description, canonical,
-  preview text and picture) for `/?lang=fr` and `/?lang=es`, which is why
-  `run_worker_first` in `wrangler.jsonc` includes `/`. When the English text
-  in `index.html` changes, change `HOME_TEXT` there and `page.home` in the
-  locales too.
+- `scripts/home-pages.ts` writes `/fr` and `/es` at build time: `index.html`
+  with its title, description, canonical address, preview text and picture in
+  French and Spanish. When the English text in `index.html` changes, change
+  `HOME_TEXT` there and `page.home` in the locales too. Older `/?lang=fr`
+  links still open the site in French, but preview in English.
 - `public/robots.txt` (everything open but `/api/` and `/stats`),
   `public/sitemap.xml` and `public/llms.txt` (a plain summary of the site and
   its link format for AI assistants).
@@ -169,7 +184,8 @@ page at `/stats`:
 Nothing identifies a visitor: no cookie, nothing kept in the browser, no
 visitor id and no IP address, so no consent banner is needed. Browsers that
 send Do Not Track or Global Privacy Control send nothing. `src/analytics.ts`
-collects the events and sends them in batches to `POST /api/track`, where
+collects the events and sends them, as the visitor leaves or every 25 events,
+to `POST /api/track`, where
 `worker/index.js` writes them to Cloudflare Analytics Engine (three months
 kept). Branch previews count nothing.
 

@@ -50,6 +50,18 @@ function checkYears(where, item) {
   if (item.to !== undefined && (!isYear(item.to) || item.to < item.year)) fail(where, `"${item.id}" ends before it starts`);
 }
 
+// The home pages go through the Worker (wrangler.jsonc) only while it shows the
+// maintenance page: each request there counts against the host's daily limit.
+{
+  const config = readFileSync("wrangler.jsonc", "utf8");
+  const on = /^\s*"MAINTENANCE":\s*"on"/m.test(config);
+  const first = JSON.parse(/"run_worker_first":\s*(\[[^\]]*\])/.exec(config)?.[1] ?? "[]");
+  for (const page of ["/", "/fr", "/es"]) {
+    if (on && !first.includes(page)) fail("wrangler.jsonc", `MAINTENANCE is on but "${page}" is not in run_worker_first, so it shows the globe`);
+    if (!on && first.includes(page)) warn("wrangler.jsonc", `MAINTENANCE is off: take "${page}" out of run_worker_first, it uses up the daily requests`);
+  }
+}
+
 // Border windows
 const index = read(`${DATA}/index.json`);
 // The realms' names in the other languages, by English name.

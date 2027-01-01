@@ -23,7 +23,7 @@ Every view has its own address, after the #, so you can link to it directly:
 - The civilizations behind a country of today: https://terra-tempora.com/#k=russia
 - The realms that held a country's land: https://terra-tempora.com/#t=russia
 - History travel: https://terra-tempora.com/#travel
-- In French or Spanish: add ?lang=fr or ?lang=es before the #, for example https://terra-tempora.com/?lang=fr#c=roman-empire
+- In French or Spanish: use the address /fr or /es before the #, for example https://terra-tempora.com/fr#c=roman-empire
 
 Civilization ids are lower-case English names with dashes (roman-empire, ottoman-empire, han-dynasty, inca-empire); the list is in https://terra-tempora.com/data/civilizations.json.
 
@@ -38,7 +38,7 @@ Borders in the past were rarely sharp lines, so the shapes are approximations, a
 
 ## Pages
 
-- [The globe](https://terra-tempora.com/): the app itself, in English ([French](https://terra-tempora.com/?lang=fr), [Spanish](https://terra-tempora.com/?lang=es))
+- [The globe](https://terra-tempora.com/): the app itself, in English ([French](https://terra-tempora.com/fr), [Spanish](https://terra-tempora.com/es))
 - [Versions](https://terra-tempora.com/versions): what changed in each release
 - [Privacy and legal notice](https://terra-tempora.com/privacy): what is collected (anonymous visit counts only) and who publishes the site
 - [Source code and data](https://github.com/EdgarMaucourant/terra-tempora): GitHub repository, with the sources and licences in the README

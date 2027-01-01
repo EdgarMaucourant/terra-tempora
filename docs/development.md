@@ -66,7 +66,7 @@ a civilization is highlighted with its hand-picked family alone.
 ## Languages
 
 The interface is in English, French and Spanish. The language is, in order: `?lang=fr`
-in the address, the reader's earlier choice from the language menu (top right),
+in the address, the page (`/fr`, `/es`), the reader's earlier choice from the language menu (top right),
 the browser's languages, then English.
 
 - Interface text is in `src/locales/<code>.json`, grouped in sections that
@@ -180,7 +180,8 @@ changes again.
 | `src/feedback.ts` | The report form and what it sends |
 | `src/contactKey.ts` | The public key that encrypts the email visitors leave with a report |
 | `scripts/contact-key.mjs`, `scripts/read-contact.mjs` | Make that key pair; read an encrypted email from an issue |
-| `worker/index.js` | The Cloudflare Worker: serves the site, files reports as GitHub issues, records and reads the usage counts |
+| `scripts/home-pages.ts` | The French and Spanish home pages, `/fr` and `/es`, written by the build |
+| `worker/index.js` | The Cloudflare Worker: shows the maintenance page, files reports as GitHub issues, records and reads the usage counts |
 | `src/analytics.ts` | The anonymous usage counts the page sends |
 | `stats.html`, `src/stats.ts` | The private `/stats` page that shows them |
 | `src/i18n.ts` | Languages: picks one, loads its text, fills in messages and translated data |
