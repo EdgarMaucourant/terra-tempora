@@ -26,13 +26,16 @@ dist/ (static files)  ──────────────► Cloudflare s
 ## The page
 
 1. `index.html` shows the loading screen (`src/loadingScreen.js`), a small plain
-   script that works before anything else has arrived.
+   script that works before anything else has arrived. The globe shows through it,
+   but nothing can be used until it lifts.
 2. `src/main.ts` asks for the border index and the window of the opening year
    first, then sets up the globe (CesiumJS).
 3. `BorderData` (`src/data.ts`) downloads windows when a year needs them, and
    hands each new shape to `PolityLayer` (the globe) and `MapView` (the flat map).
-4. Once the year is drawn, the loading screen lifts (`liftLoading`), and what
-   the first picture didn't need is downloaded: events, lakes, stars.
+4. The globe opens with the camera in place, and only the shapes it shows are
+   built (`PolityLayer.viewOnly`, `src/inView.ts`). Once they are drawn, the
+   loading screen lifts (`liftLoading`): the rest of the world is built, and what
+   the first picture didn't need is downloaded, such as events and stars.
 
 `src/main.ts` holds the state of the page (the year, the realms shown, what is
 open) and connects the parts. Each part is in a file of its own that doesn't

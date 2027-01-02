@@ -1,7 +1,7 @@
-// The loading screen: covers the page from its first moment until the globe
-// has its borders, its ground and its names, so nobody watches the Earth being
-// put together piece by piece. Meanwhile it has something to read: a welcome
-// on the first visit, the latest changes on the next ones.
+// The loading screen: a see-through cover over the page from its first moment
+// until the part of the globe in view has its borders, so nobody uses a page
+// that is not ready. Meanwhile it has something to read: a welcome on the first
+// visit, the latest changes on the next ones.
 //
 // Like public/unsupported.js, it is plain old JavaScript that runs before the
 // app's code arrives, which on a slow phone takes longest. The build adds its
@@ -113,6 +113,15 @@
   root.setAttribute("data-loading", "");
   document.body.appendChild(screen);
 
+  // The page's keyboard shortcuts wait too, such as the arrows that change the year.
+  function hold(event) {
+    if (!screen.contains(event.target)) event.stopPropagation();
+  }
+  window.addEventListener("keydown", hold, true);
+  screen.addEventListener("keydown", function (event) {
+    event.stopPropagation();
+  });
+
   var step = 0;
   var base = 0; // where the bar stood when this step began
   var since = Date.now();
@@ -136,6 +145,18 @@
     draw();
   }
 
+  /** The page behind is filled in: it shows through, but can't be used yet. */
+  function showPage() {
+    if (closed) return;
+    page = Array.prototype.filter.call(document.body.children, function (part) {
+      return part !== screen && !part.inert;
+    });
+    page.forEach(function (part) {
+      part.inert = true;
+    });
+    root.setAttribute("data-loading", "page");
+  }
+
   function button(className, content, onClick) {
     var node = add(foot, "button", className, content);
     node.type = "button";
@@ -145,6 +166,7 @@
 
   var ready = false; // nothing left to wait for, or given up
   var closed = false;
+  var page = []; // the parts of the page behind, once it is filled in
   var tour = false; // the visitor asked to be shown around
   var waiting = [];
   function close() {
@@ -153,6 +175,10 @@
     clearInterval(timer);
     store(SEEN_KEY, WORDS.version);
     root.removeAttribute("data-loading");
+    page.forEach(function (part) {
+      part.inert = false;
+    });
+    window.removeEventListener("keydown", hold, true);
     screen.className += " loading-over";
     // Gone once it has faded out.
     setTimeout(function () {
@@ -218,5 +244,5 @@
     true
   );
 
-  window.terraTemporaLoading = { reach: reach, done: done, close: close };
+  window.terraTemporaLoading = { reach: reach, showPage: showPage, done: done, close: close };
 })();

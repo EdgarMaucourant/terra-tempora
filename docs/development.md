@@ -188,7 +188,7 @@ changes again.
 | `src/pageFit.ts` | Fits the title, the side tabs and the slim timeline of phones to the page |
 | `src/graphics.ts` | Brings the globe back after the browser took its graphics away |
 | `src/visitorPlace.ts` | The part of the world the globe opens on, from the time zone |
-| `src/loadingScreen.js`, `scripts/loading-screen.ts` | The loading screen: its progress bar and its welcome or latest changes, up until the globe is drawn (`liftLoading` in `src/main.ts`); the script that puts its words in |
+| `src/loadingScreen.js`, `scripts/loading-screen.ts` | The loading screen: its progress bar and its welcome or latest changes, over the page until the borders in view are drawn (`liftLoading` in `src/main.ts`); the script that puts its words in |
 | `src/years.ts` | Year formatting (negative years are BCE) |
 | `src/feedback.ts` | The report form and what it sends |
 | `src/contactKey.ts` | The public key that encrypts the email visitors leave with a report |

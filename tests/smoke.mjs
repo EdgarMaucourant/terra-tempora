@@ -36,6 +36,7 @@ try {
   await check("the home page opens on today's world", "", async (page) => {
     assert.match(await text(page, "year-number"), /^20\d\d$/);
     assert.equal(await page.locator("#hint").isHidden(), true, "borders are drawn");
+    assert.equal(await page.locator("#app[inert], .timeline[inert]").count(), 0, "the page can be used");
   });
 
   await check("a link opens its civilization and year", "#c=french-west-africa&y=1930", async (page) => {
