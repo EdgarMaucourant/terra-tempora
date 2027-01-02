@@ -20,6 +20,7 @@ import { BLANK_COLOR, BLANK_FILL_ALPHA, JOINT_DARK, JOINT_LIGHT, MUTED, LABEL_OU
 import { foldedInGroup, highlightOf, isOverlay, withClosedGroups, type Polity } from "./data";
 import { FlatLabel, FlatLabels, wrapLabel } from "./flatLabels";
 import { inShape } from "./frame";
+import { inView } from "./inView";
 
 // Shapes float slightly above the globe surface so they never z-fight with it.
 const CONTEXT_HEIGHT = 2500;
@@ -364,6 +365,11 @@ export class PolityLayer {
    */
   maxBuilt = 1500;
   keepYears = 30;
+  /**
+   * Builds only the shapes the camera shows. On while the page opens, so that
+   * they are ready first; the rest of the world follows when it goes off.
+   */
+  viewOnly = true;
 
   constructor(private scene: Scene) {
     // Drawn flat over the globe, so no border or hatching covers them; the
@@ -401,13 +407,26 @@ export class PolityLayer {
   readyAt(year: number): boolean {
     for (const p of this.polities.values()) {
       if (p.area < BIG_AREA || shapeOpacity(p, year) <= 0.002 || !this.visibleKind(p)) continue;
-      const d = this.drawn.get(p);
-      if (d && isReady(d)) continue;
-      const old = this.retiring.get(p.id);
-      const oldDrawn = old && this.drawn.get(old);
-      if (!oldDrawn || !isReady(oldDrawn)) return false;
+      if (!this.readyToDraw(p)) return false;
     }
     return true;
+  }
+
+  /** True when every shape the camera shows at `year`, large or small, is built and ready to draw. */
+  viewReady(year: number): boolean {
+    const seen = inView(this.scene.camera);
+    for (const p of this.polities.values()) {
+      if (shapeOpacity(p, year) <= 0.002 || !this.visibleKind(p) || this.readyToDraw(p)) continue;
+      if (p.rings.some(seen)) return false;
+    }
+    return true;
+  }
+
+  /** Whether a shape is on the globe, in detail or still coarse. */
+  private readyToDraw(p: Polity): boolean {
+    const old = this.retiring.get(p.id);
+    const shapes = [this.drawn.get(p), old && this.drawn.get(old)];
+    return shapes.some((d) => d && isReady(d));
   }
 
   /**
@@ -720,10 +739,14 @@ export class PolityLayer {
     // within a year first, largest first, as a big realm appearing late is
     // seen at once while a small one goes unnoticed; then those further ahead.
     const due: Polity[] = [];
+    const seen = this.viewOnly ? inView(this.scene.camera) : undefined;
     for (const p of this.polities.values()) {
       const kind = this.visibleKind(p);
       if (kind && shapeOpacity(p, year) > 0.5) visible++;
-      if (kind && !this.drawn.has(p) && year >= p.from - this.lookahead && year <= p.to + 1) due.push(p);
+      if (kind && !this.drawn.has(p) && year >= p.from - this.lookahead && year <= p.to + 1) {
+        if (!seen || (shapeOpacity(p, year) > 0.002 && p.rings.some(seen))) due.push(p);
+        else pending = true;
+      }
     }
     if (due.length) {
       const later = (p: Polity) => (p.from <= year + 1 ? 0 : 1);

@@ -81,7 +81,7 @@ declare global {
   interface Window {
     terraTemporaUnsupported?: (reason: "webgl" | "old") => void;
     /** The loading screen (src/loadingScreen.js). */
-    terraTemporaLoading?: { reach: (step: "code" | "lists" | "borders") => void; done: (closed: (tour: boolean) => void) => void; close: () => void };
+    terraTemporaLoading?: { reach: (step: "code" | "lists" | "borders") => void; showPage: () => void; done: (closed: (tour: boolean) => void) => void; close: () => void };
   }
 }
 
@@ -195,9 +195,8 @@ widget.camera.setView({
 
 const axisLock = new AxisLock(scene, widget.camera, orientation);
 
-let spinFrame = 0;
 /** The camera over a longitude, at a latitude that keeps the poles and the far south out of the middle. */
-function spinView(lon: number, lat: number) {
+function lookAt(lon: number, lat: number) {
   widget.camera.setView({
     destination: Cartesian3.fromDegrees(lon, Math.min(55, Math.max(-35, lat)) - (narrow ? 6 : 0), narrow ? 22_000_000 : 14_500_000),
     orientation: orientation(),
@@ -205,37 +204,8 @@ function spinView(lon: number, lat: number) {
   scene.requestRender();
 }
 
-/** Turns the globe half a turn, from the opposite side of the world to this place. */
-function spinTo([lon, lat]: [number, number]) {
-  if (lessMotion()) return spinView(lon, lat);
-  const canvas = scene.canvas;
-  const stop = () => {
-    cancelAnimationFrame(spinFrame);
-    spinFrame = 0;
-    for (const type of ["pointerdown", "wheel", "touchstart"]) canvas.removeEventListener(type, stop);
-  };
-  for (const type of ["pointerdown", "wheel", "touchstart"]) canvas.addEventListener(type, stop, { passive: true });
-  let last = 0;
-  let elapsed = 0;
-  const duration = 3000;
-  const step = (now: number) => {
-    // A slow frame (shapes being built) doesn't skip part of the turn.
-    elapsed += last ? Math.min(100, now - last) : 0;
-    last = now;
-    const k = Math.min(1, elapsed / duration);
-    // Slow to start and to settle.
-    const eased = k < 0.5 ? 4 * k ** 3 : 1 - (-2 * k + 2) ** 3 / 2;
-    spinView(lon - 180 + 180 * eased, lat);
-    if (k < 1) spinFrame = requestAnimationFrame(step);
-    else stop();
-  };
-  spinFrame = requestAnimationFrame(step);
-}
-
-// Opening on today's world, the globe turns from the far side of the Earth to
-// the visitor's part of it. It faces the far side while the borders load.
-const openingPlace = location.hash ? null : visitorPlace();
-if (openingPlace) spinView(openingPlace[0] - 180, openingPlace[1]);
+// Opening on today's world, the globe shows the visitor's part of it at once.
+if (!location.hash) lookAt(...visitorPlace());
 
 const layer = new PolityLayer(scene);
 // Phones and tablets have little graphics memory: stepping quickly through
@@ -1498,18 +1468,24 @@ function viewTitle(list: Civilization[]): string {
 // borders doesn't pull the camera away from a newer one.
 let flight = 0;
 
+/**
+ * Whether the camera goes to a place at once rather than flying there: when
+ * motion is reduced, and while the page opens, straight on what its link shows.
+ */
+const still = () => lessMotion() || !lifted;
+
 /** Flies the camera over a place; on phones a little south of it, so the place sits higher on the screen. */
 function flyCamera(lon: number, lat: number, height: number, duration = 1.4) {
   widget.camera.flyTo({
     destination: Cartesian3.fromDegrees(lon, lat - (narrow ? 6 : 0), height),
     orientation: orientation(),
-    duration: lessMotion() ? 0 : duration,
+    duration: still() ? 0 : duration,
   });
 }
 
-/** How long the map's flights take, in milliseconds: none when motion is reduced. */
+/** How long the map's flights take, in milliseconds. */
 function flightMs(seconds = 1.4): number {
-  return lessMotion() ? 0 : seconds * 1000;
+  return still() ? 0 : seconds * 1000;
 }
 
 function flyToCiv(c: Civilization, target: [number, number] | null = c.home ?? c.center, keepHeight = false) {
@@ -2528,11 +2504,11 @@ function showHomeColours(shapes: Polity[]) {
  * Colours every realm standing in this year, then those around it as the
  * timeline moves (see colourAround), so the past is as coloured as today.
  */
-function colourWorld(at: number): Promise<void> {
-  if (!data) return Promise.resolve();
+function colourWorld(at: number) {
+  if (!data) return;
   homeColours = new HomeColours(data.index.homeColours);
   homeDecades.clear();
-  return (homeColoured = data
+  homeColoured = data
     .load(at, at)
     .then((shapes) => {
       if (!home) return;
@@ -2541,7 +2517,7 @@ function colourWorld(at: number): Promise<void> {
       homeColours.give(shapes);
       showHomeColours(shapes);
     })
-    .catch((error: unknown) => console.error(error)));
+    .catch((error: unknown) => console.error(error));
 }
 
 /** On the home globe, colours the realms of the decades around this year. */
@@ -2604,7 +2580,7 @@ function showHome(options: { year?: number; fly?: boolean } = {}) {
   // Staying in a year keeps the timeline as it was.
   if (options.year === undefined) timeline?.setView(now - 400, NOW + 20);
   // Each realm's colour comes from the build, the same whichever year opens first.
-  const coloured = colourWorld(options.year ?? now);
+  colourWorld(options.year ?? now);
   setYear(options.year ?? now);
   timeline?.setYear(year);
   $("civ-title").textContent = t("page.title");
@@ -2620,28 +2596,14 @@ function showHome(options: { year?: number; fly?: boolean } = {}) {
     report: () => feedback.open({ kind: "app" }),
   });
   document.title = t("page.home");
-  // The first time, the globe turns to the visitor's part of the world once
-  // the borders are in; coming back from a view, it pulls out to see the
-  // whole world again.
-  if (!fly) {
-    // The camera stays where it is.
-  } else if (!homeVisited && openingPlace && !map.active) {
-    const place = openingPlace;
-    void Promise.all([coloured, opened]).then(() => {
-      // Wait until today's shapes are drawn, so the turn runs smoothly.
-      const ready = () => {
-        if (!home || !landingEl.hidden) return;
-        if (drawing) requestAnimationFrame(ready);
-        else spinTo(place);
-      };
-      requestAnimationFrame(ready);
-    });
-  } else if (homeVisited && !map.active) {
+  // The page opens with the camera in place; coming back from a view, it pulls
+  // out to see the whole world again.
+  if (fly && homeVisited && !map.active) {
     const { lon, lat } = globeCentre();
     widget.camera.flyTo({
       destination: Cartesian3.fromDegrees(lon, lat, narrow ? 22_000_000 : 14_500_000),
       orientation: orientation(),
-      duration: lessMotion() ? 0 : 1.2,
+      duration: still() ? 0 : 1.2,
     });
   }
   homeVisited = true;
@@ -3127,9 +3089,11 @@ Promise.all([
     document.addEventListener("keydown", (e) => yearKey(e, (delta) => line.step(delta)));
     if (stored(MAP_KEY) === "map") setMapMode(true, false);
     route();
+    window.terraTemporaLoading?.showPage();
     void liftLoading();
   })
   .catch((error: unknown) => {
+    layer.viewOnly = false;
     setDrawn();
     // The page says what went wrong, rather than a welcome.
     window.terraTemporaLoading?.close();
@@ -3138,9 +3102,9 @@ Promise.all([
   });
 
 /**
- * Lifts the loading screen once the year shown is fully drawn: its borders,
- * their shapes and the ground under them. Should the last two take too long
- * after the borders are in, the page shows as far as it got.
+ * Lifts the loading screen once the borders the camera shows are drawn. The
+ * rest of the world is built after that, and the ground gets sharper.
+ * Should it take too long once the borders are in, the page shows as far as it got.
  */
 async function liftLoading() {
   const frame = () => new Promise((resolve) => requestAnimationFrame(resolve));
@@ -3159,24 +3123,14 @@ async function liftLoading() {
   const stopWaiting = scene.postRender.addEventListener(() => gl?.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel));
   while (!settled()) await frame();
   const latest = performance.now() + 10_000;
-  const settle = async () => {
-    // A few frames in a row, as the ground under a new view is asked for while it draws.
-    for (let steady = 0; steady < 3 && performance.now() < latest; ) {
-      scene.requestRender();
-      await frame();
-      steady = map.active || (!drawing && scene.globe.tilesLoaded) ? steady + 1 : 0;
-    }
-  };
-  await settle();
-  // The globe opens by turning from the far side of the world to the visitor's
-  // (showHome): the ground there is made ready too, so the turn shows it whole.
-  const place = location.hash || map.active ? null : openingPlace;
-  if (place) {
-    spinView(...place);
-    await settle();
-    spinView(place[0] - 180, place[1]);
-    await settle();
+  while (!map.active && !layer.viewReady(year) && performance.now() < latest) {
+    scene.requestRender();
+    await frame();
   }
+  // The frame that shows the last of them.
+  await frame();
+  layer.viewOnly = false;
+  render();
   setDrawn();
   showSky();
   void opened.then(stopWaiting);

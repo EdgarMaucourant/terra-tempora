@@ -33,10 +33,14 @@ body {
   height: 100%;
 }
 
-/* The loading screen (src/loadingScreen.js), until the globe is ready. The page
-   behind it is laid out and drawn, but can't be seen or reached. */
-[data-loading] #app {
+/* The loading screen (src/loadingScreen.js), until the borders in view are
+   ready. The globe shows through it at once, the rest once it is filled in. */
+[data-loading=""] body > :not(.loading-screen) {
   visibility: hidden;
+}
+
+[data-loading=""] #globe {
+  visibility: visible;
 }
 
 .loading-screen {
@@ -49,7 +53,9 @@ body {
   justify-content: center;
   gap: 28px;
   padding: calc(var(--safe-top) + 28px) 20px calc(var(--safe-bottom) + 28px);
-  background: var(--space);
+  background: rgba(7, 9, 13, 0.55);
+  /* The words stay readable over the globe and its names. */
+  text-shadow: 0 0 3px var(--space), 0 0 10px var(--space);
   transition: opacity 0.5s;
 }
 
@@ -91,7 +97,7 @@ body {
   padding: 16px 18px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: var(--panel-solid);
+  background: rgba(17, 22, 29, 0.72);
   overflow-y: auto;
   font-size: 15px;
   line-height: 1.55;
@@ -186,6 +192,7 @@ body {
   border-color: var(--steppe);
   background: var(--steppe);
   color: #14100c;
+  text-shadow: none;
 }
 
 .loading-off {
